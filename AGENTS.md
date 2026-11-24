@@ -42,6 +42,7 @@ Required (set locally in `.env.local`, never committed):
 ## Working in this repo
 
 - No general-purpose test suite or linter is currently configured — don't invent one unless asked. A dedicated data validator exists at `scripts/validate-saints.mjs`; keep `npm run validate` passing when editing `public/data/saints.json`.
+- `docs/saint-gr-backlog.csv` is a backlog of candidate saints from saint.gr's calendar, built by `scripts/saint-gr-backlog.mjs` (`npm run backlog:saint-gr`; it crawls slowly and caches pages in the git-ignored `.cache/saint-gr/`). Its "already in hagioi" status is a heuristic, so still do the duplicate check above before adding a saint from it.
 - Keep changes minimal; this is a small static site, avoid introducing build tooling/frameworks unless explicitly requested.
 - This project has an educational purpose for its author — don't take prior design decisions for granted, call out trade-offs when relevant.
 - CI (and the optional pre-commit hooks in `.pre-commit-config.yaml`) run gitleaks and reject tracked binary files; only `.png`/`.jpg`/`.webp` images under `public/assets/` are allowlisted. If you need another binary type, widen the allowlist in both `.github/workflows/binary-artifacts.yml` and `.pre-commit-config.yaml`, and never commit build output.

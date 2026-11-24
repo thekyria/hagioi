@@ -1,10 +1,13 @@
 # Saint backlog from saint.gr
 
-`saint-gr-backlog.csv` lists every commemoration on the 366 daily calendar pages of
+`saint-gr-backlog.csv` lists every commemoration on the daily calendar pages of
 [saint.gr](https://www.saint.gr/) (Ορθόδοξος Συναξαριστής), crawled on 2026-11-22. It is a
 backlog of candidates for `public/data/saints.json`, not data to import as-is: names are in
 Greek as saint.gr writes them, and bios/locations still need to be researched from sources we
 are allowed to use (don't copy saint.gr's texts or icons).
+
+To refresh it, run `npm run backlog:saint-gr` (see the comment at the top of
+`scripts/saint-gr-backlog.mjs`).
 
 ## Columns
 
@@ -20,8 +23,8 @@ are allowed to use (don't copy saint.gr's texts or icons).
   `movable: <rule>` in `feast`, mostly "Sunday between Dec 11-17"-style rules (e.g. the
   Sunday of the Forefathers or local synaxes), which the app doesn't support yet. A few rare
   rules are left in saint.gr's Greek wording.
-- `category`: rough keyword guess: Saint, Liturgical day (e.g. Sunday of the Prodigal Son), Theotokos / icon, Feast of the Lord, Synaxis,
-  Relics / translation, Commemoration (other).
+- `category`: rough keyword guess: Saint, Liturgical day (e.g. Sunday of the Prodigal Son),
+  Theotokos / icon, Feast of the Lord, Synaxis, Relics / translation, Commemoration (other).
 - `status`: a heuristic comparison with `saints.el.json` (Greek first name, ignoring accents,
   titles and declension endings):
   - `new`: no saint in hagioi shares the first name.
