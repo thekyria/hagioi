@@ -47,10 +47,11 @@ Takeaways (with the caveats below):
 
 ## Open questions from the icon/relics rule
 
-- **Secondary dates** (decided, not scheduled). Icon feasts and relic translations usually have their own date (e.g. St. Nicholas: December 6, translation of relics to Bari: May 9), but the calendar/date filter only knows the saint's main `feastDay`. Decision: a separate list of extra dates on the saint, not tied to a location, e.g. `"otherFeasts": [{ "label": "Translation of relics to Bari", "feastDay": "May 9" }]` (or `paschaOffset` for movable ones), with Greek labels in `saints.el.json`. The date filter and calendar match these alongside the main date. Trade-off accepted: the link between a date and its place is only in the wording of the labels.
+- **Secondary dates** (decided, Phase 2). Icon feasts and relic translations usually have their own date (e.g. St. Nicholas: December 6, translation of relics to Bari: May 9), but the calendar/date filter only knows the saint's main `feastDay`. Decision: a separate list of extra dates on the saint, not tied to a location, e.g. `"otherFeasts": [{ "label": "Translation of relics to Bari", "feastDay": "May 9" }]` (or `paschaOffset` for movable ones), with Greek labels in `saints.el.json`. The date filter and calendar match these alongside the main date. Trade-off accepted: the link between a date and its place is only in the wording of the labels.
 - **Marker descriptions** (direction decided, not planned). A location can carry its own short text (e.g. the story of an icon), stored on the location itself: an optional `description` next to `label`, shown when that marker is opened. Open detail: in `saints.el.json` locations are plain label strings, so a location with a description would need an object there, e.g. `{ "label": "...", "description": "..." }`.
 
 ## Phase 2
 
 - **Location kinds + map setting.** Add an optional `kind` to locations (e.g. `"relics"`, `"icon"`; missing = a place from the saint's life), checked by the validator, and a setting in the app to pick which kinds are shown on the map. Needed before entries like `theotokos` grow to hundreds of locations.
+- **Secondary dates.** Implement `otherFeasts` as decided above: data field, Greek labels, validator checks (real dates, label count matches in `saints.el.json`), and matching in the date filter and calendar.
 - Rest to discuss.
