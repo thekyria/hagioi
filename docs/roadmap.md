@@ -47,8 +47,8 @@ Takeaways (with the caveats below):
 
 ## Open questions from the icon/relics rule
 
-- **Secondary dates.** Icon feasts and relic translations usually have their own date (e.g. St. Nicholas: December 6, translation of relics to Bari: May 9), but the calendar/date filter only knows the saint's main `feastDay`. Under discussion: an optional `feastDay`/`paschaOffset` on a location, matched by the date filter alongside the saint's own date.
-- **Marker descriptions.** For now a location only has its label; the info window shows the saint's bio. A mechanism for a location's own short text (e.g. the story of an icon) is to be discussed, not planned.
+- **Secondary dates** (decided, not scheduled). Icon feasts and relic translations usually have their own date (e.g. St. Nicholas: December 6, translation of relics to Bari: May 9), but the calendar/date filter only knows the saint's main `feastDay`. Decision: a separate list of extra dates on the saint, not tied to a location, e.g. `"otherFeasts": [{ "label": "Translation of relics to Bari", "feastDay": "May 9" }]` (or `paschaOffset` for movable ones), with Greek labels in `saints.el.json`. The date filter and calendar match these alongside the main date. Trade-off accepted: the link between a date and its place is only in the wording of the labels.
+- **Marker descriptions** (direction decided, not planned). A location can carry its own short text (e.g. the story of an icon), stored on the location itself: an optional `description` next to `label`, shown when that marker is opened. Open detail: in `saints.el.json` locations are plain label strings, so a location with a description would need an object there, e.g. `{ "label": "...", "description": "..." }`.
 
 ## Phase 2
 
