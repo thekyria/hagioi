@@ -47,6 +47,42 @@ const NAME_TITLE_PREFIXES_BY_LANGUAGE = {
     el: GREEK_NAME_TITLE_PREFIXES,
 };
 
+// What a location is (its optional `kind` in saints.json): a place from the
+// saint's life (no `kind`), their relics, or an icon of theirs. The map setting
+// in the Feast Days panel can hide any of them; see getLocationKind().
+const LOCATION_KINDS = [
+    "life",
+    "relics",
+    "icon",
+];
+const MAP_KINDS_STORAGE_KEY = 'hagioi.mapKinds';
+
+function getLocationKind(location) {
+    return location.kind || 'life';
+}
+
+// The kinds of location shown on the map, as last chosen by this viewer (all
+// of them by default). Stored only in this browser.
+function loadShownLocationKinds() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(MAP_KINDS_STORAGE_KEY));
+        if (Array.isArray(saved)) {
+            return new Set(saved.filter((kind) => LOCATION_KINDS.includes(kind)));
+        }
+    } catch {
+        // unavailable or invalid storage: fall back to showing everything
+    }
+    return new Set(LOCATION_KINDS);
+}
+
+function saveShownLocationKinds(kinds) {
+    try {
+        localStorage.setItem(MAP_KINDS_STORAGE_KEY, JSON.stringify([...kinds]));
+    } catch {
+        // the choice just isn't remembered
+    }
+}
+
 function getNameSortKey(name, prefixes = NAME_TITLE_PREFIXES) {
     const prefix = prefixes.find((candidate) => name.startsWith(candidate));
     return prefix ? name.slice(prefix.length) : name;
@@ -376,6 +412,27 @@ async function loadSaints() {
                 ...location,
                 label: translation.locations?.[index] || location.label,
             })),
+            otherFeasts: (saint.otherFeasts || []).map((other, index) => {
+                const label = translation.otherFeasts?.[index] || other.label;
+                if (isMovableFeast(other)) {
+                    const next = getNextMovableFeast(other.paschaOffset);
+                    return {
+                        label,
+                        paschaOffset: other.paschaOffset,
+                        text: t('feast.movable', {
+                            feast: label,
+                            date: formatLocalizedMonthDay(next.month, next.day),
+                            year: next.year,
+                        }),
+                    };
+                }
+                const feast = parseFeastDay(other.feastDay);
+                return {
+                    label,
+                    feast,
+                    text: feast ? t('feast.other', { label, date: formatLocalizedMonthDay(feast.month, feast.day) }) : label,
+                };
+            }),
         };
     });
 }
@@ -455,6 +512,8 @@ async function initMap() {
     // markers and the open location picker's marker always stay visible on
     // their own. If the vendored clusterer script didn't load, every marker is
     // simply shown, as before clustering existed.
+    // Markers whose locations are all of a kind hidden by the map setting
+    // (e.g. relics) are left off the map, unless they're selected.
     const clusterer = window.markerClusterer
         ? new markerClusterer.MarkerClusterer({
             map,
@@ -464,7 +523,10 @@ async function initMap() {
     // markers placed on the map directly instead of through the clusterer;
     // all of them until the date filter is first applied
     const unclusteredMarkers = new Set();
+    // markers currently handed to the clusterer
+    const clusteredMarkers = new Set();
     let inRangeMarkers = null;
+    const shownLocationKinds = loadShownLocationKinds();
 
     function renderCluster({ markers, position }) {
         const count = markers.reduce((sum, marker) => sum + groupByMarker.get(marker).placements.length, 0);
@@ -494,33 +556,56 @@ async function initMap() {
         google.maps.event.addListener(clusterer, 'clusteringend', showUnclusteredMarkers);
     }
 
+    function isGroupKindShown(group) {
+        return group.placements.some(({ location }) => shownLocationKinds.has(getLocationKind(location)));
+    }
+
+    // Puts each marker in one of three states: hidden (its kind is switched
+    // off), clustered (out of the date range), or shown on its own.
     function updateClustering() {
-        if (!clusterer || !inRangeMarkers) {
-            return;
-        }
-        const keepVisible = new Set([...inRangeMarkers, ...activeMarkers]);
+        const selected = new Set(activeMarkers);
         if (pickerMarker) {
-            keepVisible.add(pickerMarker);
+            selected.add(pickerMarker);
         }
 
         const toCluster = [];
         const toRelease = [];
-        markerGroups.forEach(({ marker }) => {
-            if (keepVisible.has(marker) && !unclusteredMarkers.has(marker)) {
-                toRelease.push(marker);
-            } else if (!keepVisible.has(marker) && unclusteredMarkers.has(marker)) {
+        const hidden = [];
+        markerGroups.forEach((group) => {
+            const { marker } = group;
+            const isSelected = selected.has(marker);
+            const isShown = isSelected || isGroupKindShown(group);
+            const shouldCluster = Boolean(clusterer && inRangeMarkers) && isShown
+                && !isSelected && !inRangeMarkers.has(marker);
+
+            if (shouldCluster && !clusteredMarkers.has(marker)) {
                 toCluster.push(marker);
+                clusteredMarkers.add(marker);
+            } else if (!shouldCluster && clusteredMarkers.has(marker)) {
+                toRelease.push(marker);
+                clusteredMarkers.delete(marker);
+            }
+
+            if (isShown && !shouldCluster) {
+                unclusteredMarkers.add(marker);
+            } else {
+                unclusteredMarkers.delete(marker);
+            }
+            if (!isShown) {
+                hidden.push(marker);
             }
         });
-        if (toCluster.length === 0 && toRelease.length === 0) {
-            return;
-        }
 
-        toRelease.forEach((marker) => unclusteredMarkers.add(marker));
-        toCluster.forEach((marker) => unclusteredMarkers.delete(marker));
-        clusterer.removeMarkers(toRelease, true);
-        clusterer.addMarkers(toCluster, true);
-        clusterer.render();
+        if (toCluster.length > 0 || toRelease.length > 0) {
+            clusterer.removeMarkers(toRelease, true);
+            clusterer.addMarkers(toCluster, true);
+            clusterer.render();
+        }
+        hidden.forEach((marker) => {
+            if (marker.map) {
+                marker.map = null;
+            }
+        });
         // render() does nothing until the map has a projection, so don't rely
         // on its 'clusteringend' event alone
         showUnclusteredMarkers();
@@ -566,6 +651,16 @@ async function initMap() {
         meta.className = 'saint-meta';
         meta.textContent = t('saint.meta', { title: saint.title, feastDay: saint.feastDay });
 
+        const otherFeasts = [];
+        if (saint.otherFeasts.length > 0) {
+            const other = document.createElement('p');
+            other.className = 'saint-meta';
+            other.textContent = t('saint.otherFeasts', {
+                feasts: saint.otherFeasts.map(({ text }) => text).join('; '),
+            });
+            otherFeasts.push(other);
+        }
+
         const locationLabel = document.createElement('p');
         locationLabel.className = 'saint-location';
         locationLabel.textContent = location.label;
@@ -577,6 +672,7 @@ async function initMap() {
             createIconImage(saint),
             title,
             meta,
+            ...otherFeasts,
             locationLabel,
             bio
         );
@@ -736,7 +832,17 @@ async function initMap() {
         const feast = isMovableFeast(saint)
             ? getNextMovableFeast(saint.paschaOffset)
             : parseFeastDay(saint.sourceFeastDay);
-        return { saint, feast, markers };
+        // every date the saint is commemorated on: the main feast first, then
+        // any secondary ones (`otherFeasts`, e.g. a translation of relics)
+        const feasts = [
+            { feast, paschaOffset: saint.paschaOffset, other: null },
+            ...saint.otherFeasts.map((other) => ({
+                feast: isMovableFeast(other) ? getNextMovableFeast(other.paschaOffset) : other.feast,
+                paschaOffset: other.paschaOffset,
+                other,
+            })),
+        ];
+        return { saint, feast, feasts, markers };
     });
 
     const saintMarkersById = new Map(entries.map(({ saint, markers }) => [saint.id, markers]));
@@ -791,7 +897,13 @@ async function initMap() {
 
         const fromCode = dayCode(Number(fromMonthSelect.value), Number(fromDaySelect.value));
         const toCode = dayCode(Number(toMonthSelect.value), Number(toDaySelect.value));
-        const matchingEntries = entries.filter(({ feast }) => feast && isInRange(fromCode, toCode, dayCode(feast.month, feast.day)));
+        // each saint once, with the first of its dates in range (main feast first)
+        const matchingEntries = entries
+            .map((entry) => ({
+                ...entry,
+                match: entry.feasts.find(({ feast }) => feast && isInRange(fromCode, toCode, dayCode(feast.month, feast.day))),
+            }))
+            .filter(({ match }) => match);
 
         if (matchingEntries.length === 0) {
             const empty = document.createElement('li');
@@ -800,7 +912,7 @@ async function initMap() {
             saintsList.appendChild(empty);
         }
 
-        matchingEntries.forEach(({ saint, markers }) => {
+        matchingEntries.forEach(({ saint, markers, match }) => {
             markers.forEach(({ marker }) => visibleMarkers.add(marker));
 
             const item = document.createElement('li');
@@ -812,7 +924,7 @@ async function initMap() {
 
             const metaSpan = document.createElement('span');
             metaSpan.className = 'saint-list-meta';
-            metaSpan.textContent = `${saint.title} — ${saint.feastDay}`;
+            metaSpan.textContent = `${saint.title} — ${match.other ? match.other.text : saint.feastDay}`;
 
             item.append(nameSpan, metaSpan);
             item.tabIndex = 0;
@@ -1075,10 +1187,14 @@ async function initMap() {
 
     // Movable feasts (e.g. "Third Sunday of Pascha") fall on a different date
     // each year, so they're placed per displayed year in getCalendarDayEntries().
+    // Calendar entries are per date, so a saint with secondary feasts
+    // (`otherFeasts`) appears on each of its days; `other` is set for those.
     const compareEntriesByName = (a, b) => a.saint.name.localeCompare(b.saint.name, CURRENT_LANGUAGE);
-    const movableFeastEntries = entries.filter(({ saint }) => isMovableFeast(saint));
-    const fixedFeastEntries = entries
-        .filter(({ saint, feast }) => feast && !isMovableFeast(saint))
+    const calendarEntries = entries.flatMap(({ saint, markers, feasts }) =>
+        feasts.map(({ feast, paschaOffset, other }) => ({ saint, markers, feast, paschaOffset, other })));
+    const movableFeastEntries = calendarEntries.filter((entry) => isMovableFeast(entry));
+    const fixedFeastEntries = calendarEntries
+        .filter((entry) => entry.feast && !isMovableFeast(entry))
         .sort((a, b) => {
             if (a.feast.month !== b.feast.month) {
                 return a.feast.month - b.feast.month;
@@ -1111,13 +1227,16 @@ async function initMap() {
         // fixed annual feast dataset does not assign entries to it.
         const isLeapDay = month === 1 && day === 29;
         const fixedEntries = isLeapDay ? [] : (feastEntriesByDay.get(dayCode(month, day)) || []);
-        const movableEntries = movableFeastEntries.filter(({ saint }) => {
-            const feast = getMovableFeastDate(saint.paschaOffset, year);
+        const movableEntries = movableFeastEntries.filter(({ paschaOffset }) => {
+            const feast = getMovableFeastDate(paschaOffset, year);
             return feast.month === month && feast.day === day;
         });
-        return movableEntries.length === 0
+        const dayEntries = movableEntries.length === 0
             ? fixedEntries
             : [...fixedEntries, ...movableEntries].sort(compareEntriesByName);
+        // a saint with two feasts on the same day is listed once
+        const seen = new Set();
+        return dayEntries.filter(({ saint }) => !seen.has(saint.id) && seen.add(saint.id));
     }
 
     function getUniqueLocationLabels(markers) {
@@ -1146,10 +1265,13 @@ async function initMap() {
 
         calendarResultsSummary.textContent = t('calendar.saintsOn', { count: selectedEntries.length, date: selectedLabel });
 
-        selectedEntries.forEach(({ saint, markers }) => {
+        selectedEntries.forEach(({ saint, markers, other }) => {
             const item = document.createElement('li');
             item.className = 'calendar-result';
-            const feastDay = isMovableFeast(saint) ? saint.movableFeastLabel : saint.feastDay;
+            let feastDay = isMovableFeast(saint) ? saint.movableFeastLabel : saint.feastDay;
+            if (other) {
+                feastDay = isMovableFeast(other) ? other.label : other.text;
+            }
 
             const button = document.createElement('button');
             button.type = 'button';
@@ -1597,6 +1719,23 @@ async function initMap() {
         });
     }
 
+    function initMapKindControls() {
+        const checkboxes = document.querySelectorAll('#map-kinds input[type="checkbox"]');
+        checkboxes.forEach((checkbox) => {
+            checkbox.checked = shownLocationKinds.has(checkbox.value);
+            checkbox.addEventListener('change', () => {
+                if (checkbox.checked) {
+                    shownLocationKinds.add(checkbox.value);
+                } else {
+                    shownLocationKinds.delete(checkbox.value);
+                }
+                saveShownLocationKinds(shownLocationKinds);
+                updateClustering();
+            });
+        });
+    }
+
+    initMapKindControls();
     initDateFilterControls();
     applyFilter();
     initDateFilterModal();

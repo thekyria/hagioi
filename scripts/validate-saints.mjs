@@ -39,13 +39,29 @@ function getNameSortKey(name, prefixes) {
 
 let namePrefixes;
 let greekNamePrefixes;
+// explicit `kind` values a location may have ("life" is the default, so it's left out)
+let locationKinds;
 try {
   const scriptSource = readFileSync(SCRIPT_PATH, 'utf8');
   namePrefixes = readScriptStringArray(scriptSource, 'NAME_TITLE_PREFIXES');
   greekNamePrefixes = readScriptStringArray(scriptSource, 'GREEK_NAME_TITLE_PREFIXES');
+  locationKinds = readScriptStringArray(scriptSource, 'LOCATION_KINDS').filter((kind) => kind !== 'life');
 } catch (error) {
-  console.error(`Failed to read name prefixes: ${error.message}`);
+  console.error(`Failed to read constants from public/script.js: ${error.message}`);
   process.exit(1);
+}
+
+// Checks a fixed "<Month> <day>" date; returns an error message or null.
+function checkFixedDate(feastDay) {
+  if (!FIXED_FEAST_DAY_REGEX.test(feastDay)) {
+    return `"${feastDay}" is not "<Month> <day>"`;
+  }
+  const [monthName, day] = feastDay.split(' ');
+  return Number(day) > DAYS_IN_MONTH[MONTH_NAMES.indexOf(monthName)] ? `"${feastDay}" is not a real date` : null;
+}
+
+function isValidPaschaOffset(value) {
+  return Number.isInteger(value) && Math.abs(value) <= MAX_PASCHA_OFFSET;
 }
 
 function describeSaint(saint, index) {
@@ -175,7 +191,46 @@ saints.forEach((saint, index) => {
       } else if (location.lng < -180 || location.lng > 180) {
         addError(errors, saint, index, `locations[${locationIndex}].lng must be between -180 and 180`);
       }
+
+      if ('kind' in location && !locationKinds.includes(location.kind)) {
+        addError(errors, saint, index, `locations[${locationIndex}].kind must be one of ${locationKinds.join(', ')} (leave it out for a place from the saint's life)`);
+      }
     });
+  }
+
+  // Secondary feasts: [{ label, feastDay: "<Month> <day>" } | { label, paschaOffset }]
+  if ('otherFeasts' in saint) {
+    if (!Array.isArray(saint.otherFeasts) || saint.otherFeasts.length === 0) {
+      addError(errors, saint, index, 'otherFeasts must be a non-empty array when present');
+    } else {
+      saint.otherFeasts.forEach((other, otherIndex) => {
+        const where = `otherFeasts[${otherIndex}]`;
+        if (!other || typeof other !== 'object' || Array.isArray(other)) {
+          addError(errors, saint, index, `${where} must be an object`);
+          return;
+        }
+        if (!isNonEmptyString(other.label)) {
+          addError(errors, saint, index, `${where}.label must be a non-empty string`);
+        }
+        const hasDate = 'feastDay' in other;
+        const hasOffset = 'paschaOffset' in other;
+        if (hasDate === hasOffset) {
+          addError(errors, saint, index, `${where} needs exactly one of feastDay or paschaOffset`);
+        } else if (hasDate) {
+          const problem = isNonEmptyString(other.feastDay) ? checkFixedDate(other.feastDay) : 'must be a string';
+          if (problem) {
+            addError(errors, saint, index, `${where}.feastDay ${problem}`);
+          }
+        } else if (!isValidPaschaOffset(other.paschaOffset)) {
+          addError(errors, saint, index, `${where}.paschaOffset must be an integer between -${MAX_PASCHA_OFFSET} and ${MAX_PASCHA_OFFSET}`);
+        }
+        for (const key of Object.keys(other)) {
+          if (!['label', 'feastDay', 'paschaOffset'].includes(key)) {
+            addError(errors, saint, index, `${where} has unexpected field "${key}"`);
+          }
+        }
+      });
+    }
   }
 });
 
@@ -198,7 +253,7 @@ if (!existsSync(ICONS_DIR)) {
 const TRANSLATION_FILE_REGEX = /^saints\.([a-z]{2})\.json$/;
 const REQUIRED_TRANSLATION_FILES = ['saints.el.json'];
 const TRANSLATION_STRING_FIELDS = ['name', 'title', 'bio'];
-const TRANSLATION_ALLOWED_FIELDS = new Set([...TRANSLATION_STRING_FIELDS, 'locations', 'feastDay']);
+const TRANSLATION_ALLOWED_FIELDS = new Set([...TRANSLATION_STRING_FIELDS, 'locations', 'feastDay', 'otherFeasts']);
 const saintsById = new Map(
   saints.filter((saint) => saint && isNonEmptyString(saint.id)).map((saint) => [saint.id, saint])
 );
@@ -265,6 +320,15 @@ for (const fileName of translationFiles) {
       errors.push(`${fileName}: "${id}" locations must be an array of ${expectedLocations} label(s), matching saints.json order`);
     } else if (!translation.locations.every(isNonEmptyString)) {
       errors.push(`${fileName}: "${id}" locations must contain only non-empty strings`);
+    }
+
+    // labels of the secondary feasts, matched by index like locations
+    const expectedOtherFeasts = Array.isArray(saint.otherFeasts) ? saint.otherFeasts.length : 0;
+    if (expectedOtherFeasts > 0 || 'otherFeasts' in translation) {
+      if (!Array.isArray(translation.otherFeasts) || translation.otherFeasts.length !== expectedOtherFeasts
+        || !translation.otherFeasts.every(isNonEmptyString)) {
+        errors.push(`${fileName}: "${id}" otherFeasts must be an array of ${expectedOtherFeasts} translated label(s), matching saints.json order`);
+      }
     }
   }
 
