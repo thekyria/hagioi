@@ -47,10 +47,10 @@ Takeaways (with the caveats below):
 
 ## Open questions from the icon/relics rule
 
-- A location has no feast day of its own, so an icon's or relic translation's feast date won't show in the calendar/date filter. Fine for now, or should locations get an optional date?
-- The `theotokos` entry may end up with hundreds of locations. How should the info window and the location picker handle that?
-- Is the label enough as the "description", or does a location need its own short text?
+- **Secondary dates.** Icon feasts and relic translations usually have their own date (e.g. St. Nicholas: December 6, translation of relics to Bari: May 9), but the calendar/date filter only knows the saint's main `feastDay`. Under discussion: an optional `feastDay`/`paschaOffset` on a location, matched by the date filter alongside the saint's own date.
+- **Marker descriptions.** For now a location only has its label; the info window shows the saint's bio. A mechanism for a location's own short text (e.g. the story of an icon) is to be discussed, not planned.
 
-## Phase 2 onwards
+## Phase 2
 
-To discuss.
+- **Location kinds + map setting.** Add an optional `kind` to locations (e.g. `"relics"`, `"icon"`; missing = a place from the saint's life), checked by the validator, and a setting in the app to pick which kinds are shown on the map. Needed before entries like `theotokos` grow to hundreds of locations.
+- Rest to discuss.
