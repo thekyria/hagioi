@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate-saints.mjs",
+    "backlog:saint-gr": "node scripts/saint-gr-backlog.mjs",
     "build": "echo 'Nothing to build'"
   }
 }
