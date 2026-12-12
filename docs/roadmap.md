@@ -38,11 +38,8 @@ Takeaways (with the caveats below):
 
 - **Saints with no known place.** Skipped for now; they need either a researched location or a way to list saints without a marker.
 - **Movable feasts not relative to Pascha.** 57 backlog entries use saint.gr's "special calculation" (e.g. Sunday before Nativity, Sunday after the Exaltation); the app only supports `paschaOffset`.
-- **165 "same date+name" rows.** Probably already in hagioi but not confirmed; resolve when working through the backlog.
-- **Discrepancies found while mapping** (hagioi may be wrong, needs checking against sources):
-  - `euthymius-of-tarnovo`: feast January 4 in hagioi, January 20 on saint.gr.
-  - `conon-of-iconium`: hagioi places him in Iconium; saint.gr's Conon the Gardener is from Nazareth, martyred in Pamphylia.
-  - `thomas-of-mount-athos`: vague entry on July 7; saint.gr has Thomas of Maleon that day. Check which saint is meant.
+- **161 "same date+name" rows** (165 after Phase 1). Probably already in hagioi but not confirmed; resolve when working through the backlog.
+- **Old Style vs. Greek calendar dates for some Russian saints** (decision needed). saint.gr lists Russian saints on their Menaion day (e.g. St. Seraphim of Sarov on January 2), but a few hagioi entries use the civil date of the Russian Old Calendar instead (`seraphim-of-sarov` on January 15, `thaddeus-of-tver` on December 31). Suggested convention, since the scope is saint.gr: use the Menaion day, as most entries already do. Not changed yet.
 - **Icon images licensing.** Still unvetted (see `AGENTS.md`); grows with every saint added.
 
 ## Open questions from the icon/relics rule
@@ -54,4 +51,25 @@ Takeaways (with the caveats below):
 
 - **Location kinds + map setting** (done). Locations have an optional `kind` (`"relics"`, `"icon"`; missing = a place from the saint's life), checked by the validator. A "Show on the map" setting in the Feast Days panel hides any kind; the choice is remembered in the viewer's browser. A selected saint's markers are always shown, so the setting only reduces clutter and never hides information. Existing data: 64 locations that are only about relics were tagged `relics` and one (St. Fanourios's icon on Rhodes) `icon`; mixed ones like "Monastery and relics" stay places from the saint's life.
 - **Secondary dates** (done). `otherFeasts` on a saint (see `AGENTS.md`), matched by the date filter and calendar and listed in the info window. Two real examples so far: the translations of the relics of St. Gregory the Theologian (January 19) and St. John Chrysostom (January 27).
-- Rest to discuss.
+- **Greek data downloads in parallel** (done). `loadSaints()` now requests `saints.el.json` together with `saints.json` instead of after it.
+- **Mapping discrepancies** (done, checked against OCA, Wikipedia and Greek sources):
+  - `euthymius-of-tarnovo`: feast moved from January 4 to January 20.
+  - `conon-of-iconium` is now `conon-the-gardener`: born in Nazareth, martyred at Magydos (Mandona) in Pamphylia; the Iconium location was wrong.
+  - `thomas-of-mount-athos` is now `thomas-of-maleon`, the 10th-century hermit of Mount Maleas in Laconia (some Slavonic lives put his Mount Maleon on Athos, which likely caused the mix-up).
+- **Pilot: relics of existing saints** (done, for review). 14 saints got their relic translation as a secondary date, and 9 a new `relics` location where the relics went somewhere not already on the map. Two main dates were wrong in the same way, showing the translation instead of the main feast: `theodore-stratelates` (now February 8, translation June 8) and `job-of-moscow` (now June 19, translation April 5). saint.gr links added for all of them.
+- **Real-map check at scale** (pending): a throwaway preview with ~3.5× synthetic data, to try on a phone.
+
+## Content process
+
+How saints get added from the backlog, as agreed for the pilot (adjust after reviewing it):
+
+- **Sources.** saint.gr defines what to add and its date. Facts (places, what happened, when) are checked against at least one other source (OCA lives, Wikipedia, or a Greek synaxarion). Bios are written fresh, never copied from saint.gr or other sites.
+- **Coordinates** are the most error-prone part: reuse an existing location's exact coordinates for the same place (so markers group), and say "near ..." in the label when only the area is known.
+- **Batches.** Small batches in their own PR, sized so the author can review every entry (the pilot is 14 saints). Each PR lists what was changed and anything uncertain.
+- **Order.** Relics (and next, icons) of saints already in hagioi first, since they only add dates and locations; new saints after that.
+- **Every batch:** `npm run validate` passes, saint.gr ids go into `docs/saint-gr-map.json`, and the backlog is regenerated (`npm run backlog:saint-gr -- --offline` with the cache) so its statuses stay current.
+- **Main vs. secondary date.** When saint.gr has both, the saint's main feast is their repose/martyrdom (or the date the Church chiefly keeps); translations, findings and icon feasts are `otherFeasts`.
+
+## Phase 3
+
+To discuss. Candidates: the remaining relic and icon entries, the 161 unconfirmed matches and the "same name, other date" rows (many are probably secondary feasts), movable feasts not tied to Pascha, and anything the scale check turns up.

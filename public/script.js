@@ -362,17 +362,23 @@ async function loadVersionInfo() {
 // `sourceName`/`sourceFeastDay` keep the original English values for search
 // and feast-date parsing.
 async function loadSaints() {
+    // Both files are requested at once, so a translation doesn't wait for the
+    // English data to arrive first. A network error is turned into a failed
+    // response here, so it isn't reported as unhandled while saints.json loads.
+    const translationRequest = CURRENT_LANGUAGE !== DEFAULT_LANGUAGE
+        ? fetch(`/data/saints.${CURRENT_LANGUAGE}.json`).catch((error) => ({ ok: false, error }))
+        : null;
     const response = await fetch('/data/saints.json');
     const saints = await response.json();
 
     let translations = {};
-    if (CURRENT_LANGUAGE !== DEFAULT_LANGUAGE) {
+    if (translationRequest) {
         try {
-            const translationResponse = await fetch(`/data/saints.${CURRENT_LANGUAGE}.json`);
+            const translationResponse = await translationRequest;
             if (translationResponse.ok) {
                 translations = await translationResponse.json();
             } else {
-                console.error(`Failed to load saint translations for "${CURRENT_LANGUAGE}".`);
+                console.error(`Failed to load saint translations for "${CURRENT_LANGUAGE}".`, translationResponse.error ?? '');
             }
         } catch (error) {
             console.error(`Failed to load saint translations for "${CURRENT_LANGUAGE}".`, error);

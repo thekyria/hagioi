@@ -756,6 +756,12 @@
     "id": "alexander-nevsky",
     "name": "St. Alexander Nevsky",
     "feastDay": "November 23",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Saint Petersburg",
+        "feastDay": "August 30"
+      }
+    ],
     "title": "Grand Prince, Righteous",
     "icon": "alexander-nevsky.jpg",
     "bio": "Prince of Novgorod and Grand Prince of Vladimir who defended Rus' from Swedish and Teutonic invasion while preserving peace with the Golden Horde, later taking monastic vows.",
@@ -769,6 +775,12 @@
         "label": "Place of repose — Gorodets",
         "lat": 56.6497,
         "lng": 43.4737
+      },
+      {
+        "label": "Relics — Alexander Nevsky Lavra, Saint Petersburg",
+        "lat": 59.9212,
+        "lng": 30.3871,
+        "kind": "relics"
       }
     ]
   },
@@ -1616,6 +1628,12 @@
     "id": "apostle-andrew",
     "name": "Apostle Andrew the First-Called",
     "feastDay": "November 30",
+    "otherFeasts": [
+      {
+        "label": "Return of his holy head to Patras",
+        "feastDay": "September 26"
+      }
+    ],
     "title": "Apostle",
     "icon": "apostle-andrew.jpg",
     "bio": "Brother of Peter and the first disciple called by Christ, later crucified on an X-shaped cross in Patras.",
@@ -3200,6 +3218,12 @@
     "id": "apostle-bartholomew",
     "name": "Apostle Bartholomew",
     "feastDay": "June 11",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Lipari",
+        "feastDay": "August 25"
+      }
+    ],
     "title": "Apostle",
     "icon": "apostle-bartholomew.jpg",
     "bio": "One of the Twelve Apostles who preached in Armenia, where he was martyred by flaying.",
@@ -3208,6 +3232,12 @@
         "label": "Place of martyrdom — Albac, Armenia",
         "lat": 38.75,
         "lng": 44.5
+      },
+      {
+        "label": "Translation of relics — Lipari, Sicily",
+        "lat": 38.4677,
+        "lng": 14.9604,
+        "kind": "relics"
       }
     ]
   },
@@ -4826,17 +4856,22 @@
     ]
   },
   {
-    "id": "conon-of-iconium",
-    "name": "St. Conon of Iconium",
+    "id": "conon-the-gardener",
+    "name": "St. Conon the Gardener",
     "feastDay": "March 5",
     "title": "Martyr",
-    "icon": "conon-of-iconium.jpg",
-    "bio": "A gardener of Iconium martyred for his faith, venerated for his simplicity and devotion to prayer.",
+    "icon": "conon-the-gardener.jpg",
+    "bio": "Born in Nazareth of Galilee, he lived simply as a gardener at Mandona (Magydos) in Pamphylia and was martyred there under Emperor Decius around 250.",
     "locations": [
       {
-        "label": "Birthplace — Iconium",
-        "lat": 37.8667,
-        "lng": 32.4833
+        "label": "Birthplace — Nazareth",
+        "lat": 32.7021,
+        "lng": 35.2978
+      },
+      {
+        "label": "Life and martyrdom — Magydos (Mandona), near Antalya, Pamphylia",
+        "lat": 36.86,
+        "lng": 30.8
       }
     ]
   },
@@ -5937,6 +5972,12 @@
     "id": "dimitry-of-rostov",
     "name": "St. Dimitry of Rostov",
     "feastDay": "October 28",
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics in Rostov",
+        "feastDay": "September 21"
+      }
+    ],
     "title": "Metropolitan of Rostov",
     "icon": "dimitry-of-rostov.jpg",
     "bio": "Preacher and metropolitan who compiled the great collection of Lives of the Saints used throughout the Russian Church.",
@@ -5950,6 +5991,12 @@
         "label": "See — Rostov Veliky",
         "lat": 57.1856,
         "lng": 39.4144
+      },
+      {
+        "label": "Relics — Spaso-Yakovlevsky Monastery, Rostov",
+        "lat": 57.1766,
+        "lng": 39.3936,
+        "kind": "relics"
       }
     ]
   },
@@ -5992,6 +6039,12 @@
     "id": "dionysios-of-zakynthos",
     "name": "St. Dionysios of Zakynthos",
     "feastDay": "December 17",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Zakynthos",
+        "feastDay": "August 24"
+      }
+    ],
     "title": "Archbishop, Venerable",
     "icon": "dionysios-of-zakynthos.jpg",
     "bio": "Born Draganigos Sigouros, he became a monk and later Archbishop of Aegina before retiring to a monastery on his native Zakynthos; he is remembered above all for forgiving the man who, unknowingly, had killed his own brother.",
@@ -7911,7 +7964,7 @@
   {
     "id": "euthymius-of-tarnovo",
     "name": "St. Euthymius of Tarnovo",
-    "feastDay": "January 4",
+    "feastDay": "January 20",
     "title": "Patriarch",
     "icon": "euthymius-of-tarnovo.jpg",
     "bio": "The last medieval Patriarch of Bulgaria, a reformer of liturgical texts and defender of the Church before the Ottoman conquest.",
@@ -8802,6 +8855,12 @@
     "id": "george",
     "name": "St. George",
     "feastDay": "April 23",
+    "otherFeasts": [
+      {
+        "label": "Consecration of his church in Lydda and translation of relics",
+        "feastDay": "November 3"
+      }
+    ],
     "title": "Great Martyr",
     "icon": "george.jpg",
     "bio": "A Roman soldier martyred for his Christian faith, venerated across the Orthodox world as a symbol of courage and the slayer of the dragon.",
@@ -10572,6 +10631,12 @@
     "id": "ignatius-of-antioch",
     "name": "St. Ignatius of Antioch",
     "feastDay": "December 20",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Antioch",
+        "feastDay": "January 29"
+      }
+    ],
     "title": "Hieromartyr",
     "icon": "ignatius-of-antioch.jpg",
     "bio": "Bishop of Antioch and disciple of the Apostles, thrown to wild beasts in Rome, whose letters to the early Church remain foundational Christian writings.",
@@ -11580,7 +11645,13 @@
   {
     "id": "job-of-moscow",
     "name": "St. Job of Moscow",
-    "feastDay": "April 5",
+    "feastDay": "June 19",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Moscow",
+        "feastDay": "April 5"
+      }
+    ],
     "title": "First Patriarch of Moscow",
     "icon": "job-of-moscow.jpg",
     "bio": "The first Patriarch of Moscow, deposed and exiled by the False Dmitry for refusing to recognise the pretender, ending his days in the monastery of his youth at Staritsa.",
@@ -11594,6 +11665,12 @@
         "label": "Exile and repose — Staritsa",
         "lat": 56.5119,
         "lng": 34.9339
+      },
+      {
+        "label": "Relics — Dormition Cathedral, Moscow Kremlin",
+        "lat": 55.7508,
+        "lng": 37.6173,
+        "kind": "relics"
       }
     ]
   },
@@ -16038,6 +16115,12 @@
     "id": "nectarios-of-aegina",
     "name": "St. Nectarios of Aegina",
     "feastDay": "November 9",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "September 3"
+      }
+    ],
     "title": "Metropolitan of Pentapolis, Wonderworker",
     "icon": "nectarios-of-aegina.jpg",
     "bio": "Born Anastasios Cephalas, he served as Metropolitan of Pentapolis before being unjustly removed from his post; he later founded Holy Trinity Monastery on Aegina, where he spent his final years and is remembered for many posthumous healing miracles.",
@@ -16666,6 +16749,12 @@
     "id": "nikephoros-of-constantinople",
     "name": "St. Nikephoros of Constantinople",
     "feastDay": "June 2",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Constantinople",
+        "feastDay": "March 13"
+      }
+    ],
     "title": "Patriarch, Confessor",
     "icon": "nikephoros-of-constantinople.jpg",
     "bio": "Patriarch of Constantinople exiled for defending the veneration of icons during the iconoclast persecution.",
@@ -16679,6 +16768,12 @@
         "label": "Place of exile — Bosphorus",
         "lat": 41.15,
         "lng": 29.07
+      },
+      {
+        "label": "Relics — Church of the Holy Apostles, Constantinople",
+        "lat": 41.0195,
+        "lng": 28.9497,
+        "kind": "relics"
       }
     ]
   },
@@ -18470,6 +18565,12 @@
     "id": "peter-of-moscow",
     "name": "St. Peter of Moscow",
     "feastDay": "December 21",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics in the Dormition Cathedral, Moscow",
+        "feastDay": "August 24"
+      }
+    ],
     "title": "Metropolitan",
     "icon": "peter-of-moscow.jpg",
     "bio": "The first Metropolitan to move his see to Moscow, helping establish the city as the spiritual center of Russia.",
@@ -18478,6 +18579,12 @@
         "label": "Metropolitanate — Moscow",
         "lat": 55.7558,
         "lng": 37.6173
+      },
+      {
+        "label": "Relics — Dormition Cathedral, Moscow Kremlin",
+        "lat": 55.7508,
+        "lng": 37.6173,
+        "kind": "relics"
       }
     ]
   },
@@ -18741,6 +18848,12 @@
     "id": "philip-of-moscow",
     "name": "St. Philip of Moscow",
     "feastDay": "January 9",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Moscow",
+        "feastDay": "July 3"
+      }
+    ],
     "title": "Metropolitan of Moscow, Hieromartyr",
     "icon": "philip-of-moscow.jpg",
     "bio": "Abbot of Solovki and metropolitan who publicly rebuked Ivan the Terrible for his cruelty and was deposed and killed in exile.",
@@ -18759,6 +18872,12 @@
         "label": "Place of death — Otroch Monastery, Tver",
         "lat": 56.8587,
         "lng": 35.9176
+      },
+      {
+        "label": "Relics — Dormition Cathedral, Moscow Kremlin",
+        "lat": 55.7508,
+        "lng": 37.6173,
+        "kind": "relics"
       }
     ]
   },
@@ -22326,7 +22445,13 @@
   {
     "id": "theodore-stratelates",
     "name": "St. Theodore Stratelates",
-    "feastDay": "June 8",
+    "feastDay": "February 8",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Euchaita",
+        "feastDay": "June 8"
+      }
+    ],
     "title": "Great Martyr",
     "icon": "theodore-stratelates.jpg",
     "bio": "A military commander of Heraclea Pontica beheaded for his faith after destroying an idol of Artemis.",
@@ -22335,6 +22460,12 @@
         "label": "Place of martyrdom — Heraclea Pontica",
         "lat": 41.2803,
         "lng": 31.4067
+      },
+      {
+        "label": "Relics — Euchaita (Avkat), Pontus",
+        "lat": 40.57,
+        "lng": 35.268,
+        "kind": "relics"
       }
     ]
   },
@@ -22357,6 +22488,12 @@
     "id": "theodore-the-studite",
     "name": "St. Theodore the Studite",
     "feastDay": "November 11",
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to the Studion Monastery",
+        "feastDay": "January 26"
+      }
+    ],
     "title": "Venerable Confessor",
     "icon": "theodore-the-studite.jpg",
     "bio": "Abbot of the Stoudios Monastery who defended the veneration of icons against iconoclast emperors.",
@@ -22365,6 +22502,12 @@
         "label": "Monastery — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      },
+      {
+        "label": "Relics — Studion Monastery, Constantinople",
+        "lat": 41,
+        "lng": 28.9283,
+        "kind": "relics"
       }
     ]
   },
@@ -22914,17 +23057,17 @@
     ]
   },
   {
-    "id": "thomas-of-mount-athos",
-    "name": "St. Thomas of Mount Athos",
+    "id": "thomas-of-maleon",
+    "name": "St. Thomas of Maleon",
     "feastDay": "July 7",
-    "title": "Monk",
-    "icon": "thomas-of-mount-athos.jpg",
-    "bio": "An early monastic father associated with the founding communities of the Holy Mountain of Athos.",
+    "title": "Venerable",
+    "icon": "thomas-of-maleon.jpg",
+    "bio": "A military commander who became a monk and, in the 10th century, lived as a hermit on Mount Maleas in southern Laconia, where many came to him for guidance and healing. Some Slavonic lives place his Mount Maleon on Athos instead.",
     "locations": [
       {
-        "label": "Monastery — Mount Athos",
-        "lat": 40.157,
-        "lng": 24.3266
+        "label": "Hermitage — Mount Maleas (Cape Maleas), Laconia",
+        "lat": 36.46,
+        "lng": 23.13
       }
     ]
   },
