@@ -68,6 +68,12 @@
         "lng": 40.3875,
         "kind": "relics"
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Vladimir",
+        "feastDay": "March 6"
+      }
     ]
   },
   {
@@ -349,6 +355,12 @@
         "lat": 60.73,
         "lng": 33.3
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "May 17"
+      }
     ]
   },
   {
@@ -363,6 +375,12 @@
         "label": "Monastery — Poshekhonye",
         "lat": 58.5167,
         "lng": 39.1333
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "November 19"
       }
     ]
   },
@@ -912,6 +930,12 @@
         "lat": 60.79,
         "lng": 33.3
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "April 17"
+      }
     ]
   },
   {
@@ -1036,6 +1060,12 @@
         "label": "Metropolitanate — Moscow",
         "lat": 55.7558,
         "lng": 37.6173
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "May 20"
       }
     ]
   },
@@ -1451,6 +1481,12 @@
         "label": "Place of martyrdom — near Caesarea, Palestine",
         "lat": 32.5,
         "lng": 34.9
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "January 24"
       }
     ]
   },
@@ -2317,7 +2353,7 @@
   {
     "id": "argyri-of-constantinople",
     "name": "St. Argyra of Constantinople",
-    "feastDay": "April 30",
+    "feastDay": "April 5",
     "title": "New Martyr",
     "icon": "argyri-of-constantinople.jpg",
     "bio": "A young married woman imprisoned unjustly and martyred in Constantinople for refusing to convert to Islam.",
@@ -2326,6 +2362,12 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "April 30"
       }
     ]
   },
@@ -2491,6 +2533,12 @@
         "label": "Monastic life — Paros",
         "lat": 37.0853,
         "lng": 25.1522
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "August 18"
       }
     ]
   },
@@ -2826,6 +2874,12 @@
         "label": "Ministry and martyrdom — Brest",
         "lat": 52.0976,
         "lng": 23.7341
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "July 20"
       }
     ]
   },
@@ -3172,7 +3226,7 @@
   {
     "id": "barsanuphius-of-kazan",
     "name": "St. Barsanuphius of Kazan",
-    "feastDay": "October 11",
+    "feastDay": "April 11",
     "title": "Bishop",
     "icon": "barsanuphius-of-kazan.jpg",
     "bio": "A former captive among the Tatars who became bishop of Tver, celebrated for his missionary compassion.",
@@ -3181,6 +3235,12 @@
         "label": "Ministry — Tver",
         "lat": 56.8587,
         "lng": 35.9176
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "October 4"
       }
     ]
   },
@@ -3300,6 +3360,12 @@
         "lng": 35.1531,
         "kind": "relics"
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of relics",
+        "feastDay": "April 30"
+      }
     ]
   },
   {
@@ -3329,6 +3395,12 @@
         "label": "Place of martyrdom — Mangazeya, Siberia",
         "lat": 66.68,
         "lng": 82.33
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "June 6"
       }
     ]
   },
@@ -3399,6 +3471,12 @@
         "label": "Later see and repose — Ryazan",
         "lat": 54.6269,
         "lng": 39.6916
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics and translation to Ryazan",
+        "feastDay": "June 10"
       }
     ]
   },
@@ -3872,7 +3950,7 @@
   {
     "id": "boris-and-gleb",
     "name": "Sts. Boris and Gleb",
-    "feastDay": "May 2",
+    "feastDay": "July 24",
     "title": "Passion-Bearers, Princes",
     "icon": "boris-and-gleb.jpg",
     "bio": "Sons of St. Vladimir of Kiev, princes who accepted death without resistance rather than take up arms against their brother, becoming Russia's first canonized saints.",
@@ -3886,6 +3964,18 @@
         "label": "Martyrdom of St. Gleb — near Smolensk",
         "lat": 54.7818,
         "lng": 32.0401
+      },
+      {
+        "label": "Relics — Vyshgorod, near Kiev",
+        "lat": 50.5847,
+        "lng": 30.4897,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Vyshgorod",
+        "feastDay": "May 2"
       }
     ]
   },
@@ -4512,6 +4602,12 @@
         "label": "Monastery — Patmos",
         "lat": 37.3086,
         "lng": 26.5459
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Patmos",
+        "feastDay": "October 21"
       }
     ]
   },
@@ -5273,6 +5369,12 @@
         "lat": 55.7558,
         "lng": 37.6173
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics in the Dormition Cathedral, Moscow",
+        "feastDay": "May 27"
+      }
     ]
   },
   {
@@ -5467,6 +5569,12 @@
         "label": "Place of martyrdom — Canopus, Egypt",
         "lat": 31.3,
         "lng": 30.0833
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Menouthis",
+        "feastDay": "June 28"
       }
     ]
   },
@@ -6215,6 +6323,12 @@
         "lng": 37.6176,
         "kind": "relics"
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Moscow",
+        "feastDay": "June 3"
+      }
     ]
   },
   {
@@ -6290,6 +6404,12 @@
         "lat": 39.7894,
         "lng": 19.92,
         "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "September 29"
       }
     ]
   },
@@ -6631,6 +6751,12 @@
         "lat": 51.2995,
         "lng": -0.6331,
         "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Shaftesbury",
+        "feastDay": "February 13"
       }
     ]
   },
@@ -7062,6 +7188,12 @@
         "lat": 38.0961,
         "lng": 24.0136
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of relics",
+        "feastDay": "January 3"
+      }
     ]
   },
   {
@@ -7146,6 +7278,18 @@
         "label": "Martyrdom — Alexandria",
         "lat": 31.2001,
         "lng": 29.9187
+      },
+      {
+        "label": "Relics — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Constantinople",
+        "feastDay": "March 11"
       }
     ]
   },
@@ -7392,6 +7536,12 @@
         "lat": 41.015,
         "lng": 28.96,
         "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Constantinople",
+        "feastDay": "July 6"
       }
     ]
   },
@@ -7913,6 +8063,12 @@
         "label": "Foundation of his Lavra — Judean Desert",
         "lat": 31.7683,
         "lng": 35.2137
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "May 7"
       }
     ]
   },
@@ -8975,6 +9131,12 @@
         "lat": 39.665,
         "lng": 20.8537
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "October 26"
+      }
     ]
   },
   {
@@ -9762,7 +9924,7 @@
   {
     "id": "gury-of-kazan",
     "name": "St. Gury of Kazan",
-    "feastDay": "December 4",
+    "feastDay": "December 5",
     "title": "Archbishop",
     "icon": "gury-of-kazan.jpg",
     "bio": "First Orthodox archbishop of Kazan, a missionary who established schools and translated texts for the Volga peoples.",
@@ -9771,6 +9933,12 @@
         "label": "Ministry — Kazan",
         "lat": 55.8304,
         "lng": 49.0661
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "October 4"
       }
     ]
   },
@@ -12451,6 +12619,12 @@
         "lat": 55.7558,
         "lng": 37.6173
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics in the Dormition Cathedral, Moscow",
+        "feastDay": "May 27"
+      }
     ]
   },
   {
@@ -12815,6 +12989,12 @@
         "label": "Birthplace — Aegina",
         "lat": 37.7467,
         "lng": 23.4283
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of the relics of St. Julius and his brother St. Julian",
+        "feastDay": "May 19"
       }
     ]
   },
@@ -13317,6 +13497,12 @@
         "lat": 37.98,
         "lng": 27.43
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "July 17"
+      }
     ]
   },
   {
@@ -13356,6 +13542,18 @@
         "label": "Bishopric — Kition, Cyprus",
         "lat": 34.9167,
         "lng": 33.6333
+      },
+      {
+        "label": "Relics — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Constantinople, with those of St. Mary Magdalene",
+        "feastDay": "May 4"
       }
     ]
   },
@@ -13960,6 +14158,12 @@
         "label": "Founded Trinity Monastery — Kalyazin",
         "lat": 57.24,
         "lng": 37.85
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "May 26"
       }
     ]
   },
@@ -14677,6 +14881,12 @@
         "lat": 59.9572,
         "lng": 38.5672
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "October 7"
+      }
     ]
   },
   {
@@ -14751,6 +14961,18 @@
         "label": "Reposed — Ephesus",
         "lat": 37.9407,
         "lng": 27.343
+      },
+      {
+        "label": "Relics — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Constantinople, with those of St. Lazarus",
+        "feastDay": "May 4"
       }
     ]
   },
@@ -14851,6 +15073,12 @@
         "label": "Monastery — Chios",
         "lat": 38.3667,
         "lng": 26.1333
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of her holy head",
+        "feastDay": "July 15"
       }
     ]
   },
@@ -15053,6 +15281,12 @@
         "lat": 55.7515,
         "lng": 37.6278
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "August 13"
+      }
     ]
   },
   {
@@ -15112,6 +15346,12 @@
         "label": "Lateran Council of 649 — Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "August 13"
       }
     ]
   },
@@ -15297,6 +15537,12 @@
         "label": "Martyrdom — Alexandria",
         "lat": 31.2001,
         "lng": 29.9187
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of the relics of St. Menas",
+        "feastDay": "February 17"
       }
     ]
   },
@@ -15659,6 +15905,12 @@
         "lat": 51.672,
         "lng": 39.1843
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "August 7"
+      }
     ]
   },
   {
@@ -15818,6 +16070,18 @@
         "label": "Place of repose — Ostia, Italy",
         "lat": 41.755,
         "lng": 12.2919
+      },
+      {
+        "label": "Relics — Basilica of Sant'Agostino, Rome",
+        "lat": 41.9008,
+        "lng": 12.474,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Rome",
+        "feastDay": "April 9"
       }
     ]
   },
@@ -15868,6 +16132,12 @@
         "label": "Archiepiscopal see and repose — Novgorod",
         "lat": 58.5215,
         "lng": 31.2755
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "April 19"
       }
     ]
   },
@@ -16220,6 +16490,12 @@
         "lat": 34.83,
         "lng": 32.49
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of relics",
+        "feastDay": "September 28"
+      }
     ]
   },
   {
@@ -16543,6 +16819,12 @@
         "lng": 16.8709,
         "kind": "relics"
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Bari",
+        "feastDay": "May 20"
+      }
     ]
   },
   {
@@ -16810,6 +17092,12 @@
         "lat": 58.5215,
         "lng": 31.2755
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "April 30"
+      }
     ]
   },
   {
@@ -16931,7 +17219,7 @@
         "lng": 20.8016
       },
       {
-        "label": "Birthplace — Lelić, Serbia",
+        "label": "Birthplace and relics — Lelić, Serbia",
         "lat": 44.2667,
         "lng": 19.8167
       },
@@ -16944,6 +17232,12 @@
         "label": "Repose — South Canaan, Pennsylvania",
         "lat": 41.5736,
         "lng": -75.4
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics from America to Serbia",
+        "feastDay": "April 20"
       }
     ]
   },
@@ -17099,6 +17393,12 @@
         "label": "Hermitage — southern Mount Athos",
         "lat": 40.15,
         "lng": 24.33
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "May 7"
       }
     ]
   },
@@ -18807,6 +19107,12 @@
         "lat": 37.9242,
         "lng": 29.1245
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "July 31"
+      }
     ]
   },
   {
@@ -19103,6 +19409,12 @@
         "label": "Metropolitan see and burial — Dormition Cathedral, Moscow Kremlin",
         "lat": 55.7508,
         "lng": 37.6175
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics in the Dormition Cathedral, Moscow",
+        "feastDay": "May 27"
       }
     ]
   },
@@ -19688,6 +20000,20 @@
         "label": "Place of martyrdom — Lesvos",
         "lat": 39.1097,
         "lng": 26.5537
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of the relics of St. Irene",
+        "feastDay": "May 12"
+      },
+      {
+        "label": "Finding of the relics of St. Nicholas",
+        "feastDay": "June 13"
+      },
+      {
+        "label": "Finding of the relics of St. Raphael",
+        "feastDay": "July 3"
       }
     ]
   },
@@ -20621,6 +20947,12 @@
         "lat": 61.3881,
         "lng": 30.9461
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "September 11"
+      }
     ]
   },
   {
@@ -20695,6 +21027,12 @@
         "label": "Birthplace — Varnitsy, near Rostov",
         "lat": 57.2167,
         "lng": 39.3833
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "July 5"
       }
     ]
   },
@@ -21602,6 +21940,22 @@
         "label": "Place of martyrdom — Jerusalem",
         "lat": 31.7683,
         "lng": 35.2137
+      },
+      {
+        "label": "Relics — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Constantinople",
+        "feastDay": "August 2"
+      },
+      {
+        "label": "Finding of relics",
+        "feastDay": "September 15"
       }
     ]
   },
@@ -22426,6 +22780,12 @@
         "lat": 40.1667,
         "lng": 31.55
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "June 16"
+      }
     ]
   },
   {
@@ -22585,6 +22945,12 @@
         "lat": 57.6261,
         "lng": 39.8845
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of his relics and those of his sons David and Constantine",
+        "feastDay": "March 5"
+      }
     ]
   },
   {
@@ -22684,6 +23050,12 @@
         "label": "Monastery — Kiev Caves Lavra",
         "lat": 50.431,
         "lng": 30.558
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "August 14"
       }
     ]
   },
@@ -23150,6 +23522,12 @@
         "lat": 51.672,
         "lng": 39.1843
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "May 15"
+      }
     ]
   },
   {
@@ -23234,6 +23612,18 @@
         "label": "Bishopric — Gortyna, Crete",
         "lat": 35.0628,
         "lng": 24.9436
+      },
+      {
+        "label": "Relics (head) — Church of St. Titus, Heraklion",
+        "lat": 35.3396,
+        "lng": 25.1336,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Return of his holy head to Heraklion",
+        "feastDay": "May 15"
       }
     ]
   },
@@ -23995,6 +24385,18 @@
         "label": "Martyrdom — Stará Boleslav, Czech Republic",
         "lat": 50.1887,
         "lng": 14.687
+      },
+      {
+        "label": "Relics — St. Vitus Cathedral, Prague",
+        "lat": 50.0909,
+        "lng": 14.4005,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Prague",
+        "feastDay": "March 4"
       }
     ]
   },
@@ -24362,6 +24764,12 @@
         "label": "Home — Ein Karem, near Jerusalem",
         "lat": 31.7644,
         "lng": 35.1512
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of the relics of St. Zacharias",
+        "feastDay": "February 11"
       }
     ]
   },
