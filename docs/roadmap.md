@@ -77,7 +77,7 @@ How saints get added from the backlog, as agreed for the pilot (adjust after rev
 - **Order.** Relics (and next, icons) of saints already in hagioi first, since they only add dates and locations; new saints after that.
 - **Every batch:** `npm run validate` passes, saint.gr ids go into `docs/saint-gr-map.json`, and the backlog is regenerated (`npm run backlog:saint-gr -- --offline` with the cache) so its statuses stay current.
 - **Main vs. secondary date.** When saint.gr has both, the saint's main feast is their repose/martyrdom (or the date the Church chiefly keeps); translations, findings and icon feasts are `otherFeasts`.
-- **Russian saints** (decided). Use saint.gr's date, i.e. the Menaion day (e.g. St. Seraphim of Sarov on January 2), not the civil date of the Russian Old Calendar (January 15), which is 13 days later.
+- **Russian saints** (decided). Use saint.gr's convention, the Menaion day (e.g. St. Seraphim of Sarov on January 2), not the civil date in the Russian Old Calendar (January 15, 13 days later). Sources often write both, e.g. "2 (15) January": the first is the one to use. The same goes for other Old Calendar churches (e.g. Georgia).
 
 ## Phase 3
 
@@ -91,4 +91,9 @@ Agreed scope, in this order:
 Done so far:
 
 - **Lighter map markers**, after the real-map check (see Phase 2).
-- **Russian dates** moved to saint.gr's convention (see Content process).
+- **Russian dates** moved to the Menaion day (see Content process). 21 saints changed, each checked against saint.gr or a Russian calendar source (azbyka.ru, OCA):
+  - on saint.gr, now with their saint.gr link: Seraphim of Sarov (January 2, plus the uncovering of his relics on July 19 as a secondary date), Thaddeus of Tver, Victor of Glazov, Seraphim of Vyritsa, Peter of Krutitsy, Andronik of Perm;
+  - not on saint.gr: Alexis Mechev, Hilarion (Troitsky), Lavrentiy of Chernigov, Veniamin of Petrograd, Kuksha of Odessa, Amphilochius of Pochaev, the Royal Martyrs, Joseph of Volokolamsk, Cyril of Kazan, Agathangel of Yaroslavl, Elizabeth the New Martyr, Seraphim (Sobolev), Grigol Peradze;
+  - two were on neither date and are now on the Menaion day: Ephraim of Selenginsk (August 26, now August 23) and Anatoly the Younger of Optina (August 2, now July 30).
+  - `john-popov-of-vyatka` was renamed `victor-of-glazov`: the entry has always been St. Victor (Ostrovidov) of Glazov.
+  - Left as they were: Sebastian of Karaganda stays on April 6, the Russian Church's day, although saint.gr lists him on April 19 (the civil date); Andronik of Perm follows saint.gr (June 6), while one Russian source gives June 7; Alexander Schmorell (July 13) because no source says which calendar ROCOR's date is in; Arseny of Serpukhov (June 27) because no source for his day was found. Other modern Russian saints were checked and already on the Menaion day (e.g. Nikon of Optina, Macarius of Vyazma, Metrophanes of Astrakhan). Older saints weren't checked one by one; only those whose date is 13 days off a matching saint.gr entry were.
