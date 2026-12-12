@@ -474,7 +474,7 @@ async function initMap() {
     });
 
     const saints = await loadSaints();
-    const { AdvancedMarkerElement, PinElement } = await google.maps.importLibrary("marker");
+    const { AdvancedMarkerElement } = await google.maps.importLibrary("marker");
     const infoWindow = new InfoWindow();
 
     // Maps each AdvancedMarkerElement to its marker group, so the pin shown
@@ -497,19 +497,9 @@ async function initMap() {
     }
 
     function setActiveMarkers(markers) {
-        activeMarkers.forEach((marker) => {
-            const group = groupByMarker.get(marker);
-            if (group) {
-                marker.content = group.defaultPinElement;
-            }
-        });
+        activeMarkers.forEach((marker) => marker.content.classList.remove('marker-active'));
         activeMarkers = markers;
-        activeMarkers.forEach((marker) => {
-            const group = groupByMarker.get(marker);
-            if (group) {
-                marker.content = group.activePinElement;
-            }
-        });
+        activeMarkers.forEach((marker) => marker.content.classList.add('marker-active'));
         updateClustering();
     }
 
@@ -526,8 +516,7 @@ async function initMap() {
             renderer: { render: renderCluster },
         })
         : null;
-    // markers placed on the map directly instead of through the clusterer;
-    // all of them until the date filter is first applied
+    // markers placed on the map directly instead of through the clusterer
     const unclusteredMarkers = new Set();
     // markers currently handed to the clusterer
     const clusteredMarkers = new Set();
@@ -786,42 +775,34 @@ async function initMap() {
             group.placements.push(placement);
         });
 
+    // Pins are plain DOM cloned from one template and styled in style.css
+    // (.map-pin): unselected ones are a muted grey so they recede into the map,
+    // selected ones (.marker-active) a larger crimson. This is much cheaper
+    // than Google's PinElement when there are thousands of markers.
+    const pinTemplate = document.createElement('div');
+    pinTemplate.className = 'map-pin';
+    pinTemplate.innerHTML = '<div class="map-pin-body"><svg viewBox="0 0 26 37" width="26" height="37" aria-hidden="true">'
+        + '<path d="M13 .5C6.1.5.5 6 .5 12.9c0 9.3 12.5 23.4 12.5 23.4s12.5-14.1 12.5-23.4C25.5 6 19.9.5 13 .5z"/>'
+        + '</svg><span class="map-pin-glyph"></span></div>';
+
     markerGroups.forEach((group) => {
-        const glyph = group.placements.length > 1 ? String(group.placements.length) : undefined;
+        const pin = pinTemplate.cloneNode(true);
+        if (group.placements.length > 1) {
+            pin.querySelector('.map-pin-glyph').textContent = String(group.placements.length);
+        }
 
-        // Unselected markers use a muted, faint grey so they recede into the
-        // map; the saint's icon/name (shown in the info window) still carries
-        // the color. Selected markers use a vibrant, intense crimson red and a
-        // larger scale, applied by swapping `marker.content` on selection.
-        const defaultPin = new PinElement({
-            glyph,
-            background: '#aab2bd',
-            borderColor: '#8a929c',
-            glyphColor: '#5b6470',
-        });
-        const activePin = new PinElement({
-            glyph,
-            background: '#e63946',
-            borderColor: '#9b111e',
-            glyphColor: '#ffffff',
-            scale: 1.3,
-        });
-        activePin.element.classList.add('marker-active');
-
+        // Not added to the map here: updateClustering() places each marker on
+        // the map or in the clusterer once the date filter is applied.
         const marker = new AdvancedMarkerElement({
-            map: map,
             title: group.placements.length === 1
                 ? `${group.placements[0].saint.name} \u2014 ${group.placements[0].location.label}`
                 : group.placements.map((placement) => placement.saint.name).join(', '),
             position: group.position,
-            content: defaultPin.element,
+            content: pin,
         });
 
         group.marker = marker;
-        group.defaultPinElement = defaultPin.element;
-        group.activePinElement = activePin.element;
         groupByMarker.set(marker, group);
-        unclusteredMarkers.add(marker);
     });
 
     // one entry per saint, with all of its markers and its parsed feast day
@@ -951,10 +932,8 @@ async function initMap() {
             saintsList.appendChild(item);
         });
 
-        markerGroups.forEach(({ marker, defaultPinElement, activePinElement }) => {
-            const dimmed = !visibleMarkers.has(marker);
-            defaultPinElement.classList.toggle('marker-dimmed', dimmed);
-            activePinElement.classList.toggle('marker-dimmed', dimmed);
+        markerGroups.forEach(({ marker }) => {
+            marker.content.classList.toggle('marker-dimmed', !visibleMarkers.has(marker));
         });
         inRangeMarkers = visibleMarkers;
         updateClustering();

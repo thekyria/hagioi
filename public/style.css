@@ -614,7 +614,52 @@ main {
     font-size: 12px;
 }
 
-/* non-matching markers, styled via a PinElement content node */
+/* map marker pin (see pinTemplate in script.js); the AdvancedMarkerElement
+   anchors its bottom centre, the pin's tip, at the location */
+.map-pin {
+    --pin-bg: #aab2bd;
+    --pin-border: #8a929c;
+    --pin-glyph: #5b6470;
+    width: 26px;
+    height: 37px;
+    transform-origin: bottom center;
+}
+
+.map-pin-body {
+    position: relative;
+    width: 26px;
+    height: 37px;
+    transform-origin: bottom center;
+}
+
+.map-pin svg {
+    display: block;
+}
+
+.map-pin path {
+    fill: var(--pin-bg);
+    stroke: var(--pin-border);
+    stroke-width: 1;
+}
+
+.map-pin-glyph {
+    position: absolute;
+    top: 13px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--pin-glyph);
+    font: 600 12px/1 sans-serif;
+}
+
+/* a pin without a count shows a dot, like Google's default pin */
+.map-pin-glyph:empty {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--pin-glyph);
+}
+
+/* non-matching markers */
 .marker-dimmed {
     opacity: 0.5;
     transform: scale(0.85);
@@ -638,10 +683,17 @@ main {
 }
 
 /* marker shown while its info window / location picker is open (see
-   `activePinElement` in script.js, swapped in via `marker.content`) */
+   setActiveMarkers() in script.js) */
 .marker-active {
+    --pin-bg: #e63946;
+    --pin-border: #9b111e;
+    --pin-glyph: #ffffff;
     opacity: 1;
     filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.6));
+}
+
+.marker-active .map-pin-body {
+    transform: scale(1.3);
 }
 
 /* preserve dimmed scale if an out-of-range marker is activated, but still show it fully opaque while selected */
