@@ -24,14 +24,14 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4435,Σύναξη της Παναγίας Ρόδον το Αμάραντον στο Αμύνταιο,Pascha-14,-14,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4435/saint.aspx
 269,Ανάσταση του Λαζάρου,Pascha-8,-8,Liturgical day,"same name, other date",anastasia-of-serbia anastasia-the-great-martyr anastasia-the-patrician,https://www.saint.gr/269/saint.aspx
 47,Κυριακή των Βαΐων,Pascha-7,-7,Liturgical day,"same name, other date",kyriaki-the-great-martyr,https://www.saint.gr/47/saint.aspx
-3248,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,Pascha-7,-7,Commemoration (other),new,,https://www.saint.gr/3248/saint.aspx
+3248,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,Pascha-7,-7,Commemoration (other),mapped,spyridon-of-trimythous,https://www.saint.gr/3248/saint.aspx
 270,Μεγάλη Δευτέρα - Ιωσήφ του Παγκάλου,Pascha-6,-6,Liturgical day,"same name, other date",tamar-of-georgia,https://www.saint.gr/270/saint.aspx
 271,Μεγάλη Τρίτη - Των Δέκα Παρθένων,Pascha-5,-5,Liturgical day,"same name, other date",tamar-of-georgia,https://www.saint.gr/271/saint.aspx
 272,Μεγάλη Τετάρτη - Της αλειψάσης τον Κύριον μύρω,Pascha-4,-4,Liturgical day,"same name, other date",tamar-of-georgia,https://www.saint.gr/272/saint.aspx
 273,Μεγάλη Πέμπτη - Ο Μυστικός Δείπνος,Pascha-3,-3,Liturgical day,"same name, other date",tamar-of-georgia,https://www.saint.gr/273/saint.aspx
 274,Μεγάλη Παρασκευή - Τα άγια πάθη του Κυρίου,Pascha-2,-2,Liturgical day,"same name, other date",tamar-of-georgia,https://www.saint.gr/274/saint.aspx
 275,Μεγάλο Σάββατο - Η ταφή του Κυρίου,Pascha-1,-1,Liturgical day,"same name, other date",tamar-of-georgia,https://www.saint.gr/275/saint.aspx
-3249,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,Pascha-1,-1,Commemoration (other),new,,https://www.saint.gr/3249/saint.aspx
+3249,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,Pascha-1,-1,Commemoration (other),mapped,spyridon-of-trimythous,https://www.saint.gr/3249/saint.aspx
 190,ΑΓΙΟ ΠΑΣΧΑ,Pascha,0,Liturgical day,new,,https://www.saint.gr/190/saint.aspx
 4142,Σύναξη της Παναγίας «Ἄξιον Ἐστί» (ή ἐν τῷ «Ἀδειν»),Pascha+1,1,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4142/saint.aspx
 214,"Άγιοι Ραφαήλ, Νικόλαος, Ειρήνη και οι συν αυτοίς",Pascha+2,2,Saint,"same name, other date",raphael-nicholas-and-irene raphael-of-brooklyn,https://www.saint.gr/214/saint.aspx
@@ -2712,7 +2712,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 776,"Άγιοι Λαυρέντιος αρχιδιάκονος, Ξύστος πάπας Ρώμης και Ιππόλυτος",Aug 10,,Saint,mapped,lawrence-of-rome,https://www.saint.gr/776/saint.aspx
 777,Άγιοι Βασίλειος και Θεόδωρος οι Οσιομάρτυρες εν τω Σπηλαίω,Aug 11,,Saint,mapped,theodore-and-basil-of-the-kiev-caves,https://www.saint.gr/777/saint.aspx
 778,Άγιοι Αναστάσιος Πανεράς και Δημήτριος ο Μπεγιάζης,Aug 11,,Saint,"same name, other date",anastasia-of-serbia anastasia-the-great-martyr anastasia-the-patrician,https://www.saint.gr/778/saint.aspx
-779,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,Aug 11,,Commemoration (other),new,,https://www.saint.gr/779/saint.aspx
+779,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,Aug 11,,Commemoration (other),mapped,spyridon-of-trimythous,https://www.saint.gr/779/saint.aspx
 780,Άγιος Νήφων Πατριάρχης Κωνσταντινούπολης,Aug 11,,Saint,mapped,niphon-of-constantinople,https://www.saint.gr/780/saint.aspx
 781,Όσιος Πασσαρίων,Aug 11,,Saint,new,,https://www.saint.gr/781/saint.aspx
 782,"Άγιοι Νεόφυτος, Ζήνων, Γάιος, Μάρκος, Μακάριος και Γαϊανός",Aug 11,,Saint,"same name, other date",neophytos-the-recluse neophytus-of-nicaea,https://www.saint.gr/782/saint.aspx
@@ -4377,10 +4377,10 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 133,"Αγίες Παρθενομάρτυρες Νεολλίνα, Δομνίνα και Παρθένα η Εδεσσαία",movable: Sunday between Jan 7-13,,Saint,"same name, other date",parthenius-of-lampsacus,https://www.saint.gr/133/saint.aspx
 4170,"Αγίες Εμμελεία, Νόννα και Ανθούσα",movable: Sunday between Feb 3-9,,Saint,"same name, other date",basil-the-elder-caesarea,https://www.saint.gr/4170/saint.aspx
 3713,"Άγιοι Τιτίος, Ιούστος, Χλόη και Κρίσπος",movable: Sunday between Feb 13-19,,Saint,new,,https://www.saint.gr/3713/saint.aspx
-1939,Όσιος Κασσιανός ο Ρωμαίος,movable: Feb 29 (Feb 28 in non-leap years),,Saint,"same name, other date",cassian-of-imola john-cassian kassiani,https://www.saint.gr/1939/saint.aspx
+1939,Όσιος Κασσιανός ο Ρωμαίος,movable: Feb 29 (Feb 28 in non-leap years),,Saint,mapped,john-cassian,https://www.saint.gr/1939/saint.aspx
 1940,Άγιος Γεώργιος ο Ομολογητής Επίσκοπος Δεφέλτου,movable: Feb 29 (Feb 28 in non-leap years),,Saint,"same name, other date",george-limnaiotes gabriel-of-georgia george,https://www.saint.gr/1940/saint.aspx
 1941,Όσιος Γερμανός εκ Ρουμανίας,movable: Feb 29 (Feb 28 in non-leap years),,Saint,"same name, other date",germanus-of-auxerre germanus-of-constantinople germanus-of-paris,https://www.saint.gr/1941/saint.aspx
-1942,Άγιος Αρσένιος Μητροπολίτης Ροστώβ,movable: Feb 29 (Feb 28 in non-leap years),,Saint,"same name, other date",arsenius-matseevich arsenie-boca arsenije-of-serbia,https://www.saint.gr/1942/saint.aspx
+1942,Άγιος Αρσένιος Μητροπολίτης Ροστώβ,movable: Feb 29 (Feb 28 in non-leap years),,Saint,mapped,arsenius-matseevich,https://www.saint.gr/1942/saint.aspx
 1793,Άγιοι Οκτώ εν Φθιώτιδι,movable: Sunday between Mar 18-24,,Saint,new,,https://www.saint.gr/1793/saint.aspx
 4195,Άγιος Γρηγόριος ο ιερομάρτυς,movable: Sunday between Mar 18-24,,Saint,"same name, other date",gregorios-of-kydonies gregory-of-agrigento gregory-of-decapolis,https://www.saint.gr/4195/saint.aspx
 4196,Σύναξις των Φθιωτών Αγίων,movable: Sunday between Mar 18-24,,Synaxis,new,,https://www.saint.gr/4196/saint.aspx
@@ -4411,7 +4411,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4475,"Άγιοι Απόστολος, Ζαχαρίας και Δημήτριος οι Νεομάρτυρες εξ Ά. Μουλίων",movable: Sunday between Aug 16-22,,Saint,"same name, other date",zacharias-and-elizabeth prophet-zechariah,https://www.saint.gr/4475/saint.aspx
 4098,Σύναξη των Ευρυτάνων Αγίων,movable: Sunday between Aug 25-31,,Synaxis,new,,https://www.saint.gr/4098/saint.aspx
 4202,Σύναξη των εν Χίω Αγίων,movable: Sunday between Sep 1-7,,Synaxis,new,,https://www.saint.gr/4202/saint.aspx
-2408,"Άγιος Χρυσόστομος Σμύρνης και οι συν αυτώ Άγιοι Αρχιερείς Γρηγόριος Κυδωνιών, Αμβρόσιος Μοσχονησίων, Προκόπιος Ικονίου, Ευθύμιος Ζήλων καθώς και οι κληρικοί και λαϊκοί που σφαγιάσθηκαν κατά την Μικρασιατική Καταστροφή",movable: Sunday between Sep 7-13,,Saint,"same name, other date",chrysostomos-of-smyrna john-chrysostom chrysostom-of-etna,https://www.saint.gr/2408/saint.aspx
+2408,"Άγιος Χρυσόστομος Σμύρνης και οι συν αυτώ Άγιοι Αρχιερείς Γρηγόριος Κυδωνιών, Αμβρόσιος Μοσχονησίων, Προκόπιος Ικονίου, Ευθύμιος Ζήλων καθώς και οι κληρικοί και λαϊκοί που σφαγιάσθηκαν κατά την Μικρασιατική Καταστροφή",movable: Sunday between Sep 7-13,,Saint,mapped,chrysostomos-of-smyrna,https://www.saint.gr/2408/saint.aspx
 4197,Σύναξις των εκ Θεσσαλιώτιδος Αγίων,movable: Sunday between Sep 15-21,,Synaxis,"same name, other date",theodora-of-thessaloniki-companion anysia-of-thessaloniki david-of-thessaloniki,https://www.saint.gr/4197/saint.aspx
 2527,Σύναξη της Υπεραγίας Θεοτόκου της Βουρλιώτισσας,movable: Sunday between Oct 1-7,,Theotokos / icon,new,,https://www.saint.gr/2527/saint.aspx
 4160,Σύναξη των εν Κύπρω Αγίων,movable: Sunday between Oct 1-7,,Synaxis,new,,https://www.saint.gr/4160/saint.aspx
@@ -4422,7 +4422,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4471,Άγιος Ηλίας επίσκοπος Γορτύνης,movable: Sunday between Oct 11-17,,Saint,"same name, other date",elias-ardounis elias-the-speleot elias-the-younger,https://www.saint.gr/4471/saint.aspx
 4472,Άγιος Ιωάννης Επίσκοπος Αρκαδίας,movable: Sunday between Oct 11-17,,Saint,"same name, other date",xenophon-and-family anthony-john-and-eustathius-of-vilnius cyrus-and-john-unmercenaries,https://www.saint.gr/4472/saint.aspx
 4478,Σύναξη των Αγίων Κρητών Πατέρων των Οικουμενικών Συνόδων,movable: Sunday between Oct 18-24,,Synaxis,"same name, other date",andrew-of-crete ten-martyrs-of-crete,https://www.saint.gr/4478/saint.aspx
-3250,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,movable: Sunday between Nov 1-7,,Commemoration (other),new,,https://www.saint.gr/3250/saint.aspx
+3250,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,movable: Sunday between Nov 1-7,,Commemoration (other),mapped,spyridon-of-trimythous,https://www.saint.gr/3250/saint.aspx
 4100,Σύναξη πάντων των εν Νεαπόλει αγίων Μαρτύρων,movable: Sunday between Nov 1-7,,Synaxis,new,,https://www.saint.gr/4100/saint.aspx
 3020,Ανακομιδή Ιερών Λειψανων του Αγίου Γρηγορίου επισκόπου Άσσου,movable: Sunday between Nov 11-17,,Relics / translation,"same name, other date",gregorios-of-kydonies gregory-of-agrigento gregory-of-decapolis,https://www.saint.gr/3020/saint.aspx
 4069,Σύναξη των Αχαιών Αγίων,movable: Sunday between Nov 23-29,,Synaxis,new,,https://www.saint.gr/4069/saint.aspx

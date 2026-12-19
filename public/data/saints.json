@@ -1227,6 +1227,15 @@
         "lat": 39.3667,
         "lng": 26.6333
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "September 7"
+        }
+      }
     ]
   },
   {
@@ -4684,6 +4693,15 @@
         "lat": 38.4237,
         "lng": 27.1428
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "September 7"
+        }
+      }
     ]
   },
   {
@@ -8044,6 +8062,15 @@
         "lat": 40.3,
         "lng": 35.8833
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "September 7"
+        }
+      }
     ]
   },
   {
@@ -9536,6 +9563,15 @@
         "label": "Ministry — Kydonies (Ayvalık)",
         "lat": 39.3167,
         "lng": 26.6833
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "September 7"
+        }
       }
     ]
   },
@@ -22039,6 +22075,15 @@
         "lat": 37.8667,
         "lng": 32.4833
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "September 7"
+        }
+      }
     ]
   },
   {
@@ -23909,6 +23954,31 @@
         "label": "First Ecumenical Council — Nicaea",
         "lat": 40.4333,
         "lng": 29.7167
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Palm Sunday: litany of his relics in Corfu (plague of 1629)",
+        "paschaOffset": -7,
+        "location": 1
+      },
+      {
+        "label": "Holy Saturday: litany of his relics in Corfu (failed harvest of 1533)",
+        "paschaOffset": -1,
+        "location": 1
+      },
+      {
+        "label": "Litany of his relics in Corfu (siege of 1716)",
+        "feastDay": "August 11",
+        "location": 1
+      },
+      {
+        "label": "First Sunday of November: litany of his relics in Corfu (plague of 1673)",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "November 1"
+        },
+        "location": 1
       }
     ]
   },
