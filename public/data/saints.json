@@ -3414,7 +3414,7 @@
   {
     "id": "basil-of-mangazeya",
     "name": "St. Basil of Mangazeya",
-    "feastDay": "March 23",
+    "feastDay": "March 22",
     "title": "Righteous Martyr",
     "icon": "basil-of-mangazeya.jpg",
     "bio": "A young Siberian merchant's assistant falsely accused and martyred, later glorified as protector of the Mangazeya region.",
@@ -5025,6 +5025,12 @@
         "label": "Martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 21"
       }
     ]
   },
@@ -11195,7 +11201,7 @@
   {
     "id": "irenaeus-of-sirmium",
     "name": "St. Irenaeus of Sirmium",
-    "feastDay": "March 26",
+    "feastDay": "August 23",
     "title": "Hieromartyr, Bishop",
     "icon": "irenaeus-of-sirmium.jpg",
     "bio": "Young bishop of Sirmium who refused to sacrifice to idols despite the pleas of his family; he was beheaded and thrown from the bridge into the Sava in 304.",
@@ -11924,6 +11930,12 @@
         "lat": 49.9903,
         "lng": 25.5271
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 6"
+      }
     ]
   },
   {
@@ -12579,15 +12591,15 @@
   {
     "id": "john-the-tailor-of-thassos",
     "name": "St. John the Tailor of Thassos",
-    "feastDay": "November 23",
+    "feastDay": "December 20",
     "title": "Martyr",
     "icon": "john-the-tailor-of-thassos.jpg",
-    "bio": "A Thassian tailor martyred at Thessaloniki after boldly renouncing his coerced conversion to Islam.",
+    "bio": "A young tailor from Thasos who worked in Constantinople and was beheaded there in 1652 for refusing to deny Christ.",
     "locations": [
       {
-        "label": "Place of martyrdom — Thessaloniki",
-        "lat": 40.6401,
-        "lng": 22.9444
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -24950,7 +24962,7 @@
   {
     "id": "theodora-of-vasta",
     "name": "St. Theodora of Vasta",
-    "feastDay": "May 11",
+    "feastDay": "September 11",
     "title": "Righteous",
     "icon": "theodora-of-vasta.jpg",
     "bio": "A pious woman of Arcadia whose body upon death became the site of a church, with a tree said to grow from her tomb.",
