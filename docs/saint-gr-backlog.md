@@ -27,6 +27,8 @@ To refresh it, run `npm run backlog:saint-gr` (see the comment at the top of
   Theotokos / icon, Feast of the Lord, Synaxis, Relics / translation, Commemoration (other).
 - `status`: whether the entry is already in hagioi.
   - `mapped`: yes, checked by hand and recorded in `saint-gr-map.json` (see below).
+  - `new (checked)`: no, checked by hand (a `null` in `saint-gr-map.json`). Usually a saint
+    who shares a name and a day with a hagioi saint but is someone else.
 
   The other statuses are a heuristic comparison with `saints.el.json` (Greek first name,
   ignoring accents, titles and declension endings):
@@ -52,6 +54,8 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 - Several saint.gr ids may map to the same saint: a translation of relics or a feast of an
   icon is an extra location on the saint, not a separate saint (see AGENTS.md).
+- `"<saint.gr id>": null` records that the entry was checked and is not in hagioi, so the
+  heuristic doesn't keep flagging it. Replace the `null` with the id once the saint is added.
 - A group entry (e.g. "St. X and those with him") maps to the hagioi saint for its first-named
   saint, even if the companions aren't separate entries in hagioi.
 
@@ -59,10 +63,11 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 | Status | Entries |
 |---|---|
-| mapped | 1095 |
+| mapped | 1102 |
+| new (checked) | 156 |
 | new | 1378 |
-| same name, other date | 1795 |
-| same date+name | 163 |
+| same name, other date | 1791 |
+| same date+name | 4 |
 | **total** | **4431** |
 
 | Category | Entries |

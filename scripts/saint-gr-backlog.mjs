@@ -31,7 +31,7 @@ const MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July
     "September", "October", "November", "December"];
 const MONTHS_EL = ["Ιανουαρίου", "Φεβρουαρίου", "Μαρτίου", "Απριλίου", "Μαΐου", "Ιουνίου", "Ιουλίου",
     "Αυγούστου", "Σεπτεμβρίου", "Οκτωβρίου", "Νοεμβρίου", "Δεκεμβρίου"];
-const STATUSES = ["mapped", "new", "same name, other date", "same date+name"];
+const STATUSES = ["mapped", "new (checked)", "new", "same name, other date", "same date+name"];
 // Hand-checked links from saint.gr entries to the hagioi saints that cover them.
 const MAP_PATH = path.join(ROOT, "docs/saint-gr-map.json");
 
@@ -250,6 +250,11 @@ function compare(entries, hagioi) {
         const [offset, other] = feastRule(id);
         let status = "new";
         let match = [];
+        if (id in hagioi.mapped && hagioi.mapped[id] === null) {
+            // Checked by hand and not in hagioi (a null in docs/saint-gr-map.json).
+            rows.push({ id, name, dates, offset, other, status: "new (checked)", match, category: category(name) });
+            continue;
+        }
         if (id in hagioi.mapped) {
             // Checked by hand (docs/saint-gr-map.json), so no guessing needed.
             match = [hagioi.mapped[id]].flat();
@@ -339,6 +344,8 @@ To refresh it, run \`npm run backlog:saint-gr\` (see the comment at the top of
   Theotokos / icon, Feast of the Lord, Synaxis, Relics / translation, Commemoration (other).
 - \`status\`: whether the entry is already in hagioi.
   - \`mapped\`: yes, checked by hand and recorded in \`saint-gr-map.json\` (see below).
+  - \`new (checked)\`: no, checked by hand (a \`null\` in \`saint-gr-map.json\`). Usually a saint
+    who shares a name and a day with a hagioi saint but is someone else.
 
   The other statuses are a heuristic comparison with \`saints.el.json\` (Greek first name,
   ignoring accents, titles and declension endings):
@@ -364,6 +371,8 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 - Several saint.gr ids may map to the same saint: a translation of relics or a feast of an
   icon is an extra location on the saint, not a separate saint (see AGENTS.md).
+- \`"<saint.gr id>": null\` records that the entry was checked and is not in hagioi, so the
+  heuristic doesn't keep flagging it. Replace the \`null\` with the id once the saint is added.
 - A group entry (e.g. "St. X and those with him") maps to the hagioi saint for its first-named
   saint, even if the companions aren't separate entries in hagioi.
 
