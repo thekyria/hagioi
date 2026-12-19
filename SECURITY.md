@@ -12,6 +12,6 @@ Please **don't** open a public issue. Report it privately through [GitHub Securi
 
 ## Security measures
 
-- Secrets stay out of the repository: `.env*` files are git-ignored, and [gitleaks](https://github.com/gitleaks/gitleaks) scans every push, pull request and (weekly) the full history in CI, plus locally as a pre-commit hook.
+- Secrets stay out of the repository: `.env*` files are git-ignored, and [gitleaks](https://github.com/gitleaks/gitleaks) scans in CI every commit that a push to `main` or a pull request against `main` adds (each merge commit's diff against every parent included) and, weekly, the full history, plus locally as a pre-commit hook.
 - CI rejects tracked binary files other than the website's images under `public/assets/`.
 - Third-party browser code is vendored at a fixed version (`public/vendor/`) rather than loaded from a CDN.
