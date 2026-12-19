@@ -13805,21 +13805,6 @@
     ]
   },
   {
-    "id": "leontios-of-arcadia",
-    "name": "St. Leontios of Arcadia",
-    "feastDay": "June 18",
-    "title": "Martyr",
-    "icon": "leontios-of-arcadia.jpg",
-    "bio": "An Arcadian villager martyred by Ottoman authorities for defending his Christian faith in the eighteenth century.",
-    "locations": [
-      {
-        "label": "Birthplace — Arcadia, Peloponnese",
-        "lat": 37.5,
-        "lng": 22.2
-      }
-    ]
-  },
-  {
     "id": "leontius-of-radauti",
     "name": "St. Leontius of Rădăuți",
     "feastDay": "July 1",
@@ -18048,16 +18033,22 @@
   },
   {
     "id": "michael-mauroudis",
-    "name": "St. Michael Mauroudis of Smyrna",
-    "feastDay": "March 3",
-    "title": "Martyr",
+    "name": "St. Michael Mavroudis",
+    "feastDay": "March 21",
+    "title": "New Martyr",
     "icon": "michael-mauroudis.jpg",
-    "bio": "An eighteenth-century layman of Smyrna martyred for openly confessing Christ before the local Ottoman court.",
+    "bio": "A new martyr from Agrafa, put to death in Thessaloniki in 1544 or 1547 for confessing Christ.",
     "locations": [
       {
-        "label": "Place of martyrdom — Smyrna (Izmir)",
-        "lat": 38.4237,
-        "lng": 27.1428
+        "label": "Martyrdom — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Feast on Bright Thursday",
+        "paschaOffset": 4
       }
     ]
   },
@@ -22848,6 +22839,11 @@
     "bio": "First Archbishop of the autocephalous Serbian Church and founder of Hilandar Monastery on Mount Athos.",
     "locations": [
       {
+        "label": "Monastic life — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191
+      },
+      {
         "label": "Monastery — Hilandar, Mount Athos",
         "lat": 40.2667,
         "lng": 24.2167
@@ -22866,21 +22862,6 @@
         "label": "Burial — Mileševa Monastery",
         "lat": 43.3858,
         "lng": 19.6628
-      }
-    ]
-  },
-  {
-    "id": "sava-of-vatopedi",
-    "name": "St. Sava of Vatopedi",
-    "feastDay": "January 12",
-    "title": "Monk",
-    "icon": "sava-of-vatopedi.jpg",
-    "bio": "A Serbian prince who abandoned royal life to become a monk at Vatopedi Monastery on Mount Athos.",
-    "locations": [
-      {
-        "label": "Monastery — Vatopedi, Mount Athos",
-        "lat": 40.2833,
-        "lng": 24.2
       }
     ]
   },
@@ -22940,7 +22921,7 @@
     "feastDay": "April 7",
     "title": "Venerable",
     "icon": "savvas-the-new-of-kalymnos.jpg",
-    "bio": "A monk of Kalymnos in the 19th century known for his extreme asceticism and care for the sick.",
+    "bio": "Born in Eastern Thrace in 1862, he became a monk at St. Anne's Skete on Mount Athos, where he learned iconography, and spent his last years on Kalymnos, where he reposed in 1947 or 1948.",
     "locations": [
       {
         "label": "Monastic life — Kalymnos",
@@ -25023,21 +25004,6 @@
         "label": "Exile — Aphusia Island",
         "lat": 40.4,
         "lng": 28.9
-      }
-    ]
-  },
-  {
-    "id": "theodore-byzantios",
-    "name": "St. Theodore of Byzantium, New Martyr",
-    "feastDay": "February 28",
-    "title": "Martyr",
-    "icon": "theodore-byzantios.jpg",
-    "bio": "A young Constantinopolitan tradesman martyred for openly professing Christ before Ottoman authorities.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Constantinople",
-        "lat": 41.0082,
-        "lng": 28.9784
       }
     ]
   },
