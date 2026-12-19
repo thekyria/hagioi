@@ -108,6 +108,10 @@ const STRINGS = {
         // a secondary feast (e.g. a translation of relics) with its date
         'feast.other': '{label} ({date})',
         'saint.otherFeasts': 'Also commemorated: {feasts}',
+        // secondary feast(s) tied to the place whose marker was opened
+        'saint.feastHere': 'Feast at this place: {feasts}',
+        // folded list of many secondary feasts (always more than five)
+        'saint.otherFeastsCount': 'Also commemorated on {count} other days',
         'kinds.heading': 'Show on the map',
         'kinds.life': 'Places from their lives',
         'kinds.relics': 'Relics',
@@ -200,6 +204,8 @@ const STRINGS = {
         'feast.movable': ({ feast, date, year }) => `${feast}, επόμενη στις ${date} ${year}`,
         'feast.other': '{label} ({date})',
         'saint.otherFeasts': 'Τιμάται επίσης: {feasts}',
+        'saint.feastHere': 'Εορτή σε αυτόν τον τόπο: {feasts}',
+        'saint.otherFeastsCount': 'Τιμάται επίσης σε {count} ακόμη ημέρες',
         'kinds.heading': 'Εμφάνιση στον χάρτη',
         'kinds.life': 'Τόποι από τη ζωή τους',
         'kinds.relics': 'Λείψανα',

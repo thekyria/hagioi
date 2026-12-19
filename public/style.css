@@ -682,6 +682,14 @@ main {
     transform: translateY(50%);
 }
 
+/* cluster holding markers of a large selection (see LARGE_SELECTION in
+   script.js), in the selected pins' crimson */
+.marker-cluster.marker-cluster-active {
+    border-color: #9b111e;
+    background-color: rgba(230, 57, 70, 0.9);
+    color: #ffffff;
+}
+
 /* marker shown while its info window / location picker is open (see
    setActiveMarkers() in script.js) */
 .marker-active {
@@ -980,6 +988,23 @@ main {
     color: #555;
     font-size: 13px;
     margin: 2px 0;
+}
+
+.saint-info .saint-feast-here {
+    color: #333;
+    font-weight: 600;
+}
+
+/* folded list of many secondary feasts (the Theotokos's icons) */
+.saint-info .saint-other-feasts summary {
+    cursor: pointer;
+}
+
+.saint-info .saint-other-feasts ul {
+    max-height: 9em;
+    overflow-y: auto;
+    margin: 4px 0;
+    padding-left: 18px;
 }
 
 .saint-info p {
