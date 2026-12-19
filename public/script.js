@@ -1297,13 +1297,25 @@ async function initMap() {
         const dayEntries = movableEntries.length === 0
             ? fixedEntries
             : [...fixedEntries, ...movableEntries].sort(compareEntriesByName);
-        // a saint with two feasts on the same day is listed once, except for
-        // feasts tied to different places (e.g. two icons of the Theotokos)
-        const seen = new Set();
-        return dayEntries.filter(({ saint, other }) => {
-            const key = Number.isInteger(other?.location) ? `${saint.id}|${other.location}` : saint.id;
-            return !seen.has(key) && seen.add(key);
+        // One row per saint: their first feast of the day that isn't tied to
+        // a place, plus each feast tied to a different place (e.g. the
+        // Theotokos's icons kept on that day), shown as a group.
+        const rows = new Map();
+        dayEntries.forEach((entry) => {
+            const row = rows.get(entry.saint.id) || { saint: entry.saint, entries: [], keys: new Set() };
+            const key = Number.isInteger(entry.other?.location) ? entry.other.location : 'general';
+            if (!row.keys.has(key)) {
+                row.keys.add(key);
+                // the general feast leads the group
+                if (key === 'general') {
+                    row.entries.unshift(entry);
+                } else {
+                    row.entries.push(entry);
+                }
+            }
+            rows.set(entry.saint.id, row);
         });
+        return Array.from(rows.values(), ({ saint, entries: rowEntries }) => ({ saint, entries: rowEntries }));
     }
 
     function getUniqueLocationLabels(markers) {
@@ -1332,52 +1344,129 @@ async function initMap() {
 
         calendarResultsSummary.textContent = t('calendar.saintsOn', { count: selectedEntries.length, date: selectedLabel });
 
-        selectedEntries.forEach(({ saint, markers, other }) => {
+        const openOnMap = (saint, markers) => {
+            selectSaint(saint, markers);
+            closeFeastCalendarModal({ restoreFocus: false, focusTarget: mapElement });
+        };
+
+        selectedEntries.forEach(({ saint, entries: rowEntries }) => {
             const item = document.createElement('li');
             item.className = 'calendar-result';
-            let feastDay = isMovableFeast(saint) ? saint.movableFeastLabel : saint.feastDay;
-            if (other) {
-                feastDay = isMovableFeast(other) ? other.label : other.text;
+            if (rowEntries.length === 1) {
+                item.appendChild(buildCalendarResultButton(saint, rowEntries[0], openOnMap));
+            } else {
+                item.appendChild(buildCalendarResultGroup(saint, rowEntries, openOnMap));
             }
+            calendarResultsList.appendChild(item);
+        });
+    }
+
+    function getCalendarFeastLabel(saint, other, { withDate = true } = {}) {
+        if (!other) {
+            return isMovableFeast(saint) ? saint.movableFeastLabel : saint.feastDay;
+        }
+        return isMovableFeast(other) || !withDate ? other.label : other.text;
+    }
+
+    // one saint with one feast on the selected day
+    function buildCalendarResultButton(saint, { markers, other }, openOnMap) {
+        const feastDay = getCalendarFeastLabel(saint, other);
+
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'calendar-result-button';
+
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'saint-list-name';
+        nameSpan.textContent = saint.name;
+
+        const metaSpan = document.createElement('span');
+        metaSpan.className = 'saint-list-meta';
+        metaSpan.textContent = `${saint.title} — ${feastDay}`;
+
+        const locationSpan = document.createElement('span');
+        locationSpan.className = 'calendar-result-location';
+        const locationLabels = getUniqueLocationLabels(markers);
+        locationSpan.textContent = t('calendar.locations', {
+            count: locationLabels.length,
+            labels: locationLabels.join(' • '),
+        });
+
+        button.setAttribute(
+            'aria-label',
+            t('calendar.resultLabel', {
+                name: saint.name,
+                title: saint.title,
+                feastDay,
+                count: locationLabels.length,
+            })
+        );
+        button.append(nameSpan, metaSpan, locationSpan);
+        button.addEventListener('click', () => openOnMap(saint, markers));
+        return button;
+    }
+
+    // One saint with several feasts tied to different places on the selected
+    // day (e.g. icons of the Theotokos): a collapsible row listing each feast,
+    // plus a button showing all their places at once.
+    function buildCalendarResultGroup(saint, rowEntries, openOnMap) {
+        const details = document.createElement('details');
+        details.className = 'calendar-result-group';
+
+        const summary = document.createElement('summary');
+        summary.className = 'calendar-result-button';
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'saint-list-name';
+        nameSpan.textContent = saint.name;
+        const metaSpan = document.createElement('span');
+        metaSpan.className = 'saint-list-meta';
+        metaSpan.textContent = `${saint.title} — ${t('calendar.groupFeasts', { count: rowEntries.length })}`;
+        summary.append(nameSpan, metaSpan);
+
+        const allMarkers = Array.from(new Map(rowEntries
+            .flatMap(({ markers }) => markers)
+            .map((entry) => [entry.marker, entry])).values());
+
+        const list = document.createElement('ul');
+        list.className = 'calendar-result-group-list';
+
+        const showAll = document.createElement('button');
+        showAll.type = 'button';
+        showAll.className = 'calendar-result-show-all';
+        showAll.textContent = t('calendar.groupShowAll', { count: allMarkers.length });
+        showAll.addEventListener('click', () => openOnMap(saint, allMarkers));
+        const showAllItem = document.createElement('li');
+        showAllItem.appendChild(showAll);
+        list.appendChild(showAllItem);
+
+        rowEntries.forEach(({ markers, other }) => {
+            const feastLabel = getCalendarFeastLabel(saint, other, { withDate: false });
+            const locationLabels = getUniqueLocationLabels(markers);
 
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'calendar-result-button';
-
-            const nameSpan = document.createElement('span');
-            nameSpan.className = 'saint-list-name';
-            nameSpan.textContent = saint.name;
-
-            const metaSpan = document.createElement('span');
-            metaSpan.className = 'saint-list-meta';
-            metaSpan.textContent = `${saint.title} — ${feastDay}`;
-
+            const feastSpan = document.createElement('span');
+            feastSpan.className = 'saint-list-meta';
+            feastSpan.textContent = feastLabel;
             const locationSpan = document.createElement('span');
             locationSpan.className = 'calendar-result-location';
-            const locationLabels = getUniqueLocationLabels(markers);
-            locationSpan.textContent = t('calendar.locations', {
-                count: locationLabels.length,
-                labels: locationLabels.join(' • '),
-            });
+            locationSpan.textContent = locationLabels.join(' • ');
+            button.append(feastSpan, locationSpan);
+            button.setAttribute('aria-label', t('calendar.groupItemLabel', {
+                name: saint.name,
+                feast: feastLabel,
+                labels: locationLabels.join(', '),
+            }));
+            button.addEventListener('click', () => openOnMap(saint, markers));
 
-            button.setAttribute(
-                'aria-label',
-                t('calendar.resultLabel', {
-                    name: saint.name,
-                    title: saint.title,
-                    feastDay,
-                    count: locationLabels.length,
-                })
-            );
-            button.append(nameSpan, metaSpan, locationSpan);
-            button.addEventListener('click', () => {
-                selectSaint(saint, markers);
-                closeFeastCalendarModal({ restoreFocus: false, focusTarget: mapElement });
-            });
-
+            const item = document.createElement('li');
             item.appendChild(button);
-            calendarResultsList.appendChild(item);
+            list.appendChild(item);
         });
+
+        details.append(summary, list);
+        return details;
     }
 
     function focusSelectedCalendarDay() {

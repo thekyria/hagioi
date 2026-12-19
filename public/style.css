@@ -576,6 +576,49 @@ main {
     cursor: pointer;
 }
 
+.calendar-result-group summary {
+    display: block;
+    list-style: none;
+}
+
+.calendar-result-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.calendar-result-group summary .saint-list-meta::after {
+    content: ' ▸';
+}
+
+.calendar-result-group[open] summary .saint-list-meta::after {
+    content: ' ▾';
+}
+
+.calendar-result-group-list {
+    list-style: none;
+    margin: 4px 0 0 12px;
+    padding: 0;
+}
+
+.calendar-result-group-list li + li {
+    margin-top: 4px;
+}
+
+.calendar-result-show-all {
+    border: none;
+    background: none;
+    padding: 4px 0;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--color-blue-dark);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.calendar-result-show-all:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+}
+
 #date-filter {
     margin-bottom: 2px;
 }

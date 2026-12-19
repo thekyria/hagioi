@@ -98,7 +98,7 @@ Done so far:
   - Calendar and date filter: a tied date gets its own row and highlights only its marker.
   - Info window: the date tied to the clicked place is shown first ("Feast at this place"); more than 5 other dates collapse into "Also commemorated on N other days".
   - Map: when a selection has 25 or more markers, they stay in clusters (clusters holding one turn red) and the map doesn't zoom out to fit them all.
-  - Open: 48 of her icons share September 8, so that calendar day would list her 48 times. Grouping them into one row is possible but not built yet.
+  - Calendar: a saint is listed once per day. When several of their feasts that day are tied to different places (48 of her icons share September 8), the row folds them into a list, with a link that shows all their places on the map; the day's count is of saints, not feasts. The date filter still lists each tied feast on its own row.
 - **Russian dates** moved to the Menaion day (see Content process). 21 saints changed, each checked against saint.gr or a Russian calendar source (azbyka.ru, OCA):
   - on saint.gr, now with their saint.gr link: Seraphim of Sarov (January 2, plus the uncovering of his relics on July 19 as a secondary date), Thaddeus of Tver, Victor of Glazov, Seraphim of Vyritsa, Peter of Krutitsy, Andronik of Perm;
   - not on saint.gr: Alexis Mechev, Hilarion (Troitsky), Lavrentiy of Chernigov, Veniamin of Petrograd, Kuksha of Odessa, Amphilochius of Pochaev, the Royal Martyrs, Joseph of Volokolamsk, Cyril of Kazan, Agathangel of Yaroslavl, Elizabeth the New Martyr, Seraphim (Sobolev), Grigol Peradze;

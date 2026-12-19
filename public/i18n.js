@@ -65,6 +65,9 @@ const STRINGS = {
             : `Associated map locations: ${labels}`,
         'calendar.resultLabel': ({ name, title, feastDay, count }) =>
             `${name}, ${title}, feast day ${feastDay}. Show ${count} associated map location${count === 1 ? '' : 's'}.`,
+        'calendar.groupFeasts': ({ count }) => `${count} feasts on this day`,
+        'calendar.groupShowAll': ({ count }) => `Show all ${count} places on the map`,
+        'calendar.groupItemLabel': '{name}, {feast}. Show on the map: {labels}.',
         'calendar.dayLabel': ({ date, weekday, count }) => `${date}, ${weekday}, ${count} saint${count === 1 ? '' : 's'}`,
         'calendar.dayCount': ({ count }) => `${count} saint${count === 1 ? '' : 's'}`,
         'calendar.noEntriesInMonth': 'No fixed-date feast entries are listed in {month}.',
@@ -163,6 +166,9 @@ const STRINGS = {
             : `Σχετικές τοποθεσίες στον χάρτη: ${labels}`,
         'calendar.resultLabel': ({ name, title, feastDay, count }) =>
             `${name}, ${title}, εορτή ${feastDay}. Εμφάνιση ${count} ${count === 1 ? 'σχετικής τοποθεσίας' : 'σχετικών τοποθεσιών'} στον χάρτη.`,
+        'calendar.groupFeasts': ({ count }) => `${count} εορτές αυτήν την ημέρα`,
+        'calendar.groupShowAll': ({ count }) => `Εμφάνιση και των ${count} τόπων στον χάρτη`,
+        'calendar.groupItemLabel': '{name}, {feast}. Εμφάνιση στον χάρτη: {labels}.',
         'calendar.dayLabel': ({ date, weekday, count }) => `${weekday}, ${date}, ${count} ${count === 1 ? 'άγιος' : 'άγιοι'}`,
         'calendar.dayCount': ({ count }) => `${count} ${count === 1 ? 'άγιος' : 'άγιοι'}`,
         'calendar.noEntriesInMonth': '{month}: δεν υπάρχουν εορτές σταθερής ημερομηνίας.',
