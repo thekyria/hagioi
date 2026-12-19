@@ -1266,6 +1266,12 @@
         "lat": 30.8783,
         "lng": 30.3708
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "December 7"
+      }
     ]
   },
   {
@@ -1356,7 +1362,7 @@
   {
     "id": "anastasia-of-serbia",
     "name": "St. Anastasia of Serbia",
-    "feastDay": "June 22",
+    "feastDay": "June 21",
     "title": "Venerable",
     "icon": "anastasia-of-serbia.jpg",
     "bio": "Ana, wife of Grand Župan Stefan Nemanja and mother of St. Sava. When Nemanja became the monk Simeon in 1196 she too took the monastic habit as Anastasia, living at the Monastery of the Theotokos in Toplica; she died around 1200 and was buried at Studenica beside her husband's tomb.",
@@ -1461,7 +1467,7 @@
   {
     "id": "anastasius-of-sinai",
     "name": "St. Anastasius of Sinai",
-    "feastDay": "April 20",
+    "feastDay": "April 21",
     "title": "Venerable",
     "icon": "anastasius-of-sinai.jpg",
     "bio": "A 7th-century monk and abbot of the monastery on Mount Sinai who defended Orthodox Christology against the Monophysites. His works include the Hodegos (\"Guide\"), a handbook against heresy, and collections of edifying tales of the desert fathers.",
@@ -1820,10 +1826,10 @@
   {
     "id": "angelis-of-constantinople",
     "name": "St. Angelis, New Martyr of Constantinople",
-    "feastDay": "December 3",
+    "feastDay": "September 1",
     "title": "Martyr",
     "icon": "angelis-of-constantinople.jpg",
-    "bio": "A young Constantinopolitan martyred for reclaiming his Christian identity after a coerced conversion in his youth.",
+    "bio": "A new martyr put to death in Constantinople in 1680 for refusing to deny Christ.",
     "locations": [
       {
         "label": "Place of martyrdom — Constantinople",
@@ -1944,6 +1950,12 @@
         "label": "Temple — Jerusalem",
         "lat": 31.7767,
         "lng": 35.2345
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "August 28"
       }
     ]
   },
@@ -2729,7 +2741,7 @@
   {
     "id": "athanasia-of-aegina",
     "name": "St. Athanasia of Aegina",
-    "feastDay": "April 12",
+    "feastDay": "April 18",
     "title": "Abbess of Aegina",
     "icon": "athanasia-of-aegina.jpg",
     "bio": "A ninth-century abbess of Aegina who founded a monastery and became known for her charity to the poor and her gift of prophecy.",
@@ -3126,6 +3138,12 @@
         "lat": 40.6401,
         "lng": 22.9444
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 15"
+      }
     ]
   },
   {
@@ -3201,7 +3219,7 @@
   {
     "id": "barnabas-of-gethsemane",
     "name": "St. Barnabas of Gethsemane",
-    "feastDay": "August 24",
+    "feastDay": "February 17",
     "title": "Monk",
     "icon": "barnabas-of-gethsemane.jpg",
     "bio": "A Russian monk-elder of the Gethsemane Skete near the Trinity-Sergius Lavra known for spiritual counsel to pilgrims.",
@@ -6151,7 +6169,7 @@
   {
     "id": "dionysios-of-olympus",
     "name": "St. Dionysios of Olympus",
-    "feastDay": "January 24",
+    "feastDay": "January 23",
     "title": "Venerable",
     "icon": "dionysios-of-olympus.jpg",
     "bio": "A hermit and founder of a monastery on Mount Olympus, celebrated for his austere life of prayer.",
@@ -7158,7 +7176,7 @@
   {
     "id": "ephraim-of-antioch",
     "name": "St. Ephraim of Antioch",
-    "feastDay": "June 8",
+    "feastDay": "March 7",
     "title": "Patriarch",
     "icon": "ephraim-of-antioch.jpg",
     "bio": "A native of Amida and imperial governor of the East, he directed the rebuilding of Antioch after the devastating earthquake of 526 and was then chosen patriarch of the city. As patriarch (527–545) he cared for the stricken population and firmly defended the Council of Chalcedon.",
@@ -8053,20 +8071,25 @@
   },
   {
     "id": "euthymios-of-zela",
-    "name": "St. Euthymios of Zela, Metropolitan and Martyr",
-    "feastDay": "Sunday before the Exaltation of the Cross",
-    "nextWeekday": {
-      "weekday": "Sunday",
-      "onOrAfter": "September 7"
-    },
-    "title": "Metropolitan and Martyr",
+    "name": "St. Euthymios of Zela, Bishop and Martyr",
+    "feastDay": "May 29",
+    "title": "Bishop and Martyr",
     "icon": "euthymios-of-zela.jpg",
-    "bio": "A Pontic Greek hierarch martyred amid the persecutions accompanying the fall of Smyrna in 1922.",
+    "bio": "Born on Lesbos in 1876, he became bishop of Zela in Pontus, was arrested by the Kemalists and died in prison in Amasya in 1921.",
     "locations": [
       {
         "label": "Ministry — Zela, Pontus",
         "lat": 40.3,
         "lng": 35.8833
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Commemorated with St. Chrysostomos of Smyrna and the hierarchs martyred in Asia Minor",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "September 7"
+        }
       }
     ]
   },
@@ -9211,6 +9234,12 @@
         "lat": 38.1926,
         "lng": 20.5347
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Repose (1579)",
+        "feastDay": "August 16"
+      }
     ]
   },
   {
@@ -10293,6 +10322,12 @@
         "lat": 55.752,
         "lng": 37.6175
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Glorification (1913)",
+        "feastDay": "May 12"
+      }
     ]
   },
   {
@@ -10746,7 +10781,7 @@
   {
     "id": "hypatius-of-rufinianae",
     "name": "St. Hypatius of Rufinianae",
-    "feastDay": "March 31",
+    "feastDay": "June 17",
     "title": "Abbot",
     "icon": "hypatius-of-rufinianae.jpg",
     "bio": "Abbot of a monastery near Chalcedon renowned for exorcisms and strict monastic discipline in the fifth century.",
@@ -11069,6 +11104,12 @@
         "lat": 55.7558,
         "lng": 37.6173
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Glorification (1977)",
+        "feastDay": "October 6"
+      }
     ]
   },
   {
@@ -11329,7 +11370,7 @@
   {
     "id": "isidora-the-fool-for-christ",
     "name": "St. Isidora the Fool-for-Christ",
-    "feastDay": "May 10",
+    "feastDay": "May 1",
     "title": "Fool-for-Christ",
     "icon": "isidora-the-fool-for-christ.jpg",
     "bio": "An Egyptian nun who feigned madness and endured mockery in a monastery kitchen, later revealed as a great saint by St. Piteroum.",
@@ -12366,6 +12407,12 @@
         "lat": 31.55,
         "lng": 35.65
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Conception of St. John the Baptist",
+        "feastDay": "September 23"
+      }
     ]
   },
   {
@@ -12561,6 +12608,13 @@
         "label": "Place of death — Ephesus",
         "lat": 37.9407,
         "lng": 27.3427
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Feast of the holy dust from his tomb",
+        "feastDay": "May 8",
+        "location": 1
       }
     ]
   },
@@ -12768,7 +12822,7 @@
   {
     "id": "joseph-the-hesychast",
     "name": "St. Joseph the Hesychast",
-    "feastDay": "August 15",
+    "feastDay": "August 16",
     "title": "Venerable",
     "icon": "joseph-the-hesychast.jpg",
     "bio": "A 20th-century Athonite elder whose disciples revitalized many monasteries of Mount Athos.",
@@ -12873,7 +12927,7 @@
   {
     "id": "julian-of-emesa",
     "name": "St. Julian of Emesa",
-    "feastDay": "January 6",
+    "feastDay": "February 6",
     "title": "Martyr",
     "icon": "julian-of-emesa.jpg",
     "bio": "A Syrian martyr of Emesa dragged through the city by a wild horse for his confession of Christ.",
@@ -13194,10 +13248,10 @@
   {
     "id": "nectarios-companion-kallinikos",
     "name": "St. Kallinikos of Edessa",
-    "feastDay": "November 12",
+    "feastDay": "August 8",
     "title": "Bishop",
     "icon": "nectarios-companion-kallinikos.jpg",
-    "bio": "A twentieth-century Greek metropolitan renowned for pastoral devotion and defense of Orthodoxy in Macedonia.",
+    "bio": "Metropolitan of Edessa, Pella and Almopia, who reposed in 1984 and was later canonized.",
     "locations": [
       {
         "label": "Ministry — Edessa, Greece",
@@ -14859,7 +14913,7 @@
   {
     "id": "martin-the-confessor",
     "name": "St. Martin the Confessor, Pope of Rome",
-    "feastDay": "April 14",
+    "feastDay": "April 13",
     "title": "Pope and Confessor",
     "icon": "martin-the-confessor.jpg",
     "bio": "Pope of Rome who convened the Lateran Council of 649 condemning Monothelitism; arrested on the emperor's orders, he was tried in Constantinople and exiled to Cherson in Crimea, where he died of hunger in 655.",
@@ -18096,7 +18150,7 @@
   {
     "id": "michael-paknanas-of-athens",
     "name": "St. Michael Paknanas of Athens",
-    "feastDay": "July 30",
+    "feastDay": "July 9",
     "title": "New Martyr",
     "icon": "michael-paknanas-of-athens.jpg",
     "bio": "A young gardener of Athens who, after confessing Christ in a dispute, refused to convert to Islam and was beheaded below the Acropolis in 1771.",
@@ -18267,7 +18321,7 @@
   {
     "id": "modestus-of-jerusalem",
     "name": "St. Modestus of Jerusalem",
-    "feastDay": "December 18",
+    "feastDay": "December 16",
     "title": "Patriarch",
     "icon": "modestus-of-jerusalem.jpg",
     "bio": "Abbot of the monastery of St. Theodosius who, after the Persian capture of Jerusalem in 614, restored the Church of the Holy Sepulchre and other shrines and later became Patriarch of Jerusalem.",
@@ -18730,16 +18784,16 @@
   },
   {
     "id": "nectarios-of-vryoula",
-    "name": "St. Nektarios of Vryoula, Priest and Martyr",
-    "feastDay": "October 3",
-    "title": "Priest and Martyr",
+    "name": "St. Nektarios of Vryoula",
+    "feastDay": "July 11",
+    "title": "Venerable Martyr",
     "icon": "nectarios-of-vryoula.jpg",
-    "bio": "A parish priest of Vryoula martyred with much of his congregation during the persecutions of the early twentieth century in Asia Minor.",
+    "bio": "Born in Vryoula near Ephesus, he became a monk at St. Anne's Skete on Mount Athos and returned to his home town to confess Christ, where he was martyred in 1820.",
     "locations": [
       {
-        "label": "Vryoula, Asia Minor",
-        "lat": 38.5,
-        "lng": 27
+        "label": "Martyrdom — Vryoula (Urla), Asia Minor",
+        "lat": 38.3228,
+        "lng": 26.7647
       }
     ]
   },
@@ -18781,6 +18835,10 @@
       {
         "label": "Finding of relics",
         "feastDay": "September 28"
+      },
+      {
+        "label": "Second commemoration",
+        "feastDay": "April 12"
       }
     ]
   },
@@ -19404,7 +19462,7 @@
   {
     "id": "nikitas-of-nisyros",
     "name": "St. Nikitas the New Martyr of Nisyros",
-    "feastDay": "September 21",
+    "feastDay": "June 21",
     "title": "Martyr",
     "icon": "nikitas-of-nisyros.jpg",
     "bio": "A young islander of Nisyros martyred by Ottoman authorities on Rhodes for refusing to abandon Orthodoxy.",
@@ -19691,7 +19749,7 @@
   {
     "id": "nine-martyrs-of-cyzicus",
     "name": "The Nine Martyrs of Cyzicus",
-    "feastDay": "April 29",
+    "feastDay": "April 28",
     "title": "Martyrs",
     "icon": "nine-martyrs-of-cyzicus.jpg",
     "bio": "Theognes, Rufus, Antipater, Theostichus, Artemas, Magnus, Theodotus, Thaumasius and Philemon, Christians of Cyzicus on the Sea of Marmara who were beheaded for their faith in the early persecutions. Their tomb became famous for healings, especially of fevers.",
@@ -20352,7 +20410,7 @@
   {
     "id": "panagis-basias",
     "name": "St. Panagis Basias of Cephalonia",
-    "feastDay": "March 24",
+    "feastDay": "June 7",
     "title": "Monk and Ascetic",
     "icon": "panagis-basias.jpg",
     "bio": "A nineteenth-century Cephalonian monk celebrated for extreme humility, hospitality to the poor, and gift of healing.",
@@ -20704,7 +20762,7 @@
   {
     "id": "paul-of-xeropotamou",
     "name": "St. Paul of Xeropotamou",
-    "feastDay": "June 28",
+    "feastDay": "July 28",
     "title": "Venerable",
     "icon": "paul-of-xeropotamou.jpg",
     "bio": "A learned Byzantine of noble birth, traditionally a son of an emperor, who renounced the court to become a monk on Mount Athos in the 10th century. He restored the monastery of Xeropotamou and is honoured as its second founder.",
@@ -21045,7 +21103,7 @@
   {
     "id": "peter-of-alexandria",
     "name": "St. Peter of Alexandria",
-    "feastDay": "November 25",
+    "feastDay": "November 24",
     "title": "Hieromartyr, Archbishop",
     "icon": "peter-of-alexandria.jpg",
     "bio": "Archbishop of Alexandria during the Great Persecution, who wrote canons on receiving back the lapsed and was the first to warn against Arius; beheaded in 311, he is called the 'Seal of the Martyrs'.",
@@ -22304,6 +22362,10 @@
       {
         "label": "Finding of the relics of St. Raphael",
         "feastDay": "July 3"
+      },
+      {
+        "label": "Feast at their monastery on Lesvos",
+        "paschaOffset": 2
       }
     ]
   },
@@ -23621,6 +23683,12 @@
         "lng": 60.8044,
         "kind": "relics"
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Glorification (1694)",
+        "feastDay": "December 18"
+      }
     ]
   },
   {
@@ -24487,6 +24555,12 @@
         "label": "Monastery — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "October 12"
       }
     ]
   },
@@ -25487,7 +25561,7 @@
   {
     "id": "theophan-the-recluse",
     "name": "St. Theophan the Recluse",
-    "feastDay": "January 10",
+    "feastDay": "January 6",
     "title": "Bishop, Recluse of Vysha",
     "icon": "theophan-the-recluse.jpg",
     "bio": "Bishop who withdrew into seclusion to write and translate, giving Russia its own Philokalia and countless letters of spiritual direction.",
@@ -25816,6 +25890,12 @@
         "label": "Archbishop of North America — New York",
         "lat": 40.7128,
         "lng": -74.006
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Glorification (1989)",
+        "feastDay": "October 9"
       }
     ]
   },
