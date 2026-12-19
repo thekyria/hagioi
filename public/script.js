@@ -958,55 +958,110 @@ async function initMap() {
 
         const fromCode = dayCode(Number(fromMonthSelect.value), Number(fromDaySelect.value));
         const toCode = dayCode(Number(toMonthSelect.value), Number(toDaySelect.value));
-        // Each saint once, with the first of its dates in range (main feast
-        // first), and once more for each feast in range that is tied to a
-        // place (e.g. each icon of the Theotokos), with that place's marker.
-        const matchingEntries = entries.flatMap((entry) => {
+        // One row per saint: the first of its dates in range that isn't tied
+        // to a place (main feast first), plus each date in range tied to a
+        // different place (e.g. icons of the Theotokos), shown as a group.
+        const isTied = ({ other }) => Number.isInteger(other?.location);
+        const matchingRows = entries.map((entry) => {
             const matches = entry.feasts.filter(({ feast }) => feast && isInRange(fromCode, toCode, dayCode(feast.month, feast.day)));
-            const isTied = ({ other }) => Number.isInteger(other?.location);
             const general = matches.find((match) => !isTied(match));
-            return [general, ...matches.filter(isTied)]
-                .filter(Boolean)
-                .map((match) => ({ saint: entry.saint, markers: match.markers, match }));
-        });
+            const seenLocations = new Set();
+            const tied = matches.filter((match) => isTied(match)
+                && !seenLocations.has(match.other.location) && seenLocations.add(match.other.location));
+            return { saint: entry.saint, matches: [general, ...tied].filter(Boolean) };
+        }).filter(({ matches }) => matches.length > 0);
 
-        if (matchingEntries.length === 0) {
+        if (matchingRows.length === 0) {
             const empty = document.createElement('li');
             empty.className = 'saint-search-empty';
             empty.textContent = t('filter.empty');
             saintsList.appendChild(empty);
         }
 
-        matchingEntries.forEach(({ saint, markers, match }) => {
-            markers.forEach(({ marker }) => visibleMarkers.add(marker));
-
-            const item = document.createElement('li');
-            item.className = 'saint-search-result';
-
-            const nameSpan = document.createElement('span');
-            nameSpan.className = 'saint-list-name';
-            nameSpan.textContent = saint.name;
-
-            const metaSpan = document.createElement('span');
-            metaSpan.className = 'saint-list-meta';
-            metaSpan.textContent = `${saint.title} — ${match.other ? match.other.text : saint.feastDay}`;
-
-            item.append(nameSpan, metaSpan);
-            item.tabIndex = 0;
-            item.setAttribute('role', 'button');
-
-            const activate = () => {
-                selectSaint(saint, markers);
-                closeDateFilterModal();
-            };
-
-            item.addEventListener('click', activate);
-            item.addEventListener('keydown', (e) => {
+        const openOnMap = (saint, markers) => {
+            selectSaint(saint, markers);
+            closeDateFilterModal();
+        };
+        const makeActivatable = (element, activate) => {
+            element.tabIndex = 0;
+            element.setAttribute('role', 'button');
+            element.addEventListener('click', activate);
+            element.addEventListener('keydown', (e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
                     activate();
                 }
             });
+        };
+        const getMatchLabel = (saint, match) => (match.other ? match.other.text : saint.feastDay);
+
+        matchingRows.forEach(({ saint, matches }) => {
+            matches.forEach(({ markers }) => markers.forEach(({ marker }) => visibleMarkers.add(marker)));
+
+            const nameSpan = document.createElement('span');
+            nameSpan.className = 'saint-list-name';
+            nameSpan.textContent = saint.name;
+            const metaSpan = document.createElement('span');
+            metaSpan.className = 'saint-list-meta';
+
+            if (matches.length === 1) {
+                const [match] = matches;
+                const item = document.createElement('li');
+                item.className = 'saint-search-result';
+                metaSpan.textContent = `${saint.title} — ${getMatchLabel(saint, match)}`;
+                item.append(nameSpan, metaSpan);
+                makeActivatable(item, () => openOnMap(saint, match.markers));
+                saintsList.appendChild(item);
+                return;
+            }
+
+            // several dates tied to different places: a collapsible group
+            // listing each, plus a button showing all their places at once
+            const item = document.createElement('li');
+            item.className = 'saint-search-group';
+            const details = document.createElement('details');
+            const summary = document.createElement('summary');
+            metaSpan.textContent = `${saint.title} — ${t('filter.groupFeasts', { count: matches.length })}`;
+            summary.append(nameSpan, metaSpan);
+
+            const allMarkers = Array.from(new Map(matches
+                .flatMap(({ markers }) => markers)
+                .map((entry) => [entry.marker, entry])).values());
+            const list = document.createElement('ul');
+            list.className = 'saint-search-group-list';
+
+            const showAll = document.createElement('button');
+            showAll.type = 'button';
+            showAll.className = 'calendar-result-show-all';
+            showAll.textContent = t('calendar.groupShowAll', { count: allMarkers.length });
+            showAll.addEventListener('click', () => openOnMap(saint, allMarkers));
+            const showAllItem = document.createElement('li');
+            showAllItem.appendChild(showAll);
+            list.appendChild(showAllItem);
+
+            matches.forEach((match) => {
+                const feastLabel = getMatchLabel(saint, match);
+                const locationLabels = getUniqueLocationLabels(match.markers);
+                const subItem = document.createElement('li');
+                subItem.className = 'saint-search-result';
+                const feastSpan = document.createElement('span');
+                feastSpan.className = 'saint-list-meta';
+                feastSpan.textContent = feastLabel;
+                const locationSpan = document.createElement('span');
+                locationSpan.className = 'calendar-result-location';
+                locationSpan.textContent = locationLabels.join(' • ');
+                subItem.append(feastSpan, locationSpan);
+                subItem.setAttribute('aria-label', t('calendar.groupItemLabel', {
+                    name: saint.name,
+                    feast: feastLabel,
+                    labels: locationLabels.join(', '),
+                }));
+                makeActivatable(subItem, () => openOnMap(saint, match.markers));
+                list.appendChild(subItem);
+            });
+
+            details.append(summary, list);
+            item.appendChild(details);
             saintsList.appendChild(item);
         });
 

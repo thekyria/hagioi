@@ -851,6 +851,46 @@ main {
     background: var(--color-blue-pale);
 }
 
+.saint-search-results li.saint-search-group {
+    border-bottom: 1px solid #eee;
+}
+
+.saint-search-group summary {
+    padding: 8px 6px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.saint-search-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.saint-search-group summary:hover {
+    background: var(--color-blue-pale);
+}
+
+.saint-search-group summary .saint-list-meta::after {
+    content: ' ▸';
+}
+
+.saint-search-group details[open] summary .saint-list-meta::after {
+    content: ' ▾';
+}
+
+.saint-search-group-list {
+    list-style: none;
+    margin: 0 0 6px 12px;
+    padding: 0;
+}
+
+.saint-search-group-list .calendar-result-location {
+    margin-top: 2px;
+}
+
+.saint-search-group-list li:last-child {
+    border-bottom: none;
+}
+
 .saint-search-letter {
     position: sticky;
     top: 0;
