@@ -3,8 +3,9 @@ const MONTH_NAMES = [
     "January", "February", "March", "April", "May", "June",
     "July", "August", "September", "October", "November", "December"
 ];
-// Fixed feast parsing/date filters intentionally use non-leap month lengths,
-// since the data model stores recurring month/day feasts without a leap-day variant.
+// The date filter has no year, so its day lists use non-leap month lengths; a
+// February 29 feast is matched on February 28 there (and in non-leap years in
+// the calendar).
 const DAYS_IN_MONTH = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 const NEARBY_RADIUS_KM = 100;
 const EARTH_RADIUS_KM = 6371;
@@ -144,28 +145,46 @@ function getOrthodoxPascha(year) {
     return new Date(Date.UTC(year, julianMonth - 1, julianDay + julianToGregorianDays));
 }
 
-// Month/day of a movable feast `paschaOffset` days after (negative: before)
-// that year's Pascha.
-function getMovableFeastDate(paschaOffset, year) {
-    const date = getOrthodoxPascha(year);
-    date.setUTCDate(date.getUTCDate() + paschaOffset);
+const WEEKDAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+// Month/day of a movable feast in a given year. `rule` (a saint, a secondary
+// feast or a calendar entry) has either `paschaOffset`, days after (negative:
+// before) that year's Pascha, or `nextWeekday`, e.g. { weekday: "Sunday",
+// onOrAfter: "November 1" } for the first Sunday of November.
+function getMovableFeastDate(rule, year) {
+    let date;
+    if (rule.nextWeekday) {
+        const { month, day } = parseFeastDay(rule.nextWeekday.onOrAfter);
+        date = new Date(Date.UTC(year, month, day));
+        const weekday = WEEKDAY_NAMES.indexOf(rule.nextWeekday.weekday);
+        date.setUTCDate(date.getUTCDate() + ((weekday - date.getUTCDay() + 7) % 7));
+    } else {
+        date = getOrthodoxPascha(year);
+        date.setUTCDate(date.getUTCDate() + rule.paschaOffset);
+    }
     return { month: date.getUTCMonth(), day: date.getUTCDate() };
 }
 
 // Next occurrence (today or later) of a movable feast, with its year.
-function getNextMovableFeast(paschaOffset, from = new Date()) {
+function getNextMovableFeast(rule, from = new Date()) {
     const fromCode = dayCode(from.getMonth(), from.getDate());
     let year = from.getFullYear();
-    let feast = getMovableFeastDate(paschaOffset, year);
+    let feast = getMovableFeastDate(rule, year);
     if (dayCode(feast.month, feast.day) < fromCode) {
         year += 1;
-        feast = getMovableFeastDate(paschaOffset, year);
+        feast = getMovableFeastDate(rule, year);
     }
     return { ...feast, year };
 }
 
 function isMovableFeast(saint) {
-    return Number.isInteger(saint.paschaOffset);
+    return Number.isInteger(saint.paschaOffset) || Boolean(saint.nextWeekday);
+}
+
+// The movable-date fields of a saint or secondary feast, to carry along with
+// its calendar entries (undefined fields for a fixed feast).
+function getMovableRule({ paschaOffset, nextWeekday }) {
+    return { paschaOffset, nextWeekday };
 }
 
 function isLeapYear(year) {
@@ -390,7 +409,7 @@ async function loadSaints() {
         let feastDay;
         let movableFeastLabel;
         if (isMovableFeast(saint)) {
-            const next = getNextMovableFeast(saint.paschaOffset);
+            const next = getNextMovableFeast(saint);
             movableFeastLabel = translation.feastDay || saint.feastDay;
             feastDay = t('feast.movable', {
                 feast: movableFeastLabel,
@@ -421,11 +440,11 @@ async function loadSaints() {
             otherFeasts: (saint.otherFeasts || []).map((other, index) => {
                 const label = translation.otherFeasts?.[index] || other.label;
                 if (isMovableFeast(other)) {
-                    const next = getNextMovableFeast(other.paschaOffset);
+                    const next = getNextMovableFeast(other);
                     return {
                         label,
                         location: other.location,
-                        paschaOffset: other.paschaOffset,
+                        ...getMovableRule(other),
                         text: t('feast.movable', {
                             feast: label,
                             date: formatLocalizedMonthDay(next.month, next.day),
@@ -881,7 +900,7 @@ async function initMap() {
             };
         });
         const feast = isMovableFeast(saint)
-            ? getNextMovableFeast(saint.paschaOffset)
+            ? getNextMovableFeast(saint)
             : parseFeastDay(saint.sourceFeastDay);
         // A secondary feast can be tied to one of the saint's locations (e.g.
         // an icon's feast to the icon's place); it then concerns only that
@@ -895,10 +914,10 @@ async function initMap() {
         // every date the saint is commemorated on: the main feast first, then
         // any secondary ones (`otherFeasts`, e.g. a translation of relics)
         const feasts = [
-            { feast, paschaOffset: saint.paschaOffset, other: null, markers: generalMarkers },
+            { feast, rule: getMovableRule(saint), other: null, markers: generalMarkers },
             ...saint.otherFeasts.map((other) => ({
-                feast: isMovableFeast(other) ? getNextMovableFeast(other.paschaOffset) : other.feast,
-                paschaOffset: other.paschaOffset,
+                feast: isMovableFeast(other) ? getNextMovableFeast(other) : other.feast,
+                rule: getMovableRule(other),
                 other,
                 markers: linkedIndexes.has(other.location) ? [markers[other.location]] : generalMarkers,
             })),
@@ -963,7 +982,11 @@ async function initMap() {
         // different place (e.g. icons of the Theotokos), shown as a group.
         const isTied = ({ other }) => Number.isInteger(other?.location);
         const matchingRows = entries.map((entry) => {
-            const matches = entry.feasts.filter(({ feast }) => feast && isInRange(fromCode, toCode, dayCode(feast.month, feast.day)));
+            // a February 29 feast also counts for February 28, its date in
+            // years without a leap day (the range has no year)
+            const matches = entry.feasts.filter(({ feast }) => feast
+                && (isInRange(fromCode, toCode, dayCode(feast.month, feast.day))
+                    || (feast.month === 1 && feast.day === 29 && isInRange(fromCode, toCode, dayCode(1, 28)))));
             const general = matches.find((match) => !isTied(match));
             const seenLocations = new Set();
             const tied = matches.filter((match) => isTied(match)
@@ -1309,10 +1332,10 @@ async function initMap() {
     // (`otherFeasts`) appears on each of its days; `other` is set for those.
     const compareEntriesByName = (a, b) => a.saint.name.localeCompare(b.saint.name, CURRENT_LANGUAGE);
     const calendarEntries = entries.flatMap(({ saint, feasts }) =>
-        feasts.map(({ feast, paschaOffset, other, markers }) => ({ saint, markers, feast, paschaOffset, other })));
-    const movableFeastEntries = calendarEntries.filter((entry) => isMovableFeast(entry));
+        feasts.map(({ feast, rule, other, markers }) => ({ saint, markers, feast, rule, other })));
+    const movableFeastEntries = calendarEntries.filter((entry) => isMovableFeast(entry.rule));
     const fixedFeastEntries = calendarEntries
-        .filter((entry) => entry.feast && !isMovableFeast(entry))
+        .filter((entry) => entry.feast && !isMovableFeast(entry.rule))
         .sort((a, b) => {
             if (a.feast.month !== b.feast.month) {
                 return a.feast.month - b.feast.month;
@@ -1341,12 +1364,14 @@ async function initMap() {
     }
 
     function getCalendarDayEntries(year, month, day) {
-        // February 29 is shown only to preserve leap-year weekday layout; the
-        // fixed annual feast dataset does not assign entries to it.
-        const isLeapDay = month === 1 && day === 29;
-        const fixedEntries = isLeapDay ? [] : (feastEntriesByDay.get(dayCode(month, day)) || []);
-        const movableEntries = movableFeastEntries.filter(({ paschaOffset }) => {
-            const feast = getMovableFeastDate(paschaOffset, year);
+        // A February 29 feast (e.g. St. John Cassian) is kept on February 28
+        // in years without a leap day.
+        const fixedEntries = [
+            ...(feastEntriesByDay.get(dayCode(month, day)) || []),
+            ...(month === 1 && day === 28 && !isLeapYear(year) ? feastEntriesByDay.get(dayCode(1, 29)) || [] : []),
+        ];
+        const movableEntries = movableFeastEntries.filter(({ rule }) => {
+            const feast = getMovableFeastDate(rule, year);
             return feast.month === month && feast.day === day;
         });
         const dayEntries = movableEntries.length === 0

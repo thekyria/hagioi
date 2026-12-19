@@ -12,7 +12,9 @@ const SAINT_GR_MAP_PATH = path.join(REPO_ROOT, 'docs', 'saint-gr-map.json');
 
 const REQUIRED_FIELDS = ['id', 'name', 'feastDay', 'title', 'icon', 'bio', 'locations'];
 // Fixed feasts are "<Month> <day>"; movable feasts have a free-text feastDay
-// label plus an integer `paschaOffset` (days after Pascha, negative before).
+// label plus either an integer `paschaOffset` (days after Pascha, negative
+// before) or `nextWeekday` ({ weekday: "Sunday", onOrAfter: "<Month> <day>" }:
+// the first such weekday on or after that date).
 const FIXED_FEAST_DAY_REGEX = /^(?:January|February|March|April|May|June|July|August|September|October|November|December) (?:[1-9]|[12]\d|3[01])$/;
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
   'September', 'October', 'November', 'December'];
@@ -62,6 +64,27 @@ function checkFixedDate(feastDay) {
 
 function isValidPaschaOffset(value) {
   return Number.isInteger(value) && Math.abs(value) <= MAX_PASCHA_OFFSET;
+}
+
+const WEEKDAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+// Problem with a `nextWeekday` rule, or null if it's valid.
+function checkNextWeekday(rule) {
+  if (!rule || typeof rule !== 'object' || Array.isArray(rule)) {
+    return 'must be an object { weekday, onOrAfter }';
+  }
+  if (!WEEKDAY_NAMES.includes(rule.weekday)) {
+    return `weekday must be one of ${WEEKDAY_NAMES.join(', ')}`;
+  }
+  const dateProblem = isNonEmptyString(rule.onOrAfter) ? checkFixedDate(rule.onOrAfter) : 'must be a string';
+  if (dateProblem) {
+    return `onOrAfter ${dateProblem}`;
+  }
+  if (rule.onOrAfter === 'February 29') {
+    return 'onOrAfter must not be February 29';
+  }
+  const extra = Object.keys(rule).find((key) => !['weekday', 'onOrAfter'].includes(key));
+  return extra ? `has unexpected field "${extra}"` : null;
 }
 
 function describeSaint(saint, index) {
@@ -138,15 +161,22 @@ saints.forEach((saint, index) => {
     }
   }
 
-  if ('paschaOffset' in saint) {
-    if (!Number.isInteger(saint.paschaOffset) || Math.abs(saint.paschaOffset) > MAX_PASCHA_OFFSET) {
+  if ('paschaOffset' in saint && 'nextWeekday' in saint) {
+    addError(errors, saint, index, 'a movable feast needs either paschaOffset or nextWeekday, not both');
+  }
+  if ('paschaOffset' in saint || 'nextWeekday' in saint) {
+    if ('paschaOffset' in saint && !isValidPaschaOffset(saint.paschaOffset)) {
       addError(errors, saint, index, `paschaOffset must be an integer between -${MAX_PASCHA_OFFSET} and ${MAX_PASCHA_OFFSET}`);
     }
+    const ruleProblem = 'nextWeekday' in saint ? checkNextWeekday(saint.nextWeekday) : null;
+    if (ruleProblem) {
+      addError(errors, saint, index, `nextWeekday ${ruleProblem}`);
+    }
     if (isNonEmptyString(saint.feastDay) && FIXED_FEAST_DAY_REGEX.test(saint.feastDay)) {
-      addError(errors, saint, index, `fixed feastDay "${saint.feastDay}" must not have a paschaOffset`);
+      addError(errors, saint, index, `fixed feastDay "${saint.feastDay}" must not have a paschaOffset or nextWeekday`);
     }
   } else if (isNonEmptyString(saint.feastDay) && !FIXED_FEAST_DAY_REGEX.test(saint.feastDay)) {
-    addError(errors, saint, index, `feastDay "${saint.feastDay}" is not "<Month> <day>"; movable feasts need a paschaOffset`);
+    addError(errors, saint, index, `feastDay "${saint.feastDay}" is not "<Month> <day>"; movable feasts need a paschaOffset or nextWeekday`);
   } else if (isNonEmptyString(saint.feastDay)) {
     const [monthName, day] = saint.feastDay.split(' ');
     if (Number(day) > DAYS_IN_MONTH[MONTH_NAMES.indexOf(monthName)]) {
@@ -198,7 +228,7 @@ saints.forEach((saint, index) => {
     });
   }
 
-  // Secondary feasts: [{ label, feastDay: "<Month> <day>" } | { label, paschaOffset }],
+  // Secondary feasts: [{ label, feastDay: "<Month> <day>" } | { label, paschaOffset } | { label, nextWeekday }],
   // optionally with `location`, the index of the place the feast belongs to
   if ('otherFeasts' in saint) {
     if (!Array.isArray(saint.otherFeasts) || saint.otherFeasts.length === 0) {
@@ -215,8 +245,14 @@ saints.forEach((saint, index) => {
         }
         const hasDate = 'feastDay' in other;
         const hasOffset = 'paschaOffset' in other;
-        if (hasDate === hasOffset) {
-          addError(errors, saint, index, `${where} needs exactly one of feastDay or paschaOffset`);
+        const hasWeekday = 'nextWeekday' in other;
+        if (hasDate + hasOffset + hasWeekday !== 1) {
+          addError(errors, saint, index, `${where} needs exactly one of feastDay, paschaOffset or nextWeekday`);
+        } else if (hasWeekday) {
+          const problem = checkNextWeekday(other.nextWeekday);
+          if (problem) {
+            addError(errors, saint, index, `${where}.nextWeekday ${problem}`);
+          }
         } else if (hasDate) {
           const problem = isNonEmptyString(other.feastDay) ? checkFixedDate(other.feastDay) : 'must be a string';
           if (problem) {
@@ -231,7 +267,7 @@ saints.forEach((saint, index) => {
           addError(errors, saint, index, `${where}.location must be the index of one of the saint's locations`);
         }
         for (const key of Object.keys(other)) {
-          if (!['label', 'feastDay', 'paschaOffset', 'location'].includes(key)) {
+          if (!['label', 'feastDay', 'paschaOffset', 'nextWeekday', 'location'].includes(key)) {
             addError(errors, saint, index, `${where} has unexpected field "${key}"`);
           }
         }
