@@ -2388,6 +2388,21 @@
     ]
   },
   {
+    "id": "argyrus-of-thessaloniki",
+    "name": "St. Argyrus of Thessaloniki",
+    "feastDay": "May 11",
+    "title": "New Martyr",
+    "icon": "argyrus-of-thessaloniki.jpg",
+    "bio": "A young man martyred in Thessaloniki in 1806 for refusing to deny Christ.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      }
+    ]
+  },
+  {
     "id": "ariadne-of-phrygia",
     "name": "St. Ariadne of Phrygia",
     "feastDay": "September 18",
@@ -4655,6 +4670,21 @@
     ]
   },
   {
+    "id": "christos-the-gardener",
+    "name": "St. Christos the Gardener",
+    "feastDay": "February 12",
+    "title": "New Martyr",
+    "icon": "christos-the-gardener.jpg",
+    "bio": "A gardener who worked in Constantinople and was martyred there in 1748 for refusing to deny Christ.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "chromatius-of-aquileia",
     "name": "St. Chromatius of Aquileia",
     "feastDay": "December 2",
@@ -5046,6 +5076,21 @@
         "label": "Place of martyrdom — Rhodes",
         "lat": 36.4349,
         "lng": 28.2176
+      }
+    ]
+  },
+  {
+    "id": "constantine-the-former-hagarene",
+    "name": "St. Constantine the Former Hagarene",
+    "feastDay": "June 2",
+    "title": "New Martyr",
+    "icon": "constantine-the-former-hagarene.jpg",
+    "bio": "Born to a Muslim family, he became a Christian and was martyred in Constantinople in 1819.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -5845,6 +5890,26 @@
     ]
   },
   {
+    "id": "david-komnenos-and-sons",
+    "name": "Sts. David Komnenos and his Sons",
+    "feastDay": "November 1",
+    "title": "Martyrs",
+    "icon": "david-komnenos-and-sons.jpg",
+    "bio": "David Megas Komnenos, the last emperor of Trebizond, was taken to Constantinople after the fall of his empire to the Ottomans and executed there in 1463 with his sons Basil, George and Manuel and his nephew Alexios. The Ecumenical Patriarchate glorified them in 2013.",
+    "locations": [
+      {
+        "label": "Empire — Trebizond",
+        "lat": 41.0015,
+        "lng": 39.7178
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "david-of-euboea",
     "name": "St. David of Euboea",
     "feastDay": "November 1",
@@ -6032,6 +6097,21 @@
         "label": "Place of martyrdom and relics — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "demos-of-smyrna",
+    "name": "St. Demos of Smyrna",
+    "feastDay": "April 10",
+    "title": "New Martyr",
+    "icon": "demos-of-smyrna.jpg",
+    "bio": "Demos, also called Demetrios, a Christian of Smyrna who refused to deny Christ and was martyred there in 1763.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Smyrna",
+        "lat": 38.4237,
+        "lng": 27.1428
       }
     ]
   },
@@ -6544,6 +6624,21 @@
         "label": "Exile and repose — Żółkiew (Zhovkva)",
         "lat": 50.0558,
         "lng": 23.9714
+      }
+    ]
+  },
+  {
+    "id": "doukas-of-mytilene",
+    "name": "St. Doukas of Mytilene",
+    "feastDay": "April 24",
+    "title": "New Martyr",
+    "icon": "doukas-of-mytilene.jpg",
+    "bio": "A tailor from Mytilene who worked in Constantinople. Falsely accused by a woman he had rejected, he refused to deny Christ and was flayed alive in Constantinople in 1564.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -8046,6 +8141,21 @@
     ]
   },
   {
+    "id": "eustathius-of-thessalonica",
+    "name": "St. Eustathius of Thessalonica",
+    "feastDay": "September 20",
+    "title": "Archbishop of Thessalonica",
+    "icon": "eustathius-of-thessalonica.jpg",
+    "bio": "A leading Byzantine scholar, ordained deacon in Constantinople and bishop of Myra, who became Archbishop of Thessalonica in the 1170s. He stood by his city during the Norman sack of 1185, wrote an eyewitness account of it, and reposed in the 1190s.",
+    "locations": [
+      {
+        "label": "Archdiocese — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      }
+    ]
+  },
+  {
     "id": "eustratius-of-sebaste",
     "name": "St. Eustratius of Sebaste",
     "feastDay": "December 13",
@@ -8996,6 +9106,26 @@
     ]
   },
   {
+    "id": "gavrielia-papagiannis",
+    "name": "St. Gavrielia (Papagiannis)",
+    "feastDay": "March 28",
+    "title": "Venerable, Nun",
+    "icon": "gavrielia-papagiannis.jpg",
+    "bio": "Born in Constantinople in 1897, she trained as a physiotherapist and became a nun known for her love and care for the poor and the sick. She spent her last years on Leros, where she reposed in 1992. The Ecumenical Patriarchate glorified her in 2023.",
+    "locations": [
+      {
+        "label": "Birthplace — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      },
+      {
+        "label": "Last years and repose — Leros",
+        "lat": 37.1535,
+        "lng": 26.8567
+      }
+    ]
+  },
+  {
     "id": "geminianus-of-modena",
     "name": "St. Geminianus of Modena",
     "feastDay": "January 31",
@@ -9122,6 +9252,21 @@
     ]
   },
   {
+    "id": "george-of-cyprus-neomartyr",
+    "name": "St. George of Cyprus, New Martyr",
+    "feastDay": "April 23",
+    "title": "New Martyr",
+    "icon": "george-of-cyprus-neomartyr.jpg",
+    "bio": "A Cypriot martyred at Ptolemais (Acre) in Palestine in 1752.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Ptolemais (Acre)",
+        "lat": 32.9221,
+        "lng": 35.0702
+      }
+    ]
+  },
+  {
     "id": "george-of-iviron",
     "name": "St. George of Iviron",
     "feastDay": "June 27",
@@ -9153,6 +9298,21 @@
         "label": "Place of martyrdom — Sofia",
         "lat": 42.6977,
         "lng": 23.3219
+      }
+    ]
+  },
+  {
+    "id": "george-of-sofia-at-adrianople",
+    "name": "St. George of Sofia at Adrianople",
+    "feastDay": "March 26",
+    "title": "New Martyr",
+    "icon": "george-of-sofia-at-adrianople.jpg",
+    "bio": "A Christian from Sofia who confessed Christ at Adrianople and was martyred there in 1437. He is not the same as St. George the New of Sofia (1515).",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Adrianople (Edirne)",
+        "lat": 41.6771,
+        "lng": 26.5557
       }
     ]
   },
@@ -9470,6 +9630,21 @@
         "label": "Place of martyrdom — Heraclea, Thrace",
         "lat": 41.0333,
         "lng": 27.9667
+      }
+    ]
+  },
+  {
+    "id": "glyceria-of-novgorod",
+    "name": "St. Glyceria of Novgorod",
+    "feastDay": "May 13",
+    "title": "Righteous",
+    "icon": "glyceria-of-novgorod.jpg",
+    "bio": "A righteous virgin of Novgorod who reposed in 1522.",
+    "locations": [
+      {
+        "label": "Life and repose — Novgorod",
+        "lat": 58.5215,
+        "lng": 31.2755
       }
     ]
   },
@@ -10047,6 +10222,26 @@
         "label": "Traditional tomb — Huqoq, Galilee",
         "lat": 32.888,
         "lng": 35.493
+      }
+    ]
+  },
+  {
+    "id": "hadji-georgis-the-athonite",
+    "name": "St. Hadji-Georgis the Athonite",
+    "feastDay": "December 17",
+    "title": "Venerable, Elder of Mount Athos",
+    "icon": "hadji-georgis-the-athonite.jpg",
+    "bio": "A monk from Cappadocia who lived as an ascetic on Mount Athos and reposed in Constantinople in 1886. The Ecumenical Patriarchate glorified him in 2026.",
+    "locations": [
+      {
+        "label": "Ascetic life — Mount Athos",
+        "lat": 40.157,
+        "lng": 24.3266
+      },
+      {
+        "label": "Place of repose — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -12105,6 +12300,21 @@
     ]
   },
   {
+    "id": "john-vatatzes",
+    "name": "St. John III Vatatzes",
+    "feastDay": "November 4",
+    "title": "Emperor",
+    "icon": "john-vatatzes.jpg",
+    "bio": "Emperor of Nicaea, called the Merciful for his charity, who won back much of the territory lost to the Latins. He reposed at Nymphaion in 1254.",
+    "locations": [
+      {
+        "label": "Place of repose — Nymphaion (Kemalpaşa)",
+        "lat": 38.4276,
+        "lng": 27.4164
+      }
+    ]
+  },
+  {
     "id": "john-jacob-the-chozebite",
     "name": "St. John Jacob the Chozebite",
     "feastDay": "August 5",
@@ -12171,6 +12381,26 @@
         "label": "Monastery and relics — Kalopanagiotis, Cyprus",
         "lat": 34.9917,
         "lng": 32.8292
+      }
+    ]
+  },
+  {
+    "id": "john-nannos-of-smyrna",
+    "name": "St. John Nannos of Smyrna",
+    "feastDay": "May 29",
+    "title": "New Martyr",
+    "icon": "john-nannos-of-smyrna.jpg",
+    "bio": "A young man from Thessaloniki whose family moved to Smyrna, where he was martyred in 1802.",
+    "locations": [
+      {
+        "label": "Birthplace — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      },
+      {
+        "label": "Place of martyrdom — Smyrna",
+        "lat": 38.4237,
+        "lng": 27.1428
       }
     ]
   },
@@ -12718,6 +12948,21 @@
       {
         "label": "Translation of relics in the Dormition Cathedral, Moscow",
         "feastDay": "May 27"
+      }
+    ]
+  },
+  {
+    "id": "jordan-of-trebizond",
+    "name": "St. Jordan of Trebizond",
+    "feastDay": "February 2",
+    "title": "New Martyr",
+    "icon": "jordan-of-trebizond.jpg",
+    "bio": "A Christian from Trebizond who lived in Constantinople and was martyred there in 1650.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -15000,6 +15245,21 @@
         "label": "Monastery and repose — Zelenets, near Volkhov",
         "lat": 60.2,
         "lng": 32.07
+      }
+    ]
+  },
+  {
+    "id": "martyrs-of-kvatakhevi",
+    "name": "The Martyrs of Kvatakhevi Monastery",
+    "feastDay": "April 10",
+    "title": "Martyrs",
+    "icon": "martyrs-of-kvatakhevi.jpg",
+    "bio": "Monks of the Kvatakhevi Monastery in central Georgia and the Christians sheltering with them, killed in 1386 when Tamerlane's army invaded Georgia and sacked the monastery.",
+    "locations": [
+      {
+        "label": "Monastery — Kvatakhevi, Georgia",
+        "lat": 41.7933,
+        "lng": 44.4581
       }
     ]
   },
@@ -18272,6 +18532,21 @@
     ]
   },
   {
+    "id": "mitros-of-tripolitsa",
+    "name": "St. Mitros of Tripolitsa",
+    "feastDay": "May 28",
+    "title": "New Martyr",
+    "icon": "mitros-of-tripolitsa.jpg",
+    "bio": "Mitros, also called Demetrios, martyred in Tripolitsa (Tripoli) in 1794. He is not the same as St. Demetrios of Tripoli (1803).",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Tripoli (Tripolitsa)",
+        "lat": 37.5089,
+        "lng": 22.3794
+      }
+    ]
+  },
+  {
     "id": "mnason-of-cyprus",
     "name": "St. Mnason of Cyprus",
     "feastDay": "October 24",
@@ -18440,6 +18715,21 @@
         "label": "Convent — Killeavy, County Armagh",
         "lat": 54.0883,
         "lng": -6.4292
+      }
+    ]
+  },
+  {
+    "id": "monk-martyrs-of-iviron",
+    "name": "The Monk-martyrs of Iviron",
+    "feastDay": "May 13",
+    "title": "Venerable Martyrs",
+    "icon": "monk-martyrs-of-iviron.jpg",
+    "bio": "Monks of the Iviron Monastery on Mount Athos who, in the late 13th century, refused to accept union with Rome and were put on a ship that was sunk at sea.",
+    "locations": [
+      {
+        "label": "Monastery — Iviron, Mount Athos",
+        "lat": 40.24565,
+        "lng": 24.28491
       }
     ]
   },
@@ -18928,6 +19218,21 @@
         "label": "Kiev Caves Lavra",
         "lat": 50.4344,
         "lng": 30.5575
+      }
+    ]
+  },
+  {
+    "id": "new-hieromartyrs-of-crete",
+    "name": "The New Hieromartyrs of Crete",
+    "feastDay": "June 23",
+    "title": "Hieromartyrs",
+    "icon": "new-hieromartyrs-of-crete.jpg",
+    "bio": "Metropolitan Gerasimos of Crete, the island's bishops, clergy and lay people killed by Ottoman troops in 1821 and 1822. Most died on June 23, 1821, when soldiers burst into the Cathedral of St. Minas in Heraklion during a synod and killed those gathered there.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cathedral of St. Minas, Heraklion",
+        "lat": 35.3376,
+        "lng": 25.1309
       }
     ]
   },
@@ -20411,6 +20716,21 @@
     ]
   },
   {
+    "id": "panagiotes-of-jerusalem",
+    "name": "St. Panagiotes of Jerusalem",
+    "feastDay": "April 5",
+    "title": "New Martyr",
+    "icon": "panagiotes-of-jerusalem.jpg",
+    "bio": "A young man from the Peloponnese who entered the Mosque of Omar in Jerusalem and was accused of defiling it. Offered his life if he became a Muslim, he confessed Christ and was beheaded in 1820, at the age of 25.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
     "id": "panagis-basias",
     "name": "St. Panagis Basias of Cephalonia",
     "feastDay": "June 7",
@@ -20558,6 +20878,26 @@
         "label": "Place of martyrdom — Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ]
+  },
+  {
+    "id": "parthenius-iii-of-constantinople",
+    "name": "St. Parthenius III of Constantinople",
+    "feastDay": "March 24",
+    "title": "Hieromartyr, Patriarch",
+    "icon": "parthenius-iii-of-constantinople.jpg",
+    "bio": "Born on Lesbos, he was Metropolitan of Chios and became Ecumenical Patriarch in 1656. Accused of treason over an intercepted letter, he refused to save his life by converting to Islam and was hanged in Constantinople, at the gate called Parmak Kapı, in 1657.",
+    "locations": [
+      {
+        "label": "Patriarchal see and martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      },
+      {
+        "label": "Metropolis — Chios",
+        "lat": 38.3667,
+        "lng": 26.1333
       }
     ]
   },
@@ -24046,6 +24386,36 @@
     ]
   },
   {
+    "id": "stamatius-of-volos",
+    "name": "St. Stamatius of Volos",
+    "feastDay": "August 16",
+    "title": "New Martyr",
+    "icon": "stamatius-of-volos.jpg",
+    "bio": "A Christian from the district of Demetrias near Volos who was martyred in Constantinople in 1680.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "stamatius-john-and-nicholas-of-spetses",
+    "name": "Sts. Stamatius, John and Nicholas of Spetses",
+    "feastDay": "February 3",
+    "title": "New Martyrs",
+    "icon": "stamatius-john-and-nicholas-of-spetses.jpg",
+    "bio": "The brothers Stamatius and John and their companion Nicholas, from the island of Spetses, who were martyred at Chios in 1822.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Chios",
+        "lat": 38.3667,
+        "lng": 26.1333
+      }
+    ]
+  },
+  {
     "id": "despot-stefan-lazarevic",
     "name": "St. Stefan Lazarević, Despot of Serbia",
     "feastDay": "July 19",
@@ -25537,6 +25907,21 @@
     ]
   },
   {
+    "id": "theonas-of-thessaloniki",
+    "name": "St. Theonas of Thessaloniki",
+    "feastDay": "April 4",
+    "title": "Metropolitan",
+    "icon": "theonas-of-thessaloniki.jpg",
+    "bio": "A monk venerated for his holy life, who became Metropolitan of Thessaloniki and reposed in 1541.",
+    "locations": [
+      {
+        "label": "Metropolis — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      }
+    ]
+  },
+  {
     "id": "theophan-the-recluse",
     "name": "St. Theophan the Recluse",
     "feastDay": "January 6",
@@ -26157,6 +26542,21 @@
         "label": "Monastery and see — Tréguier",
         "lat": 48.7861,
         "lng": -3.2317
+      }
+    ]
+  },
+  {
+    "id": "tunom-the-emir",
+    "name": "St. Tunom the Emir",
+    "feastDay": "April 18",
+    "title": "Martyr",
+    "icon": "tunom-the-emir.jpg",
+    "bio": "An Arab emir who saw the Holy Fire at the Church of the Holy Sepulchre in Jerusalem in 1579 and confessed Christ before his fellow Muslims. For this he was executed and his body burned.",
+    "locations": [
+      {
+        "label": "Holy Fire and martyrdom — Jerusalem",
+        "lat": 31.7784,
+        "lng": 35.2296
       }
     ]
   },
