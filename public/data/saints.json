@@ -1705,7 +1705,7 @@
   {
     "id": "andrew-the-fool-for-christ",
     "name": "St. Andrew the Fool-for-Christ",
-    "feastDay": "October 2",
+    "feastDay": "May 28",
     "title": "Fool-for-Christ",
     "icon": "andrew-the-fool-for-christ.jpg",
     "bio": "A Constantinopolitan slave who feigned madness for Christ's sake and witnessed the vision of the Theotokos's veil.",
@@ -12725,7 +12725,7 @@
   {
     "id": "john-the-iberian",
     "name": "St. John the Iberian",
-    "feastDay": "July 12",
+    "feastDay": "May 13",
     "title": "Venerable, Monastic Founder",
     "icon": "john-the-iberian.jpg",
     "bio": "A Georgian nobleman who left his family to become a monk, settled on Mount Athos with his son St. Euthymius and founded the Iviron Monastery around 980 with the help of the general John Tornikios.",
@@ -20638,6 +20638,12 @@
         "lat": 57.5281,
         "lng": 38.3311
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "January 8"
+      }
     ]
   },
   {
@@ -24130,17 +24136,17 @@
     ]
   },
   {
-    "id": "sisinnius-of-constantinople",
-    "name": "St. Sisinnius the Confessor",
-    "feastDay": "May 23",
+    "id": "sisinnius-of-cyzicus",
+    "name": "St. Sisinnius of Cyzicus",
+    "feastDay": "November 23",
     "title": "Confessor",
-    "icon": "sisinnius-of-constantinople.jpg",
-    "bio": "A Byzantine cleric who suffered imprisonment for the veneration of icons under the iconoclast emperors.",
+    "icon": "sisinnius-of-cyzicus.jpg",
+    "bio": "A confessor of Cyzicus who suffered for Christ in the persecution under Diocletian and reposed around 325. Some calendars remember him as bishop of Cyzicus.",
     "locations": [
       {
-        "label": "Ministry — Constantinople",
-        "lat": 41.0082,
-        "lng": 28.9784
+        "label": "Life and confession — Cyzicus",
+        "lat": 40.3906,
+        "lng": 27.8895
       }
     ]
   },
@@ -24717,6 +24723,12 @@
         "label": "Lavra of St. Sabbas — Judean Desert",
         "lat": 31.7056,
         "lng": 35.3328
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "July 13"
       }
     ]
   },
@@ -25326,6 +25338,12 @@
         "label": "Monastic life — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "August 29"
       }
     ]
   },

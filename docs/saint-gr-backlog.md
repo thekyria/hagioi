@@ -64,10 +64,10 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 | Status | Entries |
 |---|---|
-| mapped | 1182 |
-| new (checked) | 219 |
-| new | 1364 |
-| same name, other date | 1662 |
+| mapped | 1197 |
+| new (checked) | 231 |
+| new | 1357 |
+| same name, other date | 1642 |
 | same date+name | 4 |
 | **total** | **4431** |
 
