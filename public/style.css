@@ -576,6 +576,49 @@ main {
     cursor: pointer;
 }
 
+.calendar-result-group summary {
+    display: block;
+    list-style: none;
+}
+
+.calendar-result-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.calendar-result-group summary .saint-list-meta::after {
+    content: ' ▸';
+}
+
+.calendar-result-group[open] summary .saint-list-meta::after {
+    content: ' ▾';
+}
+
+.calendar-result-group-list {
+    list-style: none;
+    margin: 4px 0 0 12px;
+    padding: 0;
+}
+
+.calendar-result-group-list li + li {
+    margin-top: 4px;
+}
+
+.calendar-result-show-all {
+    border: none;
+    background: none;
+    padding: 4px 0;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--color-blue-dark);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.calendar-result-show-all:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+}
+
 #date-filter {
     margin-bottom: 2px;
 }
@@ -614,7 +657,52 @@ main {
     font-size: 12px;
 }
 
-/* non-matching markers, styled via a PinElement content node */
+/* map marker pin (see pinTemplate in script.js); the AdvancedMarkerElement
+   anchors its bottom centre, the pin's tip, at the location */
+.map-pin {
+    --pin-bg: #aab2bd;
+    --pin-border: #8a929c;
+    --pin-glyph: #5b6470;
+    width: 26px;
+    height: 37px;
+    transform-origin: bottom center;
+}
+
+.map-pin-body {
+    position: relative;
+    width: 26px;
+    height: 37px;
+    transform-origin: bottom center;
+}
+
+.map-pin svg {
+    display: block;
+}
+
+.map-pin path {
+    fill: var(--pin-bg);
+    stroke: var(--pin-border);
+    stroke-width: 1;
+}
+
+.map-pin-glyph {
+    position: absolute;
+    top: 13px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--pin-glyph);
+    font: 600 12px/1 sans-serif;
+}
+
+/* a pin without a count shows a dot, like Google's default pin */
+.map-pin-glyph:empty {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--pin-glyph);
+}
+
+/* non-matching markers */
 .marker-dimmed {
     opacity: 0.5;
     transform: scale(0.85);
@@ -637,11 +725,26 @@ main {
     transform: translateY(50%);
 }
 
+/* cluster holding markers of a large selection (see LARGE_SELECTION in
+   script.js), in the selected pins' crimson */
+.marker-cluster.marker-cluster-active {
+    border-color: #9b111e;
+    background-color: rgba(230, 57, 70, 0.9);
+    color: #ffffff;
+}
+
 /* marker shown while its info window / location picker is open (see
-   `activePinElement` in script.js, swapped in via `marker.content`) */
+   setActiveMarkers() in script.js) */
 .marker-active {
+    --pin-bg: #e63946;
+    --pin-border: #9b111e;
+    --pin-glyph: #ffffff;
     opacity: 1;
     filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.6));
+}
+
+.marker-active .map-pin-body {
+    transform: scale(1.3);
 }
 
 /* preserve dimmed scale if an out-of-range marker is activated, but still show it fully opaque while selected */
@@ -746,6 +849,46 @@ main {
 
 .saint-search-results li.saint-search-result:hover {
     background: var(--color-blue-pale);
+}
+
+.saint-search-results li.saint-search-group {
+    border-bottom: 1px solid #eee;
+}
+
+.saint-search-group summary {
+    padding: 8px 6px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.saint-search-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.saint-search-group summary:hover {
+    background: var(--color-blue-pale);
+}
+
+.saint-search-group summary .saint-list-meta::after {
+    content: ' ▸';
+}
+
+.saint-search-group details[open] summary .saint-list-meta::after {
+    content: ' ▾';
+}
+
+.saint-search-group-list {
+    list-style: none;
+    margin: 0 0 6px 12px;
+    padding: 0;
+}
+
+.saint-search-group-list .calendar-result-location {
+    margin-top: 2px;
+}
+
+.saint-search-group-list li:last-child {
+    border-bottom: none;
 }
 
 .saint-search-letter {
@@ -928,6 +1071,23 @@ main {
     color: #555;
     font-size: 13px;
     margin: 2px 0;
+}
+
+.saint-info .saint-feast-here {
+    color: #333;
+    font-weight: 600;
+}
+
+/* folded list of many secondary feasts (the Theotokos's icons) */
+.saint-info .saint-other-feasts summary {
+    cursor: pointer;
+}
+
+.saint-info .saint-other-feasts ul {
+    max-height: 9em;
+    overflow-y: auto;
+    margin: 4px 0;
+    padding-left: 18px;
 }
 
 .saint-info p {
