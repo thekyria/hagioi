@@ -32,19 +32,18 @@ Takeaways (with the caveats below):
 - Download dominates; parsing and the app's own processing stay under a second even at 3.5× on a slow CPU.
 - Greek is slower partly because `loadSaints()` fetches `saints.el.json` only after `saints.json` has arrived; fetching both in parallel is a cheap win.
 - Bios are most of the bytes but only needed when a saint is opened, so splitting them out (or per-saint files) is the bigger lever if size becomes a problem. That's a design change worth discussing, not doing by default.
-- **Not measured:** the cost of real Google Maps markers. Thousands of `AdvancedMarkerElement`s (DOM elements) plus the clusterer may well cost more than the data. This needs a test with a real key, e.g. locally with `vercel dev`.
+- **Not measured here:** the cost of real Google Maps markers. Measured later, see "Real-map check at scale" in Phase 2: it was the bigger cost.
 
 ## Deferred / to come back to
 
 - **Saints with no known place.** Skipped for now; they need either a researched location or a way to list saints without a marker.
 - **Movable feasts not relative to Pascha.** 57 backlog entries use saint.gr's "special calculation" (e.g. Sunday before Nativity, Sunday after the Exaltation); the app only supports `paschaOffset`.
 - **161 "same date+name" rows** (165 after Phase 1). Probably already in hagioi but not confirmed; resolve when working through the backlog.
-- **Old Style vs. Greek calendar dates for some Russian saints** (decision needed). saint.gr lists Russian saints on their Menaion day (e.g. St. Seraphim of Sarov on January 2), but a few hagioi entries use the civil date of the Russian Old Calendar instead (`seraphim-of-sarov` on January 15, `thaddeus-of-tver` on December 31). Suggested convention, since the scope is saint.gr: use the Menaion day, as most entries already do. Not changed yet.
 - **Icon images licensing.** Still unvetted (see `AGENTS.md`); grows with every saint added.
 
 ## Open questions from the icon/relics rule
 
-- **Secondary dates** (decided, built in Phase 2). Icon feasts and relic translations usually have their own date (e.g. St. Nicholas: December 6, translation of relics to Bari: May 9), but the calendar/date filter only knows the saint's main `feastDay`. Decision: a separate list of extra dates on the saint, not tied to a location, e.g. `"otherFeasts": [{ "label": "Translation of relics to Bari", "feastDay": "May 9" }]` (or `paschaOffset` for movable ones), with Greek labels in `saints.el.json`. The date filter and calendar match these alongside the main date. Trade-off accepted: the link between a date and its place is only in the wording of the labels.
+- **Secondary dates** (decided, built in Phase 2). Icon feasts and relic translations usually have their own date (e.g. St. Nicholas: December 6, translation of relics to Bari: May 9), but the calendar/date filter only knows the saint's main `feastDay`. Decision: a separate list of extra dates on the saint, not tied to a location, e.g. `"otherFeasts": [{ "label": "Translation of relics to Bari", "feastDay": "May 9" }]` (or `paschaOffset` for movable ones), with Greek labels in `saints.el.json`. The date filter and calendar match these alongside the main date. Trade-off accepted: the link between a date and its place is only in the wording of the labels. (Revisited in Phase 3: a date can now point to its location, see the Theotokos prototype.)
 - **Marker descriptions** (direction decided, not planned). A location can carry its own short text (e.g. the story of an icon), stored on the location itself: an optional `description` next to `label`, shown when that marker is opened. Open detail: in `saints.el.json` locations are plain label strings, so a location with a description would need an object there, e.g. `{ "label": "...", "description": "..." }`.
 
 ## Phase 2
@@ -57,7 +56,16 @@ Takeaways (with the caveats below):
   - `conon-of-iconium` is now `conon-the-gardener`: born in Nazareth, martyred at Magydos (Mandona) in Pamphylia; the Iconium location was wrong.
   - `thomas-of-mount-athos` is now `thomas-of-maleon`, the 10th-century hermit of Mount Maleas in Laconia (some Slavonic lives put his Mount Maleon on Athos, which likely caused the mix-up).
 - **Pilot: relics of existing saints** (done, for review). 14 saints got their relic translation as a secondary date, and 9 a new `relics` location where the relics went somewhere not already on the map. Two main dates were wrong in the same way, showing the translation instead of the main feast: `theodore-stratelates` (now February 8, translation June 8) and `job-of-moscow` (now June 19, translation April 5). saint.gr links added for all of them.
-- **Real-map check at scale** (pending): a throwaway preview with ~3.5× synthetic data, to try on a phone.
+- **Real-map check at scale** (done). Real Google Maps (development mode, no key) in headless Chromium, emulated Pixel 5 with CPU throttled 4×, data on localhost (so no download time), median of 3 runs. "Ready" is from navigation until the markers are set up; "longest task" is the longest stretch the page can't respond to input.
+
+  | Data | Lang | Ready | Longest task | Hide relics | Change date range | Pan, frame p95 |
+  |---|---|---|---|---|---|---|
+  | current, before | en | 3.3 s | 2.3 s | 0.4 s | 0.9 s | 50 ms |
+  | 3.5×, before | en | 14.0 s | 13.1 s | 2.5–2.9 s | 7.2 s | 83 ms |
+  | current, after | en | 2.5 s | 1.5 s | 0.4–0.6 s | 1.7 s (noisy; Greek 0.8 s) | 33 ms |
+  | 3.5×, after | en | 5.7 s | 4.7 s | 2.0–2.2 s | 4.3–4.8 s | 83 ms |
+
+  "Before" is the map as it was: each marker had two Google `PinElement`s (default and selected) and was put on the map before clustering; together that was over half of the start-up time. "After" uses one lightweight pin per marker (a cloned SVG, styled by CSS classes for the dimmed and selected states) and only puts a marker on the map once it's known whether it's clustered. Greek is similar (ready in 2.8 s and 5.6 s). What's left at 3.5×, from a profile: the clusterer re-rendering all cluster markers whenever the set of clustered markers changes (date range, kinds), and placing thousands of markers at start-up. Acceptable for now; if it bites, options are reusing cluster marker elements, only creating markers inside the viewport, or a lighter marker type. The test scripts were throwaway and are not in the repo.
 
 ## Content process
 
@@ -65,11 +73,40 @@ How saints get added from the backlog, as agreed for the pilot (adjust after rev
 
 - **Sources.** saint.gr defines what to add and its date. Facts (places, what happened, when) are checked against at least one other source (OCA lives, Wikipedia, or a Greek synaxarion). Bios are written fresh, never copied from saint.gr or other sites.
 - **Coordinates** are the most error-prone part: reuse an existing location's exact coordinates for the same place (so markers group), and say "near ..." in the label when only the area is known.
-- **Batches.** Small batches in their own PR, sized so the author can review every entry (the pilot is 14 saints). Each PR lists what was changed and anything uncertain.
+- **Batches.** One PR per kind of change (e.g. relics, icons), listing what was changed and anything uncertain. After the pilot the author decided not to review every entry, so each fact must be checked against a second source before it's added, and anything that can't be confirmed is left out rather than guessed.
 - **Order.** Relics (and next, icons) of saints already in hagioi first, since they only add dates and locations; new saints after that.
 - **Every batch:** `npm run validate` passes, saint.gr ids go into `docs/saint-gr-map.json`, and the backlog is regenerated (`npm run backlog:saint-gr -- --offline` with the cache) so its statuses stay current.
 - **Main vs. secondary date.** When saint.gr has both, the saint's main feast is their repose/martyrdom (or the date the Church chiefly keeps); translations, findings and icon feasts are `otherFeasts`.
+- **Russian saints** (decided). Use saint.gr's convention, the Menaion day (e.g. St. Seraphim of Sarov on January 2), not the civil date in the Russian Old Calendar (January 15, 13 days later). Sources often write both, e.g. "2 (15) January": the first is the one to use. The same goes for other Old Calendar churches (e.g. Georgia).
 
 ## Phase 3
 
-To discuss. Candidates: the remaining relic and icon entries, the 161 unconfirmed matches and the "same name, other date" rows (many are probably secondary feasts), movable feasts not tied to Pascha, and anything the scale check turns up.
+Agreed scope, in this order:
+
+1. **Remaining relics** (~110 backlog rows): translations and findings of relics of saints already in hagioi.
+2. **Icon feasts** (~440 rows). The Theotokos alone would get hundreds of locations, so first a quick prototype of how her info window and markers behave with that many.
+3. **Movable feasts not relative to Pascha** (57 rows): a new rule type next to `paschaOffset`.
+4. **Triage** of the 161 unconfirmed matches and the ~1829 "same name, other date" rows (many are probably secondary feasts of saints already here).
+
+Done so far:
+
+- **Lighter map markers**, after the real-map check (see Phase 2).
+- **Remaining relics, step 1** (done). 64 of the 107 open "Relics / translation" rows were for saints already in hagioi: 61 secondary dates on 58 saints, 8 new `relics` locations (Prague, Rome, Vyshgorod, Heraklion, and Constantinople for four saints), and Lelić relabelled as St. Nikolai's birthplace and relics. Each date was checked against Wikipedia's "Eastern Orthodox liturgics" day pages as the second source. Four main dates were wrong and are fixed (checked the same way): Boris and Gleb (May 2, the translation, now July 24), Argyri (April 30, the uncovering of her relics, now April 5), Barsanuphius of Kazan (October 11, now April 11) and Gury of Kazan (December 4, now December 5). Four rows were already the saint's main date and only got their saint.gr link (two for Lazarus, one each for Hilarion of Moglena and James of Borovichi).
+  - The 43 rows left: relics of saints not in hagioi yet (they go with the saint when it's added), movable dates (step 3), feasts of several saints or of the Cross, and a few unclear ones: whether hagioi's Phocas is the bishop of Sinope, which St. Eudokia is meant on August 4, and the two Theodores of Mytilene (`theodore-of-mytilene` and `theodore-byzantios` may be the same martyr, while St. Theodore Hatzis isn't in hagioi; for the triage step).
+- **Theotokos prototype** (icon feasts, step 2). Tested with a synthetic file that puts all ~440 icon rows on the `theotokos` entry (borrowed coordinates). With the code as it was, selecting her lit up over 300 pins and listed all 430 dates in the info window, a calendar day listed all 441 place names under her, and the date filter lit up all her markers. Changes:
+  - **`otherFeasts[].location`** (optional index into `locations`). This reverses the Phase 2 decision that secondary dates aren't tied to a place: with hundreds of icons, the calendar and date filter need to know which marker a date belongs to. Dates without it still apply to the whole saint, so existing data is unchanged.
+  - Calendar and date filter: a tied date gets its own row and highlights only its marker.
+  - Info window: the date tied to the clicked place is shown first ("Feast at this place"); more than 5 other dates collapse into "N other commemorations".
+  - Map: when a selection has 25 or more markers, they stay in clusters (clusters holding one turn red) and the map doesn't zoom out to fit them all.
+  - Calendar: a saint is listed once per day. When several of their feasts that day are tied to different places (48 of her icons share September 8), the row folds them into a list, with a link that shows all their places on the map; the day's count is of saints, not feasts. The date filter groups them the same way (one row per saint, "N feasts in this range").
+- **Theotokos icon feasts** (step 2, real data). 227 of the 438 "Theotokos / icon" rows are now on the `theotokos` entry: 188 new `icon` locations carrying 222 dated icon feasts (each tied to its location), the Nativity (September 8) and Annunciation (March 25) tied to her existing places, the Entry into the Temple (November 21) and the Synaxis (December 26) as untied dates, and the Dormition row linked as her main feast.
+  - Second source for each place: an OpenStreetMap feature (via Nominatim) named after the icon, or after the church or monastery saint.gr names, in the area saint.gr gives. Where that name doesn't carry the icon's name (the Athonite monasteries, Kechrovouni, the Iveron chapel, the Vladimir and Feodorovskaya icons), a Wikipedia article confirms the icon is there; Russian icons were checked against their OCA life. Matches were checked by hand: 11 were wrong (a hospital, a hotel, a road, places in another region) and were dropped. A few places are only as precise as a village or town (e.g. Menetes, Zervati, Kozelshchyna, Tambov); their labels name only the town.
+  - Labels: "Icon of the Theotokos Tsambika — Archangelos, Rhodes" / "Εικόνα της Παναγίας Τσαμπίκας — Αρχάγγελος, Ρόδος"; the Greek date labels are saint.gr's titles. Icons of one place share a location (three at Hilandar).
+  - Dates follow saint.gr, including the Russian icons. Eight rows that the backlog listed as fixed dates (March 27, April 20 in 2026) turned out to be movable (Pascha −16 and +8) once their own pages were fetched; they use `paschaOffset`.
+  - Left out (211 rows, still "new" in the backlog): 104 whose place OpenStreetMap doesn't confirm, 51 with no usable place (generic icons such as "Joy of All Who Sorrow", icons whose present location is unknown or disputed, e.g. Vilna, Kiev-Bratsk, Albazin), 11 wrong matches, 3 icons not confirmed at their place (Tavriotissa, Thalassomachousa, Orfani: Wikipedia says the last was moved to Kythira), 27 Constantinople church dedications and miracles ("εγκαίνια", "εν τοις …"), 6 movable dates not relative to Pascha (step 3), 4 forefeasts, St. Anne (not an icon), and the Robe, the Belt and the Protection (4 rows: relics and an event rather than icons; open: whether they become `relics` locations at Blachernae and Vatopedi).
+- **Russian dates** moved to the Menaion day (see Content process). 21 saints changed, each checked against saint.gr or a Russian calendar source (azbyka.ru, OCA):
+  - on saint.gr, now with their saint.gr link: Seraphim of Sarov (January 2, plus the uncovering of his relics on July 19 as a secondary date), Thaddeus of Tver, Victor of Glazov, Seraphim of Vyritsa, Peter of Krutitsy, Andronik of Perm;
+  - not on saint.gr: Alexis Mechev, Hilarion (Troitsky), Lavrentiy of Chernigov, Veniamin of Petrograd, Kuksha of Odessa, Amphilochius of Pochaev, the Royal Martyrs, Joseph of Volokolamsk, Cyril of Kazan, Agathangel of Yaroslavl, Elizabeth the New Martyr, Seraphim (Sobolev), Grigol Peradze;
+  - two were on neither date and are now on the Menaion day: Ephraim of Selenginsk (August 26, now August 23) and Anatoly the Younger of Optina (August 2, now July 30).
+  - `john-popov-of-vyatka` was renamed `victor-of-glazov`: the entry has always been St. Victor (Ostrovidov) of Glazov.
+  - Left as they were: Sebastian of Karaganda stays on April 6, the Russian Church's day, although saint.gr lists him on April 19 (the civil date); Andronik of Perm follows saint.gr (June 6), while one Russian source gives June 7; Alexander Schmorell (July 13) because no source says which calendar ROCOR's date is in; Arseny of Serpukhov (June 27) because no source for his day was found. Other modern Russian saints were checked and already on the Menaion day (e.g. Nikon of Optina, Macarius of Vyazma, Metrophanes of Astrakhan). Older saints weren't checked one by one; only those whose date is 13 days off a matching saint.gr entry were.

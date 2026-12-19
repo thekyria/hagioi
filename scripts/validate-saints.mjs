@@ -198,7 +198,8 @@ saints.forEach((saint, index) => {
     });
   }
 
-  // Secondary feasts: [{ label, feastDay: "<Month> <day>" } | { label, paschaOffset }]
+  // Secondary feasts: [{ label, feastDay: "<Month> <day>" } | { label, paschaOffset }],
+  // optionally with `location`, the index of the place the feast belongs to
   if ('otherFeasts' in saint) {
     if (!Array.isArray(saint.otherFeasts) || saint.otherFeasts.length === 0) {
       addError(errors, saint, index, 'otherFeasts must be a non-empty array when present');
@@ -224,8 +225,13 @@ saints.forEach((saint, index) => {
         } else if (!isValidPaschaOffset(other.paschaOffset)) {
           addError(errors, saint, index, `${where}.paschaOffset must be an integer between -${MAX_PASCHA_OFFSET} and ${MAX_PASCHA_OFFSET}`);
         }
+        // optional link to the place the feast belongs to (e.g. an icon's feast)
+        if ('location' in other && !(Number.isInteger(other.location) && other.location >= 0
+          && other.location < (Array.isArray(saint.locations) ? saint.locations.length : 0))) {
+          addError(errors, saint, index, `${where}.location must be the index of one of the saint's locations`);
+        }
         for (const key of Object.keys(other)) {
-          if (!['label', 'feastDay', 'paschaOffset'].includes(key)) {
+          if (!['label', 'feastDay', 'paschaOffset', 'location'].includes(key)) {
             addError(errors, saint, index, `${where} has unexpected field "${key}"`);
           }
         }

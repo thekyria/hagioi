@@ -65,6 +65,9 @@ const STRINGS = {
             : `Associated map locations: ${labels}`,
         'calendar.resultLabel': ({ name, title, feastDay, count }) =>
             `${name}, ${title}, feast day ${feastDay}. Show ${count} associated map location${count === 1 ? '' : 's'}.`,
+        'calendar.groupFeasts': ({ count }) => `${count} feasts on this day`,
+        'calendar.groupShowAll': ({ count }) => `Show all ${count} places on the map`,
+        'calendar.groupItemLabel': '{name}, {feast}. Show on the map: {labels}.',
         'calendar.dayLabel': ({ date, weekday, count }) => `${date}, ${weekday}, ${count} saint${count === 1 ? '' : 's'}`,
         'calendar.dayCount': ({ count }) => `${count} saint${count === 1 ? '' : 's'}`,
         'calendar.noEntriesInMonth': 'No fixed-date feast entries are listed in {month}.',
@@ -81,6 +84,7 @@ const STRINGS = {
         'filter.toDay': 'To day',
         'filter.listLabel': 'Saints in the selected date range',
         'filter.empty': 'No saints found in this date range.',
+        'filter.groupFeasts': ({ count }) => `${count} feasts in this range`,
         'nearby.heading': 'Near me',
         'nearby.find': 'Find saint-associated locations near me (within {km} km)',
         'nearby.finding': 'Finding saint-associated locations near you...',
@@ -108,6 +112,10 @@ const STRINGS = {
         // a secondary feast (e.g. a translation of relics) with its date
         'feast.other': '{label} ({date})',
         'saint.otherFeasts': 'Also commemorated: {feasts}',
+        // secondary feast(s) tied to the place whose marker was opened
+        'saint.feastHere': 'Feast at this place: {feasts}',
+        // folded list of many secondary feasts (always more than five)
+        'saint.otherFeastsCount': '{count} other commemorations',
         'kinds.heading': 'Show on the map',
         'kinds.life': 'Places from their lives',
         'kinds.relics': 'Relics',
@@ -159,6 +167,9 @@ const STRINGS = {
             : `Σχετικές τοποθεσίες στον χάρτη: ${labels}`,
         'calendar.resultLabel': ({ name, title, feastDay, count }) =>
             `${name}, ${title}, εορτή ${feastDay}. Εμφάνιση ${count} ${count === 1 ? 'σχετικής τοποθεσίας' : 'σχετικών τοποθεσιών'} στον χάρτη.`,
+        'calendar.groupFeasts': ({ count }) => `${count} εορτές αυτήν την ημέρα`,
+        'calendar.groupShowAll': ({ count }) => `Εμφάνιση και των ${count} τόπων στον χάρτη`,
+        'calendar.groupItemLabel': '{name}, {feast}. Εμφάνιση στον χάρτη: {labels}.',
         'calendar.dayLabel': ({ date, weekday, count }) => `${weekday}, ${date}, ${count} ${count === 1 ? 'άγιος' : 'άγιοι'}`,
         'calendar.dayCount': ({ count }) => `${count} ${count === 1 ? 'άγιος' : 'άγιοι'}`,
         'calendar.noEntriesInMonth': '{month}: δεν υπάρχουν εορτές σταθερής ημερομηνίας.',
@@ -175,6 +186,7 @@ const STRINGS = {
         'filter.toDay': 'Έως ημέρα',
         'filter.listLabel': 'Άγιοι στο επιλεγμένο εύρος ημερομηνιών',
         'filter.empty': 'Δεν βρέθηκαν άγιοι σε αυτό το εύρος ημερομηνιών.',
+        'filter.groupFeasts': ({ count }) => `${count} εορτές σε αυτό το διάστημα`,
         'nearby.heading': 'Κοντά μου',
         'nearby.find': 'Εύρεση τόπων σχετικών με αγίους κοντά μου (σε ακτίνα {km} χλμ.)',
         'nearby.finding': 'Αναζήτηση τόπων σχετικών με αγίους κοντά σας...',
@@ -200,6 +212,8 @@ const STRINGS = {
         'feast.movable': ({ feast, date, year }) => `${feast}, επόμενη στις ${date} ${year}`,
         'feast.other': '{label} ({date})',
         'saint.otherFeasts': 'Τιμάται επίσης: {feasts}',
+        'saint.feastHere': 'Εορτή σε αυτόν τον τόπο: {feasts}',
+        'saint.otherFeastsCount': '{count} ακόμη εορτές',
         'kinds.heading': 'Εμφάνιση στον χάρτη',
         'kinds.life': 'Τόποι από τη ζωή τους',
         'kinds.relics': 'Λείψανα',

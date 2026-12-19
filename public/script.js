@@ -424,6 +424,7 @@ async function loadSaints() {
                     const next = getNextMovableFeast(other.paschaOffset);
                     return {
                         label,
+                        location: other.location,
                         paschaOffset: other.paschaOffset,
                         text: t('feast.movable', {
                             feast: label,
@@ -435,6 +436,7 @@ async function loadSaints() {
                 const feast = parseFeastDay(other.feastDay);
                 return {
                     label,
+                    location: other.location,
                     feast,
                     text: feast ? t('feast.other', { label, date: formatLocalizedMonthDay(feast.month, feast.day) }) : label,
                 };
@@ -474,7 +476,7 @@ async function initMap() {
     });
 
     const saints = await loadSaints();
-    const { AdvancedMarkerElement, PinElement } = await google.maps.importLibrary("marker");
+    const { AdvancedMarkerElement } = await google.maps.importLibrary("marker");
     const infoWindow = new InfoWindow();
 
     // Maps each AdvancedMarkerElement to its marker group, so the pin shown
@@ -487,9 +489,12 @@ async function initMap() {
     // marker whose shared-location picker is open; kept out of clusters so the
     // picker's info window stays anchored to something visible
     let pickerMarker = null;
+    // marker the selected saint's info window is open on
+    let anchorMarker = null;
 
     function clearSelection() {
         pickerMarker = null;
+        anchorMarker = null;
         setActiveMarkers([]);
         activeInfoWindows.forEach((infoWin) => infoWin.close());
         activeInfoWindows = [];
@@ -497,21 +502,18 @@ async function initMap() {
     }
 
     function setActiveMarkers(markers) {
-        activeMarkers.forEach((marker) => {
-            const group = groupByMarker.get(marker);
-            if (group) {
-                marker.content = group.defaultPinElement;
-            }
-        });
+        activeMarkers.forEach((marker) => marker.content.classList.remove('marker-active'));
         activeMarkers = markers;
-        activeMarkers.forEach((marker) => {
-            const group = groupByMarker.get(marker);
-            if (group) {
-                marker.content = group.activePinElement;
-            }
-        });
+        activeMarkers.forEach((marker) => marker.content.classList.add('marker-active'));
         updateClustering();
+        markActiveClusters();
     }
+
+    // A selection with this many markers or more (the Theotokos with her
+    // icons) is clustered like the rest, so the map doesn't fill up with
+    // pins; clusters holding a selected marker are highlighted instead.
+    const LARGE_SELECTION = 25;
+    const isLargeSelection = () => activeMarkers.length >= LARGE_SELECTION;
 
     // Out-of-range (dimmed) markers are grouped into clusters so the map stays
     // readable when zoomed out; markers in the selected date range, selected
@@ -526,8 +528,7 @@ async function initMap() {
             renderer: { render: renderCluster },
         })
         : null;
-    // markers placed on the map directly instead of through the clusterer;
-    // all of them until the date filter is first applied
+    // markers placed on the map directly instead of through the clusterer
     const unclusteredMarkers = new Set();
     // markers currently handed to the clusterer
     const clusteredMarkers = new Set();
@@ -538,6 +539,7 @@ async function initMap() {
         const count = markers.reduce((sum, marker) => sum + groupByMarker.get(marker).placements.length, 0);
         const content = document.createElement('div');
         content.className = 'marker-cluster';
+        content.classList.toggle('marker-cluster-active', markers.some((marker) => marker.content.classList.contains('marker-active')));
         content.textContent = count;
         return new AdvancedMarkerElement({
             position,
@@ -558,6 +560,20 @@ async function initMap() {
         });
     }
 
+    // The clusterer only re-renders when its clusters change, so a new
+    // selection restyles the existing cluster markers directly.
+    function markActiveClusters() {
+        if (!clusterer) {
+            return;
+        }
+        clusterer.clusters.forEach((cluster) => {
+            if (cluster.markers.length > 1 && cluster.marker?.content) {
+                cluster.marker.content.classList.toggle('marker-cluster-active',
+                    cluster.markers.some((marker) => marker.content.classList.contains('marker-active')));
+            }
+        });
+    }
+
     if (clusterer) {
         google.maps.event.addListener(clusterer, 'clusteringend', showUnclusteredMarkers);
     }
@@ -569,10 +585,14 @@ async function initMap() {
     // Puts each marker in one of three states: hidden (its kind is switched
     // off), clustered (out of the date range), or shown on its own.
     function updateClustering() {
-        const selected = new Set(activeMarkers);
+        // markers kept out of clusters: the selection (only its info window's
+        // marker, for a large one) and the open location picker's marker
+        const selected = new Set(isLargeSelection() ? [anchorMarker] : activeMarkers);
         if (pickerMarker) {
             selected.add(pickerMarker);
         }
+        // every selected marker is shown, even of a kind switched off
+        const active = new Set(activeMarkers);
 
         const toCluster = [];
         const toRelease = [];
@@ -580,7 +600,7 @@ async function initMap() {
         markerGroups.forEach((group) => {
             const { marker } = group;
             const isSelected = selected.has(marker);
-            const isShown = isSelected || isGroupKindShown(group);
+            const isShown = isSelected || active.has(marker) || isGroupKindShown(group);
             const shouldCluster = Boolean(clusterer && inRangeMarkers) && isShown
                 && !isSelected && !inRangeMarkers.has(marker);
 
@@ -630,6 +650,8 @@ async function initMap() {
         return image;
     }
 
+    const MAX_LISTED_OTHER_FEASTS = 5;
+
     function buildSaintInfoContent(saint, location, marker, placements, targetWindow) {
         const content = document.createElement('div');
         content.className = 'saint-info';
@@ -657,12 +679,37 @@ async function initMap() {
         meta.className = 'saint-meta';
         meta.textContent = t('saint.meta', { title: saint.title, feastDay: saint.feastDay });
 
+        // Secondary feasts: those tied to this marker's place first (e.g. the
+        // feast of the icon kept here), then the rest, folded away when there
+        // are many (the Theotokos has hundreds).
+        const isHere = ({ location: index }) => Number.isInteger(index) && saint.locations[index] === location;
+        const feastsHere = saint.otherFeasts.filter(isHere);
+        const feastsElsewhere = saint.otherFeasts.filter((other) => !isHere(other));
         const otherFeasts = [];
-        if (saint.otherFeasts.length > 0) {
+        if (feastsHere.length > 0) {
+            const here = document.createElement('p');
+            here.className = 'saint-meta saint-feast-here';
+            here.textContent = t('saint.feastHere', { feasts: feastsHere.map(({ text }) => text).join('; ') });
+            otherFeasts.push(here);
+        }
+        if (feastsElsewhere.length > MAX_LISTED_OTHER_FEASTS) {
+            const details = document.createElement('details');
+            details.className = 'saint-meta saint-other-feasts';
+            const summary = document.createElement('summary');
+            summary.textContent = t('saint.otherFeastsCount', { count: feastsElsewhere.length });
+            const list = document.createElement('ul');
+            feastsElsewhere.forEach(({ text }) => {
+                const item = document.createElement('li');
+                item.textContent = text;
+                list.appendChild(item);
+            });
+            details.append(summary, list);
+            otherFeasts.push(details);
+        } else if (feastsElsewhere.length > 0) {
             const other = document.createElement('p');
             other.className = 'saint-meta';
             other.textContent = t('saint.otherFeasts', {
-                feasts: saint.otherFeasts.map(({ text }) => text).join('; '),
+                feasts: feastsElsewhere.map(({ text }) => text).join('; '),
             });
             otherFeasts.push(other);
         }
@@ -693,9 +740,10 @@ async function initMap() {
     // list" link when the clicked marker is shared with other saints.
     function selectSaint(saint, markers, sourceMarker = null, sourcePlacements = null) {
         clearSelection();
+        const targetEntry = markers.find(({ marker }) => marker === sourceMarker) || markers[0];
+        anchorMarker = targetEntry.marker;
         setActiveMarkers(markers.map(({ marker }) => marker));
 
-        const targetEntry = markers.find(({ marker }) => marker === sourceMarker) || markers[0];
         const infoWin = new InfoWindow();
         const placementsForBackLink = (targetEntry.marker === sourceMarker) ? sourcePlacements : null;
         infoWin.setContent(buildSaintInfoContent(saint, targetEntry.location, targetEntry.marker, placementsForBackLink, infoWin));
@@ -703,6 +751,11 @@ async function initMap() {
         infoWin.open(map, targetEntry.marker);
         activeInfoWindows = [infoWin];
 
+        // Clicking one of many markers (e.g. one icon of the Theotokos) keeps
+        // the view instead of zooming out to all of them.
+        if (sourceMarker && isLargeSelection()) {
+            return;
+        }
         if (markers.length > 1) {
             const bounds = new google.maps.LatLngBounds();
             markers.forEach(({ location }) => bounds.extend({ lat: location.lat, lng: location.lng }));
@@ -786,42 +839,34 @@ async function initMap() {
             group.placements.push(placement);
         });
 
+    // Pins are plain DOM cloned from one template and styled in style.css
+    // (.map-pin): unselected ones are a muted grey so they recede into the map,
+    // selected ones (.marker-active) a larger crimson. This is much cheaper
+    // than Google's PinElement when there are thousands of markers.
+    const pinTemplate = document.createElement('div');
+    pinTemplate.className = 'map-pin';
+    pinTemplate.innerHTML = '<div class="map-pin-body"><svg viewBox="0 0 26 37" width="26" height="37" aria-hidden="true">'
+        + '<path d="M13 .5C6.1.5.5 6 .5 12.9c0 9.3 12.5 23.4 12.5 23.4s12.5-14.1 12.5-23.4C25.5 6 19.9.5 13 .5z"/>'
+        + '</svg><span class="map-pin-glyph"></span></div>';
+
     markerGroups.forEach((group) => {
-        const glyph = group.placements.length > 1 ? String(group.placements.length) : undefined;
+        const pin = pinTemplate.cloneNode(true);
+        if (group.placements.length > 1) {
+            pin.querySelector('.map-pin-glyph').textContent = String(group.placements.length);
+        }
 
-        // Unselected markers use a muted, faint grey so they recede into the
-        // map; the saint's icon/name (shown in the info window) still carries
-        // the color. Selected markers use a vibrant, intense crimson red and a
-        // larger scale, applied by swapping `marker.content` on selection.
-        const defaultPin = new PinElement({
-            glyph,
-            background: '#aab2bd',
-            borderColor: '#8a929c',
-            glyphColor: '#5b6470',
-        });
-        const activePin = new PinElement({
-            glyph,
-            background: '#e63946',
-            borderColor: '#9b111e',
-            glyphColor: '#ffffff',
-            scale: 1.3,
-        });
-        activePin.element.classList.add('marker-active');
-
+        // Not added to the map here: updateClustering() places each marker on
+        // the map or in the clusterer once the date filter is applied.
         const marker = new AdvancedMarkerElement({
-            map: map,
             title: group.placements.length === 1
                 ? `${group.placements[0].saint.name} \u2014 ${group.placements[0].location.label}`
                 : group.placements.map((placement) => placement.saint.name).join(', '),
             position: group.position,
-            content: defaultPin.element,
+            content: pin,
         });
 
         group.marker = marker;
-        group.defaultPinElement = defaultPin.element;
-        group.activePinElement = activePin.element;
         groupByMarker.set(marker, group);
-        unclusteredMarkers.add(marker);
     });
 
     // one entry per saint, with all of its markers and its parsed feast day
@@ -838,14 +883,24 @@ async function initMap() {
         const feast = isMovableFeast(saint)
             ? getNextMovableFeast(saint.paschaOffset)
             : parseFeastDay(saint.sourceFeastDay);
+        // A secondary feast can be tied to one of the saint's locations (e.g.
+        // an icon's feast to the icon's place); it then concerns only that
+        // marker. Every other feast concerns the locations not tied to a
+        // feast, so the Theotokos's main feast doesn't light up every icon.
+        const linkedIndexes = new Set(saint.otherFeasts
+            .map(({ location }) => location)
+            .filter((index) => Number.isInteger(index) && markers[index]));
+        const untiedMarkers = markers.filter((_, index) => !linkedIndexes.has(index));
+        const generalMarkers = untiedMarkers.length > 0 ? untiedMarkers : markers;
         // every date the saint is commemorated on: the main feast first, then
         // any secondary ones (`otherFeasts`, e.g. a translation of relics)
         const feasts = [
-            { feast, paschaOffset: saint.paschaOffset, other: null },
+            { feast, paschaOffset: saint.paschaOffset, other: null, markers: generalMarkers },
             ...saint.otherFeasts.map((other) => ({
                 feast: isMovableFeast(other) ? getNextMovableFeast(other.paschaOffset) : other.feast,
                 paschaOffset: other.paschaOffset,
                 other,
+                markers: linkedIndexes.has(other.location) ? [markers[other.location]] : generalMarkers,
             })),
         ];
         return { saint, feast, feasts, markers };
@@ -903,58 +958,115 @@ async function initMap() {
 
         const fromCode = dayCode(Number(fromMonthSelect.value), Number(fromDaySelect.value));
         const toCode = dayCode(Number(toMonthSelect.value), Number(toDaySelect.value));
-        // each saint once, with the first of its dates in range (main feast first)
-        const matchingEntries = entries
-            .map((entry) => ({
-                ...entry,
-                match: entry.feasts.find(({ feast }) => feast && isInRange(fromCode, toCode, dayCode(feast.month, feast.day))),
-            }))
-            .filter(({ match }) => match);
+        // One row per saint: the first of its dates in range that isn't tied
+        // to a place (main feast first), plus each date in range tied to a
+        // different place (e.g. icons of the Theotokos), shown as a group.
+        const isTied = ({ other }) => Number.isInteger(other?.location);
+        const matchingRows = entries.map((entry) => {
+            const matches = entry.feasts.filter(({ feast }) => feast && isInRange(fromCode, toCode, dayCode(feast.month, feast.day)));
+            const general = matches.find((match) => !isTied(match));
+            const seenLocations = new Set();
+            const tied = matches.filter((match) => isTied(match)
+                && !seenLocations.has(match.other.location) && seenLocations.add(match.other.location));
+            return { saint: entry.saint, matches: [general, ...tied].filter(Boolean) };
+        }).filter(({ matches }) => matches.length > 0);
 
-        if (matchingEntries.length === 0) {
+        if (matchingRows.length === 0) {
             const empty = document.createElement('li');
             empty.className = 'saint-search-empty';
             empty.textContent = t('filter.empty');
             saintsList.appendChild(empty);
         }
 
-        matchingEntries.forEach(({ saint, markers, match }) => {
-            markers.forEach(({ marker }) => visibleMarkers.add(marker));
-
-            const item = document.createElement('li');
-            item.className = 'saint-search-result';
-
-            const nameSpan = document.createElement('span');
-            nameSpan.className = 'saint-list-name';
-            nameSpan.textContent = saint.name;
-
-            const metaSpan = document.createElement('span');
-            metaSpan.className = 'saint-list-meta';
-            metaSpan.textContent = `${saint.title} — ${match.other ? match.other.text : saint.feastDay}`;
-
-            item.append(nameSpan, metaSpan);
-            item.tabIndex = 0;
-            item.setAttribute('role', 'button');
-
-            const activate = () => {
-                selectSaint(saint, markers);
-                closeDateFilterModal();
-            };
-
-            item.addEventListener('click', activate);
-            item.addEventListener('keydown', (e) => {
+        const openOnMap = (saint, markers) => {
+            selectSaint(saint, markers);
+            closeDateFilterModal();
+        };
+        const makeActivatable = (element, activate) => {
+            element.tabIndex = 0;
+            element.setAttribute('role', 'button');
+            element.addEventListener('click', activate);
+            element.addEventListener('keydown', (e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
                     activate();
                 }
             });
+        };
+        const getMatchLabel = (saint, match) => (match.other ? match.other.text : saint.feastDay);
+
+        matchingRows.forEach(({ saint, matches }) => {
+            matches.forEach(({ markers }) => markers.forEach(({ marker }) => visibleMarkers.add(marker)));
+
+            const nameSpan = document.createElement('span');
+            nameSpan.className = 'saint-list-name';
+            nameSpan.textContent = saint.name;
+            const metaSpan = document.createElement('span');
+            metaSpan.className = 'saint-list-meta';
+
+            if (matches.length === 1) {
+                const [match] = matches;
+                const item = document.createElement('li');
+                item.className = 'saint-search-result';
+                metaSpan.textContent = `${saint.title} — ${getMatchLabel(saint, match)}`;
+                item.append(nameSpan, metaSpan);
+                makeActivatable(item, () => openOnMap(saint, match.markers));
+                saintsList.appendChild(item);
+                return;
+            }
+
+            // several dates tied to different places: a collapsible group
+            // listing each, plus a button showing all their places at once
+            const item = document.createElement('li');
+            item.className = 'saint-search-group';
+            const details = document.createElement('details');
+            const summary = document.createElement('summary');
+            metaSpan.textContent = `${saint.title} — ${t('filter.groupFeasts', { count: matches.length })}`;
+            summary.append(nameSpan, metaSpan);
+
+            const allMarkers = Array.from(new Map(matches
+                .flatMap(({ markers }) => markers)
+                .map((entry) => [entry.marker, entry])).values());
+            const list = document.createElement('ul');
+            list.className = 'saint-search-group-list';
+
+            const showAll = document.createElement('button');
+            showAll.type = 'button';
+            showAll.className = 'calendar-result-show-all';
+            showAll.textContent = t('calendar.groupShowAll', { count: allMarkers.length });
+            showAll.addEventListener('click', () => openOnMap(saint, allMarkers));
+            const showAllItem = document.createElement('li');
+            showAllItem.appendChild(showAll);
+            list.appendChild(showAllItem);
+
+            matches.forEach((match) => {
+                const feastLabel = getMatchLabel(saint, match);
+                const locationLabels = getUniqueLocationLabels(match.markers);
+                const subItem = document.createElement('li');
+                subItem.className = 'saint-search-result';
+                const feastSpan = document.createElement('span');
+                feastSpan.className = 'saint-list-meta';
+                feastSpan.textContent = feastLabel;
+                const locationSpan = document.createElement('span');
+                locationSpan.className = 'calendar-result-location';
+                locationSpan.textContent = locationLabels.join(' • ');
+                subItem.append(feastSpan, locationSpan);
+                subItem.setAttribute('aria-label', t('calendar.groupItemLabel', {
+                    name: saint.name,
+                    feast: feastLabel,
+                    labels: locationLabels.join(', '),
+                }));
+                makeActivatable(subItem, () => openOnMap(saint, match.markers));
+                list.appendChild(subItem);
+            });
+
+            details.append(summary, list);
+            item.appendChild(details);
             saintsList.appendChild(item);
         });
 
-        markerGroups.forEach(({ marker, defaultPinElement, activePinElement }) => {
-            const dimmed = !visibleMarkers.has(marker);
-            defaultPinElement.classList.toggle('marker-dimmed', dimmed);
-            activePinElement.classList.toggle('marker-dimmed', dimmed);
+        markerGroups.forEach(({ marker }) => {
+            marker.content.classList.toggle('marker-dimmed', !visibleMarkers.has(marker));
         });
         inRangeMarkers = visibleMarkers;
         updateClustering();
@@ -1196,8 +1308,8 @@ async function initMap() {
     // Calendar entries are per date, so a saint with secondary feasts
     // (`otherFeasts`) appears on each of its days; `other` is set for those.
     const compareEntriesByName = (a, b) => a.saint.name.localeCompare(b.saint.name, CURRENT_LANGUAGE);
-    const calendarEntries = entries.flatMap(({ saint, markers, feasts }) =>
-        feasts.map(({ feast, paschaOffset, other }) => ({ saint, markers, feast, paschaOffset, other })));
+    const calendarEntries = entries.flatMap(({ saint, feasts }) =>
+        feasts.map(({ feast, paschaOffset, other, markers }) => ({ saint, markers, feast, paschaOffset, other })));
     const movableFeastEntries = calendarEntries.filter((entry) => isMovableFeast(entry));
     const fixedFeastEntries = calendarEntries
         .filter((entry) => entry.feast && !isMovableFeast(entry))
@@ -1240,9 +1352,25 @@ async function initMap() {
         const dayEntries = movableEntries.length === 0
             ? fixedEntries
             : [...fixedEntries, ...movableEntries].sort(compareEntriesByName);
-        // a saint with two feasts on the same day is listed once
-        const seen = new Set();
-        return dayEntries.filter(({ saint }) => !seen.has(saint.id) && seen.add(saint.id));
+        // One row per saint: their first feast of the day that isn't tied to
+        // a place, plus each feast tied to a different place (e.g. the
+        // Theotokos's icons kept on that day), shown as a group.
+        const rows = new Map();
+        dayEntries.forEach((entry) => {
+            const row = rows.get(entry.saint.id) || { saint: entry.saint, entries: [], keys: new Set() };
+            const key = Number.isInteger(entry.other?.location) ? entry.other.location : 'general';
+            if (!row.keys.has(key)) {
+                row.keys.add(key);
+                // the general feast leads the group
+                if (key === 'general') {
+                    row.entries.unshift(entry);
+                } else {
+                    row.entries.push(entry);
+                }
+            }
+            rows.set(entry.saint.id, row);
+        });
+        return Array.from(rows.values(), ({ saint, entries: rowEntries }) => ({ saint, entries: rowEntries }));
     }
 
     function getUniqueLocationLabels(markers) {
@@ -1271,52 +1399,129 @@ async function initMap() {
 
         calendarResultsSummary.textContent = t('calendar.saintsOn', { count: selectedEntries.length, date: selectedLabel });
 
-        selectedEntries.forEach(({ saint, markers, other }) => {
+        const openOnMap = (saint, markers) => {
+            selectSaint(saint, markers);
+            closeFeastCalendarModal({ restoreFocus: false, focusTarget: mapElement });
+        };
+
+        selectedEntries.forEach(({ saint, entries: rowEntries }) => {
             const item = document.createElement('li');
             item.className = 'calendar-result';
-            let feastDay = isMovableFeast(saint) ? saint.movableFeastLabel : saint.feastDay;
-            if (other) {
-                feastDay = isMovableFeast(other) ? other.label : other.text;
+            if (rowEntries.length === 1) {
+                item.appendChild(buildCalendarResultButton(saint, rowEntries[0], openOnMap));
+            } else {
+                item.appendChild(buildCalendarResultGroup(saint, rowEntries, openOnMap));
             }
+            calendarResultsList.appendChild(item);
+        });
+    }
+
+    function getCalendarFeastLabel(saint, other, { withDate = true } = {}) {
+        if (!other) {
+            return isMovableFeast(saint) ? saint.movableFeastLabel : saint.feastDay;
+        }
+        return isMovableFeast(other) || !withDate ? other.label : other.text;
+    }
+
+    // one saint with one feast on the selected day
+    function buildCalendarResultButton(saint, { markers, other }, openOnMap) {
+        const feastDay = getCalendarFeastLabel(saint, other);
+
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'calendar-result-button';
+
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'saint-list-name';
+        nameSpan.textContent = saint.name;
+
+        const metaSpan = document.createElement('span');
+        metaSpan.className = 'saint-list-meta';
+        metaSpan.textContent = `${saint.title} — ${feastDay}`;
+
+        const locationSpan = document.createElement('span');
+        locationSpan.className = 'calendar-result-location';
+        const locationLabels = getUniqueLocationLabels(markers);
+        locationSpan.textContent = t('calendar.locations', {
+            count: locationLabels.length,
+            labels: locationLabels.join(' • '),
+        });
+
+        button.setAttribute(
+            'aria-label',
+            t('calendar.resultLabel', {
+                name: saint.name,
+                title: saint.title,
+                feastDay,
+                count: locationLabels.length,
+            })
+        );
+        button.append(nameSpan, metaSpan, locationSpan);
+        button.addEventListener('click', () => openOnMap(saint, markers));
+        return button;
+    }
+
+    // One saint with several feasts tied to different places on the selected
+    // day (e.g. icons of the Theotokos): a collapsible row listing each feast,
+    // plus a button showing all their places at once.
+    function buildCalendarResultGroup(saint, rowEntries, openOnMap) {
+        const details = document.createElement('details');
+        details.className = 'calendar-result-group';
+
+        const summary = document.createElement('summary');
+        summary.className = 'calendar-result-button';
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'saint-list-name';
+        nameSpan.textContent = saint.name;
+        const metaSpan = document.createElement('span');
+        metaSpan.className = 'saint-list-meta';
+        metaSpan.textContent = `${saint.title} — ${t('calendar.groupFeasts', { count: rowEntries.length })}`;
+        summary.append(nameSpan, metaSpan);
+
+        const allMarkers = Array.from(new Map(rowEntries
+            .flatMap(({ markers }) => markers)
+            .map((entry) => [entry.marker, entry])).values());
+
+        const list = document.createElement('ul');
+        list.className = 'calendar-result-group-list';
+
+        const showAll = document.createElement('button');
+        showAll.type = 'button';
+        showAll.className = 'calendar-result-show-all';
+        showAll.textContent = t('calendar.groupShowAll', { count: allMarkers.length });
+        showAll.addEventListener('click', () => openOnMap(saint, allMarkers));
+        const showAllItem = document.createElement('li');
+        showAllItem.appendChild(showAll);
+        list.appendChild(showAllItem);
+
+        rowEntries.forEach(({ markers, other }) => {
+            const feastLabel = getCalendarFeastLabel(saint, other, { withDate: false });
+            const locationLabels = getUniqueLocationLabels(markers);
 
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'calendar-result-button';
-
-            const nameSpan = document.createElement('span');
-            nameSpan.className = 'saint-list-name';
-            nameSpan.textContent = saint.name;
-
-            const metaSpan = document.createElement('span');
-            metaSpan.className = 'saint-list-meta';
-            metaSpan.textContent = `${saint.title} — ${feastDay}`;
-
+            const feastSpan = document.createElement('span');
+            feastSpan.className = 'saint-list-meta';
+            feastSpan.textContent = feastLabel;
             const locationSpan = document.createElement('span');
             locationSpan.className = 'calendar-result-location';
-            const locationLabels = getUniqueLocationLabels(markers);
-            locationSpan.textContent = t('calendar.locations', {
-                count: locationLabels.length,
-                labels: locationLabels.join(' • '),
-            });
+            locationSpan.textContent = locationLabels.join(' • ');
+            button.append(feastSpan, locationSpan);
+            button.setAttribute('aria-label', t('calendar.groupItemLabel', {
+                name: saint.name,
+                feast: feastLabel,
+                labels: locationLabels.join(', '),
+            }));
+            button.addEventListener('click', () => openOnMap(saint, markers));
 
-            button.setAttribute(
-                'aria-label',
-                t('calendar.resultLabel', {
-                    name: saint.name,
-                    title: saint.title,
-                    feastDay,
-                    count: locationLabels.length,
-                })
-            );
-            button.append(nameSpan, metaSpan, locationSpan);
-            button.addEventListener('click', () => {
-                selectSaint(saint, markers);
-                closeFeastCalendarModal({ restoreFocus: false, focusTarget: mapElement });
-            });
-
+            const item = document.createElement('li');
             item.appendChild(button);
-            calendarResultsList.appendChild(item);
+            list.appendChild(item);
         });
+
+        details.append(summary, list);
+        return details;
     }
 
     function focusSelectedCalendarDay() {
