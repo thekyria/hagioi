@@ -32,7 +32,8 @@ To refresh it, run `npm run backlog:saint-gr` (see the comment at the top of
 
   The other statuses are a heuristic comparison with `saints.el.json` (Greek first name,
   ignoring accents, titles and declension endings):
-  - `new`: no saint in hagioi shares the first name.
+  - `new`: no saint in hagioi shares the first name. Theotokos / icon entries are always
+    `new` until linked by hand (they belong on the `theotokos` entry).
   - `same name, other date`: a hagioi saint shares the first name but on a different date.
     Usually a different saint, sometimes the same one under another calendar.
   - `same date+name`: a hagioi saint with the same first name is commemorated on the same day
@@ -63,10 +64,10 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 | Status | Entries |
 |---|---|
-| mapped | 1147 |
-| new (checked) | 232 |
-| new | 1379 |
-| same name, other date | 1669 |
+| mapped | 1182 |
+| new (checked) | 219 |
+| new | 1364 |
+| same name, other date | 1662 |
 | same date+name | 4 |
 | **total** | **4431** |
 
@@ -80,4 +81,4 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 | Commemoration (other) | 25 |
 | Feast of the Lord | 19 |
 
-183 entries are movable feasts.
+189 entries are movable feasts.

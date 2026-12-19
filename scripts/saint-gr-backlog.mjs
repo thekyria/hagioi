@@ -261,6 +261,14 @@ function compare(entries, hagioi) {
             rows.push({ id, name, dates, offset, other, status: "mapped", match, category: category(name) });
             continue;
         }
+        // Icon feasts of the Theotokos belong on the `theotokos` entry; their names
+        // ("Σύναξη της Παναγίας ...") say nothing a first-name match could use, and
+        // "Παναγία" stems the same as "Παναγιώτης".
+        const cat = category(name);
+        if (cat === "Theotokos / icon") {
+            rows.push({ id, name, dates, offset, other, status, match, category: cat });
+            continue;
+        }
         // Same first name on the same day (or Pascha offset): probably already there.
         const sameDay = offset !== null ? [hagioi.byOffset.get(offset) ?? []]
             : other === null ? dates.map(([m, d]) => hagioi.byDate.get(`${m}-${d}`) ?? []) : [];
@@ -349,7 +357,8 @@ To refresh it, run \`npm run backlog:saint-gr\` (see the comment at the top of
 
   The other statuses are a heuristic comparison with \`saints.el.json\` (Greek first name,
   ignoring accents, titles and declension endings):
-  - \`new\`: no saint in hagioi shares the first name.
+  - \`new\`: no saint in hagioi shares the first name. Theotokos / icon entries are always
+    \`new\` until linked by hand (they belong on the \`theotokos\` entry).
   - \`same name, other date\`: a hagioi saint shares the first name but on a different date.
     Usually a different saint, sometimes the same one under another calendar.
   - \`same date+name\`: a hagioi saint with the same first name is commemorated on the same day
