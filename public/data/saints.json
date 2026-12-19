@@ -1217,7 +1217,11 @@
   {
     "id": "ambrosios-of-moschonisia",
     "name": "St. Ambrosios of Moschonisia, Metropolitan and Martyr",
-    "feastDay": "August 6",
+    "feastDay": "Sunday before the Exaltation of the Cross",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "September 7"
+    },
     "title": "Metropolitan and Martyr",
     "icon": "ambrosios-of-moschonisia.jpg",
     "bio": "A Greek metropolitan of the Moschonisia islands martyred in the anti-Christian violence following World War I.",
@@ -1226,15 +1230,6 @@
         "label": "Ministry — Moschonisia (Cunda Island)",
         "lat": 39.3667,
         "lng": 26.6333
-      }
-    ],
-    "otherFeasts": [
-      {
-        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
-        "nextWeekday": {
-          "weekday": "Sunday",
-          "onOrAfter": "September 7"
-        }
       }
     ]
   },
@@ -2829,7 +2824,7 @@
   {
     "id": "athanasios-the-great",
     "name": "St. Athanasios the Great",
-    "feastDay": "May 2",
+    "feastDay": "January 18",
     "title": "Archbishop of Alexandria",
     "icon": "athanasios-the-great.jpg",
     "bio": "Archbishop of Alexandria who championed Nicene orthodoxy against Arianism throughout his life, enduring five exiles at the hands of Arian emperors. His phrase “Athanasios contra mundum” captures his solitary defense of the full divinity of Christ.",
@@ -2848,6 +2843,12 @@
         "label": "Exile and support of the Western Church — Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of his relics",
+        "feastDay": "May 2"
       }
     ]
   },
@@ -4683,7 +4684,11 @@
   {
     "id": "chrysostomos-of-smyrna",
     "name": "St. Chrysostomos of Smyrna",
-    "feastDay": "September 9",
+    "feastDay": "Sunday before the Exaltation of the Cross",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "September 7"
+    },
     "title": "Metropolitan and Martyr",
     "icon": "chrysostomos-of-smyrna.jpg",
     "bio": "Metropolitan of Smyrna martyred by a mob in 1922 during the destruction of the city, refusing to abandon his flock.",
@@ -4692,15 +4697,6 @@
         "label": "Place of martyrdom — Smyrna (Izmir)",
         "lat": 38.4237,
         "lng": 27.1428
-      }
-    ],
-    "otherFeasts": [
-      {
-        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
-        "nextWeekday": {
-          "weekday": "Sunday",
-          "onOrAfter": "September 7"
-        }
       }
     ]
   },
@@ -5472,6 +5468,12 @@
         "label": "Council of Ephesus — Ephesus",
         "lat": 37.9395,
         "lng": 27.3408
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Commemorated with St. Athanasios the Great",
+        "feastDay": "January 18"
       }
     ]
   },
@@ -8052,7 +8054,11 @@
   {
     "id": "euthymios-of-zela",
     "name": "St. Euthymios of Zela, Metropolitan and Martyr",
-    "feastDay": "September 9",
+    "feastDay": "Sunday before the Exaltation of the Cross",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "September 7"
+    },
     "title": "Metropolitan and Martyr",
     "icon": "euthymios-of-zela.jpg",
     "bio": "A Pontic Greek hierarch martyred amid the persecutions accompanying the fall of Smyrna in 1922.",
@@ -8061,15 +8067,6 @@
         "label": "Ministry — Zela, Pontus",
         "lat": 40.3,
         "lng": 35.8833
-      }
-    ],
-    "otherFeasts": [
-      {
-        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
-        "nextWeekday": {
-          "weekday": "Sunday",
-          "onOrAfter": "September 7"
-        }
       }
     ]
   },
@@ -9554,7 +9551,11 @@
   {
     "id": "gregorios-of-kydonies",
     "name": "St. Gregorios of Kydonies, Metropolitan and Martyr",
-    "feastDay": "September 3",
+    "feastDay": "Sunday before the Exaltation of the Cross",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "September 7"
+    },
     "title": "Metropolitan and Martyr",
     "icon": "gregorios-of-kydonies.jpg",
     "bio": "A Metropolitan of Kydonies (Ayvalik) martyred during the Asia Minor catastrophe of the early twentieth century.",
@@ -9563,15 +9564,6 @@
         "label": "Ministry — Kydonies (Ayvalık)",
         "lat": 39.3167,
         "lng": 26.6833
-      }
-    ],
-    "otherFeasts": [
-      {
-        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
-        "nextWeekday": {
-          "weekday": "Sunday",
-          "onOrAfter": "September 7"
-        }
       }
     ]
   },
@@ -14053,7 +14045,7 @@
     "feastDay": "March 23",
     "title": "Martyr",
     "icon": "luke-of-mytilene.jpg",
-    "bio": "A young shoemaker of Mytilene martyred for reclaiming his Christian faith before Ottoman judges.",
+    "bio": "Born in Adrianople, he converted to Islam as a boy, repented, became a monk at Stavronikita on Mount Athos, and was hanged in Mytilene in 1802 after confessing Christ.",
     "locations": [
       {
         "label": "Place of martyrdom — Mytilene, Lesbos",
@@ -22065,7 +22057,11 @@
   {
     "id": "procopios-of-iconium",
     "name": "St. Procopios of Iconium, Metropolitan and Martyr",
-    "feastDay": "April 29",
+    "feastDay": "Sunday before the Exaltation of the Cross",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "September 7"
+    },
     "title": "Metropolitan and Martyr",
     "icon": "procopios-of-iconium.jpg",
     "bio": "Metropolitan of Iconium martyred amid the anti-Greek violence during the Asia Minor catastrophe.",
@@ -22074,15 +22070,6 @@
         "label": "Ministry — Iconium (Konya)",
         "lat": 37.8667,
         "lng": 32.4833
-      }
-    ],
-    "otherFeasts": [
-      {
-        "label": "Sunday before the Exaltation of the Cross: synaxis of the hierarch martyrs of Asia Minor",
-        "nextWeekday": {
-          "weekday": "Sunday",
-          "onOrAfter": "September 7"
-        }
       }
     ]
   },
@@ -25016,7 +25003,7 @@
     "feastDay": "February 17",
     "title": "New Martyr",
     "icon": "theodore-of-mytilene.jpg",
-    "bio": "A young Christian of Lesvos martyred for his faith after being falsely accused before Ottoman authorities.",
+    "bio": "Born near Constantinople and a painter at the Sultan's palace, he was drawn into Islam, repented, and was hanged in Mytilene in 1795 after confessing Christ.",
     "locations": [
       {
         "label": "Place of martyrdom — Mytilene, Lesvos",

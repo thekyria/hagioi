@@ -382,7 +382,8 @@ for (const fileName of translationFiles) {
 }
 
 // docs/saint-gr-map.json links saint.gr entries to the hagioi saints that cover
-// them: { "<saint.gr id>": "<saint id>" | ["<saint id>", ...] }.
+// them: { "<saint.gr id>": "<saint id>" | ["<saint id>", ...] | null }, where
+// null means checked by hand and not in hagioi.
 if (existsSync(SAINT_GR_MAP_PATH)) {
   let saintGrMap;
   try {
@@ -397,6 +398,9 @@ if (existsSync(SAINT_GR_MAP_PATH)) {
       const ids = Array.isArray(value) ? value : [value];
       if (!/^\d+$/.test(saintGrId)) {
         errors.push(`saint-gr-map.json: key "${saintGrId}" must be a numeric saint.gr id`);
+      }
+      if (value === null) {
+        continue;
       }
       if (!ids.length || !ids.every((id) => saintsById.has(id))) {
         errors.push(`saint-gr-map.json: "${saintGrId}" must map to existing saint id(s), got ${JSON.stringify(value)}`);
