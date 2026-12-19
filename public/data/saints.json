@@ -15038,6 +15038,2264 @@
         "label": "Dormition and tomb — Jerusalem (Gethsemane)",
         "lat": 31.7795,
         "lng": 35.2397
+      },
+      {
+        "label": "Icon of the Chernigov-Gethsemane Theotokos — Gethsemane Chernigov Skete, Sergiev Posad",
+        "lat": 56.3056,
+        "lng": 38.17728,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Feodorovskaya Theotokos — Epiphany Monastery, Kostroma",
+        "lat": 57.77265,
+        "lng": 40.92512,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Iveron Theotokos — Iveron Chapel, Red Square, Moscow",
+        "lat": 55.75572,
+        "lng": 37.6179,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Kursk Root Theotokos \"of the Sign\" — Kursk Root Hermitage, Kursk Oblast",
+        "lat": 51.97205,
+        "lng": 36.31451,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Maximov Theotokos — Dormition Cathedral, Vladimir",
+        "lat": 56.12739,
+        "lng": 40.40892,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Reigning Theotokos — Kolomenskoye, Moscow",
+        "lat": 55.66944,
+        "lng": 37.66889,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Sicilian Theotokos — Divnogorye Monastery, Voronezh Oblast",
+        "lat": 50.98004,
+        "lng": 39.31768,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Agiogalousaina — Agio Galas, Chios",
+        "lat": 38.5622,
+        "lng": 25.86018,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Akathi — Chora, Schinoussa",
+        "lat": 36.87002,
+        "lng": 25.5183,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Alexiotissa — Patras",
+        "lat": 38.23834,
+        "lng": 21.7492,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Ambelakiotissa — Ambelakiotissa, Nafpaktia",
+        "lat": 38.61352,
+        "lng": 21.8841,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Antivouniotissa — Corfu",
+        "lat": 39.62719,
+        "lng": 19.92253,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Archangeliotissa — Xanthi",
+        "lat": 41.14835,
+        "lng": 24.89461,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Arethiotissa — Aretha Monastery, Amfilochia",
+        "lat": 39.03756,
+        "lng": 21.19659,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Argokoiliotissa — Koronos, Naxos",
+        "lat": 37.11919,
+        "lng": 25.56275,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Arkoudiotissa — Akrotiri, Chania",
+        "lat": 35.5889,
+        "lng": 24.14393,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Axion Estin\" — Protaton, Karyes, Mount Athos",
+        "lat": 40.25719,
+        "lng": 24.24525,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Blessed Heaven\" — Archangel Cathedral, Kremlin, Moscow",
+        "lat": 55.75017,
+        "lng": 37.6178,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chaviara — Veria",
+        "lat": 40.52762,
+        "lng": 22.20188,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysafitissa — Monemvasia",
+        "lat": 36.68789,
+        "lng": 23.05711,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysaliniotissa — Nicosia, Cyprus",
+        "lat": 35.17672,
+        "lng": 33.37057,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysocheria — Chrysocheria Castle, Kalymnos",
+        "lat": 36.95477,
+        "lng": 26.96999,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysokastriotissa — Plaka, Athens",
+        "lat": 37.97351,
+        "lng": 23.72716,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysoleontissa — Aegina",
+        "lat": 37.72745,
+        "lng": 23.48657,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysopigi — Sifnos",
+        "lat": 36.93639,
+        "lng": 24.7464,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysopolitissa — Chora, Naxos",
+        "lat": 37.10772,
+        "lng": 25.37632,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysorrogiatissa — Pano Panagia, Paphos",
+        "lat": 34.90998,
+        "lng": 32.61889,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Chrysoskalitissa — Chrysoskalitissa Monastery, Chania",
+        "lat": 35.31129,
+        "lng": 23.53341,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Diasozousa — Chora, Patmos",
+        "lat": 37.30861,
+        "lng": 26.54693,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Diniou — near Istiaia, Euboea",
+        "lat": 38.97375,
+        "lng": 23.1846,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Drapaniotissa — Drapano, Kefalonia",
+        "lat": 38.18376,
+        "lng": 20.49968,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Dread Protection\" — Koutloumousiou Monastery, Mount Athos",
+        "lat": 40.25324,
+        "lng": 24.24763,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Drosiani — Moni, Naxos",
+        "lat": 37.08117,
+        "lng": 25.49331,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eikosifoinissa — Mount Pangaion, Serres",
+        "lat": 40.96601,
+        "lng": 24.10539,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Ekatontapyliani — Parikia, Paros",
+        "lat": 37.08494,
+        "lng": 25.15195,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eleftherotria — Didymoteicho",
+        "lat": 41.34947,
+        "lng": 26.49726,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eleftherotria — Lagopodo, Zakynthos",
+        "lat": 37.75543,
+        "lng": 20.81304,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eleftherotria — Politeia, Kifisia",
+        "lat": 38.07985,
+        "lng": 23.83384,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eleftherotria — Salamis",
+        "lat": 37.97056,
+        "lng": 23.48956,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eleftherotria — Vassaras, Laconia",
+        "lat": 37.17161,
+        "lng": 22.50377,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Ereithiani — Vrontados, Chios",
+        "lat": 38.41291,
+        "lng": 26.12806,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Evangelistria — Evangelismos Monastery, Ikaria",
+        "lat": 37.56958,
+        "lng": 26.00726,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Evangelistria — Evangelistria Monastery, Skiathos",
+        "lat": 39.19028,
+        "lng": 23.48047,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Faneromeni — Faneromeni Monastery, Naxos",
+        "lat": 37.14506,
+        "lng": 25.46479,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Faneromeni — Faneromeni Monastery, Salamis",
+        "lat": 37.98354,
+        "lng": 23.43597,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Faneromeni — Nea Artaki, Euboea",
+        "lat": 38.51792,
+        "lng": 23.6313,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Faneromeni — Nea Skioni, Chalkidiki",
+        "lat": 39.93567,
+        "lng": 23.55384,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Fidousa — Markopoulo, Kefalonia",
+        "lat": 38.0819,
+        "lng": 20.73447,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Finikiotissa — Chrysoupoli, Peristeri",
+        "lat": 38.02679,
+        "lng": 23.66721,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Flambouriani — Dryopida, Kythnos",
+        "lat": 37.36339,
+        "lng": 24.39842,
+        "kind": "icon"
+      },
+      {
+        "label": "Icons of the Theotokos of the Akathist, Galaktotrofousa and Tricherousa — Hilandar Monastery, Mount Athos",
+        "lat": 40.34058,
+        "lng": 24.12116,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Galatiani — Skalia, Kalymnos",
+        "lat": 37.02984,
+        "lng": 26.96829,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Gerokomitissa — Gerokomeio Monastery, Patras",
+        "lat": 38.2362,
+        "lng": 21.76495,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Gerontissa — Pantokratoros Monastery, Mount Athos",
+        "lat": 40.2836,
+        "lng": 24.26527,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Giatrissa — Giatrissa Monastery, Mani",
+        "lat": 36.84942,
+        "lng": 22.38769,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Gorgoepikoos — Docheiariou Monastery, Mount Athos",
+        "lat": 40.26682,
+        "lng": 24.1724,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Gorgoepikoos — Mandra, Attica",
+        "lat": 38.06114,
+        "lng": 23.46733,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Goumenissa — Goumenissa, Kilkis",
+        "lat": 40.94664,
+        "lng": 22.45194,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Grigorousa — Monastiraki, Athens",
+        "lat": 37.97472,
+        "lng": 23.72599,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Hodegetria — Chora, Kimolos",
+        "lat": 36.79171,
+        "lng": 24.57538,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Hozoviotissa — Hozoviotissa Monastery, Amorgos",
+        "lat": 36.83471,
+        "lng": 25.9095,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Inexhaustible Chalice\" — Vladychny Monastery, Serpukhov",
+        "lat": 54.89888,
+        "lng": 37.39872,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kakaviotissa — Thanos, Lemnos",
+        "lat": 39.86502,
+        "lng": 25.10691,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kalamiotissa — Anafi",
+        "lat": 36.34869,
+        "lng": 25.84594,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kalamou — Xanthi",
+        "lat": 41.15687,
+        "lng": 24.88545,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kalopetra — Psinthos, Rhodes",
+        "lat": 36.3318,
+        "lng": 28.06331,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kamariotissa — Kamariotissa, Samothrace",
+        "lat": 40.47529,
+        "lng": 25.47355,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kanala — Kanala, Kythnos",
+        "lat": 37.34478,
+        "lng": 24.43619,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kapnikarea — Athens",
+        "lat": 37.9764,
+        "lng": 23.72861,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kardiotissa — Agios Thomas, Heraklion",
+        "lat": 35.1532,
+        "lng": 25.03747,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kardiotissa — Kera, Lasithi",
+        "lat": 35.22448,
+        "lng": 25.46148,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Karydiani — Karydi, Lasithi",
+        "lat": 35.04286,
+        "lng": 25.5584,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kassopitra — Kassiopi, Corfu",
+        "lat": 39.79004,
+        "lng": 19.92168,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kastriani — Kea",
+        "lat": 37.66545,
+        "lng": 24.39593,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Katakekrymmeni — Larissa hill, Argos",
+        "lat": 37.63839,
+        "lng": 22.71888,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Katapoliani — Tinos",
+        "lat": 37.63072,
+        "lng": 25.0569,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kathariotissa — Kathara Monastery, Ithaca",
+        "lat": 38.39618,
+        "lng": 20.67393,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Katholiki — Afantou, Rhodes",
+        "lat": 36.28797,
+        "lng": 28.17178,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kavouradaina — Xirokampos, Leros",
+        "lat": 37.10613,
+        "lng": 26.87831,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kosmosoteira — Feres, Evros",
+        "lat": 40.894,
+        "lng": 26.17038,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Koukouzelissa — Great Lavra, Mount Athos",
+        "lat": 40.17127,
+        "lng": 24.38256,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kyra Psili — Kalymnos",
+        "lat": 36.99334,
+        "lng": 27.02517,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kyra ton Angelon — Corfu",
+        "lat": 39.62467,
+        "lng": 19.91852,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kyria ton Angelon — Kechrovouni Monastery, Tinos",
+        "lat": 37.56332,
+        "lng": 25.18224,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Lagkadiotissa — near Chalkida",
+        "lat": 38.47169,
+        "lng": 23.59941,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Laodigitria — Ano Poli, Thessaloniki",
+        "lat": 40.63749,
+        "lng": 22.9533,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Larniotissa — Karpathos",
+        "lat": 35.50145,
+        "lng": 27.23299,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Lesiniotissa — Lesini, Aetolia-Acarnania",
+        "lat": 38.45346,
+        "lng": 21.18204,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Machairiotissa — Machairas Monastery, Cyprus",
+        "lat": 34.94031,
+        "lng": 33.19066,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Makariotissa — Dombraina, Boeotia",
+        "lat": 38.29344,
+        "lng": 22.99961,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Makrini — Marathokampos, Samos",
+        "lat": 37.72693,
+        "lng": 26.60173,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Makrymalli — Makrymalli, Euboea",
+        "lat": 38.61707,
+        "lng": 23.66302,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Megali — Megali Panagia Monastery, Samos",
+        "lat": 37.6956,
+        "lng": 26.84231,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Megalochari — Panagia Evangelistria, Tinos",
+        "lat": 37.54245,
+        "lng": 25.16271,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Megalospilaiotissa — Mega Spilaio Monastery, Kalavryta",
+        "lat": 38.08949,
+        "lng": 22.17523,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Milesiotissa — Milesi, Oropos",
+        "lat": 38.28059,
+        "lng": 23.79627,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Molyvdoskepastos — Molyvdoskepastos Monastery, Konitsa",
+        "lat": 40.06619,
+        "lng": 20.58626,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Myrtidiotissa — Myrtidia Monastery, Kythira",
+        "lat": 36.24049,
+        "lng": 23.08559,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Myrtidiotissa — Naxos harbour",
+        "lat": 37.10631,
+        "lng": 25.37394,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Neamonitissa — Nea Moni, Chios",
+        "lat": 38.37426,
+        "lng": 26.05512,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Nisiotissa — Ano Meria, Folegandros",
+        "lat": 36.64144,
+        "lng": 24.86413,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Asinou — Nikitari, Cyprus",
+        "lat": 35.04626,
+        "lng": 32.97346,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Belynichi — Belynichi, Belarus",
+        "lat": 53.99822,
+        "lng": 29.70998,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Blachernae — Blachernae, Constantinople",
+        "lat": 41.03845,
+        "lng": 28.94248,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Częstochowa — Jasna Góra, Częstochowa, Poland",
+        "lat": 50.81276,
+        "lng": 19.09712,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Dovra — Dovra Monastery, Veria",
+        "lat": 40.5465,
+        "lng": 22.17724,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Elona — Elona Monastery, Kynouria",
+        "lat": 37.14567,
+        "lng": 22.76884,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Episkopi — Mesa Gonia, Santorini",
+        "lat": 36.37745,
+        "lng": 25.46402,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Filerimos — Filerimos, Ialysos, Rhodes",
+        "lat": 36.39881,
+        "lng": 28.14438,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Kipoureon — Kipoureon Monastery, Kefalonia",
+        "lat": 38.20315,
+        "lng": 20.34821,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Kleivoka — Kontovazaina, Arcadia",
+        "lat": 37.79203,
+        "lng": 21.89773,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Kozelshchyna — Kozelshchyna, Poltava Oblast",
+        "lat": 49.21361,
+        "lng": 33.84139,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Lyubech — Lyubech, Chernihiv Oblast",
+        "lat": 51.70046,
+        "lng": 30.65866,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Malevi — Malevi Monastery, Mount Parnon",
+        "lat": 37.32799,
+        "lng": 22.58213,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Menetes — Menetes, Karpathos",
+        "lat": 35.4906,
+        "lng": 27.16798,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Molcha — Molcha Monastery, Putyvl",
+        "lat": 51.32624,
+        "lng": 33.8747,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Murom — Murom",
+        "lat": 55.57929,
+        "lng": 42.05277,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Myrsinidi — Myrsinidi Monastery, Chios",
+        "lat": 38.4299,
+        "lng": 26.14098,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Napa — Ayia Napa, Famagusta",
+        "lat": 34.98924,
+        "lng": 33.99973,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Podithou — Galata, Cyprus",
+        "lat": 35.00365,
+        "lng": 32.89611,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Rovelista — Rovelista Monastery, Arta",
+        "lat": 39.21977,
+        "lng": 21.20033,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Skripou — Orchomenus, Boeotia",
+        "lat": 38.49389,
+        "lng": 22.9764,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Staraya Russa — Staraya Russa",
+        "lat": 57.98989,
+        "lng": 31.36349,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Tambov — Tambov",
+        "lat": 52.73111,
+        "lng": 41.43419,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of the Kiev Caves — Kyiv Pechersk Lavra, Kyiv",
+        "lat": 50.43415,
+        "lng": 30.55865,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Varnakova — Varnakova Monastery, Phocis",
+        "lat": 38.47448,
+        "lng": 21.96579,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Vlacherna — Vlacherna, Arta",
+        "lat": 39.17297,
+        "lng": 20.99917,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Vladimir — Church of St Nicholas in Tolmachi (Tretyakov Gallery), Moscow",
+        "lat": 55.74078,
+        "lng": 37.62032,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Volokolamsk — Joseph-Volokolamsk Monastery, Moscow Oblast",
+        "lat": 56.17226,
+        "lng": 36.09934,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Vyssiani — near Serres",
+        "lat": 41.13,
+        "lng": 23.51478,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Yakhroma — Kosmin Monastery, Vladimir Oblast",
+        "lat": 56.36271,
+        "lng": 39.99789,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Yelets (Chernigov) — Yelets Monastery, Chernihiv",
+        "lat": 51.48567,
+        "lng": 31.29527,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Zervati — Zervati, Albania",
+        "lat": 39.91754,
+        "lng": 20.28899,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Zhyrovichy — Zhyrovichy Monastery, Belarus",
+        "lat": 53.01318,
+        "lng": 25.34813,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Olympiotissa — Elassona",
+        "lat": 39.89802,
+        "lng": 22.18315,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Palaiokastritissa — Palaiokastritsa, Corfu",
+        "lat": 39.66945,
+        "lng": 19.70147,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Pammakaristos — Pammakaristos Monastery, Constantinople",
+        "lat": 41.02908,
+        "lng": 28.94641,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Panachrantos — Panachrantos Monastery, Andros",
+        "lat": 37.8005,
+        "lng": 24.90997,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Pantanassa — Arkoi",
+        "lat": 37.38464,
+        "lng": 26.74029,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Pantanassa — Chora, Sikinos",
+        "lat": 36.69597,
+        "lng": 25.11935,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Paramythia — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Paraportiani — Chora, Mykonos",
+        "lat": 37.4471,
+        "lng": 25.32571,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Paravouniotissa — Eretria, Euboea",
+        "lat": 38.39206,
+        "lng": 23.7992,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Pelekiti — Pelekiti Monastery, Pindus",
+        "lat": 39.25994,
+        "lng": 21.6884,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Perivleptos — Politika, Euboea",
+        "lat": 38.60327,
+        "lng": 23.54485,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Platanotissa — Platanotissa, Kalavryta",
+        "lat": 38.1121,
+        "lng": 22.08698,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Platytera — Corfu",
+        "lat": 39.62207,
+        "lng": 19.91037,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Politissa — Tilos",
+        "lat": 36.39926,
+        "lng": 27.39782,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Portaitissa — Iviron Monastery, Mount Athos",
+        "lat": 40.24565,
+        "lng": 24.28491,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Portiani — Milos",
+        "lat": 36.70002,
+        "lng": 24.49099,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Prousiotissa — Prousos Monastery, Evrytania",
+        "lat": 38.74942,
+        "lng": 21.65689,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Sikelia — Exo Didyma, Chios",
+        "lat": 38.26868,
+        "lng": 26.06112,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Skiadeni — Skiadi Monastery, Rhodes",
+        "lat": 36.02171,
+        "lng": 27.79459,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Soumela — Mount Vermio, Imathia",
+        "lat": 40.40997,
+        "lng": 22.1171,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Spilaiotissa — Koumbouriana, Agrafa",
+        "lat": 39.26673,
+        "lng": 21.5125,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Spiliani — Mandraki, Nisyros",
+        "lat": 36.61074,
+        "lng": 27.13081,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Stomiotissa — Stomio Monastery, Konitsa",
+        "lat": 40.01876,
+        "lng": 20.78553,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Surety of Sinners\" — Church of St Nicholas in Khamovniki, Moscow",
+        "lat": 55.73205,
+        "lng": 37.59149,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Surety of Sinners\" — Odrino, Bryansk Oblast",
+        "lat": 53.16787,
+        "lng": 35.07852,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Tenderness\" of the Pskov Caves — Pskov-Caves Monastery, Pechory",
+        "lat": 57.80998,
+        "lng": 27.61483,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Thalassini — Chora, Andros",
+        "lat": 37.83965,
+        "lng": 24.94043,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Thalassitra — Plaka, Milos",
+        "lat": 36.74546,
+        "lng": 24.4221,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Theomana — Nea Kios, Argolis",
+        "lat": 37.58831,
+        "lng": 22.74501,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Theoskepasti — Chora, Andros",
+        "lat": 37.83777,
+        "lng": 24.94037,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Theoskepasti — Imerovigli, Santorini",
+        "lat": 36.43213,
+        "lng": 25.41676,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos ton Xenon — Lefkada",
+        "lat": 38.83392,
+        "lng": 20.7062,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Apollou — Kampos, Patmos",
+        "lat": 37.35108,
+        "lng": 26.59905,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Arakos — Lagoudera, Cyprus",
+        "lat": 34.96544,
+        "lng": 33.0072,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Charou — Lipsi",
+        "lat": 37.28663,
+        "lng": 26.77924,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Geranou — Kampos, Patmos",
+        "lat": 37.3402,
+        "lng": 26.60296,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Kastrou — Castle, Leros",
+        "lat": 37.15636,
+        "lng": 26.85912,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Nikous — Merichas, Kythnos",
+        "lat": 37.41116,
+        "lng": 24.43951,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Valana — Lania, Limassol",
+        "lat": 34.8334,
+        "lng": 32.93062,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Tourliani — Ano Mera, Mykonos",
+        "lat": 37.4475,
+        "lng": 25.39193,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Trikeriotissa — Palaio Trikeri island, Pagasetic Gulf",
+        "lat": 39.16,
+        "lng": 23.07975,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Troodhitissa — Troodhitissa Monastery, Troodos",
+        "lat": 34.91234,
+        "lng": 32.83838,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Trypiti — Aigio",
+        "lat": 38.25329,
+        "lng": 22.07779,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Tsambika — Archangelos, Rhodes",
+        "lat": 36.23038,
+        "lng": 28.13486,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Unfading Rose\" — Church of Sts Constantine and Helen, Amyntaio",
+        "lat": 40.69035,
+        "lng": 21.6788,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Unfading Rose\" — Piraeus",
+        "lat": 37.93093,
+        "lng": 23.6311,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Voitheia — Frangomachalas, Chios",
+        "lat": 38.37643,
+        "lng": 26.11968,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Voitheia — University Hospital of Patras, Rio",
+        "lat": 38.29619,
+        "lng": 21.79583,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Voulkaniotissa — Voulkano Monastery, Messinia",
+        "lat": 37.17279,
+        "lng": 21.94241,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Vrontiani — Vrontas Monastery, Samos",
+        "lat": 37.77344,
+        "lng": 26.85502,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Vrysiani — Mesochori, Karpathos",
+        "lat": 35.63245,
+        "lng": 27.11009,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Ypseni — Lardos, Rhodes",
+        "lat": 36.10101,
+        "lng": 27.98193,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Ypsili — Magoulades, Corfu",
+        "lat": 39.76648,
+        "lng": 19.68501,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Zidaniotissa — Zdani, Kozani",
+        "lat": 40.09074,
+        "lng": 21.84927,
+        "kind": "icon"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Synaxis of the Theotokos Galaktotrofousa",
+        "feastDay": "January 12",
+        "location": 53
+      },
+      {
+        "label": "Synaxis of the Theotokos of the Akathist",
+        "feastDay": "January 12",
+        "location": 53
+      },
+      {
+        "label": "Synaxis of the Theotokos Paramythia",
+        "feastDay": "January 21",
+        "location": 143
+      },
+      {
+        "label": "Synaxis of the Theotokos Arkoudiotissa",
+        "feastDay": "February 2",
+        "location": 18
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysaliniotissa",
+        "feastDay": "February 2",
+        "location": 23
+      },
+      {
+        "label": "Synaxis of the Theotokos Goumenissa",
+        "feastDay": "February 2",
+        "location": 60
+      },
+      {
+        "label": "Synaxis of the Theotokos Karydiani",
+        "feastDay": "February 2",
+        "location": 74
+      },
+      {
+        "label": "Synaxis of the Theotokos Thalassitra",
+        "feastDay": "February 2",
+        "location": 164
+      },
+      {
+        "label": "Synaxis of the Sicilian Theotokos",
+        "feastDay": "February 5",
+        "location": 9
+      },
+      {
+        "label": "Synaxis of the Theotokos of Yelets (Chernigov)",
+        "feastDay": "February 5",
+        "location": 134
+      },
+      {
+        "label": "Synaxis of the Iveron Theotokos",
+        "feastDay": "February 12",
+        "location": 5
+      },
+      {
+        "label": "Synaxis of the Theotokos of Kozelshchyna",
+        "feastDay": "February 21",
+        "location": 114
+      },
+      {
+        "label": "Synaxis of the Reigning Theotokos",
+        "feastDay": "March 2",
+        "location": 8
+      },
+      {
+        "label": "Synaxis of the Theotokos of Volokolamsk",
+        "feastDay": "March 3",
+        "location": 131
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Blessed Heaven\"",
+        "feastDay": "March 6",
+        "location": 20
+      },
+      {
+        "label": "Synaxis of the Theotokos of Częstochowa",
+        "feastDay": "March 6",
+        "location": 107
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Surety of Sinners\"",
+        "feastDay": "March 7",
+        "location": 161
+      },
+      {
+        "label": "Synaxis of the Kursk Root Theotokos \"of the Sign\"",
+        "feastDay": "March 8",
+        "location": 6
+      },
+      {
+        "label": "Synaxis of the Feodorovskaya Theotokos",
+        "feastDay": "March 14",
+        "location": 4
+      },
+      {
+        "label": "Annunciation",
+        "feastDay": "March 25",
+        "location": 1
+      },
+      {
+        "label": "Synaxis of the Theotokos Evangelistria",
+        "feastDay": "March 25",
+        "location": 44
+      },
+      {
+        "label": "Synaxis of the Theotokos Evangelistria",
+        "feastDay": "March 25",
+        "location": 45
+      },
+      {
+        "label": "Synaxis of the Theotokos Megalochari",
+        "feastDay": "March 25",
+        "location": 96
+      },
+      {
+        "label": "Synaxis of the Theotokos of Kipoureon",
+        "feastDay": "March 25",
+        "location": 112
+      },
+      {
+        "label": "Synaxis of the Theotokos of Belynichi",
+        "feastDay": "April 12",
+        "location": 105
+      },
+      {
+        "label": "Synaxis of the Theotokos of Murom",
+        "feastDay": "April 12",
+        "location": 119
+      },
+      {
+        "label": "Synaxis of the Theotokos of Tambov",
+        "feastDay": "April 16",
+        "location": 126
+      },
+      {
+        "label": "Synaxis of the Maximov Theotokos",
+        "feastDay": "April 18",
+        "location": 7
+      },
+      {
+        "label": "Synaxis of the Theotokos of Molcha",
+        "feastDay": "April 24",
+        "location": 118
+      },
+      {
+        "label": "Synaxis of the Theotokos of the Kiev Caves",
+        "feastDay": "May 3",
+        "location": 127
+      },
+      {
+        "label": "Synaxis of the Theotokos of Staraya Russa",
+        "feastDay": "May 4",
+        "location": 125
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Inexhaustible Chalice\"",
+        "feastDay": "May 5",
+        "location": 64
+      },
+      {
+        "label": "Synaxis of the Theotokos of Lyubech",
+        "feastDay": "May 7",
+        "location": 115
+      },
+      {
+        "label": "Synaxis of the Theotokos of Zhyrovichy",
+        "feastDay": "May 7",
+        "location": 136
+      },
+      {
+        "label": "Commemoration of a miracle of the Theotokos Kassopitra",
+        "feastDay": "May 8",
+        "location": 75
+      },
+      {
+        "label": "Synaxis of the Theotokos Kassopitra",
+        "feastDay": "May 8",
+        "location": 75
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Tenderness\" of the Pskov Caves",
+        "feastDay": "May 21",
+        "location": 162
+      },
+      {
+        "label": "Synaxis of the Theotokos of Vladimir",
+        "feastDay": "May 21",
+        "location": 130
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Surety of Sinners\"",
+        "feastDay": "May 29",
+        "location": 160
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Axion Estin\"",
+        "feastDay": "June 11",
+        "location": 19
+      },
+      {
+        "label": "Synaxis of the Theotokos of Vladimir",
+        "feastDay": "June 23",
+        "location": 130
+      },
+      {
+        "label": "Synaxis of the Theotokos of Blachernae",
+        "feastDay": "July 2",
+        "location": 106
+      },
+      {
+        "label": "Synaxis of the Theotokos of Vlacherna",
+        "feastDay": "July 2",
+        "location": 129
+      },
+      {
+        "label": "Synaxis of the Theotokos Galaktotrofousa",
+        "feastDay": "July 3",
+        "location": 53
+      },
+      {
+        "label": "Synaxis of the Theotokos Koukouzelissa",
+        "feastDay": "July 12",
+        "location": 83
+      },
+      {
+        "label": "Synaxis of the Theotokos Tricherousa (Three-handed)",
+        "feastDay": "July 12",
+        "location": 53
+      },
+      {
+        "label": "Synaxis of the Theotokos Ambelakiotissa",
+        "feastDay": "August 15",
+        "location": 13
+      },
+      {
+        "label": "Synaxis of the Theotokos Archangeliotissa",
+        "feastDay": "August 15",
+        "location": 15
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysocheria",
+        "feastDay": "August 15",
+        "location": 24
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysokastriotissa",
+        "feastDay": "August 15",
+        "location": 25
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysoleontissa",
+        "feastDay": "August 15",
+        "location": 26
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysorrogiatissa",
+        "feastDay": "August 15",
+        "location": 29
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysoskalitissa",
+        "feastDay": "August 15",
+        "location": 30
+      },
+      {
+        "label": "Synaxis of the Theotokos Diasozousa",
+        "feastDay": "August 15",
+        "location": 31
+      },
+      {
+        "label": "Synaxis of the Theotokos Eikosifoinissa",
+        "feastDay": "August 15",
+        "location": 36
+      },
+      {
+        "label": "Synaxis of the Theotokos Ekatontapyliani",
+        "feastDay": "August 15",
+        "location": 37
+      },
+      {
+        "label": "Synaxis of the Theotokos Ereithiani",
+        "feastDay": "August 15",
+        "location": 43
+      },
+      {
+        "label": "Synaxis of the Theotokos Faneromeni",
+        "feastDay": "August 15",
+        "location": 46
+      },
+      {
+        "label": "Synaxis of the Theotokos Fidousa",
+        "feastDay": "August 15",
+        "location": 50
+      },
+      {
+        "label": "Synaxis of the Theotokos Galatiani",
+        "feastDay": "August 15",
+        "location": 54
+      },
+      {
+        "label": "Synaxis of the Theotokos Gerokomitissa",
+        "feastDay": "August 15",
+        "location": 55
+      },
+      {
+        "label": "Synaxis of the Theotokos Kalamou",
+        "feastDay": "August 15",
+        "location": 67
+      },
+      {
+        "label": "Synaxis of the Theotokos Kalopetra",
+        "feastDay": "August 15",
+        "location": 68
+      },
+      {
+        "label": "Synaxis of the Theotokos Kanala",
+        "feastDay": "August 15",
+        "location": 70
+      },
+      {
+        "label": "Synaxis of the Theotokos Kastriani",
+        "feastDay": "August 15",
+        "location": 76
+      },
+      {
+        "label": "Synaxis of the Theotokos Kavouradaina",
+        "feastDay": "August 15",
+        "location": 81
+      },
+      {
+        "label": "Synaxis of the Theotokos Kosmosoteira",
+        "feastDay": "August 15",
+        "location": 82
+      },
+      {
+        "label": "Synaxis of the Theotokos Kyra Psili",
+        "feastDay": "August 15",
+        "location": 84
+      },
+      {
+        "label": "Synaxis of the Theotokos Kyra ton Angelon",
+        "feastDay": "August 15",
+        "location": 85
+      },
+      {
+        "label": "Synaxis of the Theotokos Kyria ton Angelon",
+        "feastDay": "August 15",
+        "location": 86
+      },
+      {
+        "label": "Synaxis of the Theotokos Makrini",
+        "feastDay": "August 15",
+        "location": 93
+      },
+      {
+        "label": "Synaxis of the Theotokos Megalospilaiotissa",
+        "feastDay": "August 15",
+        "location": 97
+      },
+      {
+        "label": "Synaxis of the Theotokos Molyvdoskepastos",
+        "feastDay": "August 15",
+        "location": 99
+      },
+      {
+        "label": "Synaxis of the Theotokos Neamonitissa",
+        "feastDay": "August 15",
+        "location": 102
+      },
+      {
+        "label": "Synaxis of the Theotokos Olympiotissa",
+        "feastDay": "August 15",
+        "location": 137
+      },
+      {
+        "label": "Synaxis of the Theotokos Panachrantos",
+        "feastDay": "August 15",
+        "location": 140
+      },
+      {
+        "label": "Synaxis of the Theotokos Paraportiani",
+        "feastDay": "August 15",
+        "location": 144
+      },
+      {
+        "label": "Synaxis of the Theotokos Pelekiti",
+        "feastDay": "August 15",
+        "location": 146
+      },
+      {
+        "label": "Synaxis of the Theotokos Perivleptos",
+        "feastDay": "August 15",
+        "location": 147
+      },
+      {
+        "label": "Synaxis of the Theotokos Platytera",
+        "feastDay": "August 15",
+        "location": 149
+      },
+      {
+        "label": "Synaxis of the Theotokos Portiani",
+        "feastDay": "August 15",
+        "location": 152
+      },
+      {
+        "label": "Synaxis of the Theotokos Soumela",
+        "feastDay": "August 15",
+        "location": 156
+      },
+      {
+        "label": "Synaxis of the Theotokos Spilaiotissa",
+        "feastDay": "August 15",
+        "location": 157
+      },
+      {
+        "label": "Synaxis of the Theotokos Spiliani",
+        "feastDay": "August 15",
+        "location": 158
+      },
+      {
+        "label": "Synaxis of the Theotokos Thalassini",
+        "feastDay": "August 15",
+        "location": 163
+      },
+      {
+        "label": "Synaxis of the Theotokos Thalassitra",
+        "feastDay": "August 15",
+        "location": 164
+      },
+      {
+        "label": "Synaxis of the Theotokos Tourliani",
+        "feastDay": "August 15",
+        "location": 176
+      },
+      {
+        "label": "Synaxis of the Theotokos Troodhitissa",
+        "feastDay": "August 15",
+        "location": 178
+      },
+      {
+        "label": "Synaxis of the Theotokos Voulkaniotissa",
+        "feastDay": "August 15",
+        "location": 185
+      },
+      {
+        "label": "Synaxis of the Theotokos Ypsili",
+        "feastDay": "August 15",
+        "location": 189
+      },
+      {
+        "label": "Synaxis of the Theotokos of Dovra",
+        "feastDay": "August 15",
+        "location": 108
+      },
+      {
+        "label": "Synaxis of the Theotokos of Elona",
+        "feastDay": "August 15",
+        "location": 109
+      },
+      {
+        "label": "Synaxis of the Theotokos of Episkopi",
+        "feastDay": "August 15",
+        "location": 110
+      },
+      {
+        "label": "Synaxis of the Theotokos of Malevi",
+        "feastDay": "August 15",
+        "location": 116
+      },
+      {
+        "label": "Synaxis of the Theotokos of Menetes",
+        "feastDay": "August 15",
+        "location": 117
+      },
+      {
+        "label": "Synaxis of the Theotokos of Skripou",
+        "feastDay": "August 15",
+        "location": 124
+      },
+      {
+        "label": "Synaxis of the Theotokos of Varnakova",
+        "feastDay": "August 15",
+        "location": 128
+      },
+      {
+        "label": "Synaxis of the Theotokos of Vyssiani",
+        "feastDay": "August 15",
+        "location": 132
+      },
+      {
+        "label": "Synaxis of the Theotokos of Zervati",
+        "feastDay": "August 15",
+        "location": 135
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Apollou",
+        "feastDay": "August 15",
+        "location": 169
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Geranou",
+        "feastDay": "August 15",
+        "location": 172
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Kastrou",
+        "feastDay": "August 15",
+        "location": 173
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Nikous",
+        "feastDay": "August 15",
+        "location": 174
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Valana",
+        "feastDay": "August 15",
+        "location": 175
+      },
+      {
+        "label": "Synaxis of the Feodorovskaya Theotokos",
+        "feastDay": "August 16",
+        "location": 4
+      },
+      {
+        "label": "Synaxis of the Theotokos Agiogalousaina",
+        "feastDay": "August 23",
+        "location": 10
+      },
+      {
+        "label": "Synaxis of the Theotokos Diniou",
+        "feastDay": "August 23",
+        "location": 32
+      },
+      {
+        "label": "Synaxis of the Theotokos Faneromeni",
+        "feastDay": "August 23",
+        "location": 47
+      },
+      {
+        "label": "Synaxis of the Theotokos Faneromeni",
+        "feastDay": "August 23",
+        "location": 48
+      },
+      {
+        "label": "Synaxis of the Theotokos Faneromeni",
+        "feastDay": "August 23",
+        "location": 49
+      },
+      {
+        "label": "Synaxis of the Theotokos Flambouriani",
+        "feastDay": "August 23",
+        "location": 52
+      },
+      {
+        "label": "Synaxis of the Theotokos Katholiki",
+        "feastDay": "August 23",
+        "location": 80
+      },
+      {
+        "label": "Synaxis of the Theotokos Lesiniotissa",
+        "feastDay": "August 23",
+        "location": 90
+      },
+      {
+        "label": "Synaxis of the Theotokos Makariotissa",
+        "feastDay": "August 23",
+        "location": 92
+      },
+      {
+        "label": "Synaxis of the Theotokos Makrymalli",
+        "feastDay": "August 23",
+        "location": 94
+      },
+      {
+        "label": "Synaxis of the Theotokos Megali",
+        "feastDay": "August 23",
+        "location": 95
+      },
+      {
+        "label": "Synaxis of the Theotokos Pantanassa",
+        "feastDay": "August 23",
+        "location": 141
+      },
+      {
+        "label": "Synaxis of the Theotokos Politissa",
+        "feastDay": "August 23",
+        "location": 150
+      },
+      {
+        "label": "Synaxis of the Theotokos Prousiotissa",
+        "feastDay": "August 23",
+        "location": 153
+      },
+      {
+        "label": "Synaxis of the Theotokos Theomana",
+        "feastDay": "August 23",
+        "location": 165
+      },
+      {
+        "label": "Synaxis of the Theotokos of Elona",
+        "feastDay": "August 23",
+        "location": 109
+      },
+      {
+        "label": "Synaxis of the Theotokos of Skripou",
+        "feastDay": "August 23",
+        "location": 124
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Charou",
+        "feastDay": "August 23",
+        "location": 171
+      },
+      {
+        "label": "Synaxis of the Theotokos of Vladimir",
+        "feastDay": "August 26",
+        "location": 130
+      },
+      {
+        "label": "Synaxis of the Chernigov-Gethsemane Theotokos",
+        "feastDay": "September 1",
+        "location": 3
+      },
+      {
+        "label": "Synaxis of the Theotokos Katapoliani",
+        "feastDay": "September 1",
+        "location": 78
+      },
+      {
+        "label": "Synaxis of the Theotokos Pammakaristos",
+        "feastDay": "September 1",
+        "location": 139
+      },
+      {
+        "label": "Nativity of the Theotokos",
+        "feastDay": "September 8",
+        "location": 0
+      },
+      {
+        "label": "Synaxis of the Theotokos Arethiotissa",
+        "feastDay": "September 8",
+        "location": 16
+      },
+      {
+        "label": "Synaxis of the Theotokos Drosiani",
+        "feastDay": "September 8",
+        "location": 35
+      },
+      {
+        "label": "Synaxis of the Theotokos Eleftherotria",
+        "feastDay": "September 8",
+        "location": 39
+      },
+      {
+        "label": "Synaxis of the Theotokos Finikiotissa",
+        "feastDay": "September 8",
+        "location": 51
+      },
+      {
+        "label": "Synaxis of the Theotokos Giatrissa",
+        "feastDay": "September 8",
+        "location": 57
+      },
+      {
+        "label": "Synaxis of the Theotokos Gorgoepikoos",
+        "feastDay": "September 8",
+        "location": 59
+      },
+      {
+        "label": "Synaxis of the Theotokos Grigorousa",
+        "feastDay": "September 8",
+        "location": 61
+      },
+      {
+        "label": "Synaxis of the Theotokos Kalamiotissa",
+        "feastDay": "September 8",
+        "location": 66
+      },
+      {
+        "label": "Synaxis of the Theotokos Kardiotissa",
+        "feastDay": "September 8",
+        "location": 72
+      },
+      {
+        "label": "Synaxis of the Theotokos Kardiotissa",
+        "feastDay": "September 8",
+        "location": 73
+      },
+      {
+        "label": "Synaxis of the Theotokos Kathariotissa",
+        "feastDay": "September 8",
+        "location": 79
+      },
+      {
+        "label": "Synaxis of the Theotokos Lagkadiotissa",
+        "feastDay": "September 8",
+        "location": 87
+      },
+      {
+        "label": "Synaxis of the Theotokos Larniotissa",
+        "feastDay": "September 8",
+        "location": 89
+      },
+      {
+        "label": "Synaxis of the Theotokos Nisiotissa",
+        "feastDay": "September 8",
+        "location": 103
+      },
+      {
+        "label": "Synaxis of the Theotokos Platanotissa",
+        "feastDay": "September 8",
+        "location": 148
+      },
+      {
+        "label": "Synaxis of the Theotokos Sikelia",
+        "feastDay": "September 8",
+        "location": 154
+      },
+      {
+        "label": "Synaxis of the Theotokos Skiadeni",
+        "feastDay": "September 8",
+        "location": 155
+      },
+      {
+        "label": "Synaxis of the Theotokos Stomiotissa",
+        "feastDay": "September 8",
+        "location": 159
+      },
+      {
+        "label": "Synaxis of the Theotokos Tsambika",
+        "feastDay": "September 8",
+        "location": 180
+      },
+      {
+        "label": "Synaxis of the Theotokos Voulkaniotissa",
+        "feastDay": "September 8",
+        "location": 185
+      },
+      {
+        "label": "Synaxis of the Theotokos Vrontiani",
+        "feastDay": "September 8",
+        "location": 186
+      },
+      {
+        "label": "Synaxis of the Theotokos Vrysiani",
+        "feastDay": "September 8",
+        "location": 187
+      },
+      {
+        "label": "Synaxis of the Theotokos Zidaniotissa",
+        "feastDay": "September 8",
+        "location": 190
+      },
+      {
+        "label": "Synaxis of the Theotokos of Napa",
+        "feastDay": "September 8",
+        "location": 121
+      },
+      {
+        "label": "Synaxis of the Theotokos of Rovelista",
+        "feastDay": "September 8",
+        "location": 123
+      },
+      {
+        "label": "Synaxis of the Theotokos ton Xenon",
+        "feastDay": "September 8",
+        "location": 168
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Arakos",
+        "feastDay": "September 8",
+        "location": 170
+      },
+      {
+        "label": "Finding of the icon of the Theotokos Trikeriotissa",
+        "feastDay": "September 10",
+        "location": 177
+      },
+      {
+        "label": "Synaxis of the Theotokos Trikeriotissa",
+        "feastDay": "September 10",
+        "location": 177
+      },
+      {
+        "label": "Synaxis of the Theotokos of Skripou",
+        "feastDay": "September 10",
+        "location": 124
+      },
+      {
+        "label": "Synaxis of the Theotokos Voulkaniotissa",
+        "feastDay": "September 20",
+        "location": 185
+      },
+      {
+        "label": "Synaxis of the Theotokos Drapaniotissa",
+        "feastDay": "September 24",
+        "location": 33
+      },
+      {
+        "label": "Synaxis of the Theotokos Myrtidiotissa",
+        "feastDay": "September 24",
+        "location": 100
+      },
+      {
+        "label": "Synaxis of the Theotokos Myrtidiotissa",
+        "feastDay": "September 24",
+        "location": 101
+      },
+      {
+        "label": "Synaxis of the Theotokos of Filerimos",
+        "feastDay": "September 24",
+        "location": 111
+      },
+      {
+        "label": "Synaxis of the Theotokos of Myrsinidi",
+        "feastDay": "September 24",
+        "location": 120
+      },
+      {
+        "label": "Synaxis of the Theotokos Eleftherotria",
+        "feastDay": "October 1",
+        "location": 42
+      },
+      {
+        "label": "Synaxis of the Theotokos Gorgoepikoos",
+        "feastDay": "October 1",
+        "location": 58
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Tenderness\" of the Pskov Caves",
+        "feastDay": "October 7",
+        "location": 162
+      },
+      {
+        "label": "Synaxis of the Iveron Theotokos",
+        "feastDay": "October 12",
+        "location": 5
+      },
+      {
+        "label": "Synaxis of the Theotokos Eleftherotria",
+        "feastDay": "October 12",
+        "location": 41
+      },
+      {
+        "label": "Synaxis of the Theotokos of Yakhroma",
+        "feastDay": "October 14",
+        "location": 133
+      },
+      {
+        "label": "Synaxis of the Theotokos Machairiotissa",
+        "feastDay": "October 18",
+        "location": 91
+      },
+      {
+        "label": "Synaxis of the Theotokos Eleftherotria",
+        "feastDay": "October 28",
+        "location": 38
+      },
+      {
+        "label": "Synaxis of the Theotokos Eleftherotria",
+        "feastDay": "October 28",
+        "location": 40
+      },
+      {
+        "label": "Entry of the Theotokos into the Temple",
+        "feastDay": "November 21"
+      },
+      {
+        "label": "Synaxis of the Theotokos Archangeliotissa",
+        "feastDay": "November 21",
+        "location": 15
+      },
+      {
+        "label": "Synaxis of the Theotokos Chaviara",
+        "feastDay": "November 21",
+        "location": 21
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysopolitissa",
+        "feastDay": "November 21",
+        "location": 28
+      },
+      {
+        "label": "Synaxis of the Theotokos Eikosifoinissa",
+        "feastDay": "November 21",
+        "location": 36
+      },
+      {
+        "label": "Synaxis of the Theotokos Hodegetria",
+        "feastDay": "November 21",
+        "location": 62
+      },
+      {
+        "label": "Synaxis of the Theotokos Hozoviotissa",
+        "feastDay": "November 21",
+        "location": 63
+      },
+      {
+        "label": "Synaxis of the Theotokos Kapnikarea",
+        "feastDay": "November 21",
+        "location": 71
+      },
+      {
+        "label": "Synaxis of the Theotokos Kassopitra",
+        "feastDay": "November 21",
+        "location": 75
+      },
+      {
+        "label": "Synaxis of the Theotokos Katakekrymmeni",
+        "feastDay": "November 21",
+        "location": 77
+      },
+      {
+        "label": "Synaxis of the Theotokos Katapoliani",
+        "feastDay": "November 21",
+        "location": 78
+      },
+      {
+        "label": "Synaxis of the Theotokos Koukouzelissa",
+        "feastDay": "November 21",
+        "location": 83
+      },
+      {
+        "label": "Synaxis of the Theotokos Machairiotissa",
+        "feastDay": "November 21",
+        "location": 91
+      },
+      {
+        "label": "Synaxis of the Theotokos Milesiotissa",
+        "feastDay": "November 21",
+        "location": 98
+      },
+      {
+        "label": "Synaxis of the Theotokos Nisiotissa",
+        "feastDay": "November 21",
+        "location": 103
+      },
+      {
+        "label": "Synaxis of the Theotokos of Elona",
+        "feastDay": "November 21",
+        "location": 109
+      },
+      {
+        "label": "Synaxis of the Theotokos Gerontissa",
+        "feastDay": "December 2",
+        "location": 56
+      },
+      {
+        "label": "Synaxis of the Theotokos",
+        "feastDay": "December 26"
+      },
+      {
+        "label": "Synaxis of the Theotokos Alexiotissa",
+        "feastDay": "December 26",
+        "location": 12
+      },
+      {
+        "label": "Synaxis of the Theotokos Antivouniotissa",
+        "feastDay": "December 26",
+        "location": 14
+      },
+      {
+        "label": "Synaxis of the Theotokos Nisiotissa",
+        "feastDay": "December 26",
+        "location": 103
+      },
+      {
+        "label": "Synaxis of the Theotokos Theoskepasti",
+        "feastDay": "December 26",
+        "location": 167
+      },
+      {
+        "label": "Synaxis of the Theotokos Pantanassa",
+        "paschaOffset": -42,
+        "location": 142
+      },
+      {
+        "label": "Synaxis of the Theotokos Tsambika",
+        "paschaOffset": -28,
+        "location": 180
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Unfading Rose\"",
+        "paschaOffset": -16,
+        "location": 182
+      },
+      {
+        "label": "Synaxis of the Theotokos Akathi",
+        "paschaOffset": -16,
+        "location": 11
+      },
+      {
+        "label": "Synaxis of the Theotokos Theoskepasti",
+        "paschaOffset": -16,
+        "location": 166
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Unfading Rose\"",
+        "paschaOffset": -14,
+        "location": 181
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Axion Estin\"",
+        "paschaOffset": 1,
+        "location": 19
+      },
+      {
+        "label": "Synaxis of the Iveron Theotokos",
+        "paschaOffset": 2,
+        "location": 5
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Dread Protection\"",
+        "paschaOffset": 2,
+        "location": 34
+      },
+      {
+        "label": "Synaxis of the Theotokos Kakaviotissa",
+        "paschaOffset": 2,
+        "location": 65
+      },
+      {
+        "label": "Synaxis of the Theotokos Portaitissa",
+        "paschaOffset": 2,
+        "location": 151
+      },
+      {
+        "label": "Synaxis of the Theotokos Tsambika",
+        "paschaOffset": 2,
+        "location": 180
+      },
+      {
+        "label": "Synaxis of the Theotokos of Asinou",
+        "paschaOffset": 2,
+        "location": 104
+      },
+      {
+        "label": "Synaxis of the Theotokos of Podithou",
+        "paschaOffset": 2,
+        "location": 122
+      },
+      {
+        "label": "Synaxis of the Theotokos Ypseni",
+        "paschaOffset": 3,
+        "location": 188
+      },
+      {
+        "label": "Synaxis of the Theotokos Kamariotissa",
+        "paschaOffset": 4,
+        "location": 69
+      },
+      {
+        "label": "Synaxis of the Theotokos Argokoiliotissa",
+        "paschaOffset": 5,
+        "location": 17
+      },
+      {
+        "label": "Synaxis of the Theotokos Kalopetra",
+        "paschaOffset": 5,
+        "location": 68
+      },
+      {
+        "label": "Synaxis of the Theotokos Laodigitria",
+        "paschaOffset": 5,
+        "location": 88
+      },
+      {
+        "label": "Synaxis of the Theotokos Palaiokastritissa",
+        "paschaOffset": 5,
+        "location": 138
+      },
+      {
+        "label": "Synaxis of the Theotokos Spilaiotissa",
+        "paschaOffset": 5,
+        "location": 157
+      },
+      {
+        "label": "Synaxis of the Theotokos Trypiti",
+        "paschaOffset": 5,
+        "location": 179
+      },
+      {
+        "label": "Synaxis of the Theotokos of Filerimos",
+        "paschaOffset": 5,
+        "location": 111
+      },
+      {
+        "label": "Synaxis of the Theotokos of Kleivoka",
+        "paschaOffset": 5,
+        "location": 113
+      },
+      {
+        "label": "Synaxis of the Theotokos of Vyssiani",
+        "paschaOffset": 5,
+        "location": 132
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysafitissa",
+        "paschaOffset": 8,
+        "location": 22
+      },
+      {
+        "label": "Synaxis of the Theotokos Paravouniotissa",
+        "paschaOffset": 8,
+        "location": 145
+      },
+      {
+        "label": "Synaxis of the Theotokos Voitheia",
+        "paschaOffset": 8,
+        "location": 183
+      },
+      {
+        "label": "Synaxis of the Theotokos Voitheia",
+        "paschaOffset": 8,
+        "location": 184
+      },
+      {
+        "label": "Synaxis of the Theotokos Chrysopigi",
+        "paschaOffset": 39,
+        "location": 27
+      },
+      {
+        "label": "Synaxis of the Theotokos Perivleptos",
+        "paschaOffset": 50,
+        "location": 147
       }
     ]
   },

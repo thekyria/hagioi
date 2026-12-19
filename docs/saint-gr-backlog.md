@@ -59,8 +59,8 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 | Status | Entries |
 |---|---|
-| mapped | 861 |
-| new | 1609 |
+| mapped | 1088 |
+| new | 1382 |
 | same name, other date | 1798 |
 | same date+name | 163 |
 | **total** | **4431** |
@@ -75,4 +75,4 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 | Commemoration (other) | 25 |
 | Feast of the Lord | 19 |
 
-175 entries are movable feasts.
+183 entries are movable feasts.

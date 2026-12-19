@@ -115,7 +115,7 @@ const STRINGS = {
         // secondary feast(s) tied to the place whose marker was opened
         'saint.feastHere': 'Feast at this place: {feasts}',
         // folded list of many secondary feasts (always more than five)
-        'saint.otherFeastsCount': 'Also commemorated on {count} other days',
+        'saint.otherFeastsCount': '{count} other commemorations',
         'kinds.heading': 'Show on the map',
         'kinds.life': 'Places from their lives',
         'kinds.relics': 'Relics',
@@ -213,7 +213,7 @@ const STRINGS = {
         'feast.other': '{label} ({date})',
         'saint.otherFeasts': 'Τιμάται επίσης: {feasts}',
         'saint.feastHere': 'Εορτή σε αυτόν τον τόπο: {feasts}',
-        'saint.otherFeastsCount': 'Τιμάται επίσης σε {count} ακόμη ημέρες',
+        'saint.otherFeastsCount': '{count} ακόμη εορτές',
         'kinds.heading': 'Εμφάνιση στον χάρτη',
         'kinds.life': 'Τόποι από τη ζωή τους',
         'kinds.relics': 'Λείψανα',
