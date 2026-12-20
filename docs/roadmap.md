@@ -218,3 +218,19 @@ The next 100 entries of the same seeded shuffle, plus 7 with garbled "companion"
 - **Coordinates:** Sebaste (Sivas) was placed about 70 km north-east of the city in 5 entries and Tamasos in Cyprus about 18 km south of it in 2; both now use the same point as the other entries for those places.
 - **Left open:** Shushanik (August 28 in johnsanidopoulos; October 17 in OCA and Wikipedia). Sidonia and Mirian of Georgia are on October 14, the new-style date of October 1, unlike other Georgian saints. Barbara the nun (July 18, OCA) is on a different day from Elizabeth (July 5), with whom she is commemorated. Peter Chrysologus (December 2) and Benedict of Aniane (February 11) have no Orthodox source for their dates. Gregory of Narek is an Armenian Apostolic saint, outside the Eastern Orthodox calendar: a scope question.
 - **Estimate:** 17 of the 100 random entries (17%) had a real error, more than the 10% of the first sample. Together that is 22 of 150 (about 15%), so roughly 55 more may remain in the about 375 unlinked entries not yet checked.
+
+### Audit pass 2
+
+The next 100 entries of the shuffle, checked the same way. Most are Western, Irish, Welsh and Russian saints whose dates and bios match Wikipedia and OCA.
+
+- **Removed (2):** "St. Theodoulos of Thassos" (August 24) and "St. Nectarios of Bistrița" (December 1): no source found for either, and both bios were vague.
+- **Fixed:**
+  - Cyprian of Carthage: September 2 → August 31 (OCA, Wikipedia).
+  - Acepsimas of Persia: April 22 → November 3, now with the priest Joseph and the deacon Aeithalas as on saint.gr (2869) and OCA. The bio called him over a hundred years old (OCA: eighty); the sources disagree on how each died, so that is left out.
+  - Nicetas of Remesiana: January 24 → June 22 (OCA, Wikipedia).
+  - Longinus of Koryazhma: February 16 → February 10 (OCA, Russian Wikipedia).
+  - Irinej of Bačka (was "of Novi Sad"): November 22 → March 24, the Julian day of his feast (Serbian Wikipedia; he died in April 1955). The bio said he was persecuted for opposing fascist occupation; during the Hungarian occupation he had Serbian children released from the Šarvar camp, and it was the communist authorities who held him under house arrest afterwards (Serbian and Russian Wikipedia). Glorified in 2022.
+- **Date convention:** Aristobulus March 16 → March 15 (saint.gr 63 and Wikipedia; OCA follows the Russian March 16). Mirian of Georgia October 14 → October 1 (OCA), since October 14 is the new-style date of the same feast; this settles one of pass 1's open items. Sidonia stays on October 14 for now: her own feast day isn't given by any source found.
+- **Linked to saint.gr:** Joachim and Anna (994), the Maccabean Martyrs (2180), Aristobulus (63), Acepsimas (2869). 2871 (Acepsimas the hermit of Cyrrhus, a different saint) set to `null`.
+- **Left open:** Denis of Paris (October 3; Wikipedia gives October 9) shares the day with `dionysius-the-areopagite`, whose entry already places his martyrdom in Paris, following the Greek tradition that they are one person. Whether hagioi keeps both is a judgment call.
+- **Estimate:** 7 of 100 had a real error (plus 2 date-convention changes). Over the 250 entries checked so far that is 29 (about 12%), so perhaps 30 more remain in the 274 unlinked entries not yet checked.

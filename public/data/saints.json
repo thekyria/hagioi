@@ -273,11 +273,11 @@
   },
   {
     "id": "acepsimas-of-persia",
-    "name": "St. Acepsimas of Persia",
-    "feastDay": "April 22",
-    "title": "Hieromartyr",
+    "name": "Sts. Acepsimas, Joseph and Aeithalas",
+    "feastDay": "November 3",
+    "title": "Hieromartyrs",
     "icon": "acepsimas-of-persia.jpg",
-    "bio": "A Persian bishop martyred at over one hundred years old during a wave of persecution under Shapur II.",
+    "bio": "Acepsimas, an aged bishop, the priest Joseph and the deacon Aeithalas, clergy martyred in Persia in the 4th century during the persecution of Shapur II after refusing to worship the Persian gods.",
     "locations": [
       {
         "label": "Place of martyrdom — Persia",
@@ -2715,7 +2715,7 @@
   {
     "id": "apostle-aristobulus",
     "name": "Apostle Aristobulus of Britain",
-    "feastDay": "March 16",
+    "feastDay": "March 15",
     "title": "Apostle of the Seventy, Bishop of Britain",
     "icon": "apostle-aristobulus.jpg",
     "bio": "Greeted by St. Paul in his Epistle to the Romans, he was, according to Byzantine tradition, ordained bishop by St. Barnabas and sent to preach in Britain, where he reposed.",
@@ -5977,7 +5977,7 @@
   {
     "id": "cyprian-of-carthage",
     "name": "St. Cyprian of Carthage",
-    "feastDay": "September 2",
+    "feastDay": "August 31",
     "title": "Hieromartyr",
     "icon": "cyprian-of-carthage.jpg",
     "bio": "Bishop of Carthage martyred under Emperor Valerian, celebrated for his writings on Church unity.",
@@ -12497,14 +12497,14 @@
   },
   {
     "id": "irinej-of-backa",
-    "name": "St. Irinej of Novi Sad",
-    "feastDay": "November 22",
+    "name": "St. Irinej of Bačka",
+    "feastDay": "March 24",
     "title": "Bishop and Confessor",
     "icon": "irinej-of-backa.jpg",
-    "bio": "A twentieth-century Serbian bishop imprisoned and persecuted for defending the Church against fascist occupation.",
+    "bio": "Bishop of Bačka, seated in Novi Sad, from 1922. During the Hungarian occupation in the Second World War he had Serbian children and mothers released from the camp at Šarvar and sheltered in his diocese. After the war the communist authorities kept him under house arrest for seventeen months; he died in Novi Sad in 1955 and was glorified as a confessor in 2022.",
     "locations": [
       {
-        "label": "Ministry — Novi Sad",
+        "label": "Episcopal see and repose — Novi Sad",
         "lat": 45.2671,
         "lng": 19.8335
       }
@@ -15392,7 +15392,7 @@
   {
     "id": "longin-of-koryazhma",
     "name": "St. Longinus of Koryazhma",
-    "feastDay": "February 16",
+    "feastDay": "February 10",
     "title": "Monastic Founder",
     "icon": "longin-of-koryazhma.jpg",
     "bio": "Founder of a monastery at the confluence of the Koryazhma and Vychegda rivers, known for humility and labor.",
@@ -19977,7 +19977,7 @@
   {
     "id": "mirian-of-georgia",
     "name": "St. Mirian III of Georgia",
-    "feastDay": "October 14",
+    "feastDay": "October 1",
     "title": "King, Equal-to-the-Apostles",
     "icon": "mirian-of-georgia.jpg",
     "bio": "The first Christian king of Iberia (Georgia), converted through the preaching of St. Nino in the fourth century.",
@@ -20541,21 +20541,6 @@
     ]
   },
   {
-    "id": "nectarie-of-bistrita",
-    "name": "St. Nectarios of Bistrița",
-    "feastDay": "December 1",
-    "title": "Bishop",
-    "icon": "nectarie-of-bistrita.jpg",
-    "bio": "A Moldavian bishop and monastic founder known for his defense of Orthodoxy against Latin pressure in the region.",
-    "locations": [
-      {
-        "label": "Monastery — Bistrița, Moldavia",
-        "lat": 47.1,
-        "lng": 26.3833
-      }
-    ]
-  },
-  {
     "id": "nectarius-of-constantinople",
     "name": "St. Nectarius of Constantinople",
     "feastDay": "October 11",
@@ -20834,7 +20819,7 @@
   {
     "id": "nicetas-of-remesiana",
     "name": "St. Nicetas of Remesiana",
-    "feastDay": "January 24",
+    "feastDay": "June 22",
     "title": "Bishop, Missionary",
     "icon": "nicetas-of-remesiana.jpg",
     "bio": "Balkan bishop and missionary credited with evangelizing the Dacians and possibly composing the Te Deum hymn.",
@@ -28191,21 +28176,6 @@
         "label": "Ministry — Cyrenia, Cyprus",
         "lat": 35.3417,
         "lng": 33.3167
-      }
-    ]
-  },
-  {
-    "id": "theodoulos-of-thassos",
-    "name": "St. Theodoulos of Thassos",
-    "feastDay": "August 24",
-    "title": "Ascetic",
-    "icon": "theodoulos-of-thassos.jpg",
-    "bio": "A hermit-monk of the Thassos region revered locally for miracles of healing granted through prayer at his hermitage.",
-    "locations": [
-      {
-        "label": "Hermitage — Thassos",
-        "lat": 40.75,
-        "lng": 24.7
       }
     ]
   },
