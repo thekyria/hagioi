@@ -565,21 +565,6 @@
     ]
   },
   {
-    "id": "agapius-of-caesarea",
-    "name": "St. Agapius of Caesarea",
-    "feastDay": "November 20",
-    "title": "Martyr",
-    "icon": "agapius-of-caesarea.jpg",
-    "bio": "A Palestinian martyr thrown to wild beasts at Caesarea after years of imprisonment during the Diocletianic persecution.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Caesarea Maritima",
-        "lat": 32.5,
-        "lng": 34.8908
-      }
-    ]
-  },
-  {
     "id": "agafangel-of-yaroslavl",
     "name": "St. Agathangel of Yaroslavl, Confessor",
     "feastDay": "October 3",
@@ -2000,16 +1985,21 @@
   },
   {
     "id": "angelis-argyros-and-companions",
-    "name": "Sts. Angelis, Manuel and Companions of Chios",
-    "feastDay": "May 3",
-    "title": "Martyrs",
+    "name": "Sts. Angelis, Manuel, George and Nicholas of Melambes",
+    "feastDay": "October 28",
+    "title": "New Martyrs",
     "icon": "angelis-argyros-and-companions.jpg",
-    "bio": "A group of Chian laymen martyred together for their steadfast confession of the Orthodox faith under Ottoman rule.",
+    "bio": "Four married men of one family from the village of Melambes near Rethymno, who outwardly lived as Muslims while secretly keeping the Christian faith. After fighting in the Greek War of Independence they openly declared themselves Christians, and refusing to return to Islam they were beheaded at the Great Gate of Rethymno on 28 October 1824. Their skulls are kept in the church of the Four Martyrs in Rethymno.",
     "locations": [
       {
-        "label": "Place of martyrdom — Chios",
-        "lat": 38.3667,
-        "lng": 26.1333
+        "label": "Home village — Melambes, Crete",
+        "lat": 35.1272,
+        "lng": 24.653
+      },
+      {
+        "label": "Place of martyrdom — Great Gate, Rethymno",
+        "lat": 35.3672,
+        "lng": 24.4744
       }
     ]
   },
@@ -3485,8 +3475,8 @@
     "locations": [
       {
         "label": "Place of martyrdom — Sebaste, Armenia",
-        "lat": 40.0167,
-        "lng": 37.75
+        "lat": 39.7477,
+        "lng": 37.0179
       }
     ]
   },
@@ -4290,21 +4280,6 @@
     ]
   },
   {
-    "id": "veniamin-of-irkutsk",
-    "name": "St. Benjamin of Irkutsk, Apostle of Alaska",
-    "feastDay": "February 6",
-    "title": "Missionary Bishop",
-    "icon": "veniamin-of-irkutsk.jpg",
-    "bio": "A nineteenth-century missionary bishop who evangelized the Aleutian Islands and coastal Alaska with tireless zeal.",
-    "locations": [
-      {
-        "label": "Missionary field — Aleutian Islands, Alaska",
-        "lat": 52,
-        "lng": -176
-      }
-    ]
-  },
-  {
     "id": "veniamin-of-petrograd",
     "name": "St. Benjamin of Petrograd",
     "feastDay": "July 31",
@@ -4411,6 +4386,21 @@
         "label": "Monastery — Clynnog Fawr",
         "lat": 53.0219,
         "lng": -4.3664
+      }
+    ]
+  },
+  {
+    "id": "queen-ketevan-companion-elizbar",
+    "name": "Sts. Bidzina, Shalva and Elizbar of Georgia",
+    "feastDay": "September 18",
+    "title": "Martyrs",
+    "icon": "queen-ketevan-companion-elizbar.jpg",
+    "bio": "Georgian princes who in 1659 led an uprising in Kakheti against the Persian-appointed governor and the Turkic tribes settled there. Summoned to Persia by Shah Abbas II, they refused to renounce Christ and were tortured to death.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688
       }
     ]
   },
@@ -5276,21 +5266,6 @@
         "label": "Episcopal see and repose — Aquileia",
         "lat": 45.7697,
         "lng": 13.3703
-      }
-    ]
-  },
-  {
-    "id": "chrysanthos-of-cyprus",
-    "name": "St. Chrysanthos, New Martyr of Cyprus",
-    "feastDay": "September 8",
-    "title": "Martyr",
-    "icon": "chrysanthos-of-cyprus.jpg",
-    "bio": "A Cypriot new martyr executed by Ottoman authorities for openly reaffirming his Christian faith after a false accusation.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Cyprus",
-        "lat": 35.1264,
-        "lng": 33.4299
       }
     ]
   },
@@ -6738,11 +6713,16 @@
   {
     "id": "demetrios-of-chios",
     "name": "St. Demetrius of Chios, New Martyr",
-    "feastDay": "May 21",
+    "feastDay": "January 29",
     "title": "Martyr",
     "icon": "demetrios-of-chios.jpg",
-    "bio": "An eighteenth-century Chian martyred in Constantinople for openly renouncing a forced conversion to Islam.",
+    "bio": "Born on Chios in 1780, he worked as a young man for his merchant brother in Constantinople. After denying his faith to marry a Muslim woman, he soon repented, escaped and openly confessed Christ before the Turkish authorities; refusing every offer to save himself, he was beheaded in Constantinople in 1802.",
     "locations": [
+      {
+        "label": "Birthplace — Chios",
+        "lat": 38.3667,
+        "lng": 26.1333
+      },
       {
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
@@ -7335,7 +7315,7 @@
   {
     "id": "dorotheus-of-gaza-companion",
     "name": "St. Dositheus of Gaza",
-    "feastDay": "February 19",
+    "feastDay": "August 13",
     "title": "Ascetic",
     "icon": "dorotheus-of-gaza-companion.jpg",
     "bio": "A young disciple of St. Dorotheos of Gaza celebrated for his rapid spiritual growth through humble obedience before an early death.",
@@ -7394,21 +7374,6 @@
         "label": "Principality and burial — Pskov",
         "lat": 57.8221,
         "lng": 28.3297
-      }
-    ]
-  },
-  {
-    "id": "drosis-of-antioch",
-    "name": "St. Drosis of Antioch",
-    "feastDay": "September 22",
-    "title": "Martyr",
-    "icon": "drosis-of-antioch.jpg",
-    "bio": "Daughter of Emperor Trajan who secretly buried martyrs and was burned alive when her faith was discovered.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Antioch",
-        "lat": 36.2021,
-        "lng": 36.1603
       }
     ]
   },
@@ -7906,21 +7871,6 @@
         "label": "Convent — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
-      }
-    ]
-  },
-  {
-    "id": "queen-ketevan-companion-elizbar",
-    "name": "St. Elizbar of Ksani",
-    "feastDay": "September 21",
-    "title": "Martyr",
-    "icon": "queen-ketevan-companion-elizbar.jpg",
-    "bio": "A Georgian duke martyred with his companion Shalva by Shah Abbas of Persia for refusing to convert to Islam.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Persia",
-        "lat": 32.4279,
-        "lng": 53.688
       }
     ]
   },
@@ -8484,8 +8434,8 @@
     "locations": [
       {
         "label": "Place of martyrdom — Sebaste, Armenia",
-        "lat": 40.0167,
-        "lng": 37.75
+        "lat": 39.7477,
+        "lng": 37.0179
       }
     ]
   },
@@ -11356,8 +11306,8 @@
     "locations": [
       {
         "label": "Ministry — Tamassus, Cyprus",
-        "lat": 34.8667,
-        "lng": 33.2333
+        "lat": 35.0297,
+        "lng": 33.2443
       }
     ]
   },
@@ -12816,21 +12766,6 @@
     ]
   },
   {
-    "id": "john-of-rila-companion-ivan",
-    "name": "St. Ivan of Rila's Disciple Luke",
-    "feastDay": "March 18",
-    "title": "Monk",
-    "icon": "john-of-rila-companion-ivan.jpg",
-    "bio": "A disciple of St. John of Rila who helped preserve the hesychast tradition of the Rila wilderness after his teacher's repose.",
-    "locations": [
-      {
-        "label": "Monastery — Rila",
-        "lat": 42.1339,
-        "lng": 23.34
-      }
-    ]
-  },
-  {
     "id": "jacob-netsvetov",
     "name": "St. Jacob Netsvetov",
     "feastDay": "July 26",
@@ -13183,21 +13118,6 @@
     ]
   },
   {
-    "id": "joasaph-of-tver",
-    "name": "St. Joasaph, Bishop of Tver",
-    "feastDay": "July 10",
-    "title": "Bishop",
-    "icon": "joasaph-of-tver.jpg",
-    "bio": "A medieval bishop of Tver remembered in the Russian Church calendar for his pastoral diligence and piety.",
-    "locations": [
-      {
-        "label": "Ministry — Tver",
-        "lat": 56.8587,
-        "lng": 35.9176
-      }
-    ]
-  },
-  {
     "id": "job-of-anzer",
     "name": "St. Job of Anzer",
     "feastDay": "March 6",
@@ -13403,21 +13323,6 @@
         "label": "Archbishopric — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
-      }
-    ]
-  },
-  {
-    "id": "chrysostom-of-etna",
-    "name": "St. John Chrysostom, New Confessor of Etna",
-    "feastDay": "September 25",
-    "title": "Bishop",
-    "icon": "chrysostom-of-etna.jpg",
-    "bio": "A twentieth-century American hierarch remembered for his defense of the traditional Orthodox calendar and ascetic life.",
-    "locations": [
-      {
-        "label": "Ministry — Etna, California",
-        "lat": 41.446,
-        "lng": -122.8567
       }
     ]
   },
@@ -16340,8 +16245,8 @@
     "locations": [
       {
         "label": "Place of martyrdom — Sebaste, Armenia",
-        "lat": 40.0167,
-        "lng": 37.75
+        "lat": 39.7477,
+        "lng": 37.0179
       }
     ]
   },
@@ -16771,21 +16676,6 @@
       {
         "label": "Translation of relics to Constantinople, with those of St. Lazarus",
         "feastDay": "May 4"
-      }
-    ]
-  },
-  {
-    "id": "mary-of-cappadocia",
-    "name": "St. Mary of Cappadocia, Grandmother of Basil",
-    "feastDay": "May 30",
-    "title": "Righteous",
-    "icon": "mary-of-cappadocia.jpg",
-    "bio": "Grandmother of St. Basil the Great who preserved the faith through the persecutions of Galerius and Licinius in Pontus.",
-    "locations": [
-      {
-        "label": "Estate — Pontus",
-        "lat": 40.9,
-        "lng": 36
       }
     ]
   },
@@ -20153,15 +20043,21 @@
   {
     "id": "mnason-of-cyprus",
     "name": "St. Mnason of Cyprus",
-    "feastDay": "October 24",
+    "feastDay": "October 19",
     "title": "Bishop",
     "icon": "mnason-of-cyprus.jpg",
-    "bio": "An early disciple mentioned in the Acts of the Apostles as an old disciple who hosted St. Paul in Jerusalem.",
+    "bio": "A Cypriot from Tamasos, named in the Acts of the Apostles as an 'old disciple' with whom St. Paul and his companions were to lodge on their way up to Jerusalem. Tradition holds that he became a bishop in Cyprus.",
     "locations": [
       {
-        "label": "Birthplace — Cyprus",
-        "lat": 35.1264,
-        "lng": 33.4299
+        "label": "Birthplace — Tamasos, Cyprus",
+        "lat": 35.0297,
+        "lng": 33.2443
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "October 18"
       }
     ]
   },
@@ -20541,7 +20437,7 @@
   {
     "id": "naucratius-of-cappadocia",
     "name": "St. Naucratius of Cappadocia",
-    "feastDay": "January 9",
+    "feastDay": "June 8",
     "title": "Ascetic",
     "icon": "naucratius-of-cappadocia.jpg",
     "bio": "A brother of St. Basil the Great who withdrew to a life of solitary asceticism and care for the poor before his early death.",
@@ -20968,15 +20864,20 @@
   {
     "id": "john-the-almoner-companion",
     "name": "St. Nicetas the Patrician",
-    "feastDay": "October 6",
+    "feastDay": "October 13",
     "title": "Confessor",
     "icon": "john-the-almoner-companion.jpg",
-    "bio": "A ninth-century Byzantine patrician and monastic confessor who suffered exile for opposing iconoclasm.",
+    "bio": "Born in Paphlagonia, he served at the imperial court under Empress Irene, who made him a patrician. He later became a monk in Constantinople, but when the iconoclast emperor Theophilus persecuted the monks he refused communion with the iconoclasts and spent his last years moving from place to place; he died in the 830s.",
     "locations": [
       {
-        "label": "Exile — Chersonesus",
-        "lat": 44.6,
-        "lng": 33.5
+        "label": "Birthplace — Paphlagonia",
+        "lat": 41.5,
+        "lng": 33
+      },
+      {
+        "label": "Monastery — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -21215,21 +21116,6 @@
         "label": "Monastic life — Kiev Caves Lavra",
         "lat": 50.4344,
         "lng": 30.5575
-      }
-    ]
-  },
-  {
-    "id": "nicholas-the-new-of-karamania",
-    "name": "St. Nicholas the New of Karamania",
-    "feastDay": "September 14",
-    "title": "Martyr",
-    "icon": "nicholas-the-new-of-karamania.jpg",
-    "bio": "A layman of Karamania (Cappadocia) martyred at Prusa for refusing to abandon his Christian faith.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Prusa (Bursa)",
-        "lat": 40.1826,
-        "lng": 29.0665
       }
     ]
   },
@@ -21839,8 +21725,8 @@
     "locations": [
       {
         "label": "Ascetic life — Tamassos, Cyprus",
-        "lat": 34.8667,
-        "lng": 33.2333
+        "lat": 35.0297,
+        "lng": 33.2443
       }
     ]
   },
@@ -22144,8 +22030,8 @@
     "locations": [
       {
         "label": "Place of martyrdom — Sebaste, Armenia",
-        "lat": 40.0167,
-        "lng": 37.75
+        "lat": 39.7477,
+        "lng": 37.0179
       }
     ]
   },
@@ -22981,10 +22867,10 @@
   {
     "id": "john-the-russian-companion-paul",
     "name": "St. Paul the Russian, New Martyr",
-    "feastDay": "March 4",
+    "feastDay": "April 3",
     "title": "Martyr",
     "icon": "john-the-russian-companion-paul.jpg",
-    "bio": "A Russian soldier captured by Ottoman forces and martyred at Constantinople for refusing to renounce Christ.",
+    "bio": "Taken captive as a boy by Tatar raiders, he was bought by a Christian of Constantinople who later set him free, and he married there. Suffering from epilepsy, he cried out during a fit that he was a Muslim; brought before the Grand Vizier, he confessed Christ, encouraged by his wife, and was beheaded at the Hippodrome on Good Friday 1683.",
     "locations": [
       {
         "label": "Place of martyrdom — Constantinople",
@@ -23327,15 +23213,21 @@
   {
     "id": "peter-of-atroa",
     "name": "St. Peter of Atroa",
-    "feastDay": "January 1",
+    "feastDay": "January 3",
     "title": "Venerable, Wonderworker",
     "icon": "peter-of-atroa.jpg",
-    "bio": "Born near Ephesus in 773, he became a monk on Mount Olympus in Bithynia under St. Paul of Crypta and restored the monastery of St. Zacharias at Atroa. Persecuted by the iconoclasts, he moved from place to place, working many miracles of healing, and died in 837.",
+    "bio": "Born near Ephesus in 773, he became a monk as a young man under the hermit Paul and succeeded him as abbot of the monastery of St. Zacharias at Atroa, near Mount Olympus in Bithynia. Driven from place to place by the iconoclast persecution, he became known for many miracles of healing, and died in 837.",
     "locations": [
       {
         "label": "Monk — Mount Olympus of Bithynia (Uludağ)",
         "lat": 40.07,
         "lng": 29.22
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "September 13"
       }
     ]
   },
@@ -23436,8 +23328,8 @@
     "locations": [
       {
         "label": "Ministry — Sebaste, Armenia",
-        "lat": 40.0167,
-        "lng": 37.75
+        "lat": 39.7477,
+        "lng": 37.0179
       }
     ]
   },
@@ -25617,21 +25509,6 @@
       {
         "label": "Uncovering of relics at Sarov",
         "feastDay": "July 19"
-      }
-    ]
-  },
-  {
-    "id": "john-maximovitch-companion-seraphim-shanghai",
-    "name": "St. Seraphim of Shanghai's Companion Ionna",
-    "feastDay": "October 4",
-    "title": "Righteous",
-    "icon": "john-maximovitch-companion-seraphim-shanghai.jpg",
-    "bio": "A laywoman associated with the Shanghai Orthodox community under the care of St. John Maximovitch during the Chinese Civil War.",
-    "locations": [
-      {
-        "label": "Ministry — Shanghai",
-        "lat": 31.2304,
-        "lng": 121.4737
       }
     ]
   },
@@ -28065,21 +27942,6 @@
     ]
   },
   {
-    "id": "theodore-of-cyzicus",
-    "name": "St. Theodore the Studite's Companion Theophanes",
-    "feastDay": "March 12",
-    "title": "Confessor",
-    "icon": "theodore-of-cyzicus.jpg",
-    "bio": "A monastic confessor of the iconoclast era exiled for refusing to abandon the veneration of holy icons.",
-    "locations": [
-      {
-        "label": "Exile — Samothrace",
-        "lat": 40.4833,
-        "lng": 25.5167
-      }
-    ]
-  },
-  {
     "id": "theodore-the-tyro",
     "name": "St. Theodore the Tyro",
     "feastDay": "February 17",
@@ -28323,25 +28185,10 @@
     "feastDay": "March 2",
     "title": "Bishop and Confessor",
     "icon": "theodotus-of-cyrenia.jpg",
-    "bio": "Bishop of Cyrenia in Cyprus who suffered torture during the Diocletianic persecution but survived to continue his ministry.",
+    "bio": "Bishop of Kyrenia in Cyprus in the early 4th century, arrested and cruelly tortured by the governor Sabinus for preaching Christ. Freed under Constantine the Great, he returned to his flock and reposed in peace two years later.",
     "locations": [
       {
         "label": "Ministry — Cyrenia, Cyprus",
-        "lat": 35.3417,
-        "lng": 33.3167
-      }
-    ]
-  },
-  {
-    "id": "theodotus-of-kyrenia",
-    "name": "St. Theodotus of Kyrenia",
-    "feastDay": "June 2",
-    "title": "Hieromartyr, Bishop",
-    "icon": "theodotus-of-kyrenia.jpg",
-    "bio": "Bishop of Kyrenia in Cyprus who was tortured and imprisoned under the persecution of Licinius in the early 4th century. Released after the victory of Constantine, he returned to his flock and reposed in peace.",
-    "locations": [
-      {
-        "label": "Episcopal see — Kyrenia",
         "lat": 35.3417,
         "lng": 33.3167
       }
@@ -28916,6 +28763,21 @@
         "label": "Monastic life — Symbola, Mount Olympus of Bithynia",
         "lat": 40.07,
         "lng": 29.22
+      }
+    ]
+  },
+  {
+    "id": "agapius-of-caesarea",
+    "name": "Sts. Timothy, Agapius and Thecla",
+    "feastDay": "August 19",
+    "title": "Martyrs",
+    "icon": "agapius-of-caesarea.jpg",
+    "bio": "Martyrs in Palestine during the persecution of Diocletian. Timothy, a teacher of the faith, was tortured and put to death; Agapius and Thecla were condemned to the wild beasts at Caesarea.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Caesarea Maritima",
+        "lat": 32.5,
+        "lng": 34.8908
       }
     ]
   },
