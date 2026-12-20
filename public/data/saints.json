@@ -22,7 +22,7 @@
   {
     "id": "abibos-nekreseli",
     "name": "St. Abibus of Nekresi",
-    "feastDay": "May 7",
+    "feastDay": "November 29",
     "title": "Bishop and Martyr",
     "icon": "abibos-nekreseli.jpg",
     "bio": "One of the Thirteen Syrian Fathers, martyred as Bishop of Nekresi for openly condemning Zoroastrian fire-worship.",
@@ -2920,21 +2920,6 @@
         "label": "Imprisonment and death — Reval (Tallinn)",
         "lat": 59.437,
         "lng": 24.745
-      }
-    ]
-  },
-  {
-    "id": "arseny-of-serpukhov",
-    "name": "St. Arsenius (Zhadanovsky) of Serpukhov",
-    "feastDay": "June 27",
-    "title": "Bishop and Confessor",
-    "icon": "arseny-of-serpukhov.jpg",
-    "bio": "A Russian bishop and diarist who survived Soviet imprisonment and continued clandestine ministry in hiding.",
-    "locations": [
-      {
-        "label": "Ministry — Serpukhov",
-        "lat": 54.9155,
-        "lng": 37.4166
       }
     ]
   },
@@ -9138,7 +9123,7 @@
   {
     "id": "prophet-ezekiel",
     "name": "Holy Prophet Ezekiel",
-    "feastDay": "July 21",
+    "feastDay": "July 23",
     "title": "Prophet",
     "icon": "prophet-ezekiel.jpg",
     "bio": "Priest and prophet among the exiles in Babylon, whose visions of the glory of God, of the dry bones restored to life and of the closed gate of the Temple are read by the Church as foretelling the Resurrection and the Theotokos.",
@@ -10834,21 +10819,6 @@
     ]
   },
   {
-    "id": "gregory-of-mount-athos-domestikos",
-    "name": "St. Gregory of the Great Lavra",
-    "feastDay": "April 5",
-    "title": "Abbot",
-    "icon": "gregory-of-mount-athos-domestikos.jpg",
-    "bio": "A revered abbot of the Great Lavra on Mount Athos known for hospitality and defense of monastic tradition.",
-    "locations": [
-      {
-        "label": "Monastery — Great Lavra, Mount Athos",
-        "lat": 40.25,
-        "lng": 24.2167
-      }
-    ]
-  },
-  {
     "id": "gregory-of-tours",
     "name": "St. Gregory of Tours",
     "feastDay": "November 17",
@@ -10910,6 +10880,21 @@
         "label": "Papal legate (apocrisiarius) — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "gregory-of-mount-athos-domestikos",
+    "name": "St. Gregory the Domestikos",
+    "feastDay": "October 1",
+    "title": "Venerable",
+    "icon": "gregory-of-mount-athos-domestikos.jpg",
+    "bio": "Leading chanter (domestikos) of the Great Lavra on Mount Athos, a contemporary of St. John Koukouzelis, whom he had as his teacher in chant. He was known for the sweetness of his voice, and it is told that the Theotokos appeared to him after he had sung a hymn to her and gave him a gold coin.",
+    "locations": [
+      {
+        "label": "Monastic life — Great Lavra, Mount Athos",
+        "lat": 40.17127,
+        "lng": 24.38256
       }
     ]
   },
@@ -12312,10 +12297,10 @@
   {
     "id": "indis-and-domna",
     "name": "Sts. Indes, Domna and Companions of Nicomedia",
-    "feastDay": "September 6",
+    "feastDay": "December 28",
     "title": "Martyrs",
     "icon": "indis-and-domna.jpg",
-    "bio": "Members of the imperial court at Nicomedia burned alive in their church on the day of the Nativity feast.",
+    "bio": "Domna, a pagan priestess in Nicomedia under Maximian, was baptized together with her servant Indes; she gave away her goods to the poor and was later beheaded. Indes and several of their companions were drowned in the sea. They are commemorated together with the twenty thousand martyrs of Nicomedia.",
     "locations": [
       {
         "label": "Place of martyrdom — Nicomedia",
@@ -12358,7 +12343,7 @@
   {
     "id": "innokenty-of-irkutsk",
     "name": "St. Innocent of Irkutsk",
-    "feastDay": "February 9",
+    "feastDay": "November 26",
     "title": "Bishop",
     "icon": "innokenty-of-irkutsk.jpg",
     "bio": "The first Orthodox bishop of Irkutsk, a missionary to the peoples of Siberia and Mongolia.",
@@ -12367,6 +12352,12 @@
         "label": "Ministry — Irkutsk",
         "lat": 52.287,
         "lng": 104.305
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "February 9"
       }
     ]
   },
@@ -19610,7 +19601,7 @@
   {
     "id": "mercurius-of-caesarea",
     "name": "St. Mercurius of Caesarea",
-    "feastDay": "November 24",
+    "feastDay": "November 25",
     "title": "Great Martyr",
     "icon": "mercurius-of-caesarea.jpg",
     "bio": "A Roman soldier martyred for his faith, later venerated for miraculously striking down Julian the Apostate.",
@@ -20914,15 +20905,20 @@
   {
     "id": "nicholas-of-chios-neomartyr",
     "name": "St. Nicholas of Chios, New Martyr",
-    "feastDay": "May 31",
+    "feastDay": "October 31",
     "title": "Martyr",
     "icon": "nicholas-of-chios-neomartyr.jpg",
-    "bio": "A young farmer of Chios executed by Ottoman authorities in Constantinople in 1754 for confessing Christ.",
+    "bio": "A native of Karyes on Chios who worked as a mason in Magnesia. There he lost his reason, and after he was brought back to Chios a rumour spread that he had become a Muslim. Healed, he repented, confessed Christ and was martyred on Chios in 1754.",
     "locations": [
       {
-        "label": "Place of martyrdom — Constantinople",
-        "lat": 41.0082,
-        "lng": 28.9784
+        "label": "Birthplace — Karyes, Chios",
+        "lat": 38.3909,
+        "lng": 26.0964
+      },
+      {
+        "label": "Place of martyrdom — Chios",
+        "lat": 38.3667,
+        "lng": 26.1333
       }
     ]
   },
@@ -26063,21 +26059,6 @@
     ]
   },
   {
-    "id": "simon-of-ustyug",
-    "name": "St. Simon of Ustyug",
-    "feastDay": "July 12",
-    "title": "Fool-for-Christ",
-    "icon": "simon-of-ustyug.jpg",
-    "bio": "A seventeenth-century Russian fool-for-Christ who exposed hidden sins and predicted future events with holy boldness.",
-    "locations": [
-      {
-        "label": "Ascetic labors — Veliky Ustyug",
-        "lat": 60.7597,
-        "lng": 46.305
-      }
-    ]
-  },
-  {
     "id": "simon-of-vladimir",
     "name": "St. Simon of Vladimir and Suzdal",
     "feastDay": "May 10",
@@ -26089,6 +26070,21 @@
         "label": "Ministry — Vladimir",
         "lat": 56.129,
         "lng": 40.407
+      }
+    ]
+  },
+  {
+    "id": "simon-of-ustyug",
+    "name": "St. Simon of Volomsk",
+    "feastDay": "July 12",
+    "title": "Venerable Martyr",
+    "icon": "simon-of-ustyug.jpg",
+    "bio": "Born near Volokolamsk, he became a monk and settled alone in the Volomsk forest on the Kichmenga river, south-west of Veliky Ustyug. When brethren gathered around him he built a church of the Holy Cross and became abbot of the hermitage he had founded. He was murdered in his monastery on 12 July 1641.",
+    "locations": [
+      {
+        "label": "Volomsk hermitage, on the Kichmenga river — near Kichmengsky Gorodok",
+        "lat": 59.9923,
+        "lng": 45.8056
       }
     ]
   },
@@ -26532,7 +26528,7 @@
   {
     "id": "king-milutin-of-serbia",
     "name": "St. Stefan Milutin, King of Serbia",
-    "feastDay": "November 12",
+    "feastDay": "October 30",
     "title": "Righteous",
     "icon": "king-milutin-of-serbia.jpg",
     "bio": "A medieval Serbian king renowned for founding numerous monasteries and churches across the Balkans.",

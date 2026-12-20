@@ -234,3 +234,21 @@ The next 100 entries of the shuffle, checked the same way. Most are Western, Iri
 - **Linked to saint.gr:** Joachim and Anna (994), the Maccabean Martyrs (2180), Aristobulus (63), Acepsimas (2869). 2871 (Acepsimas the hermit of Cyrrhus, a different saint) set to `null`.
 - **Left open:** Denis of Paris (October 3; Wikipedia gives October 9) shares the day with `dionysius-the-areopagite`, whose entry already places his martyrdom in Paris, following the Greek tradition that they are one person. Whether hagioi keeps both is a judgment call.
 - **Estimate:** 7 of 100 had a real error (plus 2 date-convention changes). Over the 250 entries checked so far that is 29 (about 12%), so perhaps 30 more remain in the 274 unlinked entries not yet checked.
+
+### Audit pass 3
+
+The next 100 entries, checked the same way. Again most Western, Irish, Welsh and Russian entries matched Wikipedia and OCA.
+
+- **Removed (1):** "St. Arsenius (Zhadanovsky) of Serpukhov" (June 27). The bio said he survived Soviet imprisonment; he was shot at Butovo on 27 September 1937 (Russian Wikipedia), and no source found gives him a feast day or says he has been glorified.
+- **Fixed:**
+  - Prophet Ezekiel: July 21 → July 23 (saint.gr 2034, Wikipedia).
+  - Abibus of Nekresi: May 7 → November 29 (saint.gr 2985, OCA).
+  - Gregory of the Great Lavra → "St. Gregory the Domestikos", April 5 → October 1 (saint.gr 2567, OCA). The bio called him an abbot; he was the Lavra's leading chanter and a pupil of St. John Koukouzelis (OCA, johnsanidopoulos.com). His marker was about 17 km from the Lavra and now uses the Lavra's point. The two sources give different years for his death, so none is given.
+  - Nicholas of Chios: May 31 → October 31 (saint.gr 1037, johnsanidopoulos.com). He was martyred on Chios in 1754, not in Constantinople; born at Karyes on Chios, a mason in Magnesia.
+  - Indes, Domna and companions: September 6 → December 28 (saint.gr 551, 552, johnsanidopoulos.com). The bio said they were burned in their church; that was the twenty thousand martyrs of Nicomedia (their own entry). Domna was beheaded and Indes drowned.
+  - Innocent of Irkutsk: main date February 9 → November 26, his repose (saint.gr 3088, Wikipedia); February 9, the uncovering of his relics (OCA, Wikipedia), is kept in `otherFeasts`.
+  - "St. Simon of Ustyug, fool-for-Christ" → "St. Simon of Volomsk", venerable martyr, July 12 unchanged: the only Simon on that day in OCA and Russian Wikipedia is the founder of the Volomsk hermitage, murdered there in 1641. The hermitage couldn't be geocoded, so the marker is "near Kichmengsky Gorodok", on the same river.
+- **Date convention:** Mercurius November 24 → November 25 (saint.gr 1056, johnsanidopoulos.com; OCA follows the Russian November 24). Stefan Milutin November 12 → October 30 (OCA, Wikipedia); November 12 is the new-style date.
+- **Linked to saint.gr:** the 42 Martyrs of Amorium (3848) and the eight above (2034, 2985, 2567, 1037, 551, 552, 1056, 3088).
+- **Left open:** Agathopodes and Theodulus stay on April 5 (OCA); saint.gr (183) has April 4, with no second source for it. Clement of Ohrid stays on July 27; saint.gr (3073) also has November 22, not yet confirmed elsewhere. Sigebert of East Anglia stays on September 27, one of the days Wikipedia gives (January 16 is another).
+- **Estimate:** 8 of 100 had a real error (plus 2 date-convention changes). Over the 350 entries checked so far that is 37 (about 11%), so perhaps 15–20 more remain in the 166 unlinked entries not yet checked.
