@@ -71,7 +71,8 @@ Takeaways (with the caveats below):
 
 How saints get added from the backlog, as agreed for the pilot (adjust after reviewing it):
 
-- **Sources.** saint.gr defines what to add and its date. Facts (places, what happened, when) are checked against at least one other source (OCA lives, Wikipedia, or a Greek synaxarion). Bios are written fresh, never copied from saint.gr or other sites.
+- **Sources.** saint.gr defines what to add and its date. Facts (places, what happened, when) are checked against at least one other source (OCA lives, Wikipedia, a Greek synaxarion, or a hagiography site such as johnsanidopoulos.com, decided after batch 1). Bios are written fresh, never copied from saint.gr or other sites.
+- **Short bios are fine** (decided after batch 1): when the second source only confirms a few facts, the bio states just those, rather than leaving the saint out.
 - **Coordinates** are the most error-prone part: reuse an existing location's exact coordinates for the same place (so markers group), and say "near ..." in the label when only the area is known.
 - **Batches.** One PR per kind of change (e.g. relics, icons), listing what was changed and anything uncertain. After the pilot the author decided not to review every entry, so each fact must be checked against a second source before it's added, and anything that can't be confirmed is left out rather than guessed.
 - **Order.** Relics (and next, icons) of saints already in hagioi first, since they only add dates and locations; new saints after that.
