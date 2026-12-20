@@ -243,7 +243,7 @@ The next 100 entries, checked the same way. Again most Western, Irish, Welsh and
 - **Fixed:**
   - Prophet Ezekiel: July 21 → July 23 (saint.gr 2034, Wikipedia).
   - Abibus of Nekresi: May 7 → November 29 (saint.gr 2985, OCA).
-  - Gregory of the Great Lavra → "St. Gregory the Domestikos", April 5 → October 1 (saint.gr 2567, OCA). The bio called him an abbot; he was the Lavra's leading chanter and a pupil of St. John Koukouzelis (OCA, johnsanidopoulos.com). His marker was about 15 km from the Lavra and now uses the Lavra's point. The two sources give different years for his death, so none is given.
+  - Gregory of the Great Lavra → "St. Gregory the Domestikos", April 5 → October 1 (saint.gr 2567, OCA). The bio called him an abbot; he was the Lavra's leading chanter and a pupil of St. John Koukouzelis (OCA, johnsanidopoulos.com). His marker was about 17 km from the Lavra and now uses the Lavra's point. The two sources give different years for his death, so none is given.
   - Nicholas of Chios: May 31 → October 31 (saint.gr 1037, johnsanidopoulos.com). He was martyred on Chios in 1754, not in Constantinople; born at Karyes on Chios, a mason in Magnesia.
   - Indes, Domna and companions: September 6 → December 28 (saint.gr 551, 552, johnsanidopoulos.com). The bio said they were burned in their church; that was the twenty thousand martyrs of Nicomedia (their own entry). Domna was beheaded and Indes drowned.
   - Innocent of Irkutsk: main date February 9 → November 26, his repose (saint.gr 3088, Wikipedia); February 9, the uncovering of his relics (OCA, Wikipedia), is kept in `otherFeasts`.
