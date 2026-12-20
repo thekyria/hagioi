@@ -10315,6 +10315,12 @@
         "lat": 39.6729,
         "lng": 26.7637
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "St. George of Mytilene",
+        "feastDay": "April 7"
+      }
     ]
   },
   {
@@ -21513,10 +21519,11 @@
   {
     "id": "nikitas-the-younger-of-serres",
     "name": "St. Nikitas the New of Serres",
-    "feastDay": "April 4",
-    "title": "Martyr",
+    "feastDay": "Second Sunday of Pascha",
+    "paschaOffset": 7,
+    "title": "Hieromartyr",
     "icon": "nikitas-the-younger-of-serres.jpg",
-    "bio": "A young Bulgarian shepherd martyred at Serres for firmly professing Christianity before an Ottoman court.",
+    "bio": "A monk of the Skete of St. Anne on Mount Athos who went to Serres, where he was hanged for his faith on the evening of Holy Saturday in 1808. He is honored as the patron saint of Serres.",
     "locations": [
       {
         "label": "Place of martyrdom — Serres",
@@ -21850,13 +21857,18 @@
   {
     "id": "niphon-of-athos",
     "name": "St. Niphon of Mount Athos",
-    "feastDay": "December 14",
-    "title": "Monk",
+    "feastDay": "June 14",
+    "title": "Venerable",
     "icon": "niphon-of-athos.jpg",
-    "bio": "A monk-patriarch who twice served as Patriarch of Constantinople before returning to a life of stillness on Athos.",
+    "bio": "The son of a priest, born at Lukovë in Epirus. He became a monk and was ordained priest at the Monastery of Mesopotamos, then went to Mount Athos in the 14th century, where he lived in asceticism as a disciple of St. Maximos Kausokalyvites.",
     "locations": [
       {
-        "label": "Monastery — Mount Athos",
+        "label": "Birthplace — Lukovë, Albania",
+        "lat": 39.9927,
+        "lng": 19.9135
+      },
+      {
+        "label": "Ascetic life — Mount Athos",
         "lat": 40.157,
         "lng": 24.3266
       }
@@ -28246,7 +28258,7 @@
   {
     "id": "theodosius-of-tarnovo",
     "name": "St. Theodosius of Tarnovo",
-    "feastDay": "July 27",
+    "feastDay": "November 27",
     "title": "Hesychast",
     "icon": "theodosius-of-tarnovo.jpg",
     "bio": "A fourteenth-century Bulgarian hesychast monk who founded a monastic center near Tarnovo devoted to spiritual renewal.",
