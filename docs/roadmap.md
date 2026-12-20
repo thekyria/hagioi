@@ -197,9 +197,9 @@ The 1,408 saints that were in hagioi before the saint.gr work record no sources,
 
 - **Correct:** 43 of 50 (dates and places match the sources; bios are short but accurate).
 - **Fixed:** Theodosius of Tarnovo was on July 27; saint.gr (4205), OCA and Wikipedia give November 27. Nikitas of Serres had a wrong bio ("a young Bulgarian shepherd"); saint.gr (175) and OCA agree he was a monk of St. Anne's Skete on Athos, hanged at Serres on Holy Saturday 1808. saint.gr keeps him on Thomas Sunday only, so per the date rule his feast is now the Second Sunday of Pascha (OCA also has April 4). Where he came from is left out: the sources disagree (Epirus, Pontus, a Slav from Albania).
-- **Needs a decision:**
-  - "St. Anastasios of Naupaktos" (August 23, id `nektarios-companion-anastasios-kefalonias`): no source found for such a saint; the id suggests a mix-up with St. Nektarios (born Anastasios Kefalas). Probably should be removed.
-  - "St. Anna of Thessaloniki, Mother of Theodora" (April 29): no source found. Theodora's Life names an Anna, but as a relative and abbess, not her mother. Probably should be removed.
-  - "St. Hermogenes of Ekaterinburg's Companions" (June 16): Hermogenes was Bishop of Tobolsk, drowned in the Tura River in 1918; the name is wrong and the date isn't confirmed yet.
+- **Removed:**
+  - "St. Anastasios of Naupaktos" (August 23, id `nektarios-companion-anastasios-kefalonias`): no source found for such a saint; the id suggests a mix-up with St. Nektarios (born Anastasios Kefalas).
+  - "St. Anna of Thessaloniki, Mother of Theodora" (April 29): no source found. Theodora's Life names an Anna, but as a relative and abbess, not her mother.
+  - "St. Hermogenes of Ekaterinburg's Companions" (June 16): a duplicate of `hermogenes-of-tobolsk` (same day and place) under a wrong name. Its facts were checked against English and Russian Wikipedia and moved into that entry: Bishop of Tobolsk, drowned with the priest Peter Karelin in the Tura River on 29 June 1918 (16 June Old Style, the date already used), the other prisoners shot. The location label no longer calls Tobolsk the place of martyrdom.
 - **Minor:** Anatoly the Younger of Optina is called "the last of the great Optina elders" (Nektary outlived him); St. Valentine's bio states the marriage legend as fact.
 - **Estimate:** 5 of 50 (10%) have a real error, about 50 across the 531 unlinked entries. The 1,069 linked entries were matched to saint.gr, which caught date errors but not bio errors, so they likely have some too.

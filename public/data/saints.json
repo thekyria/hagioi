@@ -1655,21 +1655,6 @@
     ]
   },
   {
-    "id": "nektarios-companion-anastasios-kefalonias",
-    "name": "St. Anastasios of Naupaktos",
-    "feastDay": "August 23",
-    "title": "Bishop",
-    "icon": "nektarios-companion-anastasios-kefalonias.jpg",
-    "bio": "A modern Greek bishop of Naupaktos remembered for pastoral care and defense of the faith amid social upheaval.",
-    "locations": [
-      {
-        "label": "Ministry — Naupaktos",
-        "lat": 38.3925,
-        "lng": 21.8306
-      }
-    ]
-  },
-  {
     "id": "anastasius-of-sinai",
     "name": "St. Anastasius of Sinai",
     "feastDay": "April 21",
@@ -2130,21 +2115,6 @@
         "label": "Burial — St. Sophia Cathedral, Novgorod",
         "lat": 58.5223,
         "lng": 31.2756
-      }
-    ]
-  },
-  {
-    "id": "theodora-of-thessaloniki-companion",
-    "name": "St. Anna of Thessaloniki, Mother of Theodora",
-    "feastDay": "April 29",
-    "title": "Righteous",
-    "icon": "theodora-of-thessaloniki-companion.jpg",
-    "bio": "Mother of St. Theodora of Thessaloniki, remembered for raising her daughter in devout monastic piety.",
-    "locations": [
-      {
-        "label": "Thessaloniki",
-        "lat": 40.6401,
-        "lng": 22.9444
       }
     ]
   },
@@ -11542,21 +11512,6 @@
     ]
   },
   {
-    "id": "germogen-of-ekaterinburg",
-    "name": "St. Hermogenes of Ekaterinburg's Companions",
-    "feastDay": "June 16",
-    "title": "Martyrs",
-    "icon": "germogen-of-ekaterinburg.jpg",
-    "bio": "A group of Russian clergy and laity martyred together with Bishop Hermogenes near Tobolsk during the Civil War.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Tobolsk region",
-        "lat": 58.1996,
-        "lng": 68.2522
-      }
-    ]
-  },
-  {
     "id": "hermogenes-of-moscow",
     "name": "St. Hermogenes of Moscow",
     "feastDay": "February 17",
@@ -11588,10 +11543,10 @@
     "feastDay": "June 16",
     "title": "Bishop and Martyr",
     "icon": "hermogenes-of-tobolsk.jpg",
-    "bio": "Bishop of Tobolsk drowned by Bolshevik forces in the Tura River in 1918 for his outspoken defense of the Church.",
+    "bio": "Bishop of Tobolsk, arrested by the Bolsheviks in 1918 together with other prisoners. On 29 June (16 June Old Style) he and the priest Peter Karelin were drowned in the Tura River; the other prisoners were shot.",
     "locations": [
       {
-        "label": "Place of martyrdom — Tobolsk",
+        "label": "Episcopal see — Tobolsk",
         "lat": 58.1996,
         "lng": 68.2522
       }
