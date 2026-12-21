@@ -6435,6 +6435,21 @@
     ]
   },
   {
+    "id": "david-v-of-georgia",
+    "name": "St. David IV the Builder",
+    "feastDay": "January 26",
+    "title": "King",
+    "icon": "david-v-of-georgia.jpg",
+    "bio": "A great medieval Georgian king who unified the country, expelled invaders, and richly endowed the Church and monasteries.",
+    "locations": [
+      {
+        "label": "Rule — Kutaisi, Georgia",
+        "lat": 42.2679,
+        "lng": 42.7014
+      }
+    ]
+  },
+  {
     "id": "david-komnenos-and-sons",
     "name": "Sts. David Komnenos and his Sons",
     "feastDay": "November 1",
@@ -6521,21 +6536,6 @@
         "label": "See — St Davids, Wales",
         "lat": 51.8825,
         "lng": -5.2678
-      }
-    ]
-  },
-  {
-    "id": "david-v-of-georgia",
-    "name": "St. David V the Builder",
-    "feastDay": "January 26",
-    "title": "King",
-    "icon": "david-v-of-georgia.jpg",
-    "bio": "A great medieval Georgian king who unified the country, expelled invaders, and richly endowed the Church and monasteries.",
-    "locations": [
-      {
-        "label": "Rule — Kutaisi, Georgia",
-        "lat": 42.2679,
-        "lng": 42.7014
       }
     ]
   },
@@ -9947,6 +9947,21 @@
     ]
   },
   {
+    "id": "george-limnaiotes",
+    "name": "St. George Limniotes the Confessor",
+    "feastDay": "August 24",
+    "title": "Venerable Confessor",
+    "icon": "george-limnaiotes.jpg",
+    "bio": "A monk of Mount Olympus in Bithynia who, in great old age, rebuked the iconoclast emperor Leo the Isaurian for his impiety. He was tortured for venerating the holy icons: his head was burned and his nose cut off, and he died of his torments.",
+    "locations": [
+      {
+        "label": "Monastic life — Mount Olympus of Bithynia (Uludağ)",
+        "lat": 40.07,
+        "lng": 29.22
+      }
+    ]
+  },
+  {
     "id": "george-of-alikianos",
     "name": "St. George of Alikianos",
     "feastDay": "February 7",
@@ -10078,21 +10093,6 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
-      }
-    ]
-  },
-  {
-    "id": "george-limnaiotes",
-    "name": "St. George the Confessor of Limnos",
-    "feastDay": "April 24",
-    "title": "Confessor",
-    "icon": "george-limnaiotes.jpg",
-    "bio": "A monk and bishop who suffered imprisonment defending icon veneration during the iconoclast persecutions.",
-    "locations": [
-      {
-        "label": "Monastic life — Limnos",
-        "lat": 39.9167,
-        "lng": 25.25
       }
     ]
   },
@@ -12120,7 +12120,7 @@
   {
     "id": "igor-of-chernigov",
     "name": "St. Igor of Chernigov and Kiev",
-    "feastDay": "June 5",
+    "feastDay": "September 19",
     "title": "Prince and Martyr",
     "icon": "igor-of-chernigov.jpg",
     "bio": "Grand Prince of Kiev who, deposed in 1146, became a monk in Kiev; the following year a mob dragged him from church during the Divine Liturgy and murdered him.",
@@ -12135,6 +12135,13 @@
         "lat": 51.4982,
         "lng": 31.2893,
         "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics to Chernigov",
+        "feastDay": "June 5",
+        "location": 1
       }
     ]
   },
@@ -12558,21 +12565,6 @@
         "label": "Monastic life — Tabennisi, Egypt",
         "lat": 26.55,
         "lng": 31.85
-      }
-    ]
-  },
-  {
-    "id": "isidore-of-constantinople",
-    "name": "St. Isidore I of Constantinople",
-    "feastDay": "March 3",
-    "title": "Patriarch",
-    "icon": "isidore-of-constantinople.jpg",
-    "bio": "A hesychast monk elevated to the patriarchal throne, a close ally of St. Gregory Palamas during the Palamite disputes.",
-    "locations": [
-      {
-        "label": "Ministry — Constantinople",
-        "lat": 41.0082,
-        "lng": 28.9784
       }
     ]
   },
@@ -19569,7 +19561,7 @@
     "feastDay": "June 23",
     "title": "Bishop and Martyr",
     "icon": "methodius-of-astrakhan.jpg",
-    "bio": "Bishop of Astrakhan executed by Bolshevik forces in 1919 for refusing to surrender church treasures during the Civil War.",
+    "bio": "Archbishop of Astrakhan during the Civil War, who refused offers to flee and leave his flock. He was arrested by the Cheka and shot; he was glorified in 2001.",
     "locations": [
       {
         "label": "Ministry — Astrakhan",
@@ -21458,7 +21450,7 @@
   {
     "id": "nil-stolobensky",
     "name": "St. Nilus of Stolobny Island",
-    "feastDay": "December 20",
+    "feastDay": "December 7",
     "title": "Hermit",
     "icon": "nil-stolobensky.jpg",
     "bio": "A recluse who lived for years standing in prayer on Stolobny Island in Lake Seliger, refusing to lie down to sleep.",
@@ -25510,21 +25502,6 @@
     ]
   },
   {
-    "id": "sergei-of-optina",
-    "name": "St. Sergius of Optina, Confessor",
-    "feastDay": "May 24",
-    "title": "Confessor",
-    "icon": "sergei-of-optina.jpg",
-    "bio": "A twentieth-century monk of Optina who preserved the eldership tradition through Soviet persecution and exile.",
-    "locations": [
-      {
-        "label": "Hermitage — Optina Pustyn",
-        "lat": 54.05,
-        "lng": 35.9833
-      }
-    ]
-  },
-  {
     "id": "sergius-of-radonezh",
     "name": "St. Sergius of Radonezh",
     "feastDay": "September 25",
@@ -27896,7 +27873,7 @@
   {
     "id": "theodosius-of-chernigov",
     "name": "St. Theodosius of Chernigov",
-    "feastDay": "September 9",
+    "feastDay": "February 5",
     "title": "Archbishop",
     "icon": "theodosius-of-chernigov.jpg",
     "bio": "A seventeenth-century archbishop of Chernigov celebrated for pastoral zeal and posthumous miracles of healing.",
@@ -27905,6 +27882,12 @@
         "label": "Ministry — Chernigov",
         "lat": 51.4982,
         "lng": 31.2893
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "September 9"
       }
     ]
   },

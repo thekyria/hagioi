@@ -270,3 +270,19 @@ The next 100 entries, checked the same way. Again most Western, Irish, Welsh and
 - **Linked to saint.gr:** 1011, 899, 3548. 1010 (Jonah the Sabbaite, a different saint) set to `null`.
 - **Left open:** Zenon of Ikalto stays on May 7, which no source found confirms; Georgian Wikipedia gives October 16 (October 29 new style), not confirmed elsewhere. The Royal Martyrs of Russia stay on July 4, the old-style day (OCA lists them on July 17).
 - **Estimate:** 12 of 83 had a real error (plus 3 date-convention changes). Over the 433 entries checked so far that is 49 (about 11%), so perhaps 10 more remain in the 83 unlinked entries not yet checked.
+
+### Audit pass 5
+
+The last 83 entries. With this pass every original entry not linked to saint.gr has been checked once.
+
+- **Removed, no source (2):** "St. Sergius of Optina, Confessor" (May 24): no Optina confessor Sergius with that day was found. "St. Isidore I of Constantinople" (March 3): the hesychast patriarch (1347–1350) is real, but no source found commemorates him as a saint or gives a feast day, and he isn't on saint.gr.
+- **Fixed:**
+  - George "the Confessor of Limnos" → "St. George Limniotes the Confessor", April 24 → August 24 (saint.gr 836, OCA). "Limniotes" doesn't mean "of Limnos": he was a monk of Mount Olympus in Bithynia, tortured under Leo the Isaurian. The bio had made him a bishop, apparently mixing him up with George of Pisidia (April 19). The marker moves from Limnos to Mount Olympus.
+  - Igor of Chernigov and Kiev: June 5 → September 19, the day he was killed (OCA, Wikipedia). June 5, the translation of his relics to Chernigov (OCA), is kept in `otherFeasts`, tied to the relics marker.
+  - Theodosius of Chernigov: September 9 → February 5, his repose (OCA, saint.gr 3585, where he is "Theodosius of Uglich", his family name). September 9, the uncovering of his relics (OCA), is kept in `otherFeasts`.
+  - "St. David V the Builder" → "St. David IV the Builder" (OCA).
+  - Metrophanes of Astrakhan: the bio said he was shot "for refusing to surrender church treasures"; the sources say he refused to flee and leave his flock and was arrested by the Cheka on Kirov's orders (Russian Wikipedia, Orthodox America). They disagree on the year (1918 or 1919), so none is given.
+- **Date convention:** Nilus of Stolobny December 20 → December 7, the old-style day (OCA, Wikipedia). saint.gr (3139) has December 6, with no second source for that day, so the entry keeps December 7 and is linked.
+- **Linked to saint.gr:** 836, 3585, 3139, and 2850 (Stefan Milutin with his brother and mother, October 30) to `king-milutin-of-serbia`. 3581 (Theodosius of Antioch, a different saint) set to `null`.
+- **Settled from pass 4:** May 7 is the joint feast of St. John of Zedazeni and his twelve disciples (Wikipedia, OCA), so Zenon of Ikalto, Stephen of Khirsa, Anthony of Martqopi and David of Gareja keep May 7. Their own days (Georgian Wikipedia: Zenon October 16, Stephen December 27, Anthony January 6; David on the Thursday after the Ascension) have no second source yet.
+- **Result:** 7 of 83 had a real error (plus 1 date-convention change). Over all 516 entries checked in the five passes, 56 had an error (about 11%): 30 were removed (mostly no source, duplicates or not glorified) and the rest fixed.
