@@ -390,7 +390,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1299,Άγιοι Γαβριήλ και Σιώνιος οι Μάρτυρες,Jan 21,,Saint,"same name, other date",gabriel-kikodze gabriel-of-georgia gabriel-of-bialystok,https://www.saint.gr/1299/saint.aspx
 1145,Όσιος Αναστάσιος ο Διάκονος,Jan 22,,Saint,new (checked),,https://www.saint.gr/1145/saint.aspx
 1146,Όσιος Ιωσήφ ο ηγιασμένος ο Σαμάκος,Jan 22,,Saint,"same name, other date",acepsimas-of-persia joseph-of-alaverdi joseph-of-arimathea,https://www.saint.gr/1146/saint.aspx
-1147,Εύρεσις της Ιεράς Εικόνας της Παναγίας Ελεηστρίας Κορώνης,Jan 22,,Theotokos / icon,new,,https://www.saint.gr/1147/saint.aspx
+1147,Εύρεσις της Ιεράς Εικόνας της Παναγίας Ελεηστρίας Κορώνης,Jan 22,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/1147/saint.aspx
 1148,"Άγιοι Μανουήλ Επίσκοπος, Γεώργιος Επίσκοπος Δεβελτού, Πέτρος Επίσκοπος, Λέων Επίσκοπος Νικαίας, Γαβριήλ, Σιώνιος, Ιωάννης, Λέων, Πάροδος Πρεσβύτερος και άλλοι τριακόσιοι εβδομήντα επτά Μάρτυρες",Jan 22,,Saint,"same name, other date",angelis-argyros-and-companions manuel-sabel-and-ismael,https://www.saint.gr/1148/saint.aspx
 1149,Άγιος Αναστάσιος ο Πέρσης ο Οσιομάρτυρας,Jan 22,,Saint,mapped,anastasius-of-persia,https://www.saint.gr/1149/saint.aspx
 1150,Άγιος Τιμόθεος ο Απόστολος,Jan 22,,Saint,mapped,apostle-timothy,https://www.saint.gr/1150/saint.aspx
@@ -633,7 +633,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3631,Άγιος Πέτρος ο Δαμασκηνός,Feb 9,,Saint,"same name, other date",apostle-peter peter-and-fevronia-of-murom peter-chrysologus,https://www.saint.gr/3631/saint.aspx
 3632,Άγιοι Άμμων και Αλέξανδρος,Feb 9,,Saint,new,,https://www.saint.gr/3632/saint.aspx
 3633,Όσιοι Νικηφόρος και Γεννάδιος εν Βολογντά,Feb 9,,Saint,new (checked),,https://www.saint.gr/3633/saint.aspx
-3634,Εύρεση των Τιμίων Λειψάνων του Αγίου Ιννοκεντίου εκ Ρωσίας,Feb 9,,Relics / translation,new,,https://www.saint.gr/3634/saint.aspx
+3634,Εύρεση των Τιμίων Λειψάνων του Αγίου Ιννοκεντίου εκ Ρωσίας,Feb 9,,Relics / translation,mapped,innokenty-of-irkutsk,https://www.saint.gr/3634/saint.aspx
 1205,Διήγηση περί υπακοής στους γονείς και σεβασμού της ιερής Λειτουργίας,Feb 10,,Saint,new,,https://www.saint.gr/1205/saint.aspx
 1206,Όσιος Ζήνων ο Ταχυδρόμος,Feb 10,,Saint,"same name, other date",apostle-zenas zeno-and-zenas zeno-of-verona,https://www.saint.gr/1206/saint.aspx
 1207,Σύναξη της Υπεραγίας Θεοτόκου εν τοις Αρεοβίνδου,Feb 10,,Theotokos / icon,new,,https://www.saint.gr/1207/saint.aspx
@@ -1325,7 +1325,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1884,Άγιος Δαμιανός Επίσκοπος Παβίας,Apr 12,,Saint,"same name, other date",cosmas-and-damian-of-rome cosmas-and-damian-unmercenaries damian-the-healer-of-the-kiev-caves,https://www.saint.gr/1884/saint.aspx
 1886,Σύναξη Υπεραγίας Θεοτόκου εν Μούρωμ Ρωσίας,Apr 12,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/1886/saint.aspx
 1887,Σύναξη της Υπεραγίας Θεοτόκου εν Μπελινίτς της Ρωσίας,Apr 12,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/1887/saint.aspx
-255,Ανακομιδή ιερών λειψάνων του Αγίου Νεομάρτυρα Γεωργίου του Κυπρίου,Apr 13,,Relics / translation,new,,https://www.saint.gr/255/saint.aspx
+255,Ανακομιδή ιερών λειψάνων του Αγίου Νεομάρτυρα Γεωργίου του Κυπρίου,Apr 13,,Relics / translation,mapped,george-of-cyprus-neomartyr,https://www.saint.gr/255/saint.aspx
 256,Αγία Θεοδοσία η βασίλισσα και Γερόντιος ο υπηρέτης της,Apr 13,,Saint,"same name, other date",theodosia-of-constantinople theodosia-of-tyre theodosius-of-chernigov,https://www.saint.gr/256/saint.aspx
 257,Άγιος Ζωΐλος ο Ρωμαίος,Apr 13,,Saint,new,,https://www.saint.gr/257/saint.aspx
 258,Άγιος Θεοδόσιος,Apr 13,,Saint,"same name, other date",theodosia-of-constantinople theodosia-of-tyre theodosius-of-chernigov,https://www.saint.gr/258/saint.aspx
@@ -1474,7 +1474,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 337,Αγία Γλαφυρή,Apr 26,,Saint,new,,https://www.saint.gr/337/saint.aspx
 338,Άγιος Λέων Επίσκοπος Σάμου,Apr 26,,Saint,"same name, other date",leo-and-paregorius-of-patara leo-of-catania leo-the-great,https://www.saint.gr/338/saint.aspx
 340,Άγιος Βασιλέας Ιερομάρτυρας Επίσκοπος Αμασείας,Apr 26,,Saint,mapped,basil-of-amasea,https://www.saint.gr/340/saint.aspx
-1999,"Ανακομιδή των ιερών λειψάνων του οσίου πατρός ημών Ιωαννικίου του Αναχωρητού, του εκ Σερβίας",Apr 26,,Relics / translation,"same name, other date",gervasios-of-patras,https://www.saint.gr/1999/saint.aspx
+1999,"Ανακομιδή των ιερών λειψάνων του οσίου πατρός ημών Ιωαννικίου του Αναχωρητού, του εκ Σερβίας",Apr 26,,Relics / translation,mapped,joanikije-of-devic,https://www.saint.gr/1999/saint.aspx
 2001,Όσιος Ανατόλιος ο Σιναΐτης,Apr 26,,Saint,"same name, other date",anatolius-of-constantinople anatoly-of-optina anatoly-the-younger-optina,https://www.saint.gr/2001/saint.aspx
 341,Άγιος Στέφανος Επίσκοπος Βλαντιμίρ,Apr 27,,Saint,"same name, other date",stefan-of-decani stefan-stiljanovic stefan-the-first-crowned,https://www.saint.gr/341/saint.aspx
 342,Εγκαίνια του Ναού της Αγίας Ειρήνης «αρχαίας και νέας»,Apr 27,,Commemoration (other),new,,https://www.saint.gr/342/saint.aspx
@@ -1550,7 +1550,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 872,Όσιος Θεοδόσιος καθηγούμενος της Λαύρας των Σπηλαίων του Κιέβου,May 3,,Saint,mapped,theodosius-of-kiev-caves,https://www.saint.gr/872/saint.aspx
 873,Άγιος Πάμβος «Καθολικός Γεωργίας»,May 3,,Saint,new,,https://www.saint.gr/873/saint.aspx
 874,Αγία Ξενία η Μεγαλομάρτυρας και θαυματουργή,May 3,,Saint,"same name, other date",john-xenos xenia-of-rome xenia-of-petersburg,https://www.saint.gr/874/saint.aspx
-875,Ανακομιδή ιερών λειψάνων του Οσίου Λουκά του εν Στειρίω,May 3,,Relics / translation,"same name, other date",tikhon-of-lukh,https://www.saint.gr/875/saint.aspx
+875,Ανακομιδή ιερών λειψάνων του Οσίου Λουκά του εν Στειρίω,May 3,,Relics / translation,mapped,loukas-the-younger-of-steiris,https://www.saint.gr/875/saint.aspx
 876,Άγιος Οικουμένιος ο Θαυματουργός επίσκοπος Τρίκκης,May 3,,Saint,mapped,oecumenius-of-trikka,https://www.saint.gr/876/saint.aspx
 877,Άγιοι Είκοσιεπτά Μάρτυρες,May 3,,Saint,"same name, other date",twenty-six-martyrs-of-zographou,https://www.saint.gr/877/saint.aspx
 878,Άγιος Πέτρος ο Θαυματουργός Αρχιεπίσκοπος Άργους και Ναυπλίου,May 3,,Saint,mapped,peter-of-argos,https://www.saint.gr/878/saint.aspx
@@ -1617,7 +1617,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4014,Άγιος Αλέξιος Τοθ ο Υπερασπιστής της Ορθοδόξου Πίστεως στην Αμερική,May 7,,Saint,mapped,alexis-toth,https://www.saint.gr/4014/saint.aspx
 4015,Σύναξη της Υπεραγίας Θεοτόκου εν Λιούμπεχ Ρωσίας,May 7,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4015/saint.aspx
 4016,Σύναξη Υπεραγίας Θεοτόκου εν Ζίροβιτς Ρωσίας,May 7,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4016/saint.aspx
-1502,Σύναξη της Παναγίας της Κασσωπίτρας στην Άρτα,May 8,,Theotokos / icon,new,,https://www.saint.gr/1502/saint.aspx
+1502,Σύναξη της Παναγίας της Κασσωπίτρας στην Άρτα,May 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/1502/saint.aspx
 1527,Άγιος Ιωάννης ο Θεολόγος και Ευαγγελιστής (Σύναξις της αγίας κόνεως της εκπορευομένης εκ του τάφου του Ιωάννου του Θεολόγου),May 8,,Saint,mapped,apostle-john-the-theologian,https://www.saint.gr/1527/saint.aspx
 1528,Όσιος Αρσένιος ο Μέγας,May 8,,Saint,mapped,arsenios-the-great,https://www.saint.gr/1528/saint.aspx
 1529,Όσιος Μήλης ο Υμνωδός,May 8,,Saint,new,,https://www.saint.gr/1529/saint.aspx
@@ -1859,7 +1859,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1749,Άγιος Ιάκωβος ο Δίκαιος,May 22,,Saint,"same name, other date",iakovos-tsalikis jacob-netsvetov jacob-of-borovichi,https://www.saint.gr/1749/saint.aspx
 4038,Σύναξη πάντων των εν Ροστώβ και Γιαροσλάβλ διαλαμψάντων Αγίων,May 23,,Synaxis,new,,https://www.saint.gr/4038/saint.aspx
 4043,Οσία Ευφροσύνη του Πολώκ,May 23,,Saint,mapped,euphrosyne-of-polotsk,https://www.saint.gr/4043/saint.aspx
-4044,"Εύρεση των Ιερών Λειψάνων του Αγίου Λεοντίου, Επισκόπου Ροστώβ, του θαυματουργού",May 23,,Relics / translation,new,,https://www.saint.gr/4044/saint.aspx
+4044,"Εύρεση των Ιερών Λειψάνων του Αγίου Λεοντίου, Επισκόπου Ροστώβ, του θαυματουργού",May 23,,Relics / translation,mapped,leonty-of-rostov,https://www.saint.gr/4044/saint.aspx
 4045,Ανακομιδή των Ιερών Λειψάνων του Οσίου Ιωακείμ του Ιθακήσιου,May 23,,Relics / translation,"same name, other date",joachim-and-anna joachim-of-osogovo,https://www.saint.gr/4045/saint.aspx
 4046,Άγιος Σέλευκος,May 23,,Saint,"same name, other date",artemon-of-seleucia,https://www.saint.gr/4046/saint.aspx
 4047,Άγιος Σαλωνάς ο Ρωμαίος,May 23,,Saint,new,,https://www.saint.gr/4047/saint.aspx
@@ -2462,7 +2462,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 707,Άγιος Ιούστος,Jul 14,,Saint,"same name, other date",apostle-justus-barsabbas justus-of-canterbury,https://www.saint.gr/707/saint.aspx
 708,"Άγιοι Ακύλας, Παύλος, Ηρωδίων οι Απόστολοι και Άγιος Σωσίων, πρώτος Επίσκοπος Λευκάδος",Jul 14,,Saint,"same name, other date",aquila-and-priscilla,https://www.saint.gr/708/saint.aspx
 4238,Όσιος Στέφανος ηγούμενος της Μονής Μάχριστσκ,Jul 14,,Saint,mapped,stephen-of-makhrishch,https://www.saint.gr/4238/saint.aspx
-4270,Ανακομιδή Ιερών Λειψάνων της Αγίας Γλυκερίας του Νόβγκοροντ,Jul 14,,Relics / translation,"same name, other date",glyceria-of-novgorod glyceria-of-heraclea,https://www.saint.gr/4270/saint.aspx
+4270,Ανακομιδή Ιερών Λειψάνων της Αγίας Γλυκερίας του Νόβγκοροντ,Jul 14,,Relics / translation,mapped,glyceria-of-novgorod,https://www.saint.gr/4270/saint.aspx
 4473,Όσιος Αρσένιος ο Αγιοφαραγγίτης,Jul 14,,Saint,"same name, other date",arsenie-boca arsenije-of-serbia arsenios-of-cappadocia,https://www.saint.gr/4473/saint.aspx
 2173,Άγιος Swithn,Jul 15,,Saint,new,,https://www.saint.gr/2173/saint.aspx
 2174,Εύρεση τιμίας κάρας της Οσίας Ματρώνας της Χιοπολίτιδας,Jul 15,,Relics / translation,mapped,matrona-of-chios,https://www.saint.gr/2174/saint.aspx
@@ -2528,7 +2528,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 733,Αγία Μαρκέλλα η Παρθενομάρτυς η Χιοπολίτιδα,Jul 22,,Saint,mapped,markella-of-chios,https://www.saint.gr/733/saint.aspx
 734,Αγία Μαρία η Μαγδαληνή η Μυροφόρος και Ισαπόστολος,Jul 22,,Saint,mapped,mary-magdalene,https://www.saint.gr/734/saint.aspx
 4079,Όσιος Μενέλαος,Jul 22,,Saint,mapped,menelaus-of-precigne,https://www.saint.gr/4079/saint.aspx
-2033,Ανακομιδή Ιερών Λειψάνων του Αγίου Φωκά του Νέου από τη Σινώπη,Jul 23,,Relics / translation,"same name, other date",phocas-the-gardener phocas-bishop-of-sinope,https://www.saint.gr/2033/saint.aspx
+2033,Ανακομιδή Ιερών Λειψάνων του Αγίου Φωκά του Νέου από τη Σινώπη,Jul 23,,Relics / translation,mapped,phocas-bishop-of-sinope,https://www.saint.gr/2033/saint.aspx
 2034,Προφήτης Ιεζεκιήλ,Jul 23,,Saint,mapped,prophet-ezekiel,https://www.saint.gr/2034/saint.aspx
 2035,Άγιος Απολλινάριος επίσκοπος Ραβέννας,Jul 23,,Saint,mapped,apollinaris-of-ravenna,https://www.saint.gr/2035/saint.aspx
 2036,Άγιος Βιτάλιος που μαρτύρησε στη Ραβέννα,Jul 23,,Saint,mapped,vitalis-of-ravenna,https://www.saint.gr/2036/saint.aspx
@@ -2759,12 +2759,12 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3384,Σύναξη της Παναγίας της Γκρεμιώτισσας στην Ίο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3384/saint.aspx
 3385,Σύναξη της Παναγίας της Κανάλας στην Κύθνο,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3385/saint.aspx
 3386,Σύναξη της Παναγίας του Νίκους στην Κύθνο,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3386/saint.aspx
-3387,Σύναξη της Παναγίας της Στρατηλάτισσας στην Κύθνο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3387/saint.aspx
+3387,Σύναξη της Παναγίας της Στρατηλάτισσας στην Κύθνο,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3387/saint.aspx
 3388,Σύναξη της Παναγίας της Τουρλιανής στην Μύκονο,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3388/saint.aspx
 3389,Σύναξη της Παναγίας της Μελικαρού στην Σκύρο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3389/saint.aspx
 3390,Σύναξη της Παναγίας της Αγίας Σιών στη Λέσβο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3390/saint.aspx
-3392,Σύναξη της Παναγίας «Τόσο νερό» στην Σίφνο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3392/saint.aspx
-3393,Σύναξη της Παναγίας του Καλού στην Σαντορίνη,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3393/saint.aspx
+3392,Σύναξη της Παναγίας «Τόσο νερό» στην Σίφνο,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3392/saint.aspx
+3393,Σύναξη της Παναγίας του Καλού στην Σαντορίνη,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3393/saint.aspx
 3394,Σύναξη της Παναγίας της Ανέμης στην Σαμοθράκη,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3394/saint.aspx
 3395,Σύναξη της Παναγίας του Κάστρου στην Λέρο,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3395/saint.aspx
 3396,Σύναξη της Παναγίας της Γουρλομάτας στην Λέρο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3396/saint.aspx
@@ -2795,7 +2795,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3491,Σύναξη της Παναγιάς της Ερειθιανής στο Βροντάδο της Χίου,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3491/saint.aspx
 3492,Σύναξη της Παναγιάς της Επισκοπής στην Σαντορίνη,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3492/saint.aspx
 3495,Σύναξη της Παναγιάς της Νεαμονήτισσας στην Χίο,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3495/saint.aspx
-3496,Σύναξη της Παναγιάς της Λιαουτσιάνισσας στην Κύμη,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3496/saint.aspx
+3496,Σύναξη της Παναγιάς της Λιαουτσιάνισσας στην Κύμη,Aug 15,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3496/saint.aspx
 3497,Σύναξη της Παναγιάς της Σερίφου ή Ξυλοπαναγιάς,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3497/saint.aspx
 3501,Σύναξη της Παναγιάς της Φιλωτίτισσας στην Νάξο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3501/saint.aspx
 3502,Σύναξη της Παναγιάς της Θαλασσομαχούσας στην Ζάκυνθο,Aug 15,,Theotokos / icon,new,,https://www.saint.gr/3502/saint.aspx
@@ -2956,7 +2956,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4062,Σύναξη της Παναγιάς της Μαντζαριώτισσας στον Οξύλιθο Ευβοίας,Aug 23,,Theotokos / icon,new,,https://www.saint.gr/4062/saint.aspx
 4123,Σύναξη της Παναγίας της Σκριπούς στον Ορχομενό,Aug 23,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4123/saint.aspx
 4144,Σύναξη της Παναγίας της Φανερωμένης στη Νέα Σκιώνη Χαλκιδικής,Aug 23,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4144/saint.aspx
-4176,Σύναξη της Παναγίας του Σέλτου στην Άρτα,Aug 23,,Theotokos / icon,new,,https://www.saint.gr/4176/saint.aspx
+4176,Σύναξη της Παναγίας του Σέλτου στην Άρτα,Aug 23,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4176/saint.aspx
 4206,Σύναξη της Παναγίας Δεμερλιώτισσας στα Φάρσαλα,Aug 23,,Theotokos / icon,new,,https://www.saint.gr/4206/saint.aspx
 4275,Σύναξη της Παναγίας Ελώνης στην Αρκαδία,Aug 23,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4275/saint.aspx
 4304,Σύναξη της Παναγίας Παλαιοφορίτισσας στην Βέροια,Aug 23,,Theotokos / icon,new,,https://www.saint.gr/4304/saint.aspx
@@ -3186,8 +3186,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4443,Σύναξη της Παναγίας Καρδιώτισσας στον Άγιο Θωμά Ηρακλείου,Sep 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4443/saint.aspx
 4445,Σύναξη της Παναγίας Καρδιώτισσας (Κεράς),Sep 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4445/saint.aspx
 4446,Σύναξη της Παναγίας Νησιώτισσας στην Φολέγανδρο,Sep 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4446/saint.aspx
-4449,Σύναξη της Παναγίας Καλλίπετρας στην Βέροια,Sep 8,,Theotokos / icon,new,,https://www.saint.gr/4449/saint.aspx
-4450,Σύναξη της Παναγίας Αρμάτας στις Σπέτσες,Sep 8,,Theotokos / icon,new,,https://www.saint.gr/4450/saint.aspx
+4449,Σύναξη της Παναγίας Καλλίπετρας στην Βέροια,Sep 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4449/saint.aspx
+4450,Σύναξη της Παναγίας Αρμάτας στις Σπέτσες,Sep 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4450/saint.aspx
 4455,Σύναξη της Παναγίας Σηλυβριανής στην Καβάλα,Sep 8,,Theotokos / icon,new,,https://www.saint.gr/4455/saint.aspx
 4488,Σύναξη της Παναγίας Στομιώτισσας στην Κόνιτσα,Sep 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4488/saint.aspx
 134,Άγιος Αγαθοκλής επίσκοπος Κορώνης,Sep 9,,Saint,mapped,agathocles-of-koroni,https://www.saint.gr/134/saint.aspx
@@ -3349,7 +3349,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3494,Σύναξη της Παναγιάς της Μυρτιδιώτισσας στην Νάξο,Sep 24,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3494/saint.aspx
 3498,Σύναξη της Παναγιάς της Μυρτιδιώτισσας στα Κύθηρα και ανάμνηση της ιάσεως του παραλύτου,Sep 24,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3498/saint.aspx
 3696,Σύναξη της Παναγίας της Φιλερήμου στην Ρόδο,Sep 24,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3696/saint.aspx
-4158,Σύναξη της Παναγιάς της Μυρτιδιώτισσας στην Κέρκυρα,Sep 24,,Theotokos / icon,new,,https://www.saint.gr/4158/saint.aspx
+4158,Σύναξη της Παναγιάς της Μυρτιδιώτισσας στην Κέρκυρα,Sep 24,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4158/saint.aspx
 4284,Σύναξη της Παναγίας Μυρσινιδίου στην Χίο,Sep 24,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4284/saint.aspx
 307,"Άγιος Παφνούτιος ο Ιεροσολυμήτης, Ιερομάρτυρας",Sep 25,,Saint,"same name, other date",paphnutius-of-borovsk paphnutius-the-confessor,https://www.saint.gr/307/saint.aspx
 2009,Όσιος Σέργιος ο Θαυματουργός Ηγούμενος Ραδονεξίας,Sep 25,,Saint,mapped,sergius-of-radonezh,https://www.saint.gr/2009/saint.aspx
@@ -3964,7 +3964,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3970,Σύναξη της Παναγιάς της Αρχαγγελιώτισσας στην Ξάνθη,Nov 21,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/3970/saint.aspx
 4032,Σύναξη της Παναγίας της Μεσοσπορίτισσας στον Οξύλιθο Ευβοίας,Nov 21,,Theotokos / icon,new,,https://www.saint.gr/4032/saint.aspx
 4101,Σύναξη της Παναγίας της Λεμονίτισσας στην Σύμη,Nov 21,,Theotokos / icon,new,,https://www.saint.gr/4101/saint.aspx
-4129,Σύναξη της Παναγίας της Μεσοσπορίτισσας στα Καλύβια (Εννέα Πύργοι),Nov 21,,Theotokos / icon,new,,https://www.saint.gr/4129/saint.aspx
+4129,Σύναξη της Παναγίας της Μεσοσπορίτισσας στα Καλύβια (Εννέα Πύργοι),Nov 21,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4129/saint.aspx
 4138,Σύναξη της Παναγίας Μετόχι στην Σαντορίνη,Nov 21,,Theotokos / icon,new,,https://www.saint.gr/4138/saint.aspx
 4143,Σύναξη της Παναγίας της Μηλεσιώτισσας στον Ωρωπό,Nov 21,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4143/saint.aspx
 4171,Σύναξη της Παναγίας της Γλυκογαλούσας στην Σαντορίνη,Nov 21,,Theotokos / icon,new,,https://www.saint.gr/4171/saint.aspx

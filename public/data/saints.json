@@ -10301,6 +10301,12 @@
         "lat": 32.9221,
         "lng": 35.0702
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "April 13"
+      }
     ]
   },
   {
@@ -10743,6 +10749,12 @@
         "label": "Life and repose — Novgorod",
         "lat": 58.5215,
         "lng": 31.2755
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Uncovering of relics",
+        "feastDay": "July 14"
       }
     ]
   },
@@ -13314,6 +13326,12 @@
         "label": "Hermitage — Devič Monastery, Kosovo",
         "lat": 42.7058,
         "lng": 20.8042
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "April 26"
       }
     ]
   },
@@ -15940,6 +15958,12 @@
         "lat": 38.4867,
         "lng": 22.635
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "May 3"
+      }
     ]
   },
   {
@@ -18249,6 +18273,72 @@
         "lat": 40.09074,
         "lng": 21.84927,
         "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kassopitra — Arta",
+        "lat": 39.16199,
+        "lng": 20.98797,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Stratilatissa — near Dryopida, Kythnos",
+        "lat": 37.34806,
+        "lng": 24.40778,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Toso Nero\" — Sifnos",
+        "lat": 36.97782,
+        "lng": 24.67108,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Kalou — Koloumbos, Santorini",
+        "lat": 36.46538,
+        "lng": 25.42064,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Liaoutsianissa — Kymi, Euboea",
+        "lat": 38.62882,
+        "lng": 24.10886,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Myrtidiotissa — Myrtidiotissa Monastery, Corfu",
+        "lat": 39.5972,
+        "lng": 19.79334,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Seltsou — Seltsou Monastery, Arta",
+        "lat": 39.32329,
+        "lng": 21.40375,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Kallipetra — Kallipetra Monastery, Veria",
+        "lat": 40.45556,
+        "lng": 22.22333,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Armata — Spetses",
+        "lat": 37.26172,
+        "lng": 23.16787,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Mesosporitissa — Ennea Pyrgoi, Kalyvia, Attica",
+        "lat": 37.8431,
+        "lng": 23.91458,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eleistria — Koroni, Messenia",
+        "lat": 36.79346,
+        "lng": 21.96158,
+        "kind": "icon"
       }
     ],
     "otherFeasts": [
@@ -18266,6 +18356,11 @@
         "label": "Synaxis of the Theotokos Paramythia",
         "feastDay": "January 21",
         "location": 143
+      },
+      {
+        "label": "Finding of the icon of the Theotokos Eleistria",
+        "feastDay": "January 22",
+        "location": 201
       },
       {
         "label": "Synaxis of the Theotokos Arkoudiotissa",
@@ -18433,6 +18528,11 @@
         "location": 75
       },
       {
+        "label": "Synaxis of the Theotokos Kassopitra",
+        "feastDay": "May 8",
+        "location": 191
+      },
+      {
         "label": "Synaxis of the Theotokos \"Tenderness\" of the Pskov Caves",
         "feastDay": "May 21",
         "location": 162
@@ -18481,6 +18581,11 @@
         "label": "Synaxis of the Theotokos Tricherousa (Three-handed)",
         "feastDay": "July 12",
         "location": 53
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Toso Nero\"",
+        "feastDay": "August 15",
+        "location": 193
       },
       {
         "label": "Synaxis of the Theotokos Ambelakiotissa",
@@ -18603,6 +18708,11 @@
         "location": 86
       },
       {
+        "label": "Synaxis of the Theotokos Liaoutsianissa",
+        "feastDay": "August 15",
+        "location": 195
+      },
+      {
         "label": "Synaxis of the Theotokos Makrini",
         "feastDay": "August 15",
         "location": 93
@@ -18673,6 +18783,11 @@
         "location": 158
       },
       {
+        "label": "Synaxis of the Theotokos Stratilatissa",
+        "feastDay": "August 15",
+        "location": 192
+      },
+      {
         "label": "Synaxis of the Theotokos Thalassini",
         "feastDay": "August 15",
         "location": 163
@@ -18681,6 +18796,11 @@
         "label": "Synaxis of the Theotokos Thalassitra",
         "feastDay": "August 15",
         "location": 164
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Kalou",
+        "feastDay": "August 15",
+        "location": 194
       },
       {
         "label": "Synaxis of the Theotokos Tourliani",
@@ -18833,6 +18953,11 @@
         "location": 95
       },
       {
+        "label": "Synaxis of the Theotokos of Seltsou",
+        "feastDay": "August 23",
+        "location": 197
+      },
+      {
         "label": "Synaxis of the Theotokos Pantanassa",
         "feastDay": "August 23",
         "location": 141
@@ -18898,6 +19023,11 @@
         "location": 16
       },
       {
+        "label": "Synaxis of the Theotokos Armata",
+        "feastDay": "September 8",
+        "location": 199
+      },
+      {
         "label": "Synaxis of the Theotokos Drosiani",
         "feastDay": "September 8",
         "location": 35
@@ -18931,6 +19061,11 @@
         "label": "Synaxis of the Theotokos Kalamiotissa",
         "feastDay": "September 8",
         "location": 66
+      },
+      {
+        "label": "Synaxis of the Theotokos Kallipetra",
+        "feastDay": "September 8",
+        "location": 198
       },
       {
         "label": "Synaxis of the Theotokos Kardiotissa",
@@ -19063,6 +19198,11 @@
         "location": 101
       },
       {
+        "label": "Synaxis of the Theotokos Myrtidiotissa",
+        "feastDay": "September 24",
+        "location": 196
+      },
+      {
         "label": "Synaxis of the Theotokos of Filerimos",
         "feastDay": "September 24",
         "location": 111
@@ -19180,6 +19320,11 @@
         "label": "Synaxis of the Theotokos Machairiotissa",
         "feastDay": "November 21",
         "location": 91
+      },
+      {
+        "label": "Synaxis of the Theotokos Mesosporitissa",
+        "feastDay": "November 21",
+        "location": 200
       },
       {
         "label": "Synaxis of the Theotokos Milesiotissa",
@@ -24322,6 +24467,12 @@
         "label": "Episcopal see and martyrdom — Sinope",
         "lat": 42.0231,
         "lng": 35.1531
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "July 23"
       }
     ]
   },
