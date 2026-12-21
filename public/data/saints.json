@@ -2109,21 +2109,6 @@
     ]
   },
   {
-    "id": "anna-of-cappadocia",
-    "name": "St. Anna the New Martyr of Cappadocia",
-    "feastDay": "April 27",
-    "title": "New Martyr",
-    "icon": "anna-of-cappadocia.jpg",
-    "bio": "A young Cappadocian woman martyred by Ottoman authorities for refusing to abandon her Christian faith.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Cappadocia",
-        "lat": 38.6431,
-        "lng": 34.8306
-      }
-    ]
-  },
-  {
     "id": "anna-the-prophetess",
     "name": "St. Anna the Prophetess",
     "feastDay": "February 3",
@@ -3109,21 +3094,6 @@
     ]
   },
   {
-    "id": "athanasios-diakos",
-    "name": "St. Athanasios Diakos",
-    "feastDay": "April 23",
-    "title": "Deacon and Martyr",
-    "icon": "athanasios-diakos.jpg",
-    "bio": "A deacon-turned-fighter of the Greek War of Independence, impaled by Ottoman forces after the Battle of Alamana.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Lamia region",
-        "lat": 38.9,
-        "lng": 22.75
-      }
-    ]
-  },
-  {
     "id": "athanasios-of-athos",
     "name": "St. Athanasios of Athos",
     "feastDay": "July 5",
@@ -3451,21 +3421,6 @@
     ]
   },
   {
-    "id": "auxentius-of-sebaste",
-    "name": "St. Auxentius of Sebaste",
-    "feastDay": "December 13",
-    "title": "Martyr",
-    "icon": "auxentius-of-sebaste.jpg",
-    "bio": "One of the martyrs of Sebaste who suffered with Eustratius, Auxentius, Eugenius, Mardarius and Orestes.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Sebaste, Armenia",
-        "lat": 39.7477,
-        "lng": 37.0179
-      }
-    ]
-  },
-  {
     "id": "barnabas-companion-auxibius",
     "name": "St. Auxibius of Soli",
     "feastDay": "February 17",
@@ -3599,7 +3554,7 @@
   {
     "id": "barlaam-and-josaphat",
     "name": "Sts. Barlaam and Josaphat",
-    "feastDay": "November 19",
+    "feastDay": "August 26",
     "title": "Ascetics",
     "icon": "barlaam-and-josaphat.jpg",
     "bio": "A monk and the Indian prince he converted to Christianity, whose legendary story of renunciation and asceticism became one of the most popular tales of the medieval Christian world.",
@@ -5975,21 +5930,6 @@
     ]
   },
   {
-    "id": "kyprianos-of-cyprus-archbishop",
-    "name": "St. Cyprian of Cyprus, Ethnomartyr",
-    "feastDay": "July 9",
-    "title": "Archbishop and Martyr",
-    "icon": "kyprianos-of-cyprus-archbishop.jpg",
-    "bio": "Archbishop of Cyprus executed by Ottoman authorities in 1821 for allegedly conspiring in the Greek War of Independence.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Nicosia",
-        "lat": 35.1856,
-        "lng": 33.3823
-      }
-    ]
-  },
-  {
     "id": "cyprian-of-kiev",
     "name": "St. Cyprian of Kiev and Moscow",
     "feastDay": "September 16",
@@ -8061,12 +8001,17 @@
     "feastDay": "August 23",
     "title": "Bishop and Martyr",
     "icon": "efrem-kuznetsov.jpg",
-    "bio": "A Siberian bishop shot by Bolshevik authorities in 1918 for refusing to cease his episcopal ministry.",
+    "bio": "Vicar bishop of Selenginsk in Transbaikalia from 1916. While attending the Church Council in Moscow in 1918 he was arrested at the flat of Archpriest John Vostorgov and was shot with him in Moscow that September.",
     "locations": [
       {
         "label": "Ministry — Selenginsk",
         "lat": 51.0833,
         "lng": 106.5667
+      },
+      {
+        "label": "Place of martyrdom — Moscow",
+        "lat": 55.7558,
+        "lng": 37.6173
       }
     ]
   },
@@ -8406,21 +8351,6 @@
       {
         "label": "Translation of relics to Constantinople",
         "feastDay": "July 6"
-      }
-    ]
-  },
-  {
-    "id": "eugene-of-sebaste",
-    "name": "St. Eugene of Sebaste",
-    "feastDay": "December 13",
-    "title": "Martyr",
-    "icon": "eugene-of-sebaste.jpg",
-    "bio": "A companion martyr of Sebaste, commemorated with Eustratius and the other confessors of Armenia.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Sebaste, Armenia",
-        "lat": 39.7477,
-        "lng": 37.0179
       }
     ]
   },
@@ -8912,11 +8842,11 @@
   },
   {
     "id": "eustratius-of-sebaste",
-    "name": "St. Eustratius of Sebaste",
+    "name": "Sts. Eustratius, Auxentius, Eugene, Mardarius and Orestes",
     "feastDay": "December 13",
-    "title": "Martyr",
+    "title": "Martyrs",
     "icon": "eustratius-of-sebaste.jpg",
-    "bio": "One of the Five Martyrs of Sebaste, a military officer burned alive for his unwavering confession of Christ.",
+    "bio": "Five martyrs of Sebaste in Armenia under Diocletian: the military officer Eustratius, the priest Auxentius, Eugene, Mardarius and the soldier Orestes. Eustratius was made to walk in iron shoes studded with nails and was finally burned.",
     "locations": [
       {
         "label": "Place of martyrdom — Sebaste",
@@ -13094,21 +13024,6 @@
     ]
   },
   {
-    "id": "joasaph-of-tarnovo",
-    "name": "St. Joasaph of Tarnovo",
-    "feastDay": "June 27",
-    "title": "Metropolitan",
-    "icon": "joasaph-of-tarnovo.jpg",
-    "bio": "A Bulgarian metropolitan and hesychast writer who continued the theological legacy of Patriarch Euthymius.",
-    "locations": [
-      {
-        "label": "Ministry — Tarnovo",
-        "lat": 43.0757,
-        "lng": 25.6172
-      }
-    ]
-  },
-  {
     "id": "job-of-anzer",
     "name": "St. Job of Anzer",
     "feastDay": "March 6",
@@ -13178,21 +13093,6 @@
       {
         "label": "Second commemoration",
         "feastDay": "May 6"
-      }
-    ]
-  },
-  {
-    "id": "job-of-ugol",
-    "name": "St. Job of Ugolsky Monastery",
-    "feastDay": "October 26",
-    "title": "Monastic Founder",
-    "icon": "job-of-ugol.jpg",
-    "bio": "Founder of a hermitage in the northern forests, remembered for his life of poverty and unceasing prayer.",
-    "locations": [
-      {
-        "label": "Hermitage — Ugol, Vologda region",
-        "lat": 60.5,
-        "lng": 40
       }
     ]
   },
@@ -13951,7 +13851,7 @@
   {
     "id": "prophet-jonah",
     "name": "Holy Prophet Jonah",
-    "feastDay": "September 22",
+    "feastDay": "September 21",
     "title": "Prophet",
     "icon": "prophet-jonah.jpg",
     "bio": "Prophet from Gath-hepher in Galilee who fled God's call, spent three days in the belly of the great fish — a sign Christ applied to His own burial and Resurrection — and then preached repentance to Nineveh.",
@@ -13971,15 +13871,15 @@
   {
     "id": "jonah-of-manchuria",
     "name": "St. Jonah of Hankou",
-    "feastDay": "October 20",
+    "feastDay": "October 7",
     "title": "Bishop",
     "icon": "jonah-of-manchuria.jpg",
-    "bio": "A Russian émigré bishop who served the Orthodox community of Hankou, China, in the early twentieth century.",
+    "bio": "A teacher at the Kazan Theological Academy who, after the Revolution, crossed the Pamirs into China with the White army. Consecrated bishop with the title of Hankou, he served the Russian Orthodox community in Manchuria, where he opened an orphanage, a school and a dining hall for the poor. He died in 1925, aged thirty-seven.",
     "locations": [
       {
-        "label": "Ministry — Hankou, China",
-        "lat": 30.5928,
-        "lng": 114.2999
+        "label": "Ministry — Manzhouli, Manchuria",
+        "lat": 49.5914,
+        "lng": 117.4464
       }
     ]
   },
@@ -16223,21 +16123,6 @@
         "label": "Monastery and burial — Libertyville, Illinois",
         "lat": 42.2831,
         "lng": -87.9531
-      }
-    ]
-  },
-  {
-    "id": "mardarius-of-sebaste",
-    "name": "St. Mardarius of Sebaste",
-    "feastDay": "December 13",
-    "title": "Martyr",
-    "icon": "mardarius-of-sebaste.jpg",
-    "bio": "A martyr of Sebaste in Armenia, remembered for his steadfast confession of faith under torture.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Sebaste, Armenia",
-        "lat": 39.7477,
-        "lng": 37.0179
       }
     ]
   },
@@ -19781,11 +19666,11 @@
   },
   {
     "id": "michael-of-chernigov",
-    "name": "St. Michael of Chernigov",
+    "name": "Sts. Michael of Chernigov and Theodore",
     "feastDay": "September 20",
-    "title": "Prince and Martyr",
+    "title": "Martyrs",
     "icon": "michael-of-chernigov.jpg",
-    "bio": "A Kievan prince martyred with his boyar Theodore in the Horde for refusing to perform pagan rites.",
+    "bio": "Michael, prince of Chernigov and grand prince of Kiev, and his boyar Theodore, put to death together at the camp of the Golden Horde in 1246 for refusing to perform pagan rites.",
     "locations": [
       {
         "label": "Principality — Chernigov",
@@ -23674,21 +23559,6 @@
     ]
   },
   {
-    "id": "philon-of-carpasia",
-    "name": "St. Philon of Carpasia",
-    "feastDay": "December 24",
-    "title": "Bishop",
-    "icon": "philon-of-carpasia.jpg",
-    "bio": "Ordained Bishop of Carpasia in Cyprus by St. Epiphanius in the late 4th century, he was renowned for his learning and wrote a commentary on the Song of Songs. The ruined basilica of Agios Philon on the Karpas peninsula marks his see.",
-    "locations": [
-      {
-        "label": "Episcopal see — Agios Philon, Karpas Peninsula",
-        "lat": 35.6936,
-        "lng": 34.3711
-      }
-    ]
-  },
-  {
     "id": "philosoph-ornatsky-and-sons",
     "name": "Sts. Philosoph (Ornatsky) and his Sons Boris and Nicholas",
     "feastDay": "May 31",
@@ -25417,7 +25287,7 @@
     "feastDay": "November 28",
     "title": "Metropolitan and Martyr",
     "icon": "seraphim-chichagov.jpg",
-    "bio": "A former military officer turned bishop who compiled the chronicle of St. Seraphim of Sarov and was shot by Soviet authorities at age 82.",
+    "bio": "An artillery officer from a noble family who fought in the Russo-Turkish War of 1877 and later left the army to become a priest. He wrote the Chronicle of the Seraphim-Diveyevo Monastery, became a bishop and, under Soviet rule, Metropolitan of Leningrad; he was shot by the Soviet authorities in 1937.",
     "locations": [
       {
         "label": "Ministry — Moscow",
@@ -25958,11 +25828,11 @@
   },
   {
     "id": "silvanus-of-emesa",
-    "name": "St. Silvanus of Emesa",
+    "name": "Sts. Silvanus, Luke and Mocius of Emesa",
     "feastDay": "January 29",
-    "title": "Bishop and Martyr",
+    "title": "Martyrs",
     "icon": "silvanus-of-emesa.jpg",
-    "bio": "Bishop of Emesa thrown to wild beasts in the amphitheater along with members of his flock.",
+    "bio": "Silvanus, bishop of Emesa in Syria, with the deacon Luke and the reader Mocius, martyred together at Emesa during the persecutions.",
     "locations": [
       {
         "label": "Ministry — Emesa (Homs)",
@@ -26563,7 +26433,7 @@
   {
     "id": "stefan-stiljanovic",
     "name": "St. Stefan Štiljanović",
-    "feastDay": "October 18",
+    "feastDay": "October 4",
     "title": "Righteous, Despot",
     "icon": "stefan-stiljanovic.jpg",
     "bio": "A 16th-century Serbian despot in Slavonia renowned for his charity in a time of famine; his incorrupt relics were long kept at Šišatovac Monastery and now rest in Belgrade's Cathedral of St. Michael.",
@@ -27674,21 +27544,6 @@
         "label": "Exile — Aphusia Island",
         "lat": 40.4,
         "lng": 28.9
-      }
-    ]
-  },
-  {
-    "id": "theodore-of-chernigov",
-    "name": "St. Theodore of Chernigov, Boyar and Martyr",
-    "feastDay": "September 20",
-    "title": "Martyr",
-    "icon": "theodore-of-chernigov.jpg",
-    "bio": "The faithful boyar of Prince Michael of Chernigov who was martyred alongside him in the Golden Horde.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Golden Horde encampment",
-        "lat": 47.1167,
-        "lng": 47
       }
     ]
   },

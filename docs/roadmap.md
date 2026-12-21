@@ -252,3 +252,21 @@ The next 100 entries, checked the same way. Again most Western, Irish, Welsh and
 - **Linked to saint.gr:** the 42 Martyrs of Amorium (3848) and the eight above (2034, 2985, 2567, 1037, 551, 552, 1056, 3088).
 - **Left open:** Agathopodes and Theodulus stay on April 5 (OCA); saint.gr (183) has April 4, with no second source for it. Clement of Ohrid stays on July 27; saint.gr (3073) also has November 22, not yet confirmed elsewhere. Sigebert of East Anglia stays on September 27, one of the days Wikipedia gives (January 16 is another).
 - **Estimate:** 8 of 100 had a real error (plus 2 date-convention changes). Over the 350 entries checked so far that is 37 (about 11%), so perhaps 15–20 more remain in the 166 unlinked entries not yet checked.
+
+### Audit pass 4
+
+83 entries, half of what was left. This batch had more duplicates and entries without a source than the earlier ones.
+
+- **Removed as duplicates (5):** "St. Philon of Carpasia" (December 24) duplicated `philo-of-karpasia` (January 24, saint.gr 3520). "St. Eugene", "St. Auxentius" and "St. Mardarius of Sebaste" were members of the Five Martyrs of Sebaste, who are now named in full on `eustratius-of-sebaste` (saint.gr 3258, OCA). "St. Theodore of Chernigov" is commemorated with Prince Michael, so `michael-of-chernigov` is now "Sts. Michael of Chernigov and Theodore". Auxentius and Mardarius weren't in the batch; the browser check turned them up. A sweep for other group entries with separate entries for their members on the same day found none.
+- **Removed, no source (3):** "St. Anna the New Martyr of Cappadocia" (April 27), "St. Job of Ugolsky Monastery" (October 26; the bio placed him in the Vologda region, and the only St. Job of Ugolka found is a 20th-century Carpathian elder, not on saint.gr) and "St. Joasaph of Tarnovo" (June 27).
+- **Removed, not glorified (2):** Archbishop Kyprianos of Cyprus (July 9) and Athanasios Diakos (April 23). Both are honoured as national martyrs of 1821, but no source found says either has been glorified; Kyprianos' canonization was planned in 2021 and postponed. Neither is on saint.gr. If either is glorified, they can come back.
+- **Fixed:**
+  - Stefan Štiljanović: October 18 → October 4. The Serbian Church keeps his feast on October 4 (October 17 new style, Wikipedia and Novosti); October 18 matched neither.
+  - Jonah of Hankou: he served the Russian community in Manchuria (Wikipedia), not in Hankou, which was only his title; the marker moves to Manzhouli and the bio is rewritten.
+  - Seraphim (Chichagov): the bio's "shot at age 82" is dropped (his birth date differs between sources); rewritten from OCA and Russian Wikipedia.
+  - Ephraim of Selenginsk: the bio said he was shot "for refusing to cease his episcopal ministry"; he was arrested in Moscow during the Church Council of 1918 and shot there with Archpriest John Vostorgov (Russian Wikipedia, azbyka.ru). A Moscow marker is added.
+  - Silvanus of Emesa → "Sts. Silvanus, Luke and Mocius of Emesa", as on saint.gr (3548) and Wikipedia.
+- **Date convention:** Prophet Jonah September 22 → September 21 (saint.gr 1011; johnsanidopoulos.com gives Greek September 21, Slavonic September 22). Barlaam and Joasaph November 19 → August 26 (saint.gr 899; Wikipedia gives August 26 for the Greek Church). Jonah of Hankou October 20 → October 7, the old-style day of the same feast (Wikipedia).
+- **Linked to saint.gr:** 1011, 899, 3548. 1010 (Jonah the Sabbaite, a different saint) set to `null`.
+- **Left open:** Zenon of Ikalto stays on May 7, which no source found confirms; Georgian Wikipedia gives October 16 (October 29 new style), not confirmed elsewhere. The Royal Martyrs of Russia stay on July 4, the old-style day (OCA lists them on July 17).
+- **Estimate:** 12 of 83 had a real error (plus 3 date-convention changes). Over the 433 entries checked so far that is 49 (about 11%), so perhaps 10 more remain in the 83 unlinked entries not yet checked.
