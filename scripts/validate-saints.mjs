@@ -293,6 +293,23 @@ if (!existsSync(ICONS_DIR)) {
 // id with translated name/title/bio and location labels (matched by index).
 // They must stay in sync with saints.json so every saint is fully translated.
 const TRANSLATION_FILE_REGEX = /^saints\.([a-z]{2})\.json$/;
+// A "region" location sits at the region's centre and is drawn as approximate.
+// Markers are grouped by coordinates, so one that shares its spot with an exact
+// place (e.g. a city used as the region's centre) would be drawn as exact.
+const exactSpots = new Set();
+for (const saint of saints) {
+  for (const location of Array.isArray(saint?.locations) ? saint.locations : []) {
+    if (location?.kind !== 'region') exactSpots.add(`${location?.lat},${location?.lng}`);
+  }
+}
+saints.forEach((saint, index) => {
+  (Array.isArray(saint?.locations) ? saint.locations : []).forEach((location, locationIndex) => {
+    if (location?.kind === 'region' && exactSpots.has(`${location.lat},${location.lng}`)) {
+      addError(errors, saint, index, `locations[${locationIndex}] is a region but shares its coordinates with an exact place; use the region's centre`);
+    }
+  });
+});
+
 const REQUIRED_TRANSLATION_FILES = ['saints.el.json'];
 const TRANSLATION_STRING_FIELDS = ['name', 'title', 'bio'];
 const TRANSLATION_ALLOWED_FIELDS = new Set([...TRANSLATION_STRING_FIELDS, 'locations', 'feastDay', 'otherFeasts']);

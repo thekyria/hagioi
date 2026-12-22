@@ -702,6 +702,21 @@ main {
     background: var(--pin-glyph);
 }
 
+/* a location known only as a region (kind "region"): a lighter pin with a
+   dashed outline, so it doesn't read as an exact place */
+.map-pin-region {
+    --pin-bg: rgba(170, 178, 189, 0.55);
+}
+
+.map-pin-region path {
+    stroke-dasharray: 3 2;
+    stroke-width: 1.5;
+}
+
+.marker-active.map-pin-region {
+    --pin-bg: rgba(230, 57, 70, 0.7);
+}
+
 /* non-matching markers */
 .marker-dimmed {
     opacity: 0.5;
