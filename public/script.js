@@ -49,14 +49,22 @@ const NAME_TITLE_PREFIXES_BY_LANGUAGE = {
 };
 
 // What a location is (its optional `kind` in saints.json): a place from the
-// saint's life (no `kind`), their relics, or an icon of theirs. The map setting
-// in the Feast Days panel can hide any of them; see getLocationKind().
+// saint's life (no `kind`), their relics, an icon of theirs, or a place from
+// their life known only as a region (e.g. "Persia"), whose marker sits at the
+// region's centre and is drawn as approximate. The map setting in the Feast
+// Days panel can hide any of them; see getLocationKind().
 const LOCATION_KINDS = [
     "life",
     "relics",
     "icon",
+    "region",
 ];
-const MAP_KINDS_STORAGE_KEY = 'hagioi.mapKinds';
+// The viewer's map setting is stored as the kinds they hid, so a kind added
+// later is shown by default. Older versions stored the kinds shown, under
+// LEGACY_MAP_KINDS_STORAGE_KEY, when only the first three kinds existed.
+const MAP_KINDS_STORAGE_KEY = 'hagioi.mapKindsHidden';
+const LEGACY_MAP_KINDS_STORAGE_KEY = 'hagioi.mapKinds';
+const LEGACY_LOCATION_KINDS = ['life', 'relics', 'icon'];
 
 function getLocationKind(location) {
     return location.kind || 'life';
@@ -66,9 +74,15 @@ function getLocationKind(location) {
 // of them by default). Stored only in this browser.
 function loadShownLocationKinds() {
     try {
-        const saved = JSON.parse(localStorage.getItem(MAP_KINDS_STORAGE_KEY));
-        if (Array.isArray(saved)) {
-            return new Set(saved.filter((kind) => LOCATION_KINDS.includes(kind)));
+        let hidden = JSON.parse(localStorage.getItem(MAP_KINDS_STORAGE_KEY));
+        if (!Array.isArray(hidden)) {
+            const legacyShown = JSON.parse(localStorage.getItem(LEGACY_MAP_KINDS_STORAGE_KEY));
+            if (Array.isArray(legacyShown)) {
+                hidden = LEGACY_LOCATION_KINDS.filter((kind) => !legacyShown.includes(kind));
+            }
+        }
+        if (Array.isArray(hidden)) {
+            return new Set(LOCATION_KINDS.filter((kind) => !hidden.includes(kind)));
         }
     } catch {
         // unavailable or invalid storage: fall back to showing everything
@@ -78,7 +92,9 @@ function loadShownLocationKinds() {
 
 function saveShownLocationKinds(kinds) {
     try {
-        localStorage.setItem(MAP_KINDS_STORAGE_KEY, JSON.stringify([...kinds]));
+        const hidden = LOCATION_KINDS.filter((kind) => !kinds.has(kind));
+        localStorage.setItem(MAP_KINDS_STORAGE_KEY, JSON.stringify(hidden));
+        localStorage.removeItem(LEGACY_MAP_KINDS_STORAGE_KEY);
     } catch {
         // the choice just isn't remembered
     }
@@ -870,6 +886,10 @@ async function initMap() {
 
     markerGroups.forEach((group) => {
         const pin = pinTemplate.cloneNode(true);
+        // a spot known only as a region (its centre) is drawn as approximate
+        if (group.placements.every(({ location }) => getLocationKind(location) === 'region')) {
+            pin.classList.add('map-pin-region');
+        }
         if (group.placements.length > 1) {
             pin.querySelector('.map-pin-glyph').textContent = String(group.placements.length);
         }
@@ -1095,9 +1115,12 @@ async function initMap() {
         updateClustering();
     }
 
+    // region-only locations are left out: a distance to a region's centre
+    // would look more precise than it is
     const nearbyLocationCandidates = Array.from(
         saints
             .flatMap((saint) => saint.locations.map((location) => ({ saint, location })))
+            .filter(({ location }) => getLocationKind(location) !== 'region')
             .reduce((uniqueCandidates, candidate) => {
                 const key = `${candidate.saint.id}|${candidate.location.label}|${candidate.location.lat}|${candidate.location.lng}`;
                 if (!uniqueCandidates.has(key)) {

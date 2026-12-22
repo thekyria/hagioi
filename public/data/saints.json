@@ -296,8 +296,9 @@
     "locations": [
       {
         "label": "Place of martyrdom — Persia",
-        "lat": 33.096,
-        "lng": 44.58
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -1489,8 +1490,9 @@
     "locations": [
       {
         "label": "Birthplace — Cappadocia",
-        "lat": 38.7225,
-        "lng": 35.4875
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
       },
       {
         "label": "Bishopric — Iconium",
@@ -1847,7 +1849,8 @@
       {
         "label": "Homeland — Crete",
         "lat": 35.2401,
-        "lng": 24.8093
+        "lng": 24.8093,
+        "kind": "region"
       },
       {
         "label": "Martyrdom — Krisis, Constantinople",
@@ -2337,7 +2340,8 @@
       {
         "label": "Birthplace — Upper Egypt",
         "lat": 29.0661,
-        "lng": 31.0914
+        "lng": 31.0914,
+        "kind": "region"
       },
       {
         "label": "Monastery and relics — Eastern Desert, Egypt",
@@ -3492,7 +3496,8 @@
       {
         "label": "Birthplace — Syria",
         "lat": 35,
-        "lng": 38
+        "lng": 38,
+        "kind": "region"
       },
       {
         "label": "Hermitage — Mount Auxentios (Kayışdağı), Bithynia",
@@ -3643,7 +3648,8 @@
       {
         "label": "Setting of the legend — India",
         "lat": 20.5937,
-        "lng": 78.9629
+        "lng": 78.9629,
+        "kind": "region"
       }
     ]
   },
@@ -3673,7 +3679,8 @@
       {
         "label": "Birthplace — Cyprus",
         "lat": 35.1264,
-        "lng": 33.4299
+        "lng": 33.4299,
+        "kind": "region"
       },
       {
         "label": "Martyrdom — Salamis, Cyprus",
@@ -4034,8 +4041,9 @@
     "locations": [
       {
         "label": "Estate — Cappadocia",
-        "lat": 38.7312,
-        "lng": 35.4787
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
       }
     ]
   },
@@ -4451,7 +4459,8 @@
       {
         "label": "Place of martyrdom — Persia",
         "lat": 32.4279,
-        "lng": 53.688
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -5891,7 +5900,8 @@
       {
         "label": "Homeland and ministry — Asia Minor (approximate)",
         "lat": 39,
-        "lng": 31
+        "lng": 31,
+        "kind": "region"
       }
     ]
   },
@@ -8579,8 +8589,9 @@
     "locations": [
       {
         "label": "Homeland — Cappadocia",
-        "lat": 38.7205,
-        "lng": 35.4826
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
       },
       {
         "label": "Relics — Constantinople",
@@ -8728,7 +8739,8 @@
       {
         "label": "Homeland — Crete",
         "lat": 35.2,
-        "lng": 25.0167
+        "lng": 25.0167,
+        "kind": "region"
       },
       {
         "label": "Ministry to the sick — Hospital for Infectious Diseases, Athens",
@@ -8847,8 +8859,9 @@
     "locations": [
       {
         "label": "Monastic life — Egypt",
-        "lat": 30.0444,
-        "lng": 31.2357
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -10279,7 +10292,8 @@
       {
         "label": "Birthplace — Cyprus",
         "lat": 35.1264,
-        "lng": 33.4299
+        "lng": 33.4299,
+        "kind": "region"
       },
       {
         "label": "Monastic life — Choziba Monastery, Wadi Qelt",
@@ -12089,7 +12103,8 @@
       {
         "label": "Place of exile — Sardinia",
         "lat": 40.1209,
-        "lng": 9.0129
+        "lng": 9.0129,
+        "kind": "region"
       }
     ]
   },
@@ -14486,8 +14501,9 @@
     "locations": [
       {
         "label": "Birthplace — Sicily",
-        "lat": 37.0755,
-        "lng": 15.2866
+        "lat": 37.5,
+        "lng": 14.0,
+        "kind": "region"
       },
       {
         "label": "Constantinople",
@@ -15738,7 +15754,8 @@
       {
         "label": "Place of martyrdom — Cappadocia",
         "lat": 38.6431,
-        "lng": 34.8286
+        "lng": 34.8286,
+        "kind": "region"
       }
     ]
   },
@@ -16901,7 +16918,8 @@
       {
         "label": "Birthplace — Pannonia",
         "lat": 46.25,
-        "lng": 17
+        "lng": 17,
+        "kind": "region"
       },
       {
         "label": "Archbishopric — Braga",
@@ -21051,7 +21069,8 @@
       {
         "label": "Ascetic life — Pontus",
         "lat": 40.9,
-        "lng": 36
+        "lng": 36,
+        "kind": "region"
       }
     ]
   },
@@ -21483,7 +21502,8 @@
       {
         "label": "Birthplace — Paphlagonia",
         "lat": 41.5,
-        "lng": 33
+        "lng": 33,
+        "kind": "region"
       },
       {
         "label": "Monastery — Constantinople",
@@ -22096,7 +22116,8 @@
       {
         "label": "Missionary work — Crete",
         "lat": 35.2401,
-        "lng": 24.8093
+        "lng": 24.8093,
+        "kind": "region"
       },
       {
         "label": "Repose — Sparta",
@@ -22302,7 +22323,8 @@
       {
         "label": "Birthplace — Cappadocia",
         "lat": 38.6431,
-        "lng": 34.8306
+        "lng": 34.8306,
+        "kind": "region"
       },
       {
         "label": "Missionary work — Mtskheta, Georgia",
@@ -23342,7 +23364,8 @@
       {
         "label": "Mission — Ireland",
         "lat": 53.4129,
-        "lng": -8.2439
+        "lng": -8.2439,
+        "kind": "region"
       },
       {
         "label": "Primatial see — Armagh",
@@ -27280,7 +27303,8 @@
       {
         "label": "Reign — Serbia",
         "lat": 43.3209,
-        "lng": 21.8958
+        "lng": 21.8958,
+        "kind": "region"
       }
     ]
   },
@@ -27606,7 +27630,8 @@
       {
         "label": "Ascetic life — Paphlagonia, Asia Minor",
         "lat": 41.5,
-        "lng": 33
+        "lng": 33,
+        "kind": "region"
       }
     ]
   },
@@ -28908,7 +28933,8 @@
       {
         "label": "Birthplace — Cappadocia",
         "lat": 38.6431,
-        "lng": 34.8286
+        "lng": 34.8286,
+        "kind": "region"
       },
       {
         "label": "Monastery near Bethlehem",
@@ -31154,7 +31180,8 @@
       {
         "label": "Ascetic life — Cilicia",
         "lat": 36.9,
-        "lng": 34.9
+        "lng": 34.9,
+        "kind": "region"
       }
     ]
   },
