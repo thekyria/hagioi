@@ -597,6 +597,22 @@
     ]
   },
   {
+    "id": "agapius-and-secundinus-of-numidia",
+    "name": "Sts. Agapius and Secundinus of Numidia",
+    "feastDay": "April 29",
+    "title": "Hieromartyrs",
+    "icon": "agapius-and-secundinus-of-numidia.jpg",
+    "bio": "Agapius and Secundinus, bishops in Numidia, martyred in 259.",
+    "locations": [
+      {
+        "label": "Ministry — Numidia",
+        "lat": 35.9,
+        "lng": 7,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "agapius-of-cappadocia",
     "name": "St. Agapius of Cappadocia",
     "feastDay": "November 22",
@@ -2370,9 +2386,9 @@
     "bio": "Born to a wealthy family in Egypt, he sold his possessions to follow Christ's call to the poor and withdrew into the desert, becoming the leader of the Desert Fathers and the model for all later Christian monasticism.",
     "locations": [
       {
-        "label": "Birthplace — Upper Egypt",
-        "lat": 29.0661,
-        "lng": 31.0914,
+        "label": "Birthplace — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
         "kind": "region"
       },
       {
@@ -6373,6 +6389,22 @@
     ]
   },
   {
+    "id": "cyril-of-africa",
+    "name": "St. Cyril of Africa",
+    "feastDay": "March 8",
+    "title": "Hieromartyr, Bishop",
+    "icon": "cyril-of-africa.jpg",
+    "bio": "A bishop martyred in Africa.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "cyril-of-alexandria",
     "name": "St. Cyril of Alexandria",
     "feastDay": "June 9",
@@ -9733,6 +9765,22 @@
     ]
   },
   {
+    "id": "felicitas-herenia-and-companions-of-africa",
+    "name": "Sts. Felicitas, Herenia and Companions of Africa",
+    "feastDay": "March 8",
+    "title": "Martyrs",
+    "icon": "felicitas-herenia-and-companions-of-africa.jpg",
+    "bio": "Felicitas, Herenia, Rogatus, Felix, a second Rogatus, Urban, Silvanus, Mamillus and another companion, martyred in Africa.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "felicula-of-rome",
     "name": "St. Felicula of Rome",
     "feastDay": "June 13",
@@ -11760,6 +11808,22 @@
     ]
   },
   {
+    "id": "heliodorus-venustus-and-companions",
+    "name": "Sts. Heliodorus, Venustus and Companions of Africa",
+    "feastDay": "May 6",
+    "title": "Martyrs",
+    "icon": "heliodorus-venustus-and-companions.jpg",
+    "bio": "Heliodorus and Venustus, martyred in Africa with seventy-five other Christians between 284 and 305.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "john-the-almsgiver-companion-heraclides",
     "name": "St. Heraclides of Cyprus",
     "feastDay": "September 17",
@@ -13432,6 +13496,22 @@
         "lat": 40.8518,
         "lng": 14.2681,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "januarius-maxima-and-macaria",
+    "name": "Sts. Januarius, Maxima and Macaria of Africa",
+    "feastDay": "April 8",
+    "title": "Martyrs",
+    "icon": "januarius-maxima-and-macaria.jpg",
+    "bio": "Martyrs in Africa.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
       }
     ]
   },
@@ -20510,6 +20590,22 @@
     ]
   },
   {
+    "id": "mertius-of-mauretania",
+    "name": "St. Mertius of Mauretania",
+    "feastDay": "January 12",
+    "title": "Martyr",
+    "icon": "mertius-of-mauretania.jpg",
+    "bio": "A martyr of Mauretania, who suffered between 284 and 305.",
+    "locations": [
+      {
+        "label": "Life — Mauretania",
+        "lat": 34.8,
+        "lng": -0.5,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "methodia-of-kimolos",
     "name": "St. Methodia of Kimolos",
     "feastDay": "October 5",
@@ -25552,6 +25648,22 @@
     ]
   },
   {
+    "id": "quintianus-lucius-julian-and-companions",
+    "name": "Sts. Quintianus, Lucius, Julian and Companions of Africa",
+    "feastDay": "May 23",
+    "title": "Martyrs",
+    "icon": "quintianus-lucius-julian-and-companions.jpg",
+    "bio": "Quintianus, Lucius and Julian, martyred in Africa with nineteen other Christians by the Arians in 430.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "quirinus-of-siscia",
     "name": "St. Quirinus of Siscia",
     "feastDay": "June 4",
@@ -27724,8 +27836,8 @@
     "locations": [
       {
         "label": "Reign — Serbia",
-        "lat": 43.3209,
-        "lng": 21.8958,
+        "lat": 42.9,
+        "lng": 20.6,
         "kind": "region"
       }
     ]
@@ -28587,6 +28699,22 @@
     ]
   },
   {
+    "id": "thalassius-of-libya",
+    "name": "St. Thalassius of Libya",
+    "feastDay": "May 20",
+    "title": "Venerable",
+    "icon": "thalassius-of-libya.jpg",
+    "bio": "A monk from Libya.",
+    "locations": [
+      {
+        "label": "Homeland — Libya",
+        "lat": 32.5,
+        "lng": 21.5,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "thalelaeus-the-unmercenary",
     "name": "St. Thalelaeus the Unmercenary",
     "feastDay": "May 20",
@@ -29215,6 +29343,22 @@
     ]
   },
   {
+    "id": "theodore-irenaeus-serapion-and-ammonius",
+    "name": "Sts. Theodore, Irenaeus, Serapion and Ammonius of Pentapolis",
+    "feastDay": "March 26",
+    "title": "Hieromartyr and Martyrs",
+    "icon": "theodore-irenaeus-serapion-and-ammonius.jpg",
+    "bio": "The hieromartyr Theodore, with the deacon Irenaeus and the readers Serapion and Ammonius, martyred in the Pentapolis of Libya in 304.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Pentapolis, Libya",
+        "lat": 32.5,
+        "lng": 21.5,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "theodore-yaroslavich",
     "name": "St. Theodore, Prince of Smolensk and Yaroslavl",
     "feastDay": "September 19",
@@ -29697,6 +29841,22 @@
         "label": "Place of martyrdom — Crete",
         "lat": 35.2401,
         "lng": 24.8093,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "theophilus-and-helladius-of-libya",
+    "name": "Sts. Theophilus and Helladius of Libya",
+    "feastDay": "January 8",
+    "title": "Martyrs",
+    "icon": "theophilus-and-helladius-of-libya.jpg",
+    "bio": "Theophilus, a deacon, and Helladius, martyred in Libya.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Libya",
+        "lat": 32.5,
+        "lng": 21.5,
         "kind": "region"
       }
     ]
@@ -30763,6 +30923,22 @@
     ]
   },
   {
+    "id": "verulus-secundinus-and-companions",
+    "name": "Sts. Verulus, Secundinus and Companions of Africa",
+    "feastDay": "February 21",
+    "title": "Martyrs",
+    "icon": "verulus-secundinus-and-companions.jpg",
+    "bio": "Verulus, Secundinus, Siricius, Felix, Servulus, Saturninus, Fortunatus and their companions, martyred in Africa.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "victor-of-glazov",
     "name": "St. Victor of Glazov, Hieromartyr",
     "feastDay": "April 19",
@@ -31757,6 +31933,22 @@
         "lat": 45.1817,
         "lng": 28.4878,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "zoticus-rogatus-modestus-and-castulus",
+    "name": "Sts. Zoticus, Rogatus, Modestus and Castulus of Africa",
+    "feastDay": "January 12",
+    "title": "Martyrs",
+    "icon": "zoticus-rogatus-modestus-and-castulus.jpg",
+    "bio": "Soldiers martyred in Africa.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
       }
     ]
   }
