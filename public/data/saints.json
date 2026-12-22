@@ -2828,6 +2828,22 @@
     ]
   },
   {
+    "id": "arkadios-of-cyprus",
+    "name": "St. Arkadios of Cyprus",
+    "feastDay": "March 6",
+    "title": "Venerable",
+    "icon": "arkadios-of-cyprus.jpg",
+    "bio": "A monk from his youth who lived on Cyprus in the time of Constantine the Great. His teaching strengthened Julian and Eubulus, who were put to death under Julian the Apostate; he reposed in peace soon after.",
+    "locations": [
+      {
+        "label": "Ascetic life — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "arnulf-of-metz",
     "name": "St. Arnulf of Metz",
     "feastDay": "July 18",
@@ -3145,6 +3161,22 @@
         "label": "Episcopal see — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "asclas-of-egypt",
+    "name": "St. Asclas of Egypt",
+    "feastDay": "May 20",
+    "title": "Martyr",
+    "icon": "asclas-of-egypt.jpg",
+    "bio": "An Egyptian Christian tried by the governor Arrian. When Arrian set out across the Nile, Asclas prayed that his boat would not reach land until he acknowledged the God of the Christians, and it stopped until he did. Arrian then had him tortured and thrown into the Nile.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -3563,6 +3595,22 @@
         "label": "Place of martyrdom — Nicomedia",
         "lat": 40.7654,
         "lng": 29.9408
+      }
+    ]
+  },
+  {
+    "id": "babylas-of-sicily",
+    "name": "Sts. Babylas of Sicily, Agapius and Timothy",
+    "feastDay": "January 24",
+    "title": "Martyrs",
+    "icon": "babylas-of-sicily.jpg",
+    "bio": "Babylas left the world in his youth and lived in prayer with his disciples Agapius and Timothy. Fleeing persecution, they went to Sicily and brought many to Christ, until the governor had them tortured and beheaded. Their bodies, thrown into a fire, were left unharmed and were buried by local Christians.",
+    "locations": [
+      {
+        "label": "Mission and martyrdom — Sicily",
+        "lat": 37.5,
+        "lng": 14,
+        "kind": "region"
       }
     ]
   },
@@ -5260,6 +5308,22 @@
         "label": "Pharan Lavra, Judean desert",
         "lat": 31.8446,
         "lng": 35.36
+      }
+    ]
+  },
+  {
+    "id": "christina-of-persia",
+    "name": "St. Christina of Persia",
+    "feastDay": "March 13",
+    "title": "Martyr",
+    "icon": "christina-of-persia.jpg",
+    "bio": "A Christian woman of Persia who was flogged to death for confessing her faith in Christ.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -7536,6 +7600,22 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "doulas-of-cilicia",
+    "name": "St. Doulas of Cilicia",
+    "feastDay": "June 15",
+    "title": "Martyr",
+    "icon": "doulas-of-cilicia.jpg",
+    "bio": "A Christian of Cilicia brought before the governor Maximus. He kept confessing Christ through repeated interrogations and tortures, and died of his torments.",
+    "locations": [
+      {
+        "label": "Homeland and martyrdom — Cilicia",
+        "lat": 36.9,
+        "lng": 34.9,
+        "kind": "region"
       }
     ]
   },
@@ -14502,7 +14582,7 @@
       {
         "label": "Birthplace — Sicily",
         "lat": 37.5,
-        "lng": 14.0,
+        "lng": 14,
         "kind": "region"
       },
       {
@@ -14945,6 +15025,22 @@
         "label": "Ascetic life — Pano Arodes, Paphos, Cyprus",
         "lat": 34.9362,
         "lng": 32.4071
+      }
+    ]
+  },
+  {
+    "id": "kalliniki-and-basilissa-of-galatia",
+    "name": "Sts. Kalliniki and Basilissa of Galatia",
+    "feastDay": "March 22",
+    "title": "Martyrs",
+    "icon": "kalliniki-and-basilissa-of-galatia.jpg",
+    "bio": "Two women of Galatia. The wealthy Basilissa sent Kalliniki with money to Christians held in prison; when Kalliniki was arrested and told the truth, both were tried, refused to sacrifice to the idols and were beheaded under Emperor Gallus.",
+    "locations": [
+      {
+        "label": "Homeland — Galatia",
+        "lat": 39.75,
+        "lng": 33.3,
+        "kind": "region"
       }
     ]
   },
@@ -21337,6 +21433,22 @@
     ]
   },
   {
+    "id": "nerses-and-joseph-of-persia",
+    "name": "Sts. Nerses and Joseph of Persia",
+    "feastDay": "November 20",
+    "title": "Hieromartyrs",
+    "icon": "nerses-and-joseph-of-persia.jpg",
+    "bio": "Nerses, a bishop in Persia, and his disciple Joseph were put to death in 343 under King Shapur II, together with many other Christians.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "nestor-of-magydos",
     "name": "St. Nestor of Magydos",
     "feastDay": "February 28",
@@ -21413,6 +21525,22 @@
         "label": "Episcopal see and martyrdom — Myra, Lycia",
         "lat": 36.2597,
         "lng": 29.985
+      }
+    ]
+  },
+  {
+    "id": "nicander-of-egypt",
+    "name": "St. Nicander of Egypt",
+    "feastDay": "March 15",
+    "title": "Martyr",
+    "icon": "nicander-of-egypt.jpg",
+    "bio": "Under Diocletian he buried the bodies of martyrs in secret, at night. Denounced to the governor, he confessed Christ and was flayed and put to death.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -24171,6 +24299,22 @@
         "label": "Life and charity — Amnia, Paphlagonia",
         "lat": 41.05,
         "lng": 34.9667
+      }
+    ]
+  },
+  {
+    "id": "philemon-apollonius-and-arrian",
+    "name": "Sts. Philemon, Apollonius, Arrian and the Four Bodyguards",
+    "feastDay": "December 14",
+    "title": "Martyrs",
+    "icon": "philemon-apollonius-and-arrian.jpg",
+    "bio": "When the governor Arrian forced Christians to sacrifice, the reader Apollonius paid the flute-player Philemon to sacrifice in his place, in disguise. Philemon confessed Christ instead, was baptized by a sudden rain and was beheaded with Apollonius. Arrian, struck blind and healed with soil from Philemon's grave, came to believe with four of his bodyguards, and they too were martyred.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -26991,6 +27135,22 @@
     ]
   },
   {
+    "id": "sophia-and-irene-of-egypt",
+    "name": "Sts. Sophia and Irene of Egypt",
+    "feastDay": "September 18",
+    "title": "Martyrs",
+    "icon": "sophia-and-irene-of-egypt.jpg",
+    "bio": "Two women martyrs of Egypt, put to death for confessing Christ.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "sophia-of-kleisoura",
     "name": "St. Sophia of Kleisoura",
     "feastDay": "May 6",
@@ -28206,6 +28366,28 @@
         "label": "Birthplace — Iconium",
         "lat": 37.8667,
         "lng": 32.4833
+      }
+    ]
+  },
+  {
+    "id": "thecla-mariamne-and-companions-of-persia",
+    "name": "Sts. Thecla, Mariamne, Martha, Mary and Ennatha of Persia",
+    "feastDay": "June 9",
+    "title": "Virgin Martyrs",
+    "icon": "thecla-mariamne-and-companions-of-persia.jpg",
+    "bio": "Five consecrated virgins in Persia under King Shapur II. Their spiritual father, the priest Paul, renounced Christ to keep his wealth and, when they refused to do the same, beheaded them himself.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "September 26"
       }
     ]
   },
