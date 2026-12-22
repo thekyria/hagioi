@@ -1,5 +1,21 @@
 [
   {
+    "id": "abdiesus-and-companions-of-persia",
+    "name": "Sts. Abdiesus and Companions of Persia",
+    "feastDay": "April 9",
+    "title": "Martyrs",
+    "icon": "abdiesus-and-companions-of-persia.jpg",
+    "bio": "Bishop Desan, the priest Mariabus, Abdiesus and many other Christians, put to death in Persia under King Shapur II.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "abercius-of-hierapolis",
     "name": "St. Abercius of Hierapolis",
     "feastDay": "October 22",
@@ -577,6 +593,22 @@
         "label": "Place of martyrdom — Caesarea in Palestine",
         "lat": 32.5,
         "lng": 34.8917
+      }
+    ]
+  },
+  {
+    "id": "agapius-of-cappadocia",
+    "name": "St. Agapius of Cappadocia",
+    "feastDay": "November 22",
+    "title": "Martyr",
+    "icon": "agapius-of-cappadocia.jpg",
+    "bio": "A martyr from Cappadocia, put to death by the sword.",
+    "locations": [
+      {
+        "label": "Homeland — Cappadocia",
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
       }
     ]
   },
@@ -2517,6 +2549,22 @@
     ]
   },
   {
+    "id": "aphrodisius-of-cilicia",
+    "name": "St. Aphrodisius of Cilicia",
+    "feastDay": "June 21",
+    "title": "Martyr",
+    "icon": "aphrodisius-of-cilicia.jpg",
+    "bio": "A martyr who suffered in Cilicia.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cilicia",
+        "lat": 36.9,
+        "lng": 34.9,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "apollinaria-of-egypt",
     "name": "St. Apollinaria of Egypt",
     "feastDay": "January 5",
@@ -2618,6 +2666,22 @@
         "label": "Ministry — Corinth",
         "lat": 37.9061,
         "lng": 22.9088
+      }
+    ]
+  },
+  {
+    "id": "aprion-of-cyprus",
+    "name": "St. Aprion, Bishop of Cyprus",
+    "feastDay": "February 7",
+    "title": "Bishop",
+    "icon": "aprion-of-cyprus.jpg",
+    "bio": "A bishop of Cyprus.",
+    "locations": [
+      {
+        "label": "Ministry — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
       }
     ]
   },
@@ -3374,6 +3438,22 @@
         "label": "Homeland — Athens",
         "lat": 37.9838,
         "lng": 23.7275
+      }
+    ]
+  },
+  {
+    "id": "athenodorus-of-mesopotamia",
+    "name": "St. Athenodorus of Mesopotamia",
+    "feastDay": "December 7",
+    "title": "Martyr",
+    "icon": "athenodorus-of-mesopotamia.jpg",
+    "bio": "A martyr from Mesopotamia.",
+    "locations": [
+      {
+        "label": "Homeland — Mesopotamia",
+        "lat": 34.5,
+        "lng": 43,
+        "kind": "region"
       }
     ]
   },
@@ -5026,6 +5106,22 @@
     ]
   },
   {
+    "id": "canides-of-cappadocia",
+    "name": "St. Canides of Cappadocia",
+    "feastDay": "June 10",
+    "title": "Venerable",
+    "icon": "canides-of-cappadocia.jpg",
+    "bio": "A monk of Cappadocia.",
+    "locations": [
+      {
+        "label": "Homeland — Cappadocia",
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "apostle-carpus",
     "name": "Apostle Carpus",
     "feastDay": "May 26",
@@ -6001,6 +6097,22 @@
         "label": "Episcopal see — Chalcedon",
         "lat": 40.99,
         "lng": 29.03
+      }
+    ]
+  },
+  {
+    "id": "cosmas-of-georgia",
+    "name": "St. Cosmas of Georgia",
+    "feastDay": "October 17",
+    "title": "Martyr",
+    "icon": "cosmas-of-georgia.jpg",
+    "bio": "A martyr who suffered in Georgia.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Georgia",
+        "lat": 42.3154,
+        "lng": 43.3569,
+        "kind": "region"
       }
     ]
   },
@@ -7377,6 +7489,28 @@
     ]
   },
   {
+    "id": "dometius-of-phrygia",
+    "name": "St. Dometius of Phrygia",
+    "feastDay": "March 23",
+    "title": "Martyr",
+    "icon": "dometius-of-phrygia.jpg",
+    "bio": "A martyr of Phrygia, beheaded for confessing Christ.",
+    "locations": [
+      {
+        "label": "Homeland — Phrygia",
+        "lat": 38.9,
+        "lng": 30.6,
+        "kind": "region"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "October 30"
+      }
+    ]
+  },
+  {
     "id": "dometius-the-persian",
     "name": "St. Dometius the Persian",
     "feastDay": "August 7",
@@ -7550,6 +7684,22 @@
         "label": "Martyrdom — Odessos (Varna)",
         "lat": 43.2141,
         "lng": 27.9147
+      }
+    ]
+  },
+  {
+    "id": "dorotheus-the-hermit-of-egypt",
+    "name": "St. Dorotheus the Hermit of Egypt",
+    "feastDay": "September 16",
+    "title": "Venerable, Hermit",
+    "icon": "dorotheus-the-hermit-of-egypt.jpg",
+    "bio": "A hermit in Egypt in the 4th century.",
+    "locations": [
+      {
+        "label": "Ascetic life — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -8818,8 +8968,8 @@
     "locations": [
       {
         "label": "Homeland — Crete",
-        "lat": 35.2,
-        "lng": 25.0167,
+        "lat": 35.2401,
+        "lng": 24.8093,
         "kind": "region"
       },
       {
@@ -12362,6 +12512,22 @@
         "label": "Monastic life and repose — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "ia-of-persia",
+    "name": "St. Ia of Persia",
+    "feastDay": "September 10",
+    "title": "Martyr",
+    "icon": "ia-of-persia.jpg",
+    "bio": "A martyr in Persia, commemorated with nine thousand Christians who were with her.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -16544,6 +16710,22 @@
         "label": "Birthplace — Caesarea, Cappadocia",
         "lat": 38.7312,
         "lng": 35.4787
+      }
+    ]
+  },
+  {
+    "id": "mamelchtha-of-persia",
+    "name": "St. Mamelchtha of Persia",
+    "feastDay": "October 5",
+    "title": "Martyr",
+    "icon": "mamelchtha-of-persia.jpg",
+    "bio": "A 4th-century martyr of Persia.",
+    "locations": [
+      {
+        "label": "Homeland — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -22451,7 +22633,7 @@
       {
         "label": "Birthplace — Cappadocia",
         "lat": 38.6431,
-        "lng": 34.8306,
+        "lng": 34.8286,
         "kind": "region"
       },
       {
@@ -24755,6 +24937,22 @@
     ]
   },
   {
+    "id": "pinuphrius-of-egypt",
+    "name": "St. Pinuphrius of Egypt",
+    "feastDay": "November 27",
+    "title": "Venerable",
+    "icon": "pinuphrius-of-egypt.jpg",
+    "bio": "A monk of Egypt.",
+    "locations": [
+      {
+        "label": "Ascetic life — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "pionius-and-sabina-of-smyrna",
     "name": "Sts. Pionius and Sabina of Smyrna",
     "feastDay": "March 11",
@@ -25948,6 +26146,22 @@
     ]
   },
   {
+    "id": "sadoth-and-120-martyrs-of-persia",
+    "name": "Sts. Sadoth and the 120 Martyrs of Persia",
+    "feastDay": "October 19",
+    "title": "Martyrs",
+    "icon": "sadoth-and-120-martyrs-of-persia.jpg",
+    "bio": "A bishop in Persia, put to death together with 120 other Christians.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "sampson-the-hospitable",
     "name": "St. Sampson the Hospitable",
     "feastDay": "June 27",
@@ -26279,6 +26493,22 @@
         "label": "Exile, ministry and repose — Karaganda",
         "lat": 49.8047,
         "lng": 73.1094
+      }
+    ]
+  },
+  {
+    "id": "secundus-of-spain",
+    "name": "St. Secundus of Spain",
+    "feastDay": "December 28",
+    "title": "Martyr",
+    "icon": "secundus-of-spain.jpg",
+    "bio": "Sent by the Apostles to preach the Gospel in Spain in the 1st century, he died a martyr.",
+    "locations": [
+      {
+        "label": "Mission — Spain",
+        "lat": 40.2,
+        "lng": -3.7,
+        "kind": "region"
       }
     ]
   },
@@ -26970,6 +27200,22 @@
     ]
   },
   {
+    "id": "simon-of-calabria",
+    "name": "St. Simon of Calabria",
+    "feastDay": "November 19",
+    "title": "Venerable, Wonderworker",
+    "icon": "simon-of-calabria.jpg",
+    "bio": "A wonderworking monk of Calabria.",
+    "locations": [
+      {
+        "label": "Homeland — Calabria",
+        "lat": 39,
+        "lng": 16.5,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "simon-of-vladimir",
     "name": "St. Simon of Vladimir and Suzdal",
     "feastDay": "May 10",
@@ -27253,6 +27499,22 @@
         "label": "Repose — Bucharest",
         "lat": 44.4268,
         "lng": 26.1025
+      }
+    ]
+  },
+  {
+    "id": "sophronius-of-cyprus",
+    "name": "St. Sophronius, Bishop of Cyprus",
+    "feastDay": "December 8",
+    "title": "Bishop",
+    "icon": "sophronius-of-cyprus.jpg",
+    "bio": "A bishop of Cyprus.",
+    "locations": [
+      {
+        "label": "Ministry — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
       }
     ]
   },
@@ -29192,6 +29454,22 @@
     ]
   },
   {
+    "id": "theodulus-of-cyprus",
+    "name": "St. Theodulus of Cyprus",
+    "feastDay": "December 3",
+    "title": "Venerable",
+    "icon": "theodulus-of-cyprus.jpg",
+    "bio": "A monk of Cyprus.",
+    "locations": [
+      {
+        "label": "Ascetic life — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "theodulus-son-of-nilus",
     "name": "St. Theodulus, Son of St. Nilus",
     "feastDay": "January 14",
@@ -29377,6 +29655,22 @@
     ]
   },
   {
+    "id": "theophanes-of-cyprus",
+    "name": "St. Theophanes, Archbishop of Cyprus",
+    "feastDay": "May 12",
+    "title": "Archbishop",
+    "icon": "theophanes-of-cyprus.jpg",
+    "bio": "An archbishop of Cyprus.",
+    "locations": [
+      {
+        "label": "Ministry — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "theophano-empress",
     "name": "St. Theophano the Empress",
     "feastDay": "December 16",
@@ -29388,6 +29682,22 @@
         "label": "Reign — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "theophilus-and-companions-of-crete",
+    "name": "Sts. Theophilus and Companions of Crete",
+    "feastDay": "March 31",
+    "title": "Martyrs",
+    "icon": "theophilus-and-companions-of-crete.jpg",
+    "bio": "Theophilus and those with him, martyred in Crete.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Crete",
+        "lat": 35.2401,
+        "lng": 24.8093,
+        "kind": "region"
       }
     ]
   },
@@ -29438,6 +29748,22 @@
         "label": "Birthplace — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "theophilus-saturninus-and-revocatus",
+    "name": "Sts. Theophilus, Saturninus and Revocatus of Spain",
+    "feastDay": "February 6",
+    "title": "Martyrs",
+    "icon": "theophilus-saturninus-and-revocatus.jpg",
+    "bio": "Martyrs in Spain during the persecution of Emperor Decius (249–251).",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Spain",
+        "lat": 40.2,
+        "lng": -3.7,
+        "kind": "region"
       }
     ]
   },
@@ -29513,6 +29839,22 @@
         "label": "Episcopal see and martyrdom — Sardis",
         "lat": 38.4883,
         "lng": 28.04
+      }
+    ]
+  },
+  {
+    "id": "thespesius-of-cappadocia",
+    "name": "St. Thespesius of Cappadocia",
+    "feastDay": "June 1",
+    "title": "Martyr",
+    "icon": "thespesius-of-cappadocia.jpg",
+    "bio": "A martyr from Cappadocia, put to death in 222.",
+    "locations": [
+      {
+        "label": "Homeland — Cappadocia",
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
       }
     ]
   },
