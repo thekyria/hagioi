@@ -1,7 +1,7 @@
 # Saint backlog from saint.gr
 
 `saint-gr-backlog.csv` lists every commemoration on the daily calendar pages of
-[saint.gr](https://www.saint.gr/) (Ορθόδοξος Συναξαριστής), crawled on 2026-11-22. It is a
+[saint.gr](https://www.saint.gr/) (Ορθόδοξος Συναξαριστής), crawled on 2026-12-22. It is a
 backlog of candidates for `public/data/saints.json`, not data to import as-is: names are in
 Greek as saint.gr writes them, and bios/locations still need to be researched from sources we
 are allowed to use (don't copy saint.gr's texts or icons).
@@ -64,11 +64,11 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 | Status | Entries |
 |---|---|
-| mapped | 1541 |
+| mapped | 1563 |
 | new (checked) | 217 |
-| new | 1104 |
-| same name, other date | 1561 |
-| same date+name | 8 |
+| new | 1075 |
+| same name, other date | 1567 |
+| same date+name | 9 |
 | **total** | **4431** |
 
 | Category | Entries |
