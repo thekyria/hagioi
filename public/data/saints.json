@@ -2086,6 +2086,21 @@
     ]
   },
   {
+    "id": "andropelagia-and-thecla",
+    "name": "Sts. Andropelagia and Thecla",
+    "feastDay": "September 6",
+    "title": "Martyrs",
+    "icon": "andropelagia-and-thecla.jpg",
+    "bio": "Virgin sisters, tortured and beheaded in Alexandria by the governor Valerian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
     "id": "angelina-of-serbia",
     "name": "St. Angelina of Serbia",
     "feastDay": "December 10",
@@ -5228,6 +5243,21 @@
     ]
   },
   {
+    "id": "castus-and-emilius-of-carthage",
+    "name": "Sts. Castus and Emilius of Carthage",
+    "feastDay": "May 22",
+    "title": "Martyrs",
+    "icon": "castus-and-emilius-of-carthage.jpg",
+    "bio": "Martyrs of Carthage, whose martyrdom Sts. Cyprian and Augustine wrote about.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Carthage",
+        "lat": 36.8528,
+        "lng": 10.3233
+      }
+    ]
+  },
+  {
     "id": "cataldus-of-taranto",
     "name": "St. Cataldus of Taranto",
     "feastDay": "May 10",
@@ -6095,9 +6125,9 @@
         "lng": 21.6874
       },
       {
-        "label": "Place of martyrdom — Albania",
-        "lat": 40.7058,
-        "lng": 19.9522
+        "label": "Place of martyrdom — Kolkondas, Albania",
+        "lat": 40.8078,
+        "lng": 19.5403
       }
     ]
   },
@@ -6314,6 +6344,21 @@
     ]
   },
   {
+    "id": "cyprilla-aroa-and-lucia",
+    "name": "Sts. Cyprilla, Aroa and Lucia of Cyrene",
+    "feastDay": "July 4",
+    "title": "Martyrs",
+    "icon": "cyprilla-aroa-and-lucia.jpg",
+    "bio": "Martyrs of Cyrene, who suffered in the same persecution as their bishop, Theodore.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cyrene (Shahhat), Libya",
+        "lat": 32.8082,
+        "lng": 21.8697
+      }
+    ]
+  },
+  {
     "id": "cyriacus-of-jerusalem",
     "name": "St. Cyriacus of Jerusalem",
     "feastDay": "October 28",
@@ -6345,6 +6390,21 @@
         "label": "Hermitage — Judean Desert",
         "lat": 31.73,
         "lng": 35.39
+      }
+    ]
+  },
+  {
+    "id": "cyriacus-dionysius-and-andrew-of-alexandria",
+    "name": "Sts. Cyriacus, Dionysius and Andrew of Alexandria",
+    "feastDay": "September 6",
+    "title": "Martyrs",
+    "icon": "cyriacus-dionysius-and-andrew-of-alexandria.jpg",
+    "bio": "Cyriacus, a disciple of the priest Faustus, Dionysius, a reader, and Andrew, a soldier, beheaded in Alexandria under Emperor Decius.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
       }
     ]
   },
@@ -7253,6 +7313,21 @@
         "label": "Martyrdom — Nicaea",
         "lat": 40.4292,
         "lng": 29.7211
+      }
+    ]
+  },
+  {
+    "id": "diomedes-the-younger-of-cyprus",
+    "name": "St. Diomedes the Younger of Cyprus",
+    "feastDay": "October 28",
+    "title": "Venerable, Wonderworker",
+    "icon": "diomedes-the-younger-of-cyprus.jpg",
+    "bio": "A monk of Cyprus who lived as an ascetic in a cave near Nicosia.",
+    "locations": [
+      {
+        "label": "Ascetic life — near Nicosia, Cyprus",
+        "lat": 35.1725,
+        "lng": 33.365
       }
     ]
   },
@@ -11820,6 +11895,21 @@
         "lat": 35.8,
         "lng": 9.6,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "heliophotoi-of-cyprus",
+    "name": "The Heliophotoi of Cyprus",
+    "feastDay": "July 13",
+    "title": "Venerable",
+    "icon": "heliophotoi-of-cyprus.jpg",
+    "bio": "Five monks named after their leader, Heliophotus, among them Epaphroditus and Ammonius, who lived as hermits in caves on a mountain near Kato Moni in the 12th century.",
+    "locations": [
+      {
+        "label": "Ascetic life — near Kato Moni, Cyprus",
+        "lat": 35.0608,
+        "lng": 33.0931
       }
     ]
   },
@@ -16578,6 +16668,22 @@
         "label": "Hermitage — Mount Silpius, near Antioch",
         "lat": 36.2021,
         "lng": 36.1603
+      }
+    ]
+  },
+  {
+    "id": "macedonius-theodulus-and-tatian",
+    "name": "Sts. Macedonius, Theodulus and Tatian",
+    "feastDay": "September 12",
+    "title": "Martyrs",
+    "icon": "macedonius-theodulus-and-tatian.jpg",
+    "bio": "Three Christians of Phrygia who broke the idols of a reopened pagan temple, gave themselves up so that others would not be punished, and were roasted alive on a gridiron under Julian the Apostate.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Phrygia",
+        "lat": 38.9,
+        "lng": 30.6,
+        "kind": "region"
       }
     ]
   },
@@ -23050,6 +23156,21 @@
     ]
   },
   {
+    "id": "onesiphorus-of-anarita",
+    "name": "St. Onesiphorus of Anarita",
+    "feastDay": "July 13",
+    "title": "Venerable, Wonderworker",
+    "icon": "onesiphorus-of-anarita.jpg",
+    "bio": "He came from Constantinople to Cyprus with ten companions and lived as a hermit in a cave near Anarita.",
+    "locations": [
+      {
+        "label": "Ascetic life — near Anarita, Cyprus",
+        "lat": 34.7397,
+        "lng": 32.5344
+      }
+    ]
+  },
+  {
     "id": "onouphrios-of-chios",
     "name": "St. Onouphrios of Chios, New Martyr",
     "feastDay": "January 4",
@@ -24807,6 +24928,27 @@
         "label": "Episcopal see — Sinope",
         "lat": 42.0231,
         "lng": 35.1531
+      }
+    ]
+  },
+  {
+    "id": "philonides-of-kourion",
+    "name": "St. Philonides of Kourion",
+    "feastDay": "June 17",
+    "title": "Hieromartyr, Bishop",
+    "icon": "philonides-of-kourion.jpg",
+    "bio": "Born in Cyprus, he became bishop of Kourion and died a martyr in the persecutions of the early 4th century.",
+    "locations": [
+      {
+        "label": "Episcopal see — Kourion, Cyprus",
+        "lat": 34.6642,
+        "lng": 32.8877
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "August 30"
       }
     ]
   },
