@@ -3019,6 +3019,21 @@
     ]
   },
   {
+    "id": "aphrodisius-leontius-and-companions",
+    "name": "Sts. Aphrodisius, Leontius and Companions",
+    "feastDay": "May 4",
+    "title": "Martyrs",
+    "icon": "aphrodisius-leontius-and-companions.jpg",
+    "bio": "Aphrodisius, Leontius, Valerian, Macrobius and others, martyred at Scythopolis.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Scythopolis (Beit She'an)",
+        "lat": 32.5,
+        "lng": 35.5
+      }
+    ]
+  },
+  {
     "id": "apollinaria-of-egypt",
     "name": "St. Apollinaria of Egypt",
     "feastDay": "January 5",
@@ -3968,6 +3983,21 @@
         "label": "Episcopal see — Christianoupolis, Messenia",
         "lat": 37.1411,
         "lng": 21.684
+      }
+    ]
+  },
+  {
+    "id": "athanasius-of-sparta",
+    "name": "St. Athanasius of Sparta",
+    "feastDay": "October 29",
+    "title": "New Martyr",
+    "icon": "athanasius-of-sparta.jpg",
+    "bio": "Martyred at Mudanya in 1653.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Mudanya",
+        "lat": 40.3753,
+        "lng": 28.8838
       }
     ]
   },
@@ -11219,6 +11249,21 @@
     ]
   },
   {
+    "id": "fidolus-of-troyes",
+    "name": "St. Fidolus of Troyes",
+    "feastDay": "May 16",
+    "title": "Venerable, Abbot",
+    "icon": "fidolus-of-troyes.jpg",
+    "bio": "Abbot of the monastery of Aumont, near Troyes.",
+    "locations": [
+      {
+        "label": "Abbacy — Isle-Aumont, near Troyes",
+        "lat": 48.2129,
+        "lng": 4.1243
+      }
+    ]
+  },
+  {
     "id": "fillan-of-strathfillan",
     "name": "St. Fillan of Strathfillan",
     "feastDay": "January 9",
@@ -18081,6 +18126,21 @@
     ]
   },
   {
+    "id": "lucian-zoticus-and-elias-of-tomis",
+    "name": "Sts. Lucian, Zoticus and Elias of Tomis",
+    "feastDay": "September 13",
+    "title": "Martyrs",
+    "icon": "lucian-zoticus-and-elias-of-tomis.jpg",
+    "bio": "Martyrs at Tomis on the Black Sea in the 4th century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Tomis (Constanța)",
+        "lat": 44.1733,
+        "lng": 28.6383
+      }
+    ]
+  },
+  {
     "id": "lucillian-and-paula",
     "name": "Sts. Lucillian and Paula",
     "feastDay": "June 3",
@@ -23873,6 +23933,21 @@
     ]
   },
   {
+    "id": "nectarius-of-bezhetsk",
+    "name": "St. Nectarius of Bezhetsk",
+    "feastDay": "April 3",
+    "title": "Venerable",
+    "icon": "nectarius-of-bezhetsk.jpg",
+    "bio": "A monk who founded a monastery at Bezhetsk in the 15th century.",
+    "locations": [
+      {
+        "label": "Monastery founded — Bezhetsk",
+        "lat": 57.7814,
+        "lng": 36.6925
+      }
+    ]
+  },
+  {
     "id": "nectarius-of-constantinople",
     "name": "St. Nectarius of Constantinople",
     "feastDay": "October 11",
@@ -27197,6 +27272,21 @@
     ]
   },
   {
+    "id": "philemon-of-gaza",
+    "name": "St. Philemon of Gaza",
+    "feastDay": "February 14",
+    "title": "Hieromartyr, Bishop",
+    "icon": "philemon-of-gaza.jpg",
+    "bio": "Bishop of Gaza, honoured as a hieromartyr.",
+    "locations": [
+      {
+        "label": "Episcopal see — Gaza",
+        "lat": 31.5017,
+        "lng": 34.4668
+      }
+    ]
+  },
+  {
     "id": "philemon-apollonius-and-arrian",
     "name": "Sts. Philemon, Apollonius, Arrian and the Four Bodyguards",
     "feastDay": "December 14",
@@ -29317,7 +29407,7 @@
   {
     "id": "sava-the-goth",
     "name": "St. Sava the Goth",
-    "feastDay": "April 15",
+    "feastDay": "April 12",
     "title": "Martyr",
     "icon": "sava-the-goth.jpg",
     "bio": "A Gothic Christian drowned in the Buzău River for his faith, one of the earliest saints venerated in Romania.",
@@ -29326,6 +29416,12 @@
         "label": "Place of martyrdom — Buzău River, Romania",
         "lat": 45.15,
         "lng": 27
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "April 18"
       }
     ]
   },
@@ -31394,6 +31490,21 @@
     ]
   },
   {
+    "id": "symeon-theodore-and-euphrosyne",
+    "name": "Sts. Symeon, Theodore and Euphrosyne",
+    "feastDay": "October 18",
+    "title": "Venerable",
+    "icon": "symeon-theodore-and-euphrosyne.jpg",
+    "bio": "Symeon and Theodore founded the Mega Spilaio monastery in the 4th century, and the shepherdess Euphrosyne found its icon of the Theotokos.",
+    "locations": [
+      {
+        "label": "Monastery founded — Mega Spilaio Monastery, Kalavryta",
+        "lat": 38.08949,
+        "lng": 22.17523
+      }
+    ]
+  },
+  {
     "id": "symphorian-of-autun",
     "name": "St. Symphorian of Autun",
     "feastDay": "August 22",
@@ -32313,6 +32424,21 @@
       {
         "label": "Uncovering of relics",
         "feastDay": "June 16"
+      }
+    ]
+  },
+  {
+    "id": "theodore-of-tamassos",
+    "name": "St. Theodore of Tamassos",
+    "feastDay": "October 4",
+    "title": "Venerable",
+    "icon": "theodore-of-tamassos.jpg",
+    "bio": "A saint of the early Church of Tamassos in Cyprus.",
+    "locations": [
+      {
+        "label": "Life — Tamassos, Cyprus",
+        "lat": 35.0297,
+        "lng": 33.2443
       }
     ]
   },
