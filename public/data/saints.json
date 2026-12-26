@@ -410,6 +410,21 @@
     ]
   },
   {
+    "id": "achilles-of-the-kiev-caves",
+    "name": "St. Achilles of the Kiev Caves",
+    "feastDay": "January 4",
+    "title": "Venerable, Deacon",
+    "icon": "achilles-of-the-kiev-caves.jpg",
+    "bio": "A deacon and monk of the Kiev Caves Lavra in the 14th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "acindynus-pegasius-aphthonius-elpidephorus-and-anempodistus",
     "name": "Sts. Acindynus, Pegasius, Aphthonius, Elpidephorus and Anempodistus",
     "feastDay": "November 2",
@@ -1985,6 +2000,21 @@
     ]
   },
   {
+    "id": "anastasius-ii-of-jerusalem",
+    "name": "St. Anastasius II of Jerusalem",
+    "feastDay": "February 10",
+    "title": "Patriarch",
+    "icon": "anastasius-ii-of-jerusalem.jpg",
+    "bio": "A devout Patriarch of Jerusalem.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
     "id": "anastasius-of-paramythia",
     "name": "St. Anastasius of Paramythia",
     "feastDay": "November 18",
@@ -2159,6 +2189,21 @@
         "label": "Burial — Rășinari",
         "lat": 45.7036,
         "lng": 24.0681
+      }
+    ]
+  },
+  {
+    "id": "andrew-and-anatolius",
+    "name": "Sts. Andrew and Anatolius",
+    "feastDay": "February 21",
+    "title": "Venerable",
+    "icon": "andrew-and-anatolius.jpg",
+    "bio": "Monks of the Church of Jerusalem in the 5th century, disciples of St. Euthymius the Great.",
+    "locations": [
+      {
+        "label": "Monastic life — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
       }
     ]
   },
@@ -2924,6 +2969,21 @@
         "label": "Episcopal see — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "apelles-lucius-and-clement",
+    "name": "Sts. Apelles, Lucius and Clement",
+    "feastDay": "September 10",
+    "title": "Apostles of the Seventy",
+    "icon": "apelles-lucius-and-clement.jpg",
+    "bio": "Apostles of the Seventy; Lucius, not the Evangelist, was bishop of Laodicea in Syria.",
+    "locations": [
+      {
+        "label": "Episcopal see of Lucius — Laodicea (Latakia)",
+        "lat": 35.5317,
+        "lng": 35.79
       }
     ]
   },
@@ -9206,6 +9266,21 @@
     ]
   },
   {
+    "id": "eight-martyrs-of-caesarea",
+    "name": "The Eight Martyrs of Caesarea",
+    "feastDay": "March 24",
+    "title": "Martyrs",
+    "icon": "eight-martyrs-of-caesarea.jpg",
+    "bio": "Eight martyrs beheaded at Caesarea in Palestine.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Caesarea in Palestine",
+        "lat": 32.5,
+        "lng": 34.8917
+      }
+    ]
+  },
+  {
     "id": "eight-martyrs-of-nicomedia",
     "name": "The Eight Martyrs of Nicomedia",
     "feastDay": "April 24",
@@ -11591,6 +11666,21 @@
     ]
   },
   {
+    "id": "gabriel-of-jerusalem",
+    "name": "St. Gabriel of Jerusalem",
+    "feastDay": "January 26",
+    "title": "Venerable, Abbot",
+    "icon": "gabriel-of-jerusalem.jpg",
+    "bio": "Abbot of the monastery of St. Stephen in Jerusalem.",
+    "locations": [
+      {
+        "label": "Abbacy — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
     "id": "gabriel-of-lesnovo",
     "name": "St. Gabriel of Lesnovo",
     "feastDay": "January 15",
@@ -12751,6 +12841,21 @@
         "label": "Birthplace — Galich",
         "lat": 58.3801,
         "lng": 42.3487
+      }
+    ]
+  },
+  {
+    "id": "gregory-of-rostov",
+    "name": "St. Gregory of Rostov",
+    "feastDay": "May 3",
+    "title": "Archbishop",
+    "icon": "gregory-of-rostov.jpg",
+    "bio": "Abbot of the Transfiguration monastery on Lake Kubenskoye and then Archbishop of Rostov; he died in 1416.",
+    "locations": [
+      {
+        "label": "Archdiocese — Rostov",
+        "lat": 57.1856,
+        "lng": 39.4142
       }
     ]
   },
@@ -14229,6 +14334,21 @@
     ]
   },
   {
+    "id": "ignatius-of-blachernae",
+    "name": "St. Ignatius of Blachernae",
+    "feastDay": "December 7",
+    "title": "Venerable",
+    "icon": "ignatius-of-blachernae.jpg",
+    "bio": "A monk who lived near Blachernae in Constantinople.",
+    "locations": [
+      {
+        "label": "Monastic life — Blachernae, Constantinople",
+        "lat": 41.03845,
+        "lng": 28.94248
+      }
+    ]
+  },
+  {
     "id": "ignatius-of-constantinople",
     "name": "St. Ignatius of Constantinople",
     "feastDay": "October 23",
@@ -14844,6 +14964,21 @@
         "label": "Place of martyrdom — Yuriev (Tartu), Estonia",
         "lat": 58.378,
         "lng": 26.729
+      }
+    ]
+  },
+  {
+    "id": "isidore-of-antioch",
+    "name": "St. Isidore of Antioch",
+    "feastDay": "January 2",
+    "title": "Hieromartyr, Bishop",
+    "icon": "isidore-of-antioch.jpg",
+    "bio": "Bishop of Antioch in Syria in the 4th century, put to death by the Arians.",
+    "locations": [
+      {
+        "label": "Episcopal see — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
       }
     ]
   },
@@ -19262,6 +19397,21 @@
     ]
   },
   {
+    "id": "martha-mary-kyria-valeria-and-marcia",
+    "name": "Sts. Martha, Mary, Kyria, Valeria and Marcia",
+    "feastDay": "June 6",
+    "title": "Martyrs",
+    "icon": "martha-mary-kyria-valeria-and-marcia.jpg",
+    "bio": "Five virgins of Caesarea in Palestine, martyred for refusing to sacrifice to idols.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Caesarea in Palestine",
+        "lat": 32.5,
+        "lng": 34.8917
+      }
+    ]
+  },
+  {
     "id": "martha-mother-of-symeon-the-younger",
     "name": "St. Martha, Mother of St. Symeon the Younger",
     "feastDay": "July 4",
@@ -22183,6 +22333,21 @@
     ]
   },
   {
+    "id": "maximus-of-jerusalem",
+    "name": "St. Maximus of Jerusalem",
+    "feastDay": "May 9",
+    "title": "Patriarch",
+    "icon": "maximus-of-jerusalem.jpg",
+    "bio": "Patriarch of Jerusalem, who died in 350.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
     "id": "maximus-kausokalyvites",
     "name": "St. Maximus of Kapsokalyvia",
     "feastDay": "January 13",
@@ -23728,6 +23893,21 @@
     ]
   },
   {
+    "id": "nectarius-the-athonite",
+    "name": "St. Nectarius the Athonite",
+    "feastDay": "December 5",
+    "title": "Venerable",
+    "icon": "nectarius-the-athonite.jpg",
+    "bio": "A monk near Karyes on Mount Athos, disciple of the elder Philotheus.",
+    "locations": [
+      {
+        "label": "Monastic life — near Karyes, Mount Athos",
+        "lat": 40.2558,
+        "lng": 24.2464
+      }
+    ]
+  },
+  {
     "id": "nektarios-and-theophanes-of-varlaam",
     "name": "Sts. Nektarios and Theophanes of Varlaam",
     "feastDay": "May 17",
@@ -24564,6 +24744,10 @@
       {
         "label": "Uncovering of relics",
         "feastDay": "April 30"
+      },
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 14"
       }
     ]
   },
@@ -25979,6 +26163,21 @@
     ]
   },
   {
+    "id": "parthenius-of-the-kiev-caves",
+    "name": "St. Parthenius of the Kiev Caves",
+    "feastDay": "March 25",
+    "title": "Venerable",
+    "icon": "parthenius-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra, who died in 1855.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "paschasius-of-rome",
     "name": "St. Paschasius of Rome",
     "feastDay": "May 31",
@@ -26388,6 +26587,21 @@
         "label": "Repose — Rome",
         "lat": 41.9029,
         "lng": 12.4534
+      }
+    ]
+  },
+  {
+    "id": "pelagia-and-theodosia-of-caesarea",
+    "name": "Sts. Pelagia and Theodosia of Caesarea",
+    "feastDay": "March 25",
+    "title": "Martyrs",
+    "icon": "pelagia-and-theodosia-of-caesarea.jpg",
+    "bio": "Martyred by the sword at Caesarea in Palestine in 361.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Caesarea in Palestine",
+        "lat": 32.5,
+        "lng": 34.8917
       }
     ]
   },
@@ -27890,6 +28104,21 @@
         "label": "Martyrdom — amphitheatre of Lugdunum (Lyon)",
         "lat": 45.7703,
         "lng": 4.8306
+      }
+    ]
+  },
+  {
+    "id": "priscus-martin-and-nicholas",
+    "name": "Sts. Priscus, Martin and Nicholas",
+    "feastDay": "December 7",
+    "title": "Martyrs",
+    "icon": "priscus-martin-and-nicholas.jpg",
+    "bio": "Martyrs whose feast is kept near Blachernae in Constantinople.",
+    "locations": [
+      {
+        "label": "Synaxis — Blachernae, Constantinople",
+        "lat": 41.03845,
+        "lng": 28.94248
       }
     ]
   },
@@ -32532,6 +32761,21 @@
     ]
   },
   {
+    "id": "theodulus-of-caesarea",
+    "name": "St. Theodulus of Caesarea",
+    "feastDay": "February 17",
+    "title": "Martyr",
+    "icon": "theodulus-of-caesarea.jpg",
+    "bio": "Martyred at Caesarea in Palestine in 308.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Caesarea in Palestine",
+        "lat": 32.5,
+        "lng": 34.8917
+      }
+    ]
+  },
+  {
     "id": "theodulus-of-cyprus",
     "name": "St. Theodulus of Cyprus",
     "feastDay": "December 3",
@@ -33399,6 +33643,12 @@
         "label": "Place of martyrdom — Caesarea Maritima",
         "lat": 32.5,
         "lng": 34.8908
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Commemoration of St. Agapius",
+        "feastDay": "November 19"
       }
     ]
   },
@@ -34753,6 +35003,12 @@
         "label": "Place of martyrdom — Caesarea in Palestine",
         "lat": 32.5,
         "lng": 34.8917
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "December 18"
       }
     ]
   },
