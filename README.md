@@ -29,6 +29,7 @@ There are no npm dependencies, so [package.json](package.json) lists none. What 
 | --- | --- | --- | --- |
 | Google Maps JavaScript API | Runtime: the map | Google's current release (loaded from `maps.googleapis.com`) | [public/script.js](public/script.js) |
 | [@googlemaps/markerclusterer](https://github.com/googlemaps/js-markerclusterer) | Runtime: marker clustering | 2.6.2 (vendored) | [public/vendor/markerclusterer.min.js](public/vendor/markerclusterer.min.js) header |
+| [@sentry/browser](https://github.com/getsentry/sentry-javascript) | Runtime: error reports and a sample of page-load timings | 11.29.0 (vendored CDN bundle) | [public/vendor/sentry.min.js](public/vendor/sentry.min.js) header |
 | Vercel Web Analytics | Runtime: page view counts | Served by Vercel (`/_vercel/insights/script.js`) | The entry pages (`public/index.html`, `public/en/`, `public/el/`) |
 | Vercel Node.js runtime | Runtime: serverless functions in `api/` | Vercel default | Vercel project settings |
 | Node.js | Dev/CI only: `npm run validate` | LTS | [.github/workflows/validate-data.yml](.github/workflows/validate-data.yml) |
