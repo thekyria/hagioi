@@ -137,13 +137,92 @@ const PREFIX = new Set(words(norm(`Άγιος Αγία Άγιοι Αγίες Ό�
     Μάρτυρας Προφήτης Απόστολος Απόστολοι Ευαγγελιστής Δίκαιος Δίκαιοι Οσιοπαρθενομάρτυς
     Παρθενομάρτυς Ισαπόστολος Ισαπόστολοι Πρεσβυτέρα Υπεραγία Αγίων Αγίου Αγίας Οσίου Οσίας Οσίων
     Ανακομιδή Σύναξις Σύναξη Μνήμη Ιερών Λειψάνων Λειψάνου Τιμίας Κάρας και ο η οι του της των
-    Ένδοξος Πανεύφημος Μάρτυρες Ιερομάρτυρες Νεομάρτυρες Ιεράρχης Ευσεβής Βασιλεύς Κυρίου ημών`)));
+    Ένδοξος Πανεύφημος Μάρτυρες Ιερομάρτυρες Νεομάρτυρες Ιεράρχης Ευσεβής Βασιλεύς Κυρίου ημών
+    Εύρεσις Εύρεση Μετακομιδή Μετάθεση Μετάθεσις Κατάθεσις Κατάθεση Ανάμνηση Ιερού Ιερά Τιμίων
+    Τιμίου Τίμιας Τιμίας Αγίας Δικαίου Δικαίων Θεοπατόρων Προφήτη Προφήτου Προφήτιδα Αποστόλου
+    Ιερομάρτυρα Ιερομάρτυρος Οσιομάρτυρος Νεομάρτυρα Νεομάρτυρος Πρωτομάρτυρα Μεγαλομάρτυρα
+    Πρωτόκλητου πατρός Θαύματος Θαύμα Οσιομάρτυρες Παρθενομάρτυρες Μεγαλομάρτυρες`)));
+
+// Number words, so that "Σαράντα" and "Τεσσαράκοντα" (forty) give the same token: a tens word,
+// optionally followed by a unit ("Σαράντα Πέντε", or one word: "Εικοσιέξι"), becomes "45".
+const TENS = { εικοσι: 20, τριαντα: 30, τριακοντα: 30, σαραντα: 40, τεσσαρακοντα: 40,
+    τεσσερακοντα: 40, πενηντα: 50, πεντηκοντα: 50, εξηντα: 60, εξηκοντα: 60, εβδομηντα: 70,
+    εβδομηκοντα: 70, ογδοντα: 80, ογδοηκοντα: 80, ενενηντα: 90, ενενηκοντα: 90 };
+const UNITS = { ενα: 1, ενοσ: 1, δυο: 2, τρεισ: 3, τρια: 3, τεσσερισ: 4, τεσσαρεσ: 4, τεσσερα: 4,
+    τεσσαρα: 4, πεντε: 5, εξι: 6, επτα: 7, εφτα: 7, οκτω: 8, οχτω: 8, εννεα: 9, εννια: 9 };
+const RE_COMPOUND = new RegExp(`^(${Object.keys(TENS).join("|")})(${Object.keys(UNITS).join("|")})$`, "u");
+const isNumber = (w) => /^\d+$/.test(w);
+
+function mergeNumbers(ws) {
+    const out = [];
+    for (let i = 0; i < ws.length; i++) {
+        const c = ws[i].match(RE_COMPOUND);
+        if (c) out.push(String(TENS[c[1]] + UNITS[c[2]]));
+        else if (ws[i] in TENS) {
+            const unit = UNITS[ws[i + 1]];
+            out.push(String(TENS[ws[i]] + (unit ?? 0)));
+            if (unit) i++;
+        } else out.push(ws[i]);
+    }
+    return out;
+}
+
+// Significant name words, unstemmed; the first one is usually the saint's own name.
+const nameWords = (name) => mergeNumbers(words(norm(name)))
+    .filter((w) => !PREFIX.has(w) && (w.length > 2 || isNumber(w)));
 
 // Crude stemming: drop the declension ending (Γρηγόριος/Γρηγορίου -> γρηγορ).
-const stem = (w) => w.slice(0, Math.max(3, Math.min(6, w.length - 2)));
+const stem = (w) => (isNumber(w) ? w : w.slice(0, Math.max(3, Math.min(6, w.length - 2))));
 
-// Significant name words, stemmed; the first one is usually the saint's own name.
-const tokens = (name) => words(norm(name)).filter((w) => !PREFIX.has(w) && w.length > 2).map(stem);
+const tokens = (name) => nameWords(name).map(stem);
+
+// The words that name the saint: the first, plus the next one after a number
+// ("Τριάντα Οκτώ Πατέρες" -> 38, πατερεσ).
+const primary = (ws) => (isNumber(ws[0] ?? "") ? ws.slice(0, 2) : ws.slice(0, 1));
+
+// A rough sound key for spelling variants of the same name: saint.gr writes some names in
+// Latin letters (Cuthbert / Κουθβέρτος) and spells others differently from hagioi
+// (Βασιανός / Βασσιανός, Σαρβάτος / Σερβάτιος). Only used to compare names on the same day.
+const LATIN_PAIRS = [["th", "θ"], ["ph", "φ"], ["ch", "χ"], ["sh", "σ"], ["ck", "κ"], ["ou", "υ"],
+    ["oo", "υ"], ["ee", "ι"], ["c(?=[eiy])", "σ"]].map(([a, b]) => [new RegExp(a, "g"), b]);
+const LATIN = { a: "α", b: "β", c: "κ", d: "δ", e: "ε", f: "φ", g: "γ", h: "", i: "ι", j: "ι",
+    k: "κ", l: "λ", m: "μ", n: "ν", o: "ο", p: "π", q: "κ", r: "ρ", s: "σ", t: "τ", u: "υ",
+    v: "β", w: "υ", x: "ξ", y: "ι", z: "ζ" };
+const GREEK_PAIRS = [[/μπ/g, "β"], [/ντ/g, "δ"], [/γκ|γγ/g, "γ"], [/ου/g, "υ"], [/ει|οι/g, "ι"],
+    [/αι/g, "ε"], [/η/g, "ι"], [/ω/g, "ο"], [/θ/g, "τ"], [/(\p{L})\1/gu, "$1"]];
+const ENDING = /(ιοσ|ιυ|ιον|ιασ|ιεσ|ια|οσ|υσ|ισ|ασ|εσ|ον|α|ε|ι|ο|σ|ν)$/u;
+
+// The key with and without its ending, since endings differ between spellings
+// (Φίννιαν / Φιννιανός, Πλάτων / Πλάτωνας).
+function sounds(w) {
+    if (isNumber(w)) return [w];
+    for (const [re, to] of LATIN_PAIRS) w = w.replace(re, to);
+    w = [...w].map((ch) => LATIN[ch] ?? ch).join("");
+    for (const [re, to] of GREEK_PAIRS) w = w.replace(re, to);
+    return w.length > 3 ? [...new Set([w.replace(ENDING, ""), w])] : [w];
+}
+
+// One letter apart: one letter changed, added or dropped. Between two Greek spellings only a
+// vowel may differ (Σαρβάτος / Σερβάτιος), so that Θεόδοτος, Θεόδωρος and Θεοδόσιος stay apart;
+// a name saint.gr writes in Latin letters may differ in any letter (Kentigern / Κεντιγέρνος).
+const VOWEL = /[αειου]/u;
+function oneApart(a, b, anyLetter) {
+    if (a.length < b.length) [a, b] = [b, a];
+    if (a.length - b.length > 1) return false;
+    let i = 0;
+    while (i < b.length && a[i] === b[i]) i++;
+    const ok = (ch) => anyLetter || VOWEL.test(ch);
+    if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1) && ok(a[i]) && ok(b[i]);
+    return a.slice(i + 1) === b.slice(i) && ok(a[i]);
+}
+
+// Same name by sound: equal keys (3+ letters), or one letter apart (4+ letters).
+function soundsAlike(w, h) {
+    if (isNumber(w) || isNumber(h)) return w === h;
+    const latin = /[a-z]/.test(w) || /[a-z]/.test(h);
+    return sounds(w).some((a) => sounds(h).some((b) => a.length >= 3
+        && (a === b || (Math.min(a.length, b.length) >= 4 && oneApart(a, b, latin)))));
+}
 
 const RE_LITURGICAL = new RegExp(`^(${W}΄ )?(κυριακη|ψυχοσαββατο|καθαρα|μεγαλη |μεγαλο |τελωνου|μεσοπεντηκοστη|αποδοση|τησ αναληψεωσ|αγιο πασχα|αγιο πνευμα|ζωοδοχοσ πηγη|ανασταση του λαζαρου|αγιων παντων$)`, "u");
 const RE_LORD = new RegExp(`${B}(κυριου|χριστου|σωτηροσ|μεταμορφωσισ|υψωσισ|περιτομη|υπαπαντη|βαπτισισ|θεοφανεια|γεννησισ του)`, "u");
@@ -224,18 +303,31 @@ function feastRule(id) {
 function loadHagioi() {
     const saints = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.json"), "utf8"));
     const el = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.el.json"), "utf8"));
-    const byDate = new Map(); // "m-d" -> [[id, Set(tokens)]]
-    const byOffset = new Map(); // paschaOffset -> [[id, Set(tokens)]]
+    const byDate = new Map(); // "m-d" -> [[id, Set(tokens), [sound keys]]]
+    const byOffset = new Map(); // paschaOffset -> [[id, Set(tokens), [sound keys]]]
     const byToken = new Map(); // token -> [id]
     const allTokens = new Map(); // id -> Set(tokens)
     const push = (map, key, value) => map.set(key, [...(map.get(key) ?? []), value]);
+    const fixedDay = (label) => {
+        const m = (label ?? "").match(new RegExp(`^(${W}+) (\\d+)$`, "u"));
+        return m && MONTHS_EN.includes(m[1]) ? `${MONTHS_EN.indexOf(m[1]) + 1}-${Number(m[2])}` : null;
+    };
     for (const s of saints) {
-        const toks = new Set(tokens(el[s.id]?.name ?? ""));
-        const fixed = (s.feastDay ?? "").match(new RegExp(`^(${W}+) (\\d+)$`, "u"));
-        if (fixed && MONTHS_EN.includes(fixed[1]) && !("paschaOffset" in s)) {
-            push(byDate, `${MONTHS_EN.indexOf(fixed[1]) + 1}-${Number(fixed[2])}`, [s.id, toks]);
+        const ws = nameWords(el[s.id]?.name ?? "");
+        const toks = new Set(ws.map(stem));
+        const entry = [s.id, toks, ws];
+        // The main date and the other dates (second commemorations, relics): saint.gr often
+        // lists those as entries of their own. Icon feasts are left out: they are matched by
+        // hand, and the Theotokos has hundreds of them ("Μαρία" would match every Μάρθα).
+        const days = new Set();
+        const offsets = new Set();
+        const isIcon = (f) => f.location !== undefined && s.locations[f.location]?.kind === "icon";
+        for (const f of [s, ...(s.otherFeasts ?? []).filter((f) => !isIcon(f))]) {
+            if ("paschaOffset" in f) offsets.add(f.paschaOffset);
+            else if (!("nextWeekday" in f) && fixedDay(f.feastDay)) days.add(fixedDay(f.feastDay));
         }
-        if ("paschaOffset" in s) push(byOffset, s.paschaOffset, [s.id, toks]);
+        for (const d of days) push(byDate, d, entry);
+        for (const o of offsets) push(byOffset, o, entry);
         for (const t of toks) push(byToken, t, s.id);
         allTokens.set(s.id, toks);
     }
@@ -246,7 +338,8 @@ function loadHagioi() {
 function compare(entries, hagioi) {
     const rows = [];
     for (const [id, { name, dates }] of entries) {
-        const toks = tokens(name);
+        const ws = nameWords(name);
+        const toks = ws.map(stem);
         const [offset, other] = feastRule(id);
         let status = "new";
         let match = [];
@@ -269,11 +362,14 @@ function compare(entries, hagioi) {
             rows.push({ id, name, dates, offset, other, status, match, category: cat });
             continue;
         }
-        // Same first name on the same day (or Pascha offset): probably already there.
+        // Same first name on the same day (or Pascha offset): probably already there. On the
+        // same day a looser comparison by sound is safe enough to catch spelling variants.
         const sameDay = offset !== null ? [hagioi.byOffset.get(offset) ?? []]
             : other === null ? dates.map(([m, d]) => hagioi.byDate.get(`${m}-${d}`) ?? []) : [];
-        for (const [hid, htoks] of sameDay.flat()) {
-            if (toks.length && htoks.has(toks[0]) && !match.includes(hid)) match.push(hid);
+        const names = primary(ws);
+        for (const [hid, htoks, hwords] of sameDay.flat()) {
+            const same = names.some((w) => htoks.has(stem(w)) || hwords.some((h) => soundsAlike(w, h)));
+            if (same && !match.includes(hid)) match.push(hid);
         }
         if (match.length) {
             status = "same date+name";
@@ -362,8 +458,12 @@ To refresh it, run \`npm run backlog:saint-gr\` (see the comment at the top of
   - \`same name, other date\`: a hagioi saint shares the first name but on a different date.
     Usually a different saint, sometimes the same one under another calendar.
   - \`same date+name\`: a hagioi saint with the same first name is commemorated on the same day
-    (or the same Pascha offset). Probably already present, but not always (e.g. two Sylvesters
-    on Jan 2).
+    (or the same Pascha offset), counting its \`otherFeasts\` (second commemorations, relics; not
+    icons). Probably already present, but not always (e.g. two Sylvesters on Jan 2). On the same
+    day names are also compared by rough sound, so spelling variants match: names saint.gr writes
+    in Latin letters (Cuthbert / Κουθβέρτος), one vowel apart (Σαρβάτος / Σερβάτιος), and number
+    words (Σαράντα / Τεσσαράκοντα). This also matches some different saints with similar names
+    (Φωτεινός / Φωτεινή).
 - \`hagioi_candidates\`: for \`mapped\`, the hagioi \`id\`(s) the entry maps to; otherwise the \`id\`s
   that triggered the status (for "other date", the top 3 by shared name words).
 
