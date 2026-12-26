@@ -812,6 +812,22 @@
     ]
   },
   {
+    "id": "agatharchos-of-lefkada",
+    "name": "Sts. Agatharchos of Lefkada and the Five Fathers",
+    "feastDay": "Sunday of the Holy Fathers of the First Ecumenical Council",
+    "paschaOffset": 42,
+    "title": "Bishop and Venerable Fathers",
+    "icon": "agatharchos-of-lefkada.jpg",
+    "bio": "Agatharchos, bishop of Lefkada, was one of the Fathers of the First Ecumenical Council at Nicaea in 325. By tradition five other Fathers of the Council, whose names are not known, followed him to Lefkada and lived there as ascetics on the slopes of Mount Skaros. Their hesychasterion, halfway along the road from Alexandros to Nikiana, draws pilgrims on the Sunday of the Holy Fathers.",
+    "locations": [
+      {
+        "label": "Hesychasterion of the Holy Fathers — between Alexandros and Nikiana, Lefkada",
+        "lat": 38.754,
+        "lng": 20.699
+      }
+    ]
+  },
+  {
     "id": "agatho-of-rome",
     "name": "St. Agatho of Rome",
     "feastDay": "February 20",
@@ -1579,6 +1595,21 @@
         "label": "Adrianopolis in Paphlagonia",
         "lat": 40.9667,
         "lng": 32.4167
+      }
+    ]
+  },
+  {
+    "id": "amalberga-of-maubeuge",
+    "name": "St. Amalberga of Maubeuge",
+    "feastDay": "July 10",
+    "title": "Venerable",
+    "icon": "amalberga-of-maubeuge.jpg",
+    "bio": "A noblewoman of Brabant in the 7th century, wife of Count Witger and mother of the saints Emebert, Gudula, Reineldis and Pharaildis. Later she became a nun at Maubeuge, where she died around 690.",
+    "locations": [
+      {
+        "label": "Convent and repose — Maubeuge",
+        "lat": 50.2783,
+        "lng": 3.9725
       }
     ]
   },
@@ -2648,6 +2679,21 @@
     ]
   },
   {
+    "id": "annianus-of-alexandria",
+    "name": "St. Annianus of Alexandria",
+    "feastDay": "April 25",
+    "title": "Bishop",
+    "icon": "annianus-of-alexandria.jpg",
+    "bio": "A shoemaker of Alexandria. When the Apostle Mark arrived in the city he brought him his torn sandal; Annianus wounded his hand with his awl, and Mark healed it. Annianus was baptised by Mark and succeeded him as bishop of Alexandria.",
+    "locations": [
+      {
+        "label": "Episcopal see — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
     "id": "ansgar-of-hamburg",
     "name": "St. Ansgar of Hamburg",
     "feastDay": "February 3",
@@ -3045,6 +3091,26 @@
         "label": "Place of martyrdom — Scythopolis (Beit She'an)",
         "lat": 32.5,
         "lng": 35.5
+      }
+    ]
+  },
+  {
+    "id": "aphthonius-of-novgorod",
+    "name": "St. Aphthonius of Novgorod",
+    "feastDay": "April 6",
+    "title": "Metropolitan",
+    "icon": "aphthonius-of-novgorod.jpg",
+    "bio": "Metropolitan of Novgorod from 1635. Old and ill, he stepped down in 1649 and retired to the Khutyn Monastery; he died in 1652.",
+    "locations": [
+      {
+        "label": "Episcopal see — Novgorod",
+        "lat": 58.5215,
+        "lng": 31.2755
+      },
+      {
+        "label": "Retirement — Khutyn Monastery, near Novgorod",
+        "lat": 58.6167,
+        "lng": 31.4167
       }
     ]
   },
@@ -3820,6 +3886,21 @@
         "label": "Ascetic life — Nimouza, near Cyrrhus, Syria",
         "lat": 36.7444,
         "lng": 36.9589
+      }
+    ]
+  },
+  {
+    "id": "ashot-kuropalates",
+    "name": "St. Ashot Kuropalates",
+    "feastDay": "January 27",
+    "title": "King and Martyr",
+    "icon": "ashot-kuropalates.jpg",
+    "bio": "A 9th-century ruler in Georgia who built many churches and monasteries. He was killed by Arabs in the church of his castle at Artanuji, which he had built. The Georgian synaxaria call him Kuropalates.",
+    "locations": [
+      {
+        "label": "Martyrdom — Artanuji (Ardanuç)",
+        "lat": 41.1223,
+        "lng": 42.0682
       }
     ]
   },
@@ -5354,6 +5435,26 @@
     ]
   },
   {
+    "id": "beryllus-of-catania",
+    "name": "St. Beryllus of Catania",
+    "feastDay": "March 21",
+    "title": "Bishop",
+    "icon": "beryllus-of-catania.jpg",
+    "bio": "A native of Antioch in Syria and a disciple of the Apostle Peter, who took him to the West and ordained him bishop of Catania in Sicily. He brought many there to the faith and died in old age.",
+    "locations": [
+      {
+        "label": "Birthplace — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1606
+      },
+      {
+        "label": "Episcopal see — Catania, Sicily",
+        "lat": 37.5079,
+        "lng": 15.083
+      }
+    ]
+  },
+  {
     "id": "bessarion-of-agathonos",
     "name": "St. Bessarion of Agathonos",
     "feastDay": "January 22",
@@ -6257,6 +6358,26 @@
         "label": "Ascetic life — Scetis (Wadi El Natrun)",
         "lat": 30.3167,
         "lng": 30.35
+      }
+    ]
+  },
+  {
+    "id": "chaido-of-stanos",
+    "name": "St. Chaido of Stanos",
+    "feastDay": "September 1",
+    "title": "Venerable",
+    "icon": "chaido-of-stanos.jpg",
+    "bio": "A young woman from the village of Stanos in Chalkidiki. In the 19th century, to escape the advances of a Turkish official, she fled with her mother to Thasos, where she lived at a metochion of the Pantokrator Monastery near Kallirachi, serving in the church and devoting her life to prayer. Her commemoration on September 1 was set in 1988.",
+    "locations": [
+      {
+        "label": "Birthplace — Stanos, Chalkidiki",
+        "lat": 40.5455,
+        "lng": 23.5908
+      },
+      {
+        "label": "Ascetic life — Kallirachi, Thasos",
+        "lat": 40.6929,
+        "lng": 24.5542
       }
     ]
   },
@@ -8840,6 +8961,21 @@
     ]
   },
   {
+    "id": "domitilla-of-rome",
+    "name": "St. Domitilla of Rome",
+    "feastDay": "May 12",
+    "title": "Martyr",
+    "icon": "domitilla-of-rome.jpg",
+    "bio": "A Roman noblewoman of the 1st century, wife of the consul Titus Flavius Clemens and niece of the emperor Domitian. She died a martyr for her faith.",
+    "locations": [
+      {
+        "label": "Life — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "domnica-of-constantinople",
     "name": "St. Domnica of Constantinople",
     "feastDay": "January 8",
@@ -9275,6 +9411,21 @@
     ]
   },
   {
+    "id": "eadfrith-of-lindisfarne",
+    "name": "St. Eadfrith of Lindisfarne",
+    "feastDay": "June 4",
+    "title": "Bishop",
+    "icon": "eadfrith-of-lindisfarne.jpg",
+    "bio": "Bishop of Lindisfarne in Northumbria from 698 until his death in 721.",
+    "locations": [
+      {
+        "label": "Episcopal see — Lindisfarne",
+        "lat": 55.6697,
+        "lng": -1.8008
+      }
+    ]
+  },
+  {
     "id": "eanswythe-of-folkestone",
     "name": "St. Eanswythe of Folkestone",
     "feastDay": "September 12",
@@ -9319,6 +9470,21 @@
     "locations": [
       {
         "label": "Abbey — St Abb's Head, Coldingham",
+        "lat": 55.9,
+        "lng": -2.13
+      }
+    ]
+  },
+  {
+    "id": "ebba-the-younger-of-coldingham",
+    "name": "St. Ebba the Younger of Coldingham",
+    "feastDay": "April 2",
+    "title": "Venerable Martyr",
+    "icon": "ebba-the-younger-of-coldingham.jpg",
+    "bio": "Abbess of Coldingham, the monastery founded by Ebba the Elder, in the 9th century. When Danish raiders attacked in 870, she cut off her nose and upper lip to protect her chastity, and her nuns did the same. The raiders burned the monastery with the nuns inside.",
+    "locations": [
+      {
+        "label": "Abbey and martyrdom — Coldingham",
         "lat": 55.9,
         "lng": -2.13
       }
@@ -11314,6 +11480,27 @@
     ]
   },
   {
+    "id": "felinus-and-gratinian-of-perugia",
+    "name": "Sts. Felinus and Gratinian of Perugia",
+    "feastDay": "June 1",
+    "title": "Martyrs",
+    "icon": "felinus-and-gratinian-of-perugia.jpg",
+    "bio": "Roman soldiers martyred at Perugia around 250, under the emperor Decius. In 979 their relics were moved to Arona on Lake Maggiore, where they rest in the church of the Holy Martyrs.",
+    "locations": [
+      {
+        "label": "Martyrdom — Perugia",
+        "lat": 43.112,
+        "lng": 12.389
+      },
+      {
+        "label": "Relics — Church of the Holy Martyrs, Arona",
+        "lat": 45.7609,
+        "lng": 8.5598,
+        "kind": "relics"
+      }
+    ]
+  },
+  {
     "id": "felix-and-regula",
     "name": "Sts. Felix and Regula",
     "feastDay": "September 11",
@@ -11635,6 +11822,21 @@
         "label": "Life — near Spoleto, Italy",
         "lat": 42.7344,
         "lng": 12.7385
+      }
+    ]
+  },
+  {
+    "id": "fortunatus-achaicus-and-stephanas",
+    "name": "Sts. Fortunatus, Achaicus and Stephanas",
+    "feastDay": "June 15",
+    "title": "Apostles of the Seventy",
+    "icon": "fortunatus-achaicus-and-stephanas.jpg",
+    "bio": "Christians of Corinth whom the Apostle Paul names in his First Epistle to the Corinthians: they came to him at Ephesus and refreshed his spirit. The household of Stephanas was the first in Achaia to become Christian.",
+    "locations": [
+      {
+        "label": "Ministry — Corinth",
+        "lat": 37.9061,
+        "lng": 22.9088
       }
     ]
   },
@@ -12053,6 +12255,21 @@
         "label": "Episcopal see and relics — Modena Cathedral",
         "lat": 44.6465,
         "lng": 10.9255
+      }
+    ]
+  },
+  {
+    "id": "genesius-of-clermont",
+    "name": "St. Genesius of Clermont",
+    "feastDay": "June 3",
+    "title": "Bishop",
+    "icon": "genesius-of-clermont.jpg",
+    "bio": "Bishop of Clermont in the Auvergne in the 7th century; he died around 662.",
+    "locations": [
+      {
+        "label": "Episcopal see — Clermont",
+        "lat": 45.7772,
+        "lng": 3.087
       }
     ]
   },
@@ -12615,6 +12832,21 @@
         "label": "Episcopal see — Paris",
         "lat": 48.8539,
         "lng": 2.3339
+      }
+    ]
+  },
+  {
+    "id": "gerontius-of-st-annes-skete",
+    "name": "St. Gerontius of St. Anne's Skete",
+    "feastDay": "July 26",
+    "title": "Venerable, Monastic Founder",
+    "icon": "gerontius-of-st-annes-skete.jpg",
+    "bio": "Abbot of the old Vouleftiria monastery on Mount Athos. When raids drove the monks from the coast, he settled above what is now the Skete of St. Anne and built a hermitage with a church of St. Panteleimon, becoming the skete's first founder. Nearby, by a revelation of the Theotokos, he found a spring that still flows. He was a spiritual friend of Maximus Kavsokalyvitis.",
+    "locations": [
+      {
+        "label": "Skete of St. Anne, Mount Athos",
+        "lat": 40.1405,
+        "lng": 24.2967
       }
     ]
   },
@@ -13399,6 +13631,22 @@
         "label": "Ministry — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "fanentes-of-kefalonia",
+    "name": "Sts. Gregory, Theodore and Leo of Kefalonia (the Holy Fanentes)",
+    "feastDay": "Sunday of All Saints",
+    "paschaOffset": 56,
+    "title": "Venerable",
+    "icon": "fanentes-of-kefalonia.jpg",
+    "bio": "Three ascetics who lived and died in the area of Sami in eastern Kefalonia in the early Christian centuries. They are called the Fanentes, \"the revealed ones\", because their relics were miraculously revealed long after their death; the Monastery of the Holy Fanentes was built there.",
+    "locations": [
+      {
+        "label": "Ascetic life and monastery — Sami, Kefalonia",
+        "lat": 38.2488,
+        "lng": 20.6535
       }
     ]
   },
@@ -17590,6 +17838,27 @@
     ]
   },
   {
+    "id": "kendeas-of-cyprus",
+    "name": "St. Kendeas of Cyprus",
+    "feastDay": "October 6",
+    "title": "Venerable, Wonderworker",
+    "icon": "kendeas-of-cyprus.jpg",
+    "bio": "One of the Alamanoi saints of Cyprus. He became a monk in Palestine at the age of eighteen and lived as a hermit by the Jordan. With other monks he later sailed to Cyprus, landing at Paphos, and lived as an ascetic in a cave near Avgorou, where a convent now bears his name. A fragment of his relics is kept at Kykkos Monastery.",
+    "locations": [
+      {
+        "label": "Cave and convent — Avgorou, Cyprus",
+        "lat": 35.0629,
+        "lng": 33.8518
+      },
+      {
+        "label": "Relics — Kykkos Monastery, Cyprus",
+        "lat": 34.9839,
+        "lng": 32.7412,
+        "kind": "relics"
+      }
+    ]
+  },
+  {
     "id": "kenelm-of-mercia",
     "name": "St. Kenelm of Mercia",
     "feastDay": "July 17",
@@ -18305,6 +18574,21 @@
     ]
   },
   {
+    "id": "lifard-of-meung",
+    "name": "St. Lifard of Meung",
+    "feastDay": "June 3",
+    "title": "Venerable, Abbot",
+    "icon": "lifard-of-meung.jpg",
+    "bio": "A 6th-century lawyer from Orléans who left his profession to become a monk. With his disciple Urbicius he lived a strict ascetic life and founded the monastery of Meung-sur-Loire, of which he became abbot.",
+    "locations": [
+      {
+        "label": "Monastery — Meung-sur-Loire",
+        "lat": 47.8269,
+        "lng": 1.6968
+      }
+    ]
+  },
+  {
     "id": "apostle-linus",
     "name": "Apostle Linus",
     "feastDay": "November 5",
@@ -18768,6 +19052,21 @@
     ]
   },
   {
+    "id": "lygeri-of-chios",
+    "name": "St. Lygeri of Chios",
+    "feastDay": "September 6",
+    "title": "New Martyr",
+    "icon": "lygeri-of-chios.jpg",
+    "bio": "Born in the early 19th century in the village of Anavatos on Chios. She refused to marry a Turkish ruler who wanted her, and on 6 September 1822 his men seized her; on the way she held on to a tree, declared that she would not deny Christ, and was beheaded.",
+    "locations": [
+      {
+        "label": "Birthplace and martyrdom — Anavatos, Chios",
+        "lat": 38.4027,
+        "lng": 26.02
+      }
+    ]
+  },
+  {
     "id": "macarius-of-alexandria",
     "name": "St. Macarius of Alexandria",
     "feastDay": "January 19",
@@ -19051,6 +19350,21 @@
         "label": "Monastery founded — Applecross",
         "lat": 57.4335,
         "lng": -5.8132
+      }
+    ]
+  },
+  {
+    "id": "maildulf-of-malmesbury",
+    "name": "St. Maildulf of Malmesbury",
+    "feastDay": "May 17",
+    "title": "Venerable, Hermit",
+    "icon": "maildulf-of-malmesbury.jpg",
+    "bio": "A hermit of the 7th century who died at Malmesbury in England.",
+    "locations": [
+      {
+        "label": "Hermitage and repose — Malmesbury",
+        "lat": 51.5844,
+        "lng": -2.0986
       }
     ]
   },
@@ -24811,6 +25125,21 @@
     ]
   },
   {
+    "id": "nepotian-of-altinum",
+    "name": "St. Nepotian of Altinum",
+    "feastDay": "May 4",
+    "title": "Priest",
+    "icon": "nepotian-of-altinum.jpg",
+    "bio": "A 4th-century priest of Altinum in Italy, ordained by his uncle, Bishop Heliodorus. Jerome wrote for him a treatise on the life of a priest.",
+    "locations": [
+      {
+        "label": "Priest — Altinum (Altino), Italy",
+        "lat": 45.5462,
+        "lng": 12.3994
+      }
+    ]
+  },
+  {
     "id": "nereus-and-achilleus",
     "name": "Sts. Nereus and Achilleus",
     "feastDay": "May 12",
@@ -26492,6 +26821,21 @@
     ]
   },
   {
+    "id": "pacian-of-barcelona",
+    "name": "St. Pacian of Barcelona",
+    "feastDay": "March 9",
+    "title": "Bishop",
+    "icon": "pacian-of-barcelona.jpg",
+    "bio": "A 4th-century bishop of Barcelona in Spain. He had been married before he entered the clergy, and was known for his learning and for his writings against the heresies of his time.",
+    "locations": [
+      {
+        "label": "Episcopal see — Barcelona",
+        "lat": 41.3839,
+        "lng": 2.1766
+      }
+    ]
+  },
+  {
     "id": "padarn-of-llanbadarn",
     "name": "St. Padarn of Llanbadarn",
     "feastDay": "April 15",
@@ -26689,6 +27033,26 @@
         "label": "Monastery — Cephalonia",
         "lat": 38.1746,
         "lng": 20.5695
+      }
+    ]
+  },
+  {
+    "id": "panaretos-of-paphos",
+    "name": "St. Panaretos of Paphos",
+    "feastDay": "May 1",
+    "title": "Bishop",
+    "icon": "panaretos-of-paphos.jpg",
+    "bio": "A Cypriot monk who was abbot of the Monastery of Panagia Pallouriotissa in 1764 and bishop of Paphos from 1767 until his death in 1790. In the hard years of Ottoman rule he lived simply and strictly and cared for his flock.",
+    "locations": [
+      {
+        "label": "Abbacy — Pallouriotissa, Nicosia",
+        "lat": 35.1743,
+        "lng": 33.3798
+      },
+      {
+        "label": "Episcopal see — Paphos, Cyprus",
+        "lat": 34.7667,
+        "lng": 32.4167
       }
     ]
   },
@@ -27012,6 +27376,21 @@
         "lat": 37.9919,
         "lng": 22.9406,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "paternus-of-vannes",
+    "name": "St. Paternus of Vannes",
+    "feastDay": "April 15",
+    "title": "Bishop",
+    "icon": "paternus-of-vannes.jpg",
+    "bio": "An early bishop of Vannes in Brittany.",
+    "locations": [
+      {
+        "label": "Episcopal see — Vannes, Brittany",
+        "lat": 47.6587,
+        "lng": -2.7599
       }
     ]
   },
@@ -27342,6 +27721,21 @@
     ]
   },
   {
+    "id": "pausicacus-of-synada",
+    "name": "St. Pausicacus of Synada",
+    "feastDay": "May 13",
+    "title": "Bishop",
+    "icon": "pausicacus-of-synada.jpg",
+    "bio": "A physician who treated the poor without charge. Patriarch Cyriacus of Constantinople made him bishop of Synada in Phrygia around 600. He healed the emperor Maurice of a serious illness.",
+    "locations": [
+      {
+        "label": "Episcopal see — Synada (Şuhut), Phrygia",
+        "lat": 38.53,
+        "lng": 30.55
+      }
+    ]
+  },
+  {
     "id": "pausilippus-of-heraclea",
     "name": "St. Pausilippus of Heraclea",
     "feastDay": "April 8",
@@ -27510,6 +27904,21 @@
         "label": "Episcopal see — Terni, Italy",
         "lat": 42.5619,
         "lng": 12.6414
+      }
+    ]
+  },
+  {
+    "id": "pergentinus-and-laurentinus-of-arezzo",
+    "name": "Sts. Pergentinus and Laurentinus of Arezzo",
+    "feastDay": "June 3",
+    "title": "Martyrs",
+    "icon": "pergentinus-and-laurentinus-of-arezzo.jpg",
+    "bio": "Two brothers martyred at Arezzo in Tuscany in 251, under the emperor Decius.",
+    "locations": [
+      {
+        "label": "Martyrdom — Arezzo",
+        "lat": 43.4629,
+        "lng": 11.8782
       }
     ]
   },
@@ -28708,6 +29117,21 @@
     ]
   },
   {
+    "id": "plautilla-of-rome",
+    "name": "St. Plautilla of Rome",
+    "feastDay": "May 20",
+    "title": "Martyr",
+    "icon": "plautilla-of-rome.jpg",
+    "bio": "A Roman matron of the 1st century. By tradition she was baptised by the Apostle Peter and was present at the martyrdom of the Apostle Paul, who bound his eyes with her veil; after his death the veil was miraculously returned to her. She is held to be the mother of St. Domitilla.",
+    "locations": [
+      {
+        "label": "Life — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "plutarch-of-cyprus",
     "name": "St. Plutarch of Cyprus",
     "feastDay": "June 5",
@@ -28905,6 +29329,21 @@
         "label": "Place of martyrdom — Alexandria",
         "lat": 31.2001,
         "lng": 29.9187
+      }
+    ]
+  },
+  {
+    "id": "potamon-of-heraclea",
+    "name": "St. Potamon of Heraclea",
+    "feastDay": "May 18",
+    "title": "Hieromartyr, Bishop",
+    "icon": "potamon-of-heraclea.jpg",
+    "bio": "Bishop of Heraclea (Heracleopolis) in Egypt and a defender of Athanasius the Great. In the persecution of the early 4th century he was condemned to the mines. He took part in the First Ecumenical Council and in the Council of Tyre in 335, and died in the early 340s from a beating by Arians.",
+    "locations": [
+      {
+        "label": "Episcopal see — Heracleopolis (Heraclea), Egypt",
+        "lat": 29.0873,
+        "lng": 30.9441
       }
     ]
   },
@@ -29474,6 +29913,21 @@
         "label": "Episcopal see — Reims",
         "lat": 49.2583,
         "lng": 4.0317
+      }
+    ]
+  },
+  {
+    "id": "reverianus-and-paul-of-autun",
+    "name": "Sts. Reverianus and Paul of Autun",
+    "feastDay": "June 1",
+    "title": "Hieromartyrs",
+    "icon": "reverianus-and-paul-of-autun.jpg",
+    "bio": "Reverianus, a bishop, and Paul, a priest, came from Italy in the 3rd century to preach the Gospel in Gaul. They were arrested in the region of Autun and martyred there with other Christians under the emperor Aurelian.",
+    "locations": [
+      {
+        "label": "Martyrdom — Autun",
+        "lat": 46.951,
+        "lng": 4.2986
       }
     ]
   },
@@ -31028,6 +31482,21 @@
     ]
   },
   {
+    "id": "silvanus-of-tabennisi",
+    "name": "St. Silvanus of Tabennisi",
+    "feastDay": "May 15",
+    "title": "Venerable",
+    "icon": "silvanus-of-tabennisi.jpg",
+    "bio": "A 4th-century monk of Tabennisi in the Upper Thebaid, a disciple of Pachomius the Great, known above all for his unceasing tears.",
+    "locations": [
+      {
+        "label": "Monastic life — Tabennisi, Egypt",
+        "lat": 25.95,
+        "lng": 32.7
+      }
+    ]
+  },
+  {
     "id": "silvanus-of-emesa",
     "name": "Sts. Silvanus, Luke and Mocius of Emesa",
     "feastDay": "January 29",
@@ -32093,6 +32562,26 @@
     ]
   },
   {
+    "id": "syagrius-of-nice",
+    "name": "St. Syagrius of Nice",
+    "feastDay": "May 23",
+    "title": "Venerable",
+    "icon": "syagrius-of-nice.jpg",
+    "bio": "A monk of Lérins in the 8th century who founded a monastery in Provence and died at Nice.",
+    "locations": [
+      {
+        "label": "Monk — Lérins Islands",
+        "lat": 43.5072,
+        "lng": 7.0469
+      },
+      {
+        "label": "Repose — Nice",
+        "lat": 43.7009,
+        "lng": 7.2684
+      }
+    ]
+  },
+  {
     "id": "sylvester-of-rome",
     "name": "St. Sylvester of Rome",
     "feastDay": "January 2",
@@ -32438,6 +32927,27 @@
         "lat": 38,
         "lng": 33,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "tarcisius-of-rome",
+    "name": "St. Tarcisius of Rome",
+    "feastDay": "August 15",
+    "title": "Martyr",
+    "icon": "tarcisius-of-rome.jpg",
+    "bio": "A young Christian of Rome who helped the clergy at services. During a persecution in the 3rd century he was carrying the Eucharist to Christians in prison when he was attacked on the way, and he died rather than give it up. His relics are kept in the church of San Silvestro in Capite in Rome.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      {
+        "label": "Relics — San Silvestro in Capite, Rome",
+        "lat": 41.9031,
+        "lng": 12.4805,
+        "kind": "relics"
       }
     ]
   },
@@ -35039,6 +35549,21 @@
         "label": "Place of martyrdom — Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ]
+  },
+  {
+    "id": "valerian-of-auxerre",
+    "name": "St. Valerian of Auxerre",
+    "feastDay": "May 13",
+    "title": "Bishop",
+    "icon": "valerian-of-auxerre.jpg",
+    "bio": "Bishop of Auxerre in Gaul in the 4th century, who defended the Orthodox faith against the Arians.",
+    "locations": [
+      {
+        "label": "Episcopal see — Auxerre, France",
+        "lat": 47.7982,
+        "lng": 3.5731
       }
     ]
   },
