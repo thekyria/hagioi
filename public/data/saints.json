@@ -3154,6 +3154,25 @@
     ]
   },
   {
+    "id": "apostolos-zacharias-and-demetrios-of-moulia",
+    "name": "Sts. Apostolos, Zacharias and Demetrios of Moulia",
+    "feastDay": "First Sunday after the Dormition",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "August 16"
+    },
+    "title": "New Martyrs",
+    "icon": "apostolos-zacharias-and-demetrios-of-moulia.jpg",
+    "bio": "Three Christians of Ano Moulia in central Crete who were seized by Ottoman troops in 1867, during the Cretan revolt, and tortured and killed for refusing to change their faith. Their relics are kept in the village church of the Holy Apostles.",
+    "locations": [
+      {
+        "label": "Homeland and relics — Ano Moulia, Crete",
+        "lat": 35.1141,
+        "lng": 24.9945
+      }
+    ]
+  },
+  {
     "id": "aprion-of-cyprus",
     "name": "St. Aprion, Bishop of Cyprus",
     "feastDay": "February 7",
@@ -7047,6 +7066,37 @@
     ]
   },
   {
+    "id": "cosmas-the-hermit-of-crete",
+    "name": "St. Cosmas the Hermit of Crete",
+    "feastDay": "September 2",
+    "title": "Venerable, Confessor",
+    "icon": "cosmas-the-hermit-of-crete.jpg",
+    "bio": "A Cretan monk of the 7th century who opposed the Monothelite heresy and was forced to leave his monastery. He lived as a hermit in a cave in the south of Crete, near today's Koudoumas Monastery, and died there in 658. In 1058 Venetian merchants took his relics to Venice; in recent years part of them was returned to Koudoumas.",
+    "locations": [
+      {
+        "label": "Hermitage cave and relics — near Koudoumas Monastery, Crete",
+        "lat": 34.9383,
+        "lng": 25.0857
+      },
+      {
+        "label": "Relics — San Giorgio Maggiore, Venice",
+        "lat": 45.4294,
+        "lng": 12.3433,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Return of part of his relics to Crete",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "May 15"
+        },
+        "location": 0
+      }
+    ]
+  },
+  {
     "id": "cosmas-the-hymnographer",
     "name": "St. Cosmas the Hymnographer",
     "feastDay": "October 14",
@@ -8121,6 +8171,22 @@
         "label": "Place of martyrdom and relics — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      },
+      {
+        "label": "Icon of St. Demetrius — Church of St. Demetrius, Hermoupolis, Syros",
+        "lat": 37.4577,
+        "lng": 24.9494,
+        "kind": "icon"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of his icon in Hermoupolis, Syros (1936)",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "May 25"
+        },
+        "location": 1
       }
     ]
   },
@@ -9463,6 +9529,25 @@
         "label": "Martyrdom — Kalamata",
         "lat": 37.0389,
         "lng": 22.1142
+      }
+    ]
+  },
+  {
+    "id": "elias-of-gortyna",
+    "name": "St. Elias of Gortyna",
+    "feastDay": "Sunday of the Fathers of the Seventh Ecumenical Council",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "October 11"
+    },
+    "title": "Bishop",
+    "icon": "elias-of-gortyna.jpg",
+    "bio": "Archbishop of Gortyna in Crete who took part in the Seventh Ecumenical Council at Nicaea in 787, which restored the veneration of icons.",
+    "locations": [
+      {
+        "label": "Episcopal see — Gortyna, Crete",
+        "lat": 35.0631,
+        "lng": 24.9469
       }
     ]
   },
@@ -11430,6 +11515,25 @@
     ]
   },
   {
+    "id": "five-venerable-martyrs-of-leipsoi",
+    "name": "The Five Venerable Martyrs of Leipsoi",
+    "feastDay": "First Sunday after July 10",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "July 11"
+    },
+    "title": "Venerable Martyrs",
+    "icon": "five-venerable-martyrs-of-leipsoi.jpg",
+    "bio": "Monks from the Monastery of St. John the Theologian on Patmos who lived as ascetics on Leipsoi and were killed there at different times between 1558 and 1696: Neophytos of Amorgos, Jonah of Leros, Neophytos Fazos, Jonah of Nisyros and Parthenios. The Ecumenical Patriarchate added them to the calendar in 2002.",
+    "locations": [
+      {
+        "label": "Ascetic life and martyrdom — Leipsoi",
+        "lat": 37.3015,
+        "lng": 26.7554
+      }
+    ]
+  },
+  {
     "id": "flacilla-the-empress",
     "name": "St. Flacilla the Empress",
     "feastDay": "September 14",
@@ -12203,6 +12307,25 @@
     ]
   },
   {
+    "id": "george-of-gomati",
+    "name": "St. George of Gomati",
+    "feastDay": "First Saturday of May",
+    "nextWeekday": {
+      "weekday": "Saturday",
+      "onOrAfter": "May 1"
+    },
+    "title": "Venerable",
+    "icon": "george-of-gomati.jpg",
+    "bio": "A married miller of Gomati in Chalkidiki in the early 19th century, known for grinding grain for the poor without charge. After losing his family in the turmoil of Ottoman rule, he withdrew to the mountain above his mill and lived there as an ascetic.",
+    "locations": [
+      {
+        "label": "Mill and hermitage — Gomati, Chalkidiki",
+        "lat": 40.3954,
+        "lng": 23.795
+      }
+    ]
+  },
+  {
     "id": "george-of-iviron",
     "name": "St. George of Iviron",
     "feastDay": "June 27",
@@ -12511,6 +12634,30 @@
     ]
   },
   {
+    "id": "gervasios-of-gomati",
+    "name": "St. Gervasios of Gomati",
+    "feastDay": "First Saturday of May",
+    "nextWeekday": {
+      "weekday": "Saturday",
+      "onOrAfter": "May 1"
+    },
+    "title": "Venerable, Fool-for-Christ",
+    "icon": "gervasios-of-gomati.jpg",
+    "bio": "Born in Gomati in Chalkidiki, he became a monk of Karakallou Monastery on Mount Athos in the late 18th and early 19th centuries and lived as a fool for Christ, wandering the Holy Mountain.",
+    "locations": [
+      {
+        "label": "Birthplace — Gomati, Chalkidiki",
+        "lat": 40.3954,
+        "lng": 23.795
+      },
+      {
+        "label": "Monastic life — Karakallou Monastery, Mount Athos",
+        "lat": 40.24,
+        "lng": 24.31
+      }
+    ]
+  },
+  {
     "id": "gervasios-of-patras",
     "name": "St. Gervasios of Patras",
     "feastDay": "June 30",
@@ -12796,6 +12943,41 @@
     ]
   },
   {
+    "id": "gregory-of-assos",
+    "name": "St. Gregory of Assos",
+    "feastDay": "March 4",
+    "otherFeasts": [
+      {
+        "label": "Finding of his relics at his monastery on Lesbos (1935)",
+        "feastDay": "July 10"
+      },
+      {
+        "label": "Translation of his relics to Skopelos, Lesbos (1935)",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "November 11"
+        },
+        "location": 1
+      }
+    ],
+    "title": "Bishop",
+    "icon": "gregory-of-assos.jpg",
+    "bio": "Born in the village of Akorni on Lesbos, he became a monk in the Holy Land and was made bishop of Assos in Mysia. He later withdrew to Mount Priantos on Lesbos, where he founded a monastery and reposed in old age. His relics were found in 1935 in excavations at the site of the monastery and translated to the church of St. George in Skopelos, Lesbos.",
+    "locations": [
+      {
+        "label": "Episcopal see — Assos, Mysia",
+        "lat": 39.4928,
+        "lng": 26.3344
+      },
+      {
+        "label": "Relics — Church of St. George, Skopelos, Lesbos",
+        "lat": 39.0292,
+        "lng": 26.4478,
+        "kind": "relics"
+      }
+    ]
+  },
+  {
     "id": "gregory-of-constantia-and-adrian",
     "name": "Sts. Gregory of Constantia and Adrian",
     "feastDay": "March 4",
@@ -12902,6 +13084,30 @@
         "label": "Monastery — Narek, Armenia",
         "lat": 38.483,
         "lng": 42.943
+      }
+    ]
+  },
+  {
+    "id": "gregory-of-neopatras",
+    "name": "St. Gregory of Neopatras",
+    "feastDay": "Sunday before the Annunciation",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "March 18"
+    },
+    "title": "Hieromartyr, Bishop",
+    "icon": "gregory-of-neopatras.jpg",
+    "bio": "A native of Thebes who became metropolitan of Neopatras, today's Hypati. In 1711, on the eve of the Akathist, he was killed at the altar during the Divine Liturgy while holding the chalice.",
+    "locations": [
+      {
+        "label": "Homeland — Thebes, Boeotia",
+        "lat": 38.3217,
+        "lng": 23.3186
+      },
+      {
+        "label": "Episcopal see and martyrdom — Hypati (Neopatras), Phthiotis",
+        "lat": 38.8667,
+        "lng": 22.2333
       }
     ]
   },
@@ -16059,6 +16265,25 @@
         "label": "Hermitage — Lycopolis (Asyut), Egypt",
         "lat": 27.1809,
         "lng": 31.1837
+      }
+    ]
+  },
+  {
+    "id": "john-of-messene",
+    "name": "St. John of Messene",
+    "feastDay": "Sunday of the Fathers of the Fourth Ecumenical Council",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "July 13"
+    },
+    "title": "Bishop",
+    "icon": "john-of-messene.jpg",
+    "bio": "Bishop of Messene in the Peloponnese who took part in the Fourth Ecumenical Council at Chalcedon in 451.",
+    "locations": [
+      {
+        "label": "Episcopal see — Messene, Messenia",
+        "lat": 37.1793,
+        "lng": 21.9233
       }
     ]
   },
@@ -19711,6 +19936,25 @@
     ]
   },
   {
+    "id": "martyrius-of-gortyna",
+    "name": "St. Martyrius of Gortyna",
+    "feastDay": "Sunday of the Fathers of the Fourth Ecumenical Council",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "July 13"
+    },
+    "title": "Bishop",
+    "icon": "martyrius-of-gortyna.jpg",
+    "bio": "Bishop of Gortyna in Crete who took part in the Fourth Ecumenical Council at Chalcedon in 451.",
+    "locations": [
+      {
+        "label": "Episcopal see — Gortyna, Crete",
+        "lat": 35.0631,
+        "lng": 24.9469
+      }
+    ]
+  },
+  {
     "id": "martyrius-of-zelenets",
     "name": "St. Martyrius of Zelenets",
     "feastDay": "March 1",
@@ -21189,6 +21433,12 @@
         "lat": 38.76508,
         "lng": 23.31763,
         "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Vourliotissa — Nea Filadelfeia, Attica",
+        "lat": 38.0353,
+        "lng": 23.7357,
+        "kind": "icon"
       }
     ],
     "otherFeasts": [
@@ -22566,6 +22816,14 @@
           "onOrAfter": "October 7"
         },
         "location": 219
+      },
+      {
+        "label": "Synaxis of the Theotokos Vourliotissa",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "October 1"
+        },
+        "location": 228
       }
     ]
   },
@@ -26910,6 +27168,25 @@
     ]
   },
   {
+    "id": "paul-of-gortyna",
+    "name": "St. Paul of Gortyna",
+    "feastDay": "First Sunday of October",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "October 1"
+    },
+    "title": "Bishop",
+    "icon": "paul-of-gortyna.jpg",
+    "bio": "Bishop of Gortyna in Crete at the end of the persecutions, who asked Emperor Constantine the Great for permission to translate the relics of the Ten Martyrs of Crete.",
+    "locations": [
+      {
+        "label": "Episcopal see — Gortyna, Crete",
+        "lat": 35.0631,
+        "lng": 24.9469
+      }
+    ]
+  },
+  {
     "id": "paul-of-latros",
     "name": "St. Paul of Latros",
     "feastDay": "December 15",
@@ -30974,6 +31251,25 @@
     ]
   },
   {
+    "id": "six-virgin-martyrs-of-geroplatanos",
+    "name": "The Six Virgin Martyrs of Geroplatanos",
+    "feastDay": "First Sunday of May",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "May 1"
+    },
+    "title": "Virgin Martyrs",
+    "icon": "six-virgin-martyrs-of-geroplatanos.jpg",
+    "bio": "Young women of Geroplatanos in Chalkidiki who, after the failed Chalkidiki uprising of 1854, were shut in a mill with a seventh girl by Ottoman troops. The six refused to give up their faith and were burned alive.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Geroplatanos, Chalkidiki",
+        "lat": 40.5007,
+        "lng": 23.427
+      }
+    ]
+  },
+  {
     "id": "socrates-and-theodote-of-ancyra",
     "name": "Sts. Socrates and Theodote of Ancyra",
     "feastDay": "October 21",
@@ -32492,6 +32788,22 @@
         "label": "Hermitage — Paros",
         "lat": 37.0856,
         "lng": 25.1503
+      },
+      {
+        "label": "Relics — Methymna, Lesbos",
+        "lat": 39.3667,
+        "lng": 26.1833,
+        "kind": "relics"
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of part of her relics to Methymna (1960)",
+        "nextWeekday": {
+          "weekday": "Sunday",
+          "onOrAfter": "June 23"
+        },
+        "location": 2
       }
     ]
   },
@@ -34240,6 +34552,25 @@
       {
         "label": "Commemoration of St. Agapius",
         "feastDay": "November 19"
+      }
+    ]
+  },
+  {
+    "id": "titius-justus-chloe-and-crispus-of-corinth",
+    "name": "Sts. Titius, Justus, Chloe and Crispus of Corinth",
+    "feastDay": "Sunday between February 13 and 19",
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "February 13"
+    },
+    "title": "Coworkers of the Apostle Paul",
+    "icon": "titius-justus-chloe-and-crispus-of-corinth.jpg",
+    "bio": "Members of the first church of Corinth who worked with the Apostle Paul, among them Crispus, the ruler of the synagogue who came to faith, and Chloe, through whose people Paul learned of the quarrels in the Corinthian church. They are honoured together in Ancient Corinth.",
+    "locations": [
+      {
+        "label": "Ministry — Corinth",
+        "lat": 37.9061,
+        "lng": 22.9088
       }
     ]
   },
