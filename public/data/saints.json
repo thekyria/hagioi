@@ -96,6 +96,21 @@
     ]
   },
   {
+    "id": "abra-of-poitiers",
+    "name": "St. Abra of Poitiers",
+    "feastDay": "December 12",
+    "title": "Venerable",
+    "icon": "abra-of-poitiers.jpg",
+    "bio": "Daughter of St. Hilary, bishop of Poitiers, born before her father was baptized and became a bishop. On his advice she dedicated herself to God as a virgin, and she died young, around 360.",
+    "locations": [
+      {
+        "label": "Poitiers",
+        "lat": 46.5802,
+        "lng": 0.3404
+      }
+    ]
+  },
+  {
     "id": "abraham-of-bulgaria",
     "name": "St. Abraham of Bulgaria",
     "feastDay": "April 1",
@@ -600,6 +615,21 @@
     ]
   },
   {
+    "id": "maedoc-of-ferns",
+    "name": "St. Aed (Máedóc) of Ferns",
+    "feastDay": "January 31",
+    "title": "Hierarch",
+    "icon": "maedoc-of-ferns.jpg",
+    "bio": "Born around 550 on Inisbrefny, an island in Templeport Lake in Ireland, he became one of the first bishops of Ferns and founded monasteries, among them the one at Ferns. He died on 31 January 632.",
+    "locations": [
+      {
+        "label": "Episcopal see and monastery — Ferns, Ireland",
+        "lat": 52.5898,
+        "lng": -6.4953
+      }
+    ]
+  },
+  {
     "id": "aethelwold-of-winchester",
     "name": "St. Æthelwold of Winchester",
     "feastDay": "August 1",
@@ -1030,6 +1060,36 @@
         "lat": 37.265,
         "lng": 14.6914,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "prophet-ahijah",
+    "name": "Holy Prophet Ahijah the Shilonite",
+    "feastDay": "November 12",
+    "title": "Prophet",
+    "icon": "prophet-ahijah.jpg",
+    "bio": "A prophet from Shiloh in the days of Solomon and Jeroboam. When Solomon turned from God's ways, Ahijah foretold the division of his kingdom: he tore Jeroboam's new cloak into twelve pieces and gave him ten, a sign that ten tribes would be his.",
+    "locations": [
+      {
+        "label": "Birthplace — Shiloh",
+        "lat": 32.0556,
+        "lng": 35.2897
+      }
+    ]
+  },
+  {
+    "id": "ahmed-the-calligrapher",
+    "name": "St. Ahmed the Calligrapher",
+    "feastDay": "December 24",
+    "title": "New Martyr",
+    "icon": "ahmed-the-calligrapher.jpg",
+    "bio": "A Muslim scribe of Constantinople who kept two Russian Orthodox women in his household. Noticing a sweet fragrance from the younger one, who partook of the antidoron and holy water that the older woman brought back from church, he was drawn to Christ. He confessed his faith openly and was beheaded in 1682.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -3125,6 +3185,21 @@
         "label": "Episcopate and martyrdom — Pergamon (Bergama)",
         "lat": 39.1212,
         "lng": 27.1837
+      }
+    ]
+  },
+  {
+    "id": "antipater-of-bostra",
+    "name": "St. Antipater of Bostra",
+    "feastDay": "June 13",
+    "title": "Hierarch",
+    "icon": "antipater-of-bostra.jpg",
+    "bio": "Bishop of Bostra in Arabia in the 5th century. He wrote a refutation of the teachings of Origen, of which only fragments survive, and homilies on St. John the Baptist and on the Annunciation. He died in peace.",
+    "locations": [
+      {
+        "label": "Episcopal see — Bostra (Bosra), Arabia",
+        "lat": 32.5186,
+        "lng": 36.4817
       }
     ]
   },
@@ -5988,6 +6063,21 @@
     ]
   },
   {
+    "id": "breaca-of-cornwall",
+    "name": "St. Breaca of Cornwall",
+    "feastDay": "June 4",
+    "title": "Venerable",
+    "icon": "breaca-of-cornwall.jpg",
+    "bio": "An Irish nun who came to Cornwall around 460 and worked in the lands along the River Hayle.",
+    "locations": [
+      {
+        "label": "Mission — River Hayle, Cornwall",
+        "lat": 50.1871,
+        "lng": -5.4178
+      }
+    ]
+  },
+  {
     "id": "brendan-of-birr",
     "name": "St. Brendan of Birr",
     "feastDay": "November 29",
@@ -6268,6 +6358,21 @@
     ]
   },
   {
+    "id": "calliopius-of-perge",
+    "name": "St. Calliopius of Perge",
+    "feastDay": "April 7",
+    "title": "Martyr",
+    "icon": "calliopius-of-perge.jpg",
+    "bio": "Born in Perge in Pamphylia and raised in the faith by his widowed mother Theoclia, he confessed Christ before the governor Maximus in the persecution of Diocletian. He was tortured and crucified, and his mother died embracing his body.",
+    "locations": [
+      {
+        "label": "Birthplace — Perge, Pamphylia",
+        "lat": 36.9611,
+        "lng": 30.8542
+      }
+    ]
+  },
+  {
     "id": "callistratus-and-companions",
     "name": "Sts. Callistratus and his Companions",
     "feastDay": "September 27",
@@ -6332,6 +6437,22 @@
     "locations": [
       {
         "label": "Homeland — Cappadocia",
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "capitolina-and-eroteis",
+    "name": "Sts. Capitolina and Eroteis",
+    "feastDay": "October 27",
+    "title": "Martyrs",
+    "icon": "capitolina-and-eroteis.jpg",
+    "bio": "Capitolina, a noblewoman of Cappadocia, confessed Christ before the governor under Diocletian and was beheaded. Her servant Eroteis threw stones at the governor and was beheaded too.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cappadocia",
         "lat": 38.6431,
         "lng": 34.8286,
         "kind": "region"
@@ -6429,6 +6550,21 @@
     ]
   },
   {
+    "id": "castinus-of-byzantium",
+    "name": "St. Castinus of Byzantium",
+    "feastDay": "January 25",
+    "title": "Hierarch",
+    "icon": "castinus-of-byzantium.jpg",
+    "bio": "A Roman senator and at first a pagan, he was converted by Cyrillianus, bishop of Argyropolis, and gave his wealth to the poor. He is listed as bishop of Byzantium from 230 to 237, and tradition credits him with building a church there dedicated to St. Euphemia.",
+    "locations": [
+      {
+        "label": "Episcopal see — Byzantium (Constantinople)",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "castus-and-emilius-of-carthage",
     "name": "Sts. Castus and Emilius of Carthage",
     "feastDay": "May 22",
@@ -6516,6 +6652,26 @@
         "label": "Monastery and repose — Lastingham",
         "lat": 54.3039,
         "lng": -0.8836
+      }
+    ]
+  },
+  {
+    "id": "celerinus-of-carthage",
+    "name": "St. Celerinus of Carthage",
+    "feastDay": "February 3",
+    "title": "Confessor",
+    "icon": "celerinus-of-carthage.jpg",
+    "bio": "An African Christian who was in Rome during the persecution of Decius (249–251), where he was arrested, tortured and imprisoned for his faith. Released, he returned to Carthage, where St. Cyprian ordained him to the clergy and praised his courage.",
+    "locations": [
+      {
+        "label": "Confession under Decius — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      {
+        "label": "Ordination by St. Cyprian — Carthage",
+        "lat": 36.8528,
+        "lng": 10.3233
       }
     ]
   },
@@ -8175,6 +8331,21 @@
     ]
   },
   {
+    "id": "danax-the-reader",
+    "name": "St. Danax the Reader",
+    "feastDay": "January 16",
+    "title": "Martyr",
+    "icon": "danax-the-reader.jpg",
+    "bio": "A reader of the church of Aulon (Vlorë) in Illyricum. When pagans attacked the church he hid its sacred vessels, but he was captured and pressed to sacrifice to Dionysus. He refused and was put to death by the sword.",
+    "locations": [
+      {
+        "label": "Church and martyrdom — Aulon (Vlorë)",
+        "lat": 40.4708,
+        "lng": 19.4913
+      }
+    ]
+  },
+  {
     "id": "prophet-daniel",
     "name": "Holy Prophet Daniel",
     "feastDay": "December 17",
@@ -9410,6 +9581,21 @@
     ]
   },
   {
+    "id": "donald-of-ogilvy",
+    "name": "St. Donald of Ogilvy and his nine daughters",
+    "feastDay": "July 15",
+    "title": "Righteous",
+    "icon": "donald-of-ogilvy.jpg",
+    "bio": "A Scot of the early 8th century who, after his wife died, lived an ascetic life of prayer and manual labour with his nine daughters. After his death the daughters entered a monastery at Abernethy, and they are remembered as the Nine Maidens.",
+    "locations": [
+      {
+        "label": "Monastery of his daughters — Abernethy, Scotland",
+        "lat": 56.3327,
+        "lng": -3.3116
+      }
+    ]
+  },
+  {
     "id": "donatian-and-rogatian-of-nantes",
     "name": "Sts. Donatian and Rogatian of Nantes",
     "feastDay": "May 23",
@@ -9473,6 +9659,22 @@
         "label": "Hospice for Irish pilgrims — Piacenza",
         "lat": 45.0526,
         "lng": 9.693
+      }
+    ]
+  },
+  {
+    "id": "donnan-of-eigg",
+    "name": "St. Donnán of Eigg and his companions",
+    "feastDay": "April 17",
+    "title": "Venerable Martyrs",
+    "icon": "donnan-of-eigg.jpg",
+    "bio": "A monk who was martyred together with his monastic community on the island of Eigg in Scotland in the early 7th century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Isle of Eigg, Scotland",
+        "lat": 56.895,
+        "lng": -6.15,
+        "kind": "region"
       }
     ]
   },
@@ -11192,6 +11394,21 @@
     ]
   },
   {
+    "id": "euschemon-of-lampsacus",
+    "name": "St. Euschemon of Lampsacus",
+    "feastDay": "March 14",
+    "title": "Confessor",
+    "icon": "euschemon-of-lampsacus.jpg",
+    "bio": "Bishop of Lampsacus in the time of Iconoclasm, he defended the holy icons in spite of the imperial decrees. He was denounced, imprisoned and exiled, and even in exile he gave what visitors brought him to the poor.",
+    "locations": [
+      {
+        "label": "Episcopal see — Lampsacus (Lapseki)",
+        "lat": 40.3439,
+        "lng": 26.6855
+      }
+    ]
+  },
+  {
     "id": "eusebius-of-samosata",
     "name": "St. Eusebius of Samosata",
     "feastDay": "June 22",
@@ -11697,6 +11914,21 @@
     ]
   },
   {
+    "id": "eventius-and-theodulus",
+    "name": "Sts. Eventius and Theodulus",
+    "feastDay": "March 16",
+    "title": "Hieromartyrs",
+    "icon": "eventius-and-theodulus.jpg",
+    "bio": "Clergy of the Church of Rome who were martyred in the 2nd century together with Alexander, bishop of Rome.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "apostle-evodius",
     "name": "Apostle Evodius",
     "feastDay": "September 7",
@@ -11728,6 +11960,21 @@
         "label": "Traditional tomb — Al-Kifl, Iraq",
         "lat": 32.2267,
         "lng": 44.3683
+      }
+    ]
+  },
+  {
+    "id": "fabian-of-rome",
+    "name": "St. Fabian of Rome",
+    "feastDay": "August 5",
+    "title": "Hieromartyr",
+    "icon": "fabian-of-rome.jpg",
+    "bio": "Bishop of Rome from 236, he was martyred by the sword in the persecution of Decius in 250.",
+    "locations": [
+      {
+        "label": "Episcopal see and martyrdom — Rome",
+        "lat": 41.8859,
+        "lng": 12.5058
       }
     ]
   },
@@ -11835,6 +12082,21 @@
         "label": "Martyrdom — Mar Saba Monastery, Judean desert",
         "lat": 31.7053,
         "lng": 35.3311
+      }
+    ]
+  },
+  {
+    "id": "fausta-evilasius-and-maximus",
+    "name": "Sts. Fausta, Evilasius and Maximus",
+    "feastDay": "February 6",
+    "title": "Martyrs",
+    "icon": "fausta-evilasius-and-maximus.jpg",
+    "bio": "Fausta, a thirteen-year-old girl of Cyzicus raised by Christian parents, refused to sacrifice to the idols under the emperor Maximian. Evilasius, sent to turn her from her faith, and later the official Maximus came to believe in Christ through her endurance, and all three were martyred at Cyzicus.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cyzicus",
+        "lat": 40.39,
+        "lng": 27.89
       }
     ]
   },
@@ -12153,6 +12415,26 @@
         "label": "Monastery — Clonenagh, County Laois",
         "lat": 53.0236,
         "lng": -7.3839
+      }
+    ]
+  },
+  {
+    "id": "firmilian-and-malchion",
+    "name": "Sts. Firmilian and Malchion",
+    "feastDay": "October 28",
+    "title": "Hierarch and Presbyter",
+    "icon": "firmilian-and-malchion.jpg",
+    "bio": "Firmilian, archbishop of Caesarea in Cappadocia, and Malchion, a presbyter of Antioch, both contended against the heretics of the 3rd century.",
+    "locations": [
+      {
+        "label": "Episcopal see of Firmilian — Caesarea, Cappadocia",
+        "lat": 38.7312,
+        "lng": 35.4787
+      },
+      {
+        "label": "Malchion — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
       }
     ]
   },
@@ -13541,6 +13823,21 @@
         "label": "Hermitage and abbey — Saint-Gilles, Provence",
         "lat": 43.6786,
         "lng": 4.4317
+      }
+    ]
+  },
+  {
+    "id": "glaphyra-of-amasea",
+    "name": "St. Glaphyra of Amasea",
+    "feastDay": "April 26",
+    "title": "Righteous",
+    "icon": "glaphyra-of-amasea.jpg",
+    "bio": "A maidservant of the empress Constantia, wife of Licinius, she fled the emperor's advances with the empress's help and money. Travelling east, she came to Amasea, gave the money to its bishop, St. Basil, to build a church, and died there in peace.",
+    "locations": [
+      {
+        "label": "Repose — Amasea (Amasya)",
+        "lat": 40.6534,
+        "lng": 35.8331
       }
     ]
   },
@@ -18722,6 +19019,22 @@
     ]
   },
   {
+    "id": "kerkyra-of-corfu",
+    "name": "St. Kerkyra of Corfu",
+    "feastDay": "April 29",
+    "title": "Virgin-Martyr",
+    "icon": "kerkyra-of-corfu.jpg",
+    "bio": "Daughter of the pagan king of Kerkyra (Corfu), she came to believe in Christ through the sufferings of the apostles Jason and Sosipater. Her father could not turn her from her faith; after many tortures she was hung up and killed with arrows.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Corfu",
+        "lat": 39.59,
+        "lng": 19.86,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "ketevan-of-georgia",
     "name": "St. Ketevan the Queen",
     "feastDay": "September 13",
@@ -19875,6 +20188,21 @@
     ]
   },
   {
+    "id": "lycarion-of-hermopolis",
+    "name": "St. Lycarion of Hermopolis",
+    "feastDay": "June 7",
+    "title": "Martyr",
+    "icon": "lycarion-of-hermopolis.jpg",
+    "bio": "A Christian of Hermopolis in Egypt, he was arrested for confessing Christ and thrown into a foul prison. After cruel tortures he was beheaded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Hermopolis, Egypt",
+        "lat": 27.7815,
+        "lng": 30.8041
+      }
+    ]
+  },
+  {
     "id": "lydia-of-thyatira",
     "name": "St. Lydia of Thyatira",
     "feastDay": "May 20",
@@ -20208,6 +20536,21 @@
         "label": "Hermitage and repose — Malmesbury",
         "lat": 51.5844,
         "lng": -2.0986
+      }
+    ]
+  },
+  {
+    "id": "maior-of-gaza",
+    "name": "St. Maior of Gaza",
+    "feastDay": "February 15",
+    "title": "Martyr",
+    "icon": "maior-of-gaza.jpg",
+    "bio": "A soldier under the emperors Diocletian and Maximian, he was in Gaza when the persecution began in 302. Denounced to the governor as a Christian, he confessed Christ boldly and was tortured to death.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Gaza",
+        "lat": 31.5017,
+        "lng": 34.4668
       }
     ]
   },
@@ -20618,6 +20961,21 @@
         "label": "Monastery and burial — Libertyville, Illinois",
         "lat": 42.2831,
         "lng": -87.9531
+      }
+    ]
+  },
+  {
+    "id": "margarita-of-menzelinsk",
+    "name": "St. Margarita of Menzelinsk",
+    "feastDay": "January 25",
+    "title": "Nun-Martyr",
+    "icon": "margarita-of-menzelinsk.jpg",
+    "bio": "Abbess of a women's monastery in Menzelinsk in Russia, she was killed by the Bolsheviks in 1918. Her grave was found in the 1970s near the monastery church.",
+    "locations": [
+      {
+        "label": "Monastery and martyrdom — Menzelinsk",
+        "lat": 55.7256,
+        "lng": 53.1072
       }
     ]
   },
@@ -25560,6 +25918,21 @@
     ]
   },
   {
+    "id": "monk-martyrs-of-the-strophades",
+    "name": "The Monk-Martyrs of the Strophades",
+    "feastDay": "September 29",
+    "title": "Venerable Martyrs",
+    "icon": "monk-martyrs-of-the-strophades.jpg",
+    "bio": "Monks of the monastery on the Strophades islands, south of Zakynthos, who were slain in 1537 when a Turkish fleet burned and laid waste to the monastery. A service in their honour was written by Pachomios Roussanos.",
+    "locations": [
+      {
+        "label": "Monastery of the Strophades — Stamfani",
+        "lat": 37.246,
+        "lng": 21.0118
+      }
+    ]
+  },
+  {
     "id": "montanus-and-maxima",
     "name": "Sts. Montanus and Maxima",
     "feastDay": "March 26",
@@ -27316,6 +27689,21 @@
         "label": "Birthplace — Nazianzus",
         "lat": 38.3167,
         "lng": 34.6167
+      }
+    ]
+  },
+  {
+    "id": "nonnus-catechist-of-pelagia",
+    "name": "St. Nonnus, catechist of St. Pelagia",
+    "feastDay": "November 10",
+    "title": "Hierarch",
+    "icon": "nonnus-catechist-of-pelagia.jpg",
+    "bio": "A bishop whose preaching in Antioch converted Pelagia, then a courtesan, whom he instructed and baptized; she later lived in repentance on the Mount of Olives.",
+    "locations": [
+      {
+        "label": "Conversion of St. Pelagia — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
       }
     ]
   },
@@ -30459,6 +30847,12 @@
         "lat": 45.7703,
         "lng": 4.8306
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Commemoration of Sanctus, Maturus, Attalus and Blandina",
+        "feastDay": "July 25"
+      }
     ]
   },
   {
@@ -30733,6 +31127,66 @@
         "label": "Patriarchate and martyrdom — Alexandria",
         "lat": 31.2001,
         "lng": 29.9187
+      }
+    ]
+  },
+  {
+    "id": "protus-and-hyacinth",
+    "name": "Sts. Protus and Hyacinth",
+    "feastDay": "December 24",
+    "title": "Martyrs",
+    "icon": "protus-and-hyacinth.jpg",
+    "bio": "Servants and later fellow ascetics of St. Eugenia, they were martyred in Rome.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
+    "id": "publia-of-antioch",
+    "name": "St. Publia of Antioch",
+    "feastDay": "October 9",
+    "title": "Confessor",
+    "icon": "publia-of-antioch.jpg",
+    "bio": "A woman of Antioch who, after her husband died, gathered virgins in her home and led them in the faith. When Julian the Apostate passed by, they sang psalms mocking the idols, and at his order she was struck; she died in peace soon after.",
+    "locations": [
+      {
+        "label": "Community of virgins — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
+      }
+    ]
+  },
+  {
+    "id": "publius-of-athens",
+    "name": "St. Publius of Athens",
+    "feastDay": "March 13",
+    "title": "Hieromartyr",
+    "icon": "publius-of-athens.jpg",
+    "bio": "Bishop of Athens in the 2nd century, after St. Narcissus. He shepherded his flock faithfully and was martyred in a persecution of the Christians.",
+    "locations": [
+      {
+        "label": "Episcopal see and martyrdom — Athens",
+        "lat": 37.9715,
+        "lng": 23.7267
+      }
+    ]
+  },
+  {
+    "id": "publius-of-zeugma",
+    "name": "St. Publius of Zeugma",
+    "feastDay": "January 25",
+    "title": "Venerable",
+    "icon": "publius-of-zeugma.jpg",
+    "bio": "A member of the city council of Zeugma on the Euphrates, he gave away all he owned to the poor and withdrew to a small hermitage near the city. A community of monks gathered around him, and he guided them in prayer and self-restraint until his death in the 4th century.",
+    "locations": [
+      {
+        "label": "Hermitage — near Zeugma on the Euphrates",
+        "lat": 37.0574,
+        "lng": 37.8706
       }
     ]
   },
@@ -31625,6 +32079,12 @@
         "label": "Place of martyrdom — Edessa (Şanlıurfa)",
         "lat": 37.1591,
         "lng": 38.7969
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "September 4"
       }
     ]
   },
@@ -37584,6 +38044,21 @@
         "label": "Repose — Pupping",
         "lat": 48.3383,
         "lng": 13.9617
+      }
+    ]
+  },
+  {
+    "id": "wulfhilda-of-barking",
+    "name": "St. Wulfhilda of Barking",
+    "feastDay": "December 9",
+    "title": "Abbess",
+    "icon": "wulfhilda-of-barking.jpg",
+    "bio": "Dedicated to God from her youth, she refused the marriage proposals of King Edgar, who in the end respected her vows and made her abbess of Barking. She led a strict life there and died around 1000.",
+    "locations": [
+      {
+        "label": "Abbey — Barking",
+        "lat": 51.5362,
+        "lng": 0.0814
       }
     ]
   },
