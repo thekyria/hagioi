@@ -173,6 +173,21 @@
     ]
   },
   {
+    "id": "abraham-of-latros",
+    "name": "St. Abraham of Latros",
+    "feastDay": "March 24",
+    "title": "Venerable",
+    "icon": "abraham-of-latros.jpg",
+    "bio": "A monk who withdrew to Mount Latros to live in stricter asceticism.",
+    "locations": [
+      {
+        "label": "Ascetic life — Mount Latros (Latmos), Caria",
+        "lat": 37.5,
+        "lng": 27.53
+      }
+    ]
+  },
+  {
     "id": "abraham-of-rostov",
     "name": "St. Abraham of Rostov",
     "feastDay": "October 29",
@@ -3771,6 +3786,21 @@
         "lat": 26.8206,
         "lng": 30.8025,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "asclepius-and-jacob-of-nimouza",
+    "name": "Sts. Asclepius and Jacob of Nimouza",
+    "feastDay": "February 27",
+    "title": "Venerable",
+    "icon": "asclepius-and-jacob-of-nimouza.jpg",
+    "bio": "Two ascetics of Nimouza in Syria; Jacob spent his last years shut in a cell near the town.",
+    "locations": [
+      {
+        "label": "Ascetic life — Nimouza, near Cyrrhus, Syria",
+        "lat": 36.7444,
+        "lng": 36.9589
       }
     ]
   },
@@ -8389,6 +8419,21 @@
     ]
   },
   {
+    "id": "dionysius-and-dometius-of-dionysiou",
+    "name": "Sts. Dionysius and Dometius of Dionysiou",
+    "feastDay": "June 25",
+    "title": "Venerable",
+    "icon": "dionysius-and-dometius-of-dionysiou.jpg",
+    "bio": "Dionysius founded the monastery of the Forerunner on Mount Athos, now called Dionysiou, in the 14th century; Dometius was his friend and fellow ascetic.",
+    "locations": [
+      {
+        "label": "Monastery founded — Dionysiou Monastery, Mount Athos",
+        "lat": 40.168,
+        "lng": 24.2739
+      }
+    ]
+  },
+  {
     "id": "dionysius-exiguus",
     "name": "St. Dionysius Exiguus",
     "feastDay": "September 1",
@@ -10786,6 +10831,21 @@
     ]
   },
   {
+    "id": "euthymius-and-neophytus-of-docheiariou",
+    "name": "Sts. Euthymius and Neophytus of Docheiariou",
+    "feastDay": "November 9",
+    "title": "Venerable",
+    "icon": "euthymius-and-neophytus-of-docheiariou.jpg",
+    "bio": "Founders of the Docheiariou monastery on Mount Athos.",
+    "locations": [
+      {
+        "label": "Monastery founded — Docheiariou Monastery, Mount Athos",
+        "lat": 40.26682,
+        "lng": 24.1724
+      }
+    ]
+  },
+  {
     "id": "euthymius-of-novgorod",
     "name": "St. Euthymius of Novgorod",
     "feastDay": "March 11",
@@ -11591,6 +11651,22 @@
         "label": "Episcopal see — Axum, Ethiopia",
         "lat": 14.1211,
         "lng": 38.7231
+      }
+    ]
+  },
+  {
+    "id": "fugatius-and-damian-of-britain",
+    "name": "Sts. Fugatius and Damian",
+    "feastDay": "May 26",
+    "title": "Venerable",
+    "icon": "fugatius-and-damian-of-britain.jpg",
+    "bio": "Sent by Bishop Eleutherius of Rome to preach the Gospel in Britain in the 2nd century.",
+    "locations": [
+      {
+        "label": "Mission — Britain",
+        "lat": 52.6,
+        "lng": -1.9,
+        "kind": "region"
       }
     ]
   },
@@ -22378,6 +22454,21 @@
     ]
   },
   {
+    "id": "maximus-and-victorinus-of-evreux",
+    "name": "Sts. Maximus and Victorinus of Évreux",
+    "feastDay": "May 25",
+    "title": "Hieromartyrs",
+    "icon": "maximus-and-victorinus-of-evreux.jpg",
+    "bio": "Preachers of the Gospel in Gaul, martyred at Évreux around 384.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Évreux",
+        "lat": 49.02,
+        "lng": 1.15
+      }
+    ]
+  },
+  {
     "id": "maximus-of-ephesus",
     "name": "St. Maximus of Ephesus",
     "feastDay": "April 30",
@@ -28183,6 +28274,21 @@
     ]
   },
   {
+    "id": "potamiaena-of-alexandria",
+    "name": "St. Potamiaena of Alexandria",
+    "feastDay": "June 7",
+    "title": "Martyr",
+    "icon": "potamiaena-of-alexandria.jpg",
+    "bio": "A Christian slave in Alexandria who refused her master and was martyred for her faith.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
     "id": "pothinus-blandina-and-martyrs-of-lyon",
     "name": "Sts. Pothinus, Blandina and the Martyrs of Lyon",
     "feastDay": "June 2",
@@ -31959,6 +32065,22 @@
     ]
   },
   {
+    "id": "thecla-bautha-denachis-and-companions",
+    "name": "Sts. Thecla, Bautha, Denachis and Companions",
+    "feastDay": "November 20",
+    "title": "Martyrs",
+    "icon": "thecla-bautha-denachis-and-companions.jpg",
+    "bio": "Ten Christian virgins in Persia, killed by the sword for refusing to worship fire.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "thecla-mariamne-and-companions-of-persia",
     "name": "Sts. Thecla, Mariamne, Martha, Mary and Ennatha of Persia",
     "feastDay": "June 9",
@@ -35186,6 +35308,26 @@
         "label": "Place of martyrdom — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "zebinas-germanus-nicephorus-antoninus-and-manatho",
+    "name": "Sts. Zebinas, Germanus, Nicephorus, Antoninus and Manatho",
+    "feastDay": "November 12",
+    "title": "Martyrs",
+    "icon": "zebinas-germanus-nicephorus-antoninus-and-manatho.jpg",
+    "bio": "Four men beheaded at Caesarea in Palestine, and the virgin Manatho, burned at Scythopolis.",
+    "locations": [
+      {
+        "label": "Martyrdom of Zebinas, Germanus, Nicephorus and Antoninus — Caesarea in Palestine",
+        "lat": 32.5,
+        "lng": 34.8917
+      },
+      {
+        "label": "Martyrdom of Manatho — Scythopolis (Beit She'an)",
+        "lat": 32.5,
+        "lng": 35.5
       }
     ]
   },
