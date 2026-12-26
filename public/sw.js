@@ -5,7 +5,7 @@
 // refreshed in the background. /api/ responses, Vercel Web Analytics
 // (/_vercel/) and Google Maps itself are never cached, so the map still needs a
 // connection.
-const CACHE = 'hagioi-v2';
+const CACHE = 'hagioi-v3';
 const CORE = [
     '/',
     '/en/',
@@ -14,6 +14,8 @@ const CORE = [
     '/i18n.js',
     '/script.js',
     '/vendor/markerclusterer.min.js',
+    '/vendor/sentry.min.js',
+    '/sentry-init.js',
     '/data/saints.json',
     '/data/saints.el.json',
     '/manifest.webmanifest',
