@@ -138,7 +138,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 8,Άγιος Πέτρος ο Πελοποννήσιος,Jan 1,,Saint,new (checked),,https://www.saint.gr/8/saint.aspx
 9,Άγιος Γρηγόριος επίσκοπος Ναζιανζού πατέρας του αγίου Γρηγορίου θεολόγου,Jan 1,,Saint,mapped,gregory-the-elder-nazianzus,https://www.saint.gr/9/saint.aspx
 13,Άγιος Τηλέμαχος,Jan 1,,Saint,mapped,telemachus,https://www.saint.gr/13/saint.aspx
-1271,Άγιος Πλάτων ο Ιερομάρτυρας και οι συν αυτώ μαρτυρήσαντες Μιχαήλ και Νικόλαος οι Πρεσβύτεροι,Jan 1,,Saint,"same name, other date",plato-of-ancyra plato-of-sakkoudion,https://www.saint.gr/1271/saint.aspx
+1271,Άγιος Πλάτων ο Ιερομάρτυρας και οι συν αυτώ μαρτυρήσαντες Μιχαήλ και Νικόλαος οι Πρεσβύτεροι,Jan 1,,Saint,mapped,platon-of-revel,https://www.saint.gr/1271/saint.aspx
 10,Αγία Θεοδότη μητέρα των Αγίων Αναργύρων,Jan 2,,Saint,"same name, other date",socrates-and-theodote-of-ancyra theodota-of-nicaea theodote-and-her-three-children,https://www.saint.gr/10/saint.aspx
 11,Άγιος Γεώργιος (ή Ζώρζης ή Γκιουρτζής) ο Ίβηρ,Jan 2,,Saint,"same name, other date",angelis-argyros-and-companions queen-ketevan-companion-elizbar gabriel-kikodze,https://www.saint.gr/11/saint.aspx
 12,Άγιος Βασίλειος μάρτυρας εξ Άγκυρας,Jan 2,,Saint,new (checked),,https://www.saint.gr/12/saint.aspx
@@ -154,7 +154,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1272,Άγιος Ισίδωρος ο Ιερομάρτυρας,Jan 2,,Saint,"same name, other date",isidore-and-the-72-martyrs-of-yuriev isidore-of-chios isidore-of-pelusium,https://www.saint.gr/1272/saint.aspx
 1273,Οσία Ιουλιανή η Δικαία,Jan 2,,Saint,mapped,juliana-lazarevskaya,https://www.saint.gr/1273/saint.aspx
 4159,Όσιος Νείλος ο Ηγιασμένος,Jan 2,,Saint,"same name, other date",founders-of-machairas nil-sorsky nilus-of-rossano,https://www.saint.gr/4159/saint.aspx
-4375,Όσιος Γεννάδιος Κερκύρας,Jan 2,,Saint,"same name, other date",gennadius-and-maximus-of-constantinople gennadius-scholarios gennady-of-kostroma,https://www.saint.gr/4375/saint.aspx
+4375,Όσιος Γεννάδιος Κερκύρας,Jan 2,,Saint,mapped,gennadios-of-corfu,https://www.saint.gr/4375/saint.aspx
 356,Αγία Genevieve των Παρισίων,Jan 3,,Saint,mapped,genevieve-of-paris,https://www.saint.gr/356/saint.aspx
 357,Αγία Θωμαΐς από την Λέσβο,Jan 3,,Saint,mapped,thomais-of-lesbos,https://www.saint.gr/357/saint.aspx
 358,Όσιος Ακάκιος ο Θαυματουργός,Jan 3,,Saint,"same name, other date",acacius-of-amida acacius-of-melitene acacius-of-miletus,https://www.saint.gr/358/saint.aspx
@@ -183,7 +183,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1279,Όσιος Τιμόθεος ο Στυλίτης,Jan 4,,Saint,"same name, other date",babylas-of-sicily dovmont-of-pskov apostle-timothy,https://www.saint.gr/1279/saint.aspx
 1280,Όσιοι Ευάγριος και Σίος εκ Γεωργίας,Jan 4,,Saint,"same name, other date",evagrius-of-nitria,https://www.saint.gr/1280/saint.aspx
 4301,Όσιος Νικηφόρος ο Λεπρός,Jan 4,,Saint,mapped,nikephoros-the-leper,https://www.saint.gr/4301/saint.aspx
-573,Όσιος Δωρόθεος,Jan 5,,Saint,"same name, other date",dorotheos-of-gaza dorotheus-of-tyre dorotheus-the-hermit-of-egypt,https://www.saint.gr/573/saint.aspx
+573,Όσιος Δωρόθεος,Jan 5,,Saint,mapped,dorotheos-of-chiliokomon,https://www.saint.gr/573/saint.aspx
 575,Άγιος Ρωμανός ο νέος Οσιομάρτυρας,Jan 5,,Saint,mapped,romanos-of-karpenisi,https://www.saint.gr/575/saint.aspx
 576,Οσία Τατιανή,Jan 5,,Saint,"same name, other date",tatiana-of-rome,https://www.saint.gr/576/saint.aspx
 577,Οσία Δομνίνα,Jan 5,,Saint,"same name, other date",domnica-of-constantinople domnina-of-anazarbus,https://www.saint.gr/577/saint.aspx
@@ -289,7 +289,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1417,Όσιος Ειρήναρχος ο Έγκλειστος,Jan 13,,Saint,mapped,irinarch-of-rostov,https://www.saint.gr/1417/saint.aspx
 1418,Όσιος Ελεάζαρος εκ Ρωσίας,Jan 13,,Saint,new,,https://www.saint.gr/1418/saint.aspx
 1419,Άγιος Kentigern Επίσκοπος Γλασκόβης,Jan 13,,Saint,mapped,kentigern-of-glasgow,https://www.saint.gr/1419/saint.aspx
-1420,Άγιος Ιλάριος Επίσκοπος Πικτώνων,Jan 13,,Saint,"same name, other date",hilarion-troitsky hilarion-of-crete hilarion-of-kiev,https://www.saint.gr/1420/saint.aspx
+1420,Άγιος Ιλάριος Επίσκοπος Πικτώνων,Jan 13,,Saint,"same name, other date",hilary-of-carcassonne hilarion-troitsky hilarion-of-crete,https://www.saint.gr/1420/saint.aspx
 1421,Άγιος Ρεμίγιος Επίσκοπος Ρημών,Jan 13,,Saint,"same name, other date",remigius-of-reims,https://www.saint.gr/1421/saint.aspx
 4479,Άγιοι Πατέρες εν τη Μονή του Οσίου Θεοδοσίου αναιρεθέντες,Jan 13,,Saint,new (checked),,https://www.saint.gr/4479/saint.aspx
 4486,Άγιος Ιερεμίας Α' Πατριάρχης Κωνσταντινουπόλεως,Jan 13,,Saint,"same name, other date",prophet-jeremiah,https://www.saint.gr/4486/saint.aspx
@@ -304,7 +304,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 226,Άγιος Ακάκιος εκ Ρωσίας,Jan 14,,Saint,"same name, other date",acacius-of-amida acacius-of-melitene acacius-of-miletus,https://www.saint.gr/226/saint.aspx
 1284,Άγιος Ιωαννίκιος Αρχιεπίσκοπος Τυρνόβου,Jan 14,,Saint,"same name, other date",george-of-ioannina ioannikios-the-great joanikije-of-devic,https://www.saint.gr/1284/saint.aspx
 4251,Άγιος Μελέτιος επίσκοπος του Ριαζάν,Jan 14,,Saint,"same name, other date",meletios-of-antioch meletios-of-ypseni meletios-pegas,https://www.saint.gr/4251/saint.aspx
-4302,Άγιος Πλάτων ο Ιερομάρτυρας πρώτος επίσκοπος Εσθονίας και πάντων των εν τη Εσθονία Αγίων Νεομαρτύρων,Jan 14,,Saint,"same name, other date",plato-of-ancyra plato-of-sakkoudion,https://www.saint.gr/4302/saint.aspx
+4302,Άγιος Πλάτων ο Ιερομάρτυρας πρώτος επίσκοπος Εσθονίας και πάντων των εν τη Εσθονία Αγίων Νεομαρτύρων,Jan 14,,Saint,mapped,platon-of-revel,https://www.saint.gr/4302/saint.aspx
 23,Όσιος Παύλος ο Θηβαίος,Jan 15,,Saint,mapped,paul-of-thebes,https://www.saint.gr/23/saint.aspx
 24,Όσιος Ιωάννης ο Καλυβίτης ο δια Χριστόν πτωχός,Jan 15,,Saint,mapped,john-calybites,https://www.saint.gr/24/saint.aspx
 25,Άγιος Πανσόφιος,Jan 15,,Saint,mapped,pansophius-of-alexandria,https://www.saint.gr/25/saint.aspx
@@ -312,8 +312,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 27,"Άγιοι Ελπίδιος, Δάναξ και Ελένη",Jan 15,,Saint,new,,https://www.saint.gr/27/saint.aspx
 28,Όσιος Γαβριήλ του Λέσνοβο,Jan 15,,Saint,mapped,gabriel-of-lesnovo,https://www.saint.gr/28/saint.aspx
 29,"Αγία Ita, ηγουμένη (Ιρλανδή)",Jan 15,,Saint,mapped,ita-of-killeedy,https://www.saint.gr/29/saint.aspx
-1285,Αγία Σεκουνδίνη,Jan 15,,Saint,"same name, other date",agapius-and-secundinus-of-numidia secundus-of-spain verulus-secundinus-and-companions,https://www.saint.gr/1285/saint.aspx
-1286,Όσιος Πρόχορος,Jan 15,,Saint,"same name, other date",apostle-prochorus prochorus-of-pcinja prochorus-the-orach-eater,https://www.saint.gr/1286/saint.aspx
+1285,Αγία Σεκουνδίνη,Jan 15,,Saint,"same name, other date",agapius-and-secundinus-of-numidia secundus-of-amelia secundus-of-spain,https://www.saint.gr/1285/saint.aspx
+1286,Όσιος Πρόχορος,Jan 15,,Saint,mapped,prochorus-of-pcinja,https://www.saint.gr/1286/saint.aspx
 1287,Όσιος Αλέξανδρος ο Ακοίμητος,Jan 15,,Saint,"same name, other date",alexander-of-the-unsleeping alexander-hotovitzky alexander-nevsky,https://www.saint.gr/1287/saint.aspx
 3321,Άγιος Γεράσιμος ο Παλλαδάς Πατριάρχης Αλεξανδρείας,Jan 15,,Saint,"same name, other date",gerasimos-mikragiannanitis gerasimos-of-kephalonia gerasimos-the-new-ascetic,https://www.saint.gr/3321/saint.aspx
 300,Όσιος Φουρσάς,Jan 16,,Saint,mapped,fursey-of-peronne,https://www.saint.gr/300/saint.aspx
@@ -371,7 +371,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3329,Άγιος Ζαχαρίας ο Νεομάρτυρας εξ Άρτης,Jan 20,,Saint,"same name, other date",zacharias-and-elizabeth zacharias-of-vienne prophet-zechariah,https://www.saint.gr/3329/saint.aspx
 3330,Άγιος Ευθύμιος Αρχιεπίσκοπος Τυρνόβου,Jan 20,,Saint,mapped,euthymius-of-tarnovo,https://www.saint.gr/3330/saint.aspx
 3331,Άγιος Ιωάννης ο Ιερομάρτυρας,Jan 20,,Saint,"same name, other date",anthony-john-and-eustathius-of-vilnius cyrus-and-john-unmercenaries ioan-of-prislop,https://www.saint.gr/3331/saint.aspx
-4259,Άγιος Θεόδωρος του Τόμσκ,Jan 20,,Saint,"same name, other date",constantine-michael-and-theodore-of-murom lambros-theodore-and-companion-of-vrachori michael-of-chernigov,https://www.saint.gr/4259/saint.aspx
+4259,Άγιος Θεόδωρος του Τόμσκ,Jan 20,,Saint,mapped,theodore-of-tomsk,https://www.saint.gr/4259/saint.aspx
 956,Όσιος Απολλώνιος ο Αναχωρητής,Jan 21,,Saint,"same name, other date",apollonia-of-alexandria apollonius-of-sardis philemon-apollonius-and-arrian,https://www.saint.gr/956/saint.aspx
 957,Άγιος Μάξιμος ο Γραικός,Jan 21,,Saint,mapped,maximos-the-greek,https://www.saint.gr/957/saint.aspx
 958,Άγιος Πάτροκλος,Jan 21,,Saint,new,,https://www.saint.gr/958/saint.aspx
@@ -395,8 +395,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1149,Άγιος Αναστάσιος ο Πέρσης ο Οσιομάρτυρας,Jan 22,,Saint,mapped,anastasius-of-persia,https://www.saint.gr/1149/saint.aspx
 1150,Άγιος Τιμόθεος ο Απόστολος,Jan 22,,Saint,mapped,apostle-timothy,https://www.saint.gr/1150/saint.aspx
 1151,Όσιος Μακάριος εκ Ρωσίας,Jan 22,,Saint,"same name, other date",basil-the-blessed macarius-of-alexandria macarius-of-ierissos,https://www.saint.gr/1151/saint.aspx
-1312,Άγιος Ιωάσαφ Φωτιστής της Αλάσκας,Jan 22,,Saint,"same name, other date",barlaam-and-josaphat joasaph-of-belgorod joasaph-of-meteora,https://www.saint.gr/1312/saint.aspx
-4484,"Όσιος Βησσαρίων Κορκολιάκος, ο Αγαθωνίτης",Jan 22,,Saint,"same name, other date",bessarion-of-larissa bessarion-the-wonderworker visarion-sofronie-and-oprea,https://www.saint.gr/4484/saint.aspx
+1312,Άγιος Ιωάσαφ Φωτιστής της Αλάσκας,Jan 22,,Saint,mapped,joasaph-bolotov,https://www.saint.gr/1312/saint.aspx
+4484,"Όσιος Βησσαρίων Κορκολιάκος, ο Αγαθωνίτης",Jan 22,,Saint,mapped,bessarion-of-agathonos,https://www.saint.gr/4484/saint.aspx
 717,Όσιος Μαϋσιμάς ο Σύρος,Jan 23,,Saint,new,,https://www.saint.gr/717/saint.aspx
 3369,Σύναξη πάντων των εν Καστρομά της Ρωσίας διαλαμψάντων Αγίων,Jan 23,,Synaxis,new,,https://www.saint.gr/3369/saint.aspx
 3370,Άγιος Διονύσιος ο εν Ολύμπω,Jan 23,,Saint,mapped,dionysios-of-olympus,https://www.saint.gr/3370/saint.aspx
@@ -406,10 +406,10 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3375,Όσιος Σαλαμάνης ο Ησυχαστής,Jan 23,,Saint,new,,https://www.saint.gr/3375/saint.aspx
 3376,Όσιος Ευσέβιος,Jan 23,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides eight-martyrs-of-nicomedia eusebius-of-samosata,https://www.saint.gr/3376/saint.aspx
 3377,Άγιοι Κλήμης Επίσκοπος Αγκύρας και Αγαθάγγελος,Jan 23,,Saint,mapped,clement-of-ancyra,https://www.saint.gr/3377/saint.aspx
-3378,Άγιος Ανατόλιος ο Ιερομάρτυρας Επίσκοπος Οδησσού,Jan 23,,Saint,"same name, other date",anatolius-of-constantinople anatoly-of-optina anatoly-the-younger-optina,https://www.saint.gr/3378/saint.aspx
+3378,Άγιος Ανατόλιος ο Ιερομάρτυρας Επίσκοπος Οδησσού,Jan 23,,Saint,mapped,anatolius-of-odessa,https://www.saint.gr/3378/saint.aspx
 287,Όσιος Νεόφυτος ο έγκλειστος που ασκήτευσε στην Κύπρο,Jan 24,,Saint,mapped,neophytos-the-recluse,https://www.saint.gr/287/saint.aspx
 3514,Οσίες Ξένη και οι δύο θεραπαινίδες της,Jan 24,,Saint,mapped,xenia-of-rome,https://www.saint.gr/3514/saint.aspx
-3515,"Άγιοι Παύλος, Παυσίριος και Θεοδοτίων οι Αυτάδελφοι",Jan 24,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/3515/saint.aspx
+3515,"Άγιοι Παύλος, Παυσίριος και Θεοδοτίων οι Αυτάδελφοι",Jan 24,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/3515/saint.aspx
 3516,Άγιοι Βαβύλας ο εν Σικελία και Αγάπιος και Τιμόθεος οι μαθητές του,Jan 24,,Saint,mapped,babylas-of-sicily,https://www.saint.gr/3516/saint.aspx
 3517,Όσιος Μακεδόνιος,Jan 24,,Saint,mapped,macedonius-the-barley-eater,https://www.saint.gr/3517/saint.aspx
 3518,Ανακομιδή Ιερών Λειψάνων του Αγίου Οσιομάρτυρος Αναστασίου του Πέρσου,Jan 24,,Relics / translation,mapped,anastasius-of-persia,https://www.saint.gr/3518/saint.aspx
@@ -449,7 +449,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1169,Άγιοι δύο Μάρτυρες οι εν Φρυγία,Jan 26,,Saint,"same name, other date",forty-two-martyrs-of-amorium,https://www.saint.gr/1169/saint.aspx
 1170,Όσιος Γαβριήλ,Jan 26,,Saint,"same name, other date",gabriel-kikodze gabriel-of-georgia gabriel-ii-of-constantinople,https://www.saint.gr/1170/saint.aspx
 1171,Όσιος Αμμωνάς,Jan 26,,Saint,new,,https://www.saint.gr/1171/saint.aspx
-1172,"Άγιοι Ανανίας ο Πρεσβύτερος, Πέτρος ο δεσμοφύλακας και οι επτά στρατιώτες μάρτυρες",Jan 26,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon three-holy-youths,https://www.saint.gr/1172/saint.aspx
+1172,"Άγιοι Ανανίας ο Πρεσβύτερος, Πέτρος ο δεσμοφύλακας και οι επτά στρατιώτες μάρτυρες",Jan 26,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon ananias-of-malles,https://www.saint.gr/1172/saint.aspx
 1173,Όσιος Συμεών ο Παλαιός,Jan 26,,Saint,"same name, other date",george-symeon-and-david-of-lesbos martha-mother-of-symeon-the-younger simeon-kinsman-of-the-lord,https://www.saint.gr/1173/saint.aspx
 1174,Μνήμη του Μεγάλου Σεισμού,Jan 26,,Saint,new,,https://www.saint.gr/1174/saint.aspx
 1175,Όσιος Ξενοφών μετά της συμβίου του Μαρίας και των τέκνων Αρκαδίου και Ιωάννη,Jan 26,,Saint,mapped,xenophon-and-family,https://www.saint.gr/1175/saint.aspx
@@ -488,7 +488,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3554,Άγιος Gildas ο σοφός,Jan 29,,Saint,mapped,gildas-the-wise,https://www.saint.gr/3554/saint.aspx
 3555,Όσιος Λαυρέντιος εκ Κιέβου,Jan 29,,Saint,"same name, other date",laurence-of-canterbury laurence-of-kaluga laurentios-of-megara,https://www.saint.gr/3555/saint.aspx
 3556,"Άγιοι Γεράσιμος, Ιωνάς και Πιτιρίμ εκ Ρωσίας",Jan 29,,Saint,mapped,stephen-of-perm-companion,https://www.saint.gr/3556/saint.aspx
-3557,Όσιος Ιγνάτιος ο Σιναΐτης εκ Ρεθύμνης,Jan 29,,Saint,"same name, other date",kosmas-aitolos-companion-ignatios ignatius-brianchaninov ignatius-of-antioch,https://www.saint.gr/3557/saint.aspx
+3557,Όσιος Ιγνάτιος ο Σιναΐτης εκ Ρεθύμνης,Jan 29,,Saint,mapped,ignatios-of-rethymno,https://www.saint.gr/3557/saint.aspx
 3559,Άγιος Ανδρέας Ρουμπλιόβ ο Εικονογράφος,Jan 29,,Saint,"same name, other date",andrew-rublev peresvet-and-oslyabya andrei-saguna,https://www.saint.gr/3559/saint.aspx
 4490,Όσιος Δημήτριος Γκαγκαστάθης ο ιερεύς,Jan 29,,Saint,new (checked),,https://www.saint.gr/4490/saint.aspx
 1111,Οσία Πελαγία του Ντιβέεβο,Jan 30,,Saint,mapped,pelagia-of-diveyevo,https://www.saint.gr/1111/saint.aspx
@@ -556,7 +556,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1191,Άγιος Νικόλαος Κασάτκιν Επίσκοπος Ιαπωνίας ο Ισαπόστολος,Feb 3,,Saint,mapped,nicholas-of-japan,https://www.saint.gr/1191/saint.aspx
 1192,Άγιοι Σταμάτιος και Ιωάννης οι αυτάδελφοι και ο συνοδίτης αυτών Νικόλαος οι Νεομάρτυρες εκ Σπετσών,Feb 3,,Saint,mapped,stamatius-john-and-nicholas-of-spetses,https://www.saint.gr/1192/saint.aspx
 1193,Όσιος Κλαύδιος,Feb 3,,Saint,"same name, other date",claudius-asterius-neon-and-neonilla,https://www.saint.gr/1193/saint.aspx
-1194,Άγιοι Παύλος και Σίμων οι Μάρτυρες,Feb 3,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/1194/saint.aspx
+1194,Άγιοι Παύλος και Σίμων οι Μάρτυρες,Feb 3,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/1194/saint.aspx
 1195,Προφήτης Αζαρίας,Feb 3,,Saint,"same name, other date",three-holy-youths,https://www.saint.gr/1195/saint.aspx
 1196,Άγιος Βλάσιος ο Βουκόλος,Feb 3,,Saint,"same name, other date",blaise-of-sebaste,https://www.saint.gr/1196/saint.aspx
 1197,Άγιοι Αδριανός και Εύβουλος,Feb 3,,Saint,"same name, other date",adrian-and-natalia adrian-of-canterbury adrian-of-ondrusov,https://www.saint.gr/1197/saint.aspx
@@ -618,8 +618,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3626,Άγιος Αγαθάγγελος ο Μάρτυρας,Feb 7,,Saint,mapped,agathangelus-the-martyr-of-damascus,https://www.saint.gr/3626/saint.aspx
 3627,Άγιος Αύδατος ο Μάρτυρας,Feb 7,,Saint,new,,https://www.saint.gr/3627/saint.aspx
 530,Άγιος Περγέτος,Feb 8,,Saint,new,,https://www.saint.gr/530/saint.aspx
-531,Όσιος Μακάριος Επίσκοπος Πάφου,Feb 8,,Saint,"same name, other date",basil-the-blessed macarius-of-alexandria macarius-of-ierissos,https://www.saint.gr/531/saint.aspx
-532,Όσιοι Φιλάδελφος και Πολύκαρπος,Feb 8,,Saint,new,,https://www.saint.gr/532/saint.aspx
+531,Όσιος Μακάριος Επίσκοπος Πάφου,Feb 8,,Saint,mapped,makarios-of-paphos,https://www.saint.gr/531/saint.aspx
+532,Όσιοι Φιλάδελφος και Πολύκαρπος,Feb 8,,Saint,"same name, other date",alphius-philadelphus-and-cyprian,https://www.saint.gr/532/saint.aspx
 533,Άγιοι Νικηφόρος και Στέφανος οι Μάρτυρες,Feb 8,,Saint,"same name, other date",nicephorus-of-antioch nikephoros-of-chios nikephoros-of-constantinople,https://www.saint.gr/533/saint.aspx
 534,"Άγιες Μάρθα, Μαρία και Λυκαρίων ο Οσιομάρτυρας",Feb 8,,Saint,new (checked),,https://www.saint.gr/534/saint.aspx
 535,Προφήτης Ζαχαρίας,Feb 8,,Saint,mapped,prophet-zechariah,https://www.saint.gr/535/saint.aspx
@@ -700,7 +700,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3706,Άγιος Ουαλεντίνος ο Ιερομάρτυρας Επίσκοπος Τέρνι,Feb 14,,Saint,"same name, other date",valentine-of-rome,https://www.saint.gr/3706/saint.aspx
 3707,Όσιος Ισαάκιος ο Έγκλειστος ο εκ Ρωσίας,Feb 14,,Saint,mapped,isaac-the-recluse-of-kiev-caves,https://www.saint.gr/3707/saint.aspx
 3708,Όσιος Αυξέντιος ο εν Καρτιλίω ασκήσας,Feb 14,,Saint,new (checked),,https://www.saint.gr/3708/saint.aspx
-3709,Άγιος Αγάθωνας ο Ιερομάρτυρας,Feb 14,,Saint,new,,https://www.saint.gr/3709/saint.aspx
+3709,Άγιος Αγάθωνας ο Ιερομάρτυρας,Feb 14,,Saint,"same name, other date",bessarion-of-agathonos,https://www.saint.gr/3709/saint.aspx
 3710,"Άγιοι Πρόκλος, Απολλώνιος και Εφήβιος",Feb 14,,Saint,"same name, other date",proclus-and-hilary-of-ancyra proclus-of-bologna proclus-of-constantinople,https://www.saint.gr/3710/saint.aspx
 3711,"Άγιοι Βάσσιος, Αντώνιος και Πρωτόλικος",Feb 14,,Saint,mapped,bassus-anthony-and-protolicus,https://www.saint.gr/3711/saint.aspx
 3712,Οσίος Ιλαρίων ο Ιβηρίτης,Feb 14,,Saint,"same name, other date",hilarion-troitsky hilarion-of-crete hilarion-of-kiev,https://www.saint.gr/3712/saint.aspx
@@ -722,7 +722,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3726,Άγιος Φλαβιανός Πατριάρχης Κωνσταντινουπόλεως,Feb 16,,Saint,mapped,flavian-of-constantinople,https://www.saint.gr/3726/saint.aspx
 3727,Όσιος Φλαβιανός,Feb 16,,Saint,new (checked),,https://www.saint.gr/3727/saint.aspx
 3728,Σύναξη της Υπεραγίας Θεοτόκου «ἐν Κύπρῳ»,Feb 16,,Theotokos / icon,new,,https://www.saint.gr/3728/saint.aspx
-3729,Άγιος Tanco Επίσκοπος Βέρντεν,Feb 16,,Saint,new,,https://www.saint.gr/3729/saint.aspx
+3729,Άγιος Tanco Επίσκοπος Βέρντεν,Feb 16,,Saint,mapped,tanco-of-verden,https://www.saint.gr/3729/saint.aspx
 3730,Άγιος Ηλίας ο Ιερομάρτυρας,Feb 16,,Saint,"same name, other date",elias-ardounis elias-of-thessaloniki elias-the-speleot,https://www.saint.gr/3730/saint.aspx
 1570,Άγιος Ερμογένης ο Ιερομάρτυρας Πατριάρχης Μόσχας,Feb 17,,Saint,mapped,hermogenes-of-moscow,https://www.saint.gr/1570/saint.aspx
 2374,Άγιοι Μαρκιανός και Πουλχερία οι βασιλείς,Feb 17,,Saint,mapped,marcian-the-emperor pulcheria-empress,https://www.saint.gr/2374/saint.aspx
@@ -758,7 +758,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2602,Όσιος Αγάθων ο Θαυματουργός,Feb 20,,Saint,new (checked),,https://www.saint.gr/2602/saint.aspx
 2771,Άγιος Σαδώκ ο Ιερομάρτυρας και οι μαζί μ' αυτόν Εκατόν εικοσιοκτώ μάρτυρες,Feb 20,,Saint,"same name, other date",sadoth-and-120-martyrs-of-persia,https://www.saint.gr/2771/saint.aspx
 3760,Άγιος Λέων ο Θαυματουργός Επίσκοπος Κατάνης,Feb 20,,Saint,mapped,leo-of-catania,https://www.saint.gr/3760/saint.aspx
-3762,Όσιος Βησσαρίων,Feb 20,,Saint,"same name, other date",bessarion-of-larissa bessarion-the-wonderworker visarion-sofronie-and-oprea,https://www.saint.gr/3762/saint.aspx
+3762,Όσιος Βησσαρίων,Feb 20,,Saint,"same name, other date",bessarion-of-agathonos bessarion-of-larissa bessarion-the-wonderworker,https://www.saint.gr/3762/saint.aspx
 3763,Άγιος Αγάθων Πάπας Ρώμης,Feb 20,,Saint,mapped,agatho-of-rome,https://www.saint.gr/3763/saint.aspx
 3764,Όσιος Κινδέος Επίσκοπος Πισιδίας,Feb 20,,Saint,"same name, other date",kindeos-of-side,https://www.saint.gr/3764/saint.aspx
 3765,Όσιος Πλωτίνος,Feb 20,,Saint,new,,https://www.saint.gr/3765/saint.aspx
@@ -835,7 +835,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2608,Όσιος Τίτος ο στρατιώτης,Feb 27,,Saint,new (checked),,https://www.saint.gr/2608/saint.aspx
 3589,Όσιος Προκόπιος ο Δεκαπολίτης ο Ομολογητής,Feb 27,,Saint,"same name, other date",founders-of-machairas procopios-of-iconium procopius-of-ustyug,https://www.saint.gr/3589/saint.aspx
 3590,Άγιος Γελάσιος ο μίμος,Feb 27,,Saint,new,,https://www.saint.gr/3590/saint.aspx
-3591,Όσιος Θαλλελαίος,Feb 27,,Saint,"same name, other date",thalelaeus-the-unmercenary,https://www.saint.gr/3591/saint.aspx
+3591,Όσιος Θαλλελαίος,Feb 27,,Saint,mapped,thalelaeus-of-gabala,https://www.saint.gr/3591/saint.aspx
 3592,Όσιος Στέφανος,Feb 27,,Saint,"same name, other date",stefan-of-decani stefan-stiljanovic stefan-the-first-crowned,https://www.saint.gr/3592/saint.aspx
 3593,Άγιος Νήσιος,Feb 27,,Saint,new,,https://www.saint.gr/3593/saint.aspx
 3594,Όσιοι Ασκληπιός και Ιάκωβος,Feb 27,,Saint,"same name, other date",maximus-theodotus-and-asclepiodota,https://www.saint.gr/3594/saint.aspx
@@ -876,12 +876,12 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3783,Αγία Αναστασία η Νεομάρτυς,Mar 1,,Saint,"same name, other date",anastasia-and-basilissa anastasia-of-serbia anastasia-of-uglich,https://www.saint.gr/3783/saint.aspx
 3784,Άγιος David,Mar 1,,Saint,mapped,david-of-wales,https://www.saint.gr/3784/saint.aspx
 3785,Άγιοι Γερβάσιος και Λέων οι αυτάδελφοι,Mar 1,,Saint,"same name, other date",gervasios-of-patras nazarius-and-companions,https://www.saint.gr/3785/saint.aspx
-3786,Όσιος Συνέσιος ο εν Λύση της Κύπρου αθλήσας,Mar 1,,Saint,"same name, other date",synesios-of-konstamonitou,https://www.saint.gr/3786/saint.aspx
-3787,Άγιος Μεθόδιος ο Ιερομάρτυρας εκ Ρωσίας,Mar 1,,Saint,"same name, other date",cyril-and-methodius methodius-of-constantinople methodius-of-olympus,https://www.saint.gr/3787/saint.aspx
+3786,Όσιος Συνέσιος ο εν Λύση της Κύπρου αθλήσας,Mar 1,,Saint,mapped,synesius-of-cyprus,https://www.saint.gr/3786/saint.aspx
+3787,Άγιος Μεθόδιος ο Ιερομάρτυρας εκ Ρωσίας,Mar 1,,Saint,"same name, other date",cyril-and-methodius methodios-of-nyvritos methodius-of-constantinople,https://www.saint.gr/3787/saint.aspx
 3788,Αγία Αντωνίνα η Οσιομάρτυς,Mar 1,,Saint,"same name, other date",anthony-kauleas anthony-of-martqopi anthony-of-optina,https://www.saint.gr/3788/saint.aspx
-3789,Όσιος Λουκάς ο εκ Σικελίας,Mar 1,,Saint,"same name, other date",cyprilla-aroa-and-lucia lucy-of-syracuse apostle-luke,https://www.saint.gr/3789/saint.aspx
+3789,Όσιος Λουκάς ο εκ Σικελίας,Mar 1,,Saint,mapped,luke-of-corleone,https://www.saint.gr/3789/saint.aspx
 3790,Όσιος Μαρτύριος του Ζελένσκ,Mar 1,,Saint,mapped,martyrius-of-zelenets,https://www.saint.gr/3790/saint.aspx
-4092,Άγιος Παύλος ο Οσιομάρτυρας,Mar 1,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/4092/saint.aspx
+4092,Άγιος Παύλος ο Οσιομάρτυρας,Mar 1,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/4092/saint.aspx
 653,Άγιος Κόιντος Ομολογητής και Θαυματουργός,Mar 2,,Saint,new,,https://www.saint.gr/653/saint.aspx
 3878,Άγιος Νικόλαος ο Πλανάς,Mar 2,,Saint,mapped,nicholas-planas,https://www.saint.gr/3878/saint.aspx
 3879,Άγιος Τρωάδιος και οι συν αυτώ,Mar 2,,Saint,mapped,troadius-of-neocaesarea,https://www.saint.gr/3879/saint.aspx
@@ -913,7 +913,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3794,Άγιος Γρηγόριος Επίσκοπος Άσσου,Mar 4,,Saint,same date+name,gregory-of-constantia-and-adrian,https://www.saint.gr/3794/saint.aspx
 3795,Όσιος Γεράσιμος της Βολογκντά,Mar 4,,Saint,mapped,gerasimus-of-vologda,https://www.saint.gr/3795/saint.aspx
 3796,Άγιος Βασίλειος βασιλεύς Ροστώβ της Ρωσίας,Mar 4,,Saint,mapped,vasilko-of-rostov,https://www.saint.gr/3796/saint.aspx
-3797,Άγιοι Βασίλειος του Μιρώζ και Ιωάσαφ του Σνετνογκόρσκ οι Οσιομάρτυρες,Mar 4,,Saint,"same name, other date",basil-of-amasea basil-of-ancyra basil-of-mangazeya,https://www.saint.gr/3797/saint.aspx
+3797,Άγιοι Βασίλειος του Μιρώζ και Ιωάσαφ του Σνετνογκόρσκ οι Οσιομάρτυρες,Mar 4,,Saint,mapped,basil-of-mirozh-and-ioasaph-of-snetogorsk,https://www.saint.gr/3797/saint.aspx
 3798,Άγιος Δανιήλ ο Πρίγκιπας,Mar 4,,Saint,mapped,daniel-of-moscow,https://www.saint.gr/3798/saint.aspx
 3800,Μετακομιδή των Ιερών Λειψάνων του Αγίου Βιασεσλάβου Πρίγκιπα της Τσεχίας,Mar 4,,Relics / translation,mapped,wenceslaus-of-bohemia,https://www.saint.gr/3800/saint.aspx
 4253,Άγιος Πέτρος Μητροπολίτης Τομπόλσκ,Mar 4,,Saint,"same name, other date",apostle-peter peter-and-fevronia-of-murom peter-chrysologus,https://www.saint.gr/4253/saint.aspx
@@ -958,7 +958,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1240,Όσιος Δομέτιος,Mar 8,,Saint,"same name, other date",dometian-of-melitene dometius-of-phrygia dometius-the-persian,https://www.saint.gr/1240/saint.aspx
 1241,Άγιος Δίων ο Μάρτυρας,Mar 8,,Saint,new,,https://www.saint.gr/1241/saint.aspx
 1242,Άγιος Ερμής ο Απόστολος,Mar 8,,Saint,"same name, other date",apostle-hermas hermes-serapion-and-polyaenus,https://www.saint.gr/1242/saint.aspx
-1243,Όσιος Παύλος ο Ομολογητής επίσκοπος Πλουσιάδος,Mar 8,,Saint,"same name, other date",paul-the-confessor apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/1243/saint.aspx
+1243,Όσιος Παύλος ο Ομολογητής επίσκοπος Πλουσιάδος,Mar 8,,Saint,"same name, other date",paul-the-confessor isidore-elias-and-paul-of-cordoba apostle-paul,https://www.saint.gr/1243/saint.aspx
 1244,Όσιος Θεοφύλακτος Επίσκοπος Νικομήδειας,Mar 8,,Saint,mapped,theophylact-of-nicomedia,https://www.saint.gr/1244/saint.aspx
 1245,Σύναξη της Υπεραγίας Θεοτόκου του Σημείου εν Κουρσκ της Ρωσίας,Mar 8,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/1245/saint.aspx
 1246,Όσιοι Λάζαρος και Αθανάσιος εκ Ρωσίας,Mar 8,,Saint,mapped,lazarus-of-murom,https://www.saint.gr/1246/saint.aspx
@@ -978,7 +978,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1256,Οσία Αναστασία η Πατρικία,Mar 10,,Saint,mapped,anastasia-the-patrician,https://www.saint.gr/1256/saint.aspx
 1257,"Άγιοι Κοδράτος, Ανεκτός, Παύλος, Διονύσιος, Κυπριανός και Κρήσκης",Mar 10,,Saint,mapped,quadratus-of-corinth,https://www.saint.gr/1257/saint.aspx
 1258,Όσιος Ιωάννης εκ Γεωργίας,Mar 10,,Saint,new (checked),,https://www.saint.gr/1258/saint.aspx
-1259,Όσιος Αγάθων,Mar 10,,Saint,"same name, other date",agatho-of-rome agatho-eutychia-cassia-and-philippa agathon-of-egypt,https://www.saint.gr/1259/saint.aspx
+1259,Όσιος Αγάθων,Mar 10,,Saint,mapped,agathon-of-st-symeon,https://www.saint.gr/1259/saint.aspx
 396,Όσιος Σωφρόνιος ο Έγκλειστος,Mar 11,,Saint,new (checked),,https://www.saint.gr/396/saint.aspx
 3810,Άγιος Σωφρόνιος Πατριάρχης Ιεροσολύμων,Mar 11,,Saint,mapped,sophronius-of-jerusalem,https://www.saint.gr/3810/saint.aspx
 3811,Άγιοι Πιόνιος ο Πρεσβύτερος και Σαβίνα,Mar 11,,Saint,mapped,pionius-and-sabina-of-smyrna,https://www.saint.gr/3811/saint.aspx
@@ -989,11 +989,11 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3816,Οσία Θεοδώρα η βασίλισσα Άρτας,Mar 11,,Saint,mapped,theodora-of-arta,https://www.saint.gr/3816/saint.aspx
 3817,Άγιος Ευθύμιος ο Θαυματουργός Αρχιεπίσκοπος Νόβγκοροντ,Mar 11,,Saint,mapped,euthymius-of-novgorod,https://www.saint.gr/3817/saint.aspx
 3818,Άγιος Σωφρόνιος ο Διδάσκαλος Επίσκοπος Βράτσης της Βουλγαρίας,Mar 11,,Saint,mapped,sophronius-of-vratsa,https://www.saint.gr/3818/saint.aspx
-3819,Άγιοι Ηρακλής και Ζωσιμάς,Mar 11,,Saint,new,,https://www.saint.gr/3819/saint.aspx
+3819,Άγιοι Ηρακλής και Ζωσιμάς,Mar 11,,Saint,"same name, other date",felicissimus-heraclius-and-paulinus,https://www.saint.gr/3819/saint.aspx
 3820,Μνήμη των Σύρων Αγίων Μαρτύρων,Mar 11,,Saint,"same name, other date",ephraim-the-syrian isaac-the-syrian syrus-of-pavia,https://www.saint.gr/3820/saint.aspx
 3821,Άγιος Κωνσταντίνος ο βασιλεύς του Στραθκλάϊντ,Mar 11,,Saint,"same name, other date",alexander-of-constantinople anatolius-of-constantinople angelis-of-constantinople,https://www.saint.gr/3821/saint.aspx
 3822,Άγιος Ευλόγιος ο Ιερομάρτυρας και οι Αγίες Λεωκρητία και οι δύο ανώνυμες παρθένες Μάρτυρες εν Κορδούη Ισπανίας,Mar 11,,Saint,mapped,eulogius-of-cordoba,https://www.saint.gr/3822/saint.aspx
-3823,Άγιος Παύλος τσάρος της Ρωσίας,Mar 11,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/3823/saint.aspx
+3823,Άγιος Παύλος τσάρος της Ρωσίας,Mar 11,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/3823/saint.aspx
 3824,Όσιος Αλέξιος εκ Ρωσίας,Mar 11,,Saint,"same name, other date",alexios-man-of-god alexis-mechev alexis-of-moscow,https://www.saint.gr/3824/saint.aspx
 1921,Όσιος Συμεών ο Ευλαβής,Mar 12,,Saint,new (checked),,https://www.saint.gr/1921/saint.aspx
 3825,Όσιος Θεοφάνης ο Ομολογητής της Συγριανής,Mar 12,,Saint,mapped,theophanes-the-confessor,https://www.saint.gr/3825/saint.aspx
@@ -1020,7 +1020,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 50,Άγιος Εύσχημος ή Ευσχήμων ο Ομολογητής επίσκοπος Λαμψάκου,Mar 14,,Saint,new,,https://www.saint.gr/50/saint.aspx
 51,Όσιος Θεόγνωστος ο Έλλην,Mar 14,,Saint,mapped,theognostus-of-moscow,https://www.saint.gr/51/saint.aspx
 52,Άγιος Ιωάννης του Γιούρεβιτς,Mar 14,,Saint,"same name, other date",anthony-john-and-eustathius-of-vilnius cyrus-and-john-unmercenaries ioan-of-prislop,https://www.saint.gr/52/saint.aspx
-53,Άγιος Βονιφάτιος Επίσκοπος Ρος της Σκωτίας,Mar 14,,Saint,"same name, other date",boniface-of-mainz boniface-of-tarsus,https://www.saint.gr/53/saint.aspx
+53,Άγιος Βονιφάτιος Επίσκοπος Ρος της Σκωτίας,Mar 14,,Saint,mapped,boniface-of-ross,https://www.saint.gr/53/saint.aspx
 1383,Σύναξη της Υπεραγίας Θεοτόκου του Θεοδώρου εν Ρωσία,Mar 14,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/1383/saint.aspx
 1385,Όσιος Ανδρέας εκ Ρωσίας,Mar 14,,Saint,"same name, other date",peresvet-and-oslyabya andrei-saguna andrew-bogolyubsky,https://www.saint.gr/1385/saint.aspx
 1386,Άγιος Ροστισλάβος ο Πρίγκιπας Κιέβου και Σμολένσκ,Mar 14,,Saint,mapped,rostislav-of-kiev,https://www.saint.gr/1386/saint.aspx
@@ -1049,16 +1049,16 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3907,Όσιος Αλέξιος ο άνθρωπος του Θεού,Mar 17,,Saint,mapped,alexios-man-of-god,https://www.saint.gr/3907/saint.aspx
 3908,Μνήμη της φοβεράς απειλής του σεισμού,Mar 17,,Saint,new,,https://www.saint.gr/3908/saint.aspx
 3909,Όσιος Θεοστήρικτος ο Ομολογητής,Mar 17,,Saint,"same name, other date",theosteriktos-of-symbola,https://www.saint.gr/3909/saint.aspx
-3910,Άγιος Παύλος ο Οσιομάρτυρας,Mar 17,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/3910/saint.aspx
+3910,Άγιος Παύλος ο Οσιομάρτυρας,Mar 17,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/3910/saint.aspx
 3911,Άγιος Μαρίνος,Mar 17,,Saint,"same name, other date",marina-the-monk marinus-of-rome,https://www.saint.gr/3911/saint.aspx
 3912,Άγιος και Δίκαιος Λάζαρος ο φίλος του Χριστού,Mar 17,,Saint,"same name, other date",lazar-of-serbia lazarus-of-bulgaria lazarus-of-galesion,https://www.saint.gr/3912/saint.aspx
 3913,Όσιος Μακάριος ηγούμενος της μονής Κολγιαζίν της Ρωσίας,Mar 17,,Saint,mapped,macarius-of-kalyazin,https://www.saint.gr/3913/saint.aspx
 3914,Άγιος Πατρίκιος,Mar 17,,Saint,mapped,patrick-of-ireland,https://www.saint.gr/3914/saint.aspx
 3915,Άγιος Γαβριήλ ο Μικρός ο Οσιομάρτυρας,Mar 17,,Saint,"same name, other date",gabriel-kikodze gabriel-of-georgia gabriel-ii-of-constantinople,https://www.saint.gr/3915/saint.aspx
 3916,Άγιος Θεόδουλος ο Ιερομάρτυρας ο Σιναΐτης,Mar 17,,Saint,"same name, other date",agathopodes-and-theodulus macedonius-theodulus-and-tatian theodulus-of-cyprus,https://www.saint.gr/3916/saint.aspx
-3917,Άγιος Παύλος ο Οσιομάρτυρας ο ἐν Κύπρῳ ἀθλήσας,Mar 17,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/3917/saint.aspx
+3917,Άγιος Παύλος ο Οσιομάρτυρας ο ἐν Κύπρῳ ἀθλήσας,Mar 17,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/3917/saint.aspx
 2942,Άγιος Edward βασιλέας της Αγγλίας,Mar 18,,Saint,mapped,edward-the-martyr,https://www.saint.gr/2942/saint.aspx
-2943,Όσιος Ανανίας ο Θαυματουργός,Mar 18,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon three-holy-youths,https://www.saint.gr/2943/saint.aspx
+2943,Όσιος Ανανίας ο Θαυματουργός,Mar 18,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon ananias-of-malles,https://www.saint.gr/2943/saint.aspx
 2944,Άγιοι Μύριοι Μάρτυρες,Mar 18,,Saint,new,,https://www.saint.gr/2944/saint.aspx
 2945,Άγιοι Τρόφιμος και Ευκαρπίων,Mar 18,,Saint,"same name, other date",apostle-trophimus trophimus-sabbatius-and-dorymedon,https://www.saint.gr/2945/saint.aspx
 2946,Άγιος Κύριλλος Αρχιεπίσκοπος Ιεροσολύμων,Mar 18,,Saint,mapped,cyril-of-jerusalem,https://www.saint.gr/2946/saint.aspx
@@ -1066,7 +1066,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3918,Άγιοι Χρύσανθος και Δαρεία,Mar 19,,Saint,mapped,chrysanthus-and-daria,https://www.saint.gr/3918/saint.aspx
 3919,"Άγιοι Κλαύδιος ο Τριβούνος, Ιλαρία η σύζυγος του και τα παιδιά τους Ιάσων και Μαύρος",Mar 19,,Saint,"same name, other date",claudius-asterius-neon-and-neonilla,https://www.saint.gr/3919/saint.aspx
 3920,Άγιος Παγχάριος,Mar 19,,Saint,new,,https://www.saint.gr/3920/saint.aspx
-3921,Άγιοι Διόδωρος ο πρεσβύτερος και Μαριανός ο διάκονος,Mar 19,,Saint,"same name, other date",diodorus-diomedes-and-didymus-of-laodicea,https://www.saint.gr/3921/saint.aspx
+3921,Άγιοι Διόδωρος ο πρεσβύτερος και Μαριανός ο διάκονος,Mar 19,,Saint,"same name, other date",diodorus-and-rhodopianus-of-aphrodisias diodorus-of-emesa diodorus-diomedes-and-didymus-of-laodicea,https://www.saint.gr/3921/saint.aspx
 3922,Άγιος Δημήτριος ο Τορναράς,Mar 19,,Saint,"same name, other date",anastasius-and-demetrius-of-lesbos aristocles-demetrian-and-athanasius demetrian-of-chytri,https://www.saint.gr/3922/saint.aspx
 3923,Οσία Μαρία η πριγκίπισσα,Mar 19,,Saint,"same name, other date",cyril-and-maria-of-radonezh maria-of-diveyevo maria-of-paris,https://www.saint.gr/3923/saint.aspx
 3924,Όσιος Ιννοκέντιος ο Θαυματουργός,Mar 19,,Saint,"same name, other date",innocent-of-alaska innokenty-of-irkutsk isaurus-and-companions-of-apollonia,https://www.saint.gr/3924/saint.aspx
@@ -1149,11 +1149,11 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3869,"Άγιοι Πέτρος, Μαρκιανός, Ιωάννης, Θέκλα, Κασσιανός οι Μάρτυρες και οι συν αυτών μαρτυρήσαντες",Mar 26,,Saint,mapped,peter-marcian-john-thecla-and-cassian,https://www.saint.gr/3869/saint.aspx
 3870,Άγιος Ευτύχιος ο Μάρτυρας ο υποδιάκονος,Mar 26,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides eutychius-of-constantinople straton-and-companions-of-nicomedia,https://www.saint.gr/3870/saint.aspx
 1262,Όσιος Ευτύχιος,Mar 27,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides eutychius-of-constantinople straton-and-companions-of-nicomedia,https://www.saint.gr/1262/saint.aspx
-1263,Όσιος Παύλος Επίσκοπος Κορίνθου,Mar 27,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/1263/saint.aspx
+1263,Όσιος Παύλος Επίσκοπος Κορίνθου,Mar 27,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/1263/saint.aspx
 1264,Προφήτης Ανανί,Mar 27,,Saint,new,,https://www.saint.gr/1264/saint.aspx
 1265,Άγιοι Ιωάννης και Βαρούχιος οι Μάρτυρες,Mar 27,,Saint,new (checked),,https://www.saint.gr/1265/saint.aspx
 1266,"Άγιοι Φιλητός ο Συγκλητικός, Λυδία σύζυγος αυτού, Θεοπρέπιος και Μακεδόνας τα τέκνα αυτών, Αμφιλόχιος ο Δούκας και Κρονίδης ο κομενταρήσιος οι Μάρτυρες",Mar 27,,Saint,new,,https://www.saint.gr/1266/saint.aspx
-1267,Όσιος Κήρυκος «ὁ ἐν Ἄπρῳ»,Mar 27,,Saint,"same name, other date",julitta-and-cyricus,https://www.saint.gr/1267/saint.aspx
+1267,Όσιος Κήρυκος «ὁ ἐν Ἄπρῳ»,Mar 27,,Saint,mapped,cyricus-of-apros,https://www.saint.gr/1267/saint.aspx
 1268,Αγία Ματρώνα η εν Θεσσαλονίκη,Mar 27,,Saint,mapped,matrona-of-thessaloniki,https://www.saint.gr/1268/saint.aspx
 1269,Άγιος Αμβρόσιος Πατριάρχης Γεωργίας,Mar 27,,Saint,"same name, other date",ambrose-of-milan ambrose-of-optina ambrosios-of-moschonisia,https://www.saint.gr/1269/saint.aspx
 1270,Άγιος Εφραίμ Αρχιεπίσκοπος Ροστώβ της Ρωσίας,Mar 27,,Saint,"same name, other date",ephraim-of-antioch ephraim-of-katounakia efraim-of-nea-makri,https://www.saint.gr/1270/saint.aspx
@@ -1218,7 +1218,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3356,Όσιος Γρηγόριος ο εν Νικομήδεια ασκήσας,Apr 2,,Saint,"same name, other date",gregorios-of-kydonies gregory-of-agrigento gregory-of-argos,https://www.saint.gr/3356/saint.aspx
 3358,Αγία Ebba η Οσιοπαρθενομάρτυρας η Νέα,Apr 2,,Saint,new,,https://www.saint.gr/3358/saint.aspx
 3359,Άγιος Γεώργιος Επίσκοπος Αζκουρίας,Apr 2,,Saint,"same name, other date",angelis-argyros-and-companions queen-ketevan-companion-elizbar gabriel-kikodze,https://www.saint.gr/3359/saint.aspx
-3360,Άγιος Σάββας Αρχιεπίσκοπος Σουρώζ,Apr 2,,Saint,"same name, other date",ilie-iorest-and-sava-brancovici sabas-the-younger sabbas-nigdelis,https://www.saint.gr/3360/saint.aspx
+3360,Άγιος Σάββας Αρχιεπίσκοπος Σουρώζ,Apr 2,,Saint,mapped,sabbas-of-sourozh,https://www.saint.gr/3360/saint.aspx
 3801,Όσιος Νικήτας ο Ομολογητής Ηγούμενος Μονής Μηδικίου,Apr 3,,Saint,"same name, other date",nicetas-of-chalcedon nicetas-of-remesiana nicetas-the-goth,https://www.saint.gr/3801/saint.aspx
 3802,Όσιος Ιωσήφ ο Υμνογράφος,Apr 3,,Saint,mapped,joseph-the-hymnographer,https://www.saint.gr/3802/saint.aspx
 3803,Άγιος Ελπιδηφόρος,Apr 3,,Saint,new,,https://www.saint.gr/3803/saint.aspx
@@ -1256,7 +1256,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3984,Αγία Αργυρή η Νεομάρτυς,Apr 5,,Saint,mapped,argyri-of-constantinople,https://www.saint.gr/3984/saint.aspx
 3985,Άγιος Παναγιώτης που μαρτύρησε στην Ιερουσαλήμ,Apr 5,,Saint,mapped,panagiotes-of-jerusalem,https://www.saint.gr/3985/saint.aspx
 3986,Άγιος Becan,Apr 5,,Saint,new,,https://www.saint.gr/3986/saint.aspx
-191,Άγιος Γεννάδιος ο Διονυσιάτης ο Νεομάρτυς και Οσιομάρτυς,Apr 6,,Saint,"same name, other date",gennadius-and-maximus-of-constantinople gennadius-scholarios gennady-of-kostroma,https://www.saint.gr/191/saint.aspx
+191,Άγιος Γεννάδιος ο Διονυσιάτης ο Νεομάρτυς και Οσιομάρτυς,Apr 6,,Saint,"same name, other date",gennadios-of-corfu gennadius-and-maximus-of-constantinople gennadius-scholarios,https://www.saint.gr/191/saint.aspx
 192,"Άγιοι Γεώργιος, Μανουήλ, Θεόδωρος, Γεώργιος και Μιχαήλ από τη Σαμοθράκη",Apr 6,,Saint,new (checked),,https://www.saint.gr/192/saint.aspx
 193,Όσιος Γρηγόριος ο εν Άθω,Apr 6,,Saint,new (checked),,https://www.saint.gr/193/saint.aspx
 194,Όσιος Γρηγόριος ο Σιναΐτης,Apr 6,,Saint,mapped,gregory-of-sinai,https://www.saint.gr/194/saint.aspx
@@ -1420,15 +1420,15 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 319,Άγιος Μαξιμιανός Πατριάρχης Κωνσταντινούπολης,Apr 21,,Saint,"same name, other date",maximianus-of-ravenna maximilian-of-theveste maximinus-of-trier,https://www.saint.gr/319/saint.aspx
 320,"Αγία Αλεξάνδρα η βασίλισσα και οι ακόλουθοι της Απολλώς, Ισαάκιος και Κοδράτος",Apr 21,,Saint,"same name, other date",alexander-hotovitzky alexander-nevsky alexander-of-alexandria,https://www.saint.gr/320/saint.aspx
 321,"Άγιος Ιανουάριος ο Επίσκοπος και οι Πρόκουλος, Σώσσος και Φαύστος οι Διάκονοι, Δισιδέριος ο Αναγνώστης, Ακούτιος και Ευτύχιος",Apr 21,,Saint,mapped,januarius-of-benevento,https://www.saint.gr/321/saint.aspx
-1986,Όσιος Ιάκωβος,Apr 21,,Saint,"same name, other date",iakovos-tsalikis jacob-netsvetov jacob-of-borovichi,https://www.saint.gr/1986/saint.aspx
+1986,Όσιος Ιάκωβος,Apr 21,,Saint,mapped,jacob-of-stromyn,https://www.saint.gr/1986/saint.aspx
 1987,Άγιος Θεόδωρος της Κάμα ο Φιλόσοφος,Apr 21,,Saint,new (checked),,https://www.saint.gr/1987/saint.aspx
 1349,Άγιος Βικτωρινός ο Μάρτυρας,Apr 22,,Saint,new,,https://www.saint.gr/1349/saint.aspx
 1350,Άγιος Ναθαναήλ ο Απόστολος,Apr 22,,Saint,new,,https://www.saint.gr/1350/saint.aspx
 1351,Άγιος Νέαρχος,Apr 22,,Saint,new,,https://www.saint.gr/1351/saint.aspx
 1352,Όσιος Θεόδωρος ο Συκεώτης επίσκοπος Αναστασιουπόλεως,Apr 22,,Saint,mapped,theodore-of-sykeon,https://www.saint.gr/1352/saint.aspx
-1353,Άγιος Πλάτων ο Ιερομάρτυρας επίσκοπος Μπάνια Λούκα,Apr 22,,Saint,"same name, other date",plato-of-ancyra plato-of-sakkoudion,https://www.saint.gr/1353/saint.aspx
+1353,Άγιος Πλάτων ο Ιερομάρτυρας επίσκοπος Μπάνια Λούκα,Apr 22,,Saint,mapped,platon-of-banja-luka,https://www.saint.gr/1353/saint.aspx
 1354,Άγιος Γάιος Επίσκοπος Ρώμης,Apr 22,,Saint,"same name, other date",eustochius-and-companions-of-ancyra gaius-dasius-and-zoticus,https://www.saint.gr/1354/saint.aspx
-3560,Όσιος Ανανίας εκ Μαλλών Κρήτης,Apr 22,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon three-holy-youths,https://www.saint.gr/3560/saint.aspx
+3560,Όσιος Ανανίας εκ Μαλλών Κρήτης,Apr 22,,Saint,mapped,ananias-of-malles,https://www.saint.gr/3560/saint.aspx
 4185,Άγιος Γρηγόριος Γραβανός ο Νισύριος,Apr 22,,Saint,"same name, other date",gregorios-of-kydonies gregory-of-agrigento gregory-of-argos,https://www.saint.gr/4185/saint.aspx
 66,Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος,Apr 23,,Saint,mapped,george,https://www.saint.gr/66/saint.aspx
 1356,Όσιος Γεώργιος του Σενκούρσκ,Apr 23,,Saint,new (checked),,https://www.saint.gr/1356/saint.aspx
@@ -1439,7 +1439,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1361,Άγιος Γλυκέριος ο γεωργός,Apr 23,,Saint,"same name, other date",glyceria-of-heraclea glyceria-of-novgorod,https://www.saint.gr/1361/saint.aspx
 1362,Άγιος Αθανάσιος ο από μάγων,Apr 23,,Saint,new (checked),,https://www.saint.gr/1362/saint.aspx
 1363,Άγιος Πρωτολέων ο στρατηλάτης,Apr 23,,Saint,"same name, other date",bassus-anthony-and-protolicus,https://www.saint.gr/1363/saint.aspx
-1364,Άγιος Ανατόλιος ο στρατηλάτης,Apr 23,,Saint,"same name, other date",anatolius-of-constantinople anatoly-of-optina anatoly-the-younger-optina,https://www.saint.gr/1364/saint.aspx
+1364,Άγιος Ανατόλιος ο στρατηλάτης,Apr 23,,Saint,"same name, other date",anatolius-of-constantinople anatolius-of-odessa anatoly-of-optina,https://www.saint.gr/1364/saint.aspx
 1365,Αγία Πολυχρονία,Apr 23,,Saint,mapped,polychronia-mother-of-george,https://www.saint.gr/1365/saint.aspx
 1456,Οσία Ελισάβετ η Θαυματουργή,Apr 24,,Saint,mapped,elizabeth-the-wonderworker,https://www.saint.gr/1456/saint.aspx
 1457,"Άγιος Σάββας ο Στρατηλάτης, ο Γότθος",Apr 24,,Saint,mapped,sabbas-stratelates,https://www.saint.gr/1457/saint.aspx
@@ -1475,7 +1475,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 338,Άγιος Λέων Επίσκοπος Σάμου,Apr 26,,Saint,"same name, other date",leo-and-paregorius-of-patara leo-of-catania leo-the-great,https://www.saint.gr/338/saint.aspx
 340,Άγιος Βασιλέας Ιερομάρτυρας Επίσκοπος Αμασείας,Apr 26,,Saint,mapped,basil-of-amasea,https://www.saint.gr/340/saint.aspx
 1999,"Ανακομιδή των ιερών λειψάνων του οσίου πατρός ημών Ιωαννικίου του Αναχωρητού, του εκ Σερβίας",Apr 26,,Relics / translation,mapped,joanikije-of-devic,https://www.saint.gr/1999/saint.aspx
-2001,Όσιος Ανατόλιος ο Σιναΐτης,Apr 26,,Saint,"same name, other date",anatolius-of-constantinople anatoly-of-optina anatoly-the-younger-optina,https://www.saint.gr/2001/saint.aspx
+2001,Όσιος Ανατόλιος ο Σιναΐτης,Apr 26,,Saint,"same name, other date",anatolius-of-constantinople anatolius-of-odessa anatoly-of-optina,https://www.saint.gr/2001/saint.aspx
 341,Άγιος Στέφανος Επίσκοπος Βλαντιμίρ,Apr 27,,Saint,"same name, other date",stefan-of-decani stefan-stiljanovic stefan-the-first-crowned,https://www.saint.gr/341/saint.aspx
 342,Εγκαίνια του Ναού της Αγίας Ειρήνης «αρχαίας και νέας»,Apr 27,,Commemoration (other),new,,https://www.saint.gr/342/saint.aspx
 343,Άγιοι Συμεών ο Νέος Στυλίτης και Γεώργιος ο αδελφός του,Apr 27,,Saint,new (checked),,https://www.saint.gr/343/saint.aspx
@@ -1509,7 +1509,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3994,Ανακομιδή των Ιερών Λειψάνων του Αγίου Θεοδώρου Νεομάρτυρα του Βυζαντίου,Apr 30,,Relics / translation,"same name, other date",constantine-michael-and-theodore-of-murom lambros-theodore-and-companion-of-vrachori michael-of-chernigov,https://www.saint.gr/3994/saint.aspx
 3995,Άγιος Erconwald επίσκοπος Λονδίνου,Apr 30,,Saint,new,,https://www.saint.gr/3995/saint.aspx
 3996,Ανακομιδή Ιερών λειψάνων του Αγίου Νικήτα Αρχιεπισκόπου Νόβγκοροντ,Apr 30,,Relics / translation,mapped,nikita-of-novgorod,https://www.saint.gr/3996/saint.aspx
-3997,"Άγιοι Ισίδωρος, Ηλίας και Παύλος οι Μάρτυρες",Apr 30,,Saint,"same name, other date",isidore-and-the-72-martyrs-of-yuriev isidore-of-chios isidore-of-pelusium,https://www.saint.gr/3997/saint.aspx
+3997,"Άγιοι Ισίδωρος, Ηλίας και Παύλος οι Μάρτυρες",Apr 30,,Saint,mapped,isidore-elias-and-paul-of-cordoba,https://www.saint.gr/3997/saint.aspx
 3998,Άγιος Αφροδίσιος ο Ιερομάρτυρας και οι συν αυτώ τριάντα Μάρτυρες,Apr 30,,Saint,"same name, other date",aphrodisius-of-cilicia,https://www.saint.gr/3998/saint.aspx
 3999,Άγιος Ιγνάτιος Επίσκοπος Σταυρουπόλεως,Apr 30,,Saint,mapped,ignatius-brianchaninov,https://www.saint.gr/3999/saint.aspx
 4000,Άγιος Σίμων Μητροπολίτης Μόσχας,Apr 30,,Saint,"same name, other date",simon-of-calabria simon-of-vladimir simon-of-ustyug,https://www.saint.gr/4000/saint.aspx
@@ -1541,7 +1541,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1454,Σύναξη της Υπεραγίας Θεοτόκου εν Τσαρεβοκοκσάισκ Ρωσίας,May 1,,Theotokos / icon,new,,https://www.saint.gr/1454/saint.aspx
 1477,"Άγιοι Έσπερος, Ζωή και τα τέκνα τους Κυριάκος και Θεόδουλος",May 2,,Saint,mapped,hesperus-and-zoe,https://www.saint.gr/1477/saint.aspx
 1478,Όσιος Ιορδάνης ο Θαυματουργός,May 2,,Saint,new (checked),,https://www.saint.gr/1478/saint.aspx
-1479,Όσιος Σάββας Επίσκοπος Δαφνουσίας,May 2,,Saint,"same name, other date",ilie-iorest-and-sava-brancovici sabas-the-younger sabbas-nigdelis,https://www.saint.gr/1479/saint.aspx
+1479,Όσιος Σάββας Επίσκοπος Δαφνουσίας,May 2,,Saint,"same name, other date",sabbas-of-sourozh ilie-iorest-and-sava-brancovici sabas-the-younger,https://www.saint.gr/1479/saint.aspx
 1480,"Άγιος Boris - Μιχαήλ ο πρίγκιπας, Ισαπόστολος και Φωτιστής",May 2,,Saint,new,,https://www.saint.gr/1480/saint.aspx
 1481,Άγιος Βασίλειος ο διά Χριστόν σαλός,May 2,,Saint,new (checked),,https://www.saint.gr/1481/saint.aspx
 1482,Οσία Ματρώνα εκ Ρωσίας,May 2,,Saint,mapped,matrona-of-moscow,https://www.saint.gr/1482/saint.aspx
@@ -1554,7 +1554,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 876,Άγιος Οικουμένιος ο Θαυματουργός επίσκοπος Τρίκκης,May 3,,Saint,mapped,oecumenius-of-trikka,https://www.saint.gr/876/saint.aspx
 877,Άγιοι Είκοσιεπτά Μάρτυρες,May 3,,Saint,"same name, other date",twenty-six-martyrs-of-zographou,https://www.saint.gr/877/saint.aspx
 878,Άγιος Πέτρος ο Θαυματουργός Αρχιεπίσκοπος Άργους και Ναυπλίου,May 3,,Saint,mapped,peter-of-argos,https://www.saint.gr/878/saint.aspx
-879,Άγιοι Διόδωρος και Ροδοπιανός ο Διάκονος,May 3,,Saint,"same name, other date",diodorus-diomedes-and-didymus-of-laodicea,https://www.saint.gr/879/saint.aspx
+879,Άγιοι Διόδωρος και Ροδοπιανός ο Διάκονος,May 3,,Saint,mapped,diodorus-and-rhodopianus-of-aphrodisias,https://www.saint.gr/879/saint.aspx
 880,Άγιοι Τιμόθεος και Μαύρα,May 3,,Saint,mapped,timothy-and-maura,https://www.saint.gr/880/saint.aspx
 881,Όσιοι Μιχαήλ και Αρσένιος,May 3,,Saint,"same name, other date",boris-michael-of-bulgaria constantine-michael-and-theodore-of-murom gobron-of-georgia,https://www.saint.gr/881/saint.aspx
 2105,Όσιος Μάμας Πατριάρχης Γεωργίας,May 3,,Saint,"same name, other date",mamas-of-caesarea,https://www.saint.gr/2105/saint.aspx
@@ -1562,9 +1562,9 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2107,Άγιος Παύλος ο Μάρτυρας εκ Ρωσίας,May 3,,Saint,new (checked),,https://www.saint.gr/2107/saint.aspx
 2108,"Άγιος Γρηγόριος Αρχιεπίσκοπος Ροστώβ, Γιαροσλάβλ και Λευκής Λίμνης",May 3,,Saint,"same name, other date",gregory-of-novgorod gregorios-of-kydonies gregory-of-agrigento,https://www.saint.gr/2108/saint.aspx
 4085,Άγιος Θεοφάνης Μητροπολίτης Περιθεωρίου,May 3,,Saint,"same name, other date",nektarios-and-theophanes-of-varlaam theophan-the-recluse theophanes-and-pansemne-of-antioch,https://www.saint.gr/4085/saint.aspx
-4480,Άγιος Ιουβενάλιος Επίσκοπος Ναρνί,May 3,,Saint,"same name, other date",juvenal-of-jerusalem juvenaly-of-alaska,https://www.saint.gr/4480/saint.aspx
+4480,Άγιος Ιουβενάλιος Επίσκοπος Ναρνί,May 3,,Saint,mapped,juvenal-of-narni,https://www.saint.gr/4480/saint.aspx
 4481,Όσιος Φίλιππος ο εν Βόρμς,May 3,,Saint,mapped,philip-of-worms,https://www.saint.gr/4481/saint.aspx
-374,Όσιος Αθανάσιος Επίσκοπος Κορίνθου,May 4,,Saint,"same name, other date",andronikos-and-athanasia aristocles-demetrian-and-athanasius athanasia-of-aegina,https://www.saint.gr/374/saint.aspx
+374,Όσιος Αθανάσιος Επίσκοπος Κορίνθου,May 4,,Saint,"same name, other date",athanasius-of-christianoupolis andronikos-and-athanasia aristocles-demetrian-and-athanasius,https://www.saint.gr/374/saint.aspx
 375,Όσιος Νικηφόρος ο εν Άθω ασκήσας,May 4,,Saint,"same name, other date",nicephorus-of-antioch nikephoros-of-chios nikephoros-of-constantinople,https://www.saint.gr/375/saint.aspx
 376,Όσιος Νικηφόρος ηγούμενος της μονής Μηδικίου,May 4,,Saint,"same name, other date",nicephorus-of-antioch nikephoros-of-chios nikephoros-of-constantinople,https://www.saint.gr/376/saint.aspx
 377,Ανακομιδή ιερών λειψάνων του Αγίου και Δικαίου Λαζάρου και της Μαρίας της Μαγδαληνής της Μυροφόρου,May 4,,Relics / translation,mapped,lazarus-of-bethany,https://www.saint.gr/377/saint.aspx
@@ -1610,7 +1610,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4007,Όσιος Ταράσιος ο θαυματουργός «ὁ ἐν Λυκαονίᾳ»,May 7,,Saint,"same name, other date",tarasios-of-constantinople,https://www.saint.gr/4007/saint.aspx
 4008,Μετάθεση των ιερών λειψάνων του Οσίου Ευθυμίου του Μεγάλου,May 7,,Relics / translation,mapped,euthymios-the-great,https://www.saint.gr/4008/saint.aspx
 4009,Άγιος Κύριλλος ο μάρτυρας,May 7,,Saint,"same name, other date",cyril-and-maria-of-radonezh cyril-and-methodius cyril-ii-of-rostov,https://www.saint.gr/4009/saint.aspx
-4010,Άγιος Ιουβενάλιος ο Μάρτυρας,May 7,,Saint,"same name, other date",juvenal-of-jerusalem juvenaly-of-alaska,https://www.saint.gr/4010/saint.aspx
+4010,Άγιος Ιουβενάλιος ο Μάρτυρας,May 7,,Saint,"same name, other date",juvenal-of-jerusalem juvenal-of-narni juvenaly-of-alaska,https://www.saint.gr/4010/saint.aspx
 4011,Άγιος Φλάβιος ο Ιερομάρτυρας και των συν αυτώ Αγίων Μαρτύρων Αυγούστου και Αυγουστίνου των αυταδέλφων,May 7,,Saint,new,,https://www.saint.gr/4011/saint.aspx
 4012,Όσιος Ιωάννης και οι μαθητές αυτού,May 7,,Saint,mapped,ioane-zedazneli,https://www.saint.gr/4012/saint.aspx
 4013,Όσιος Νείλος εκ Ρωσίας,May 7,,Saint,mapped,nil-sorsky,https://www.saint.gr/4013/saint.aspx
@@ -1642,7 +1642,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1503,Όσιος Ιωσήφ της Όπτινα,May 9,,Saint,mapped,joseph-of-optina,https://www.saint.gr/1503/saint.aspx
 4459,Όσιος Ιερώνυμος ο Σιμωνοπετρίτης,May 9,,Saint,mapped,hieronymos-of-simonopetra,https://www.saint.gr/4459/saint.aspx
 1539,"Άγιος Σίμων ο Απόστολος, ο Ζηλωτής",May 10,,Saint,mapped,apostle-simon-the-zealot,https://www.saint.gr/1539/saint.aspx
-1540,"Άγιοι Αλφειός, Κυπρίνος και Φιλάδελφος οι Αυτάδελφοι Μάρτυρες",May 10,,Saint,new,,https://www.saint.gr/1540/saint.aspx
+1540,"Άγιοι Αλφειός, Κυπρίνος και Φιλάδελφος οι Αυτάδελφοι Μάρτυρες",May 10,,Saint,mapped,alphius-philadelphus-and-cyprian,https://www.saint.gr/1540/saint.aspx
 1541,"Άγιοι Έρασμος, Ονήσιμος και οι συν αυτώ δεκατέσσερις Μάρτυρες",May 10,,Saint,"same name, other date",erasmus-of-formia,https://www.saint.gr/1541/saint.aspx
 1543,Όσιος Ησύχιος ο Ομολογητής,May 10,,Saint,"same name, other date",hesychius-of-jerusalem,https://www.saint.gr/1543/saint.aspx
 1544,"Όσιοι Πασσαρίων ο Πρεσβύτερος, Αγάπιος και Φιλήμων",May 10,,Saint,"same name, other date",passarion-of-jerusalem,https://www.saint.gr/1544/saint.aspx
@@ -1651,7 +1651,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1547,Άγιος Comgall,May 10,,Saint,mapped,comgall-of-bangor,https://www.saint.gr/1547/saint.aspx
 1548,Σύναξη της Υπεραγίας Θεοτόκου «των αδελφών του Κιέβου» εν Ρωσία,May 10,,Theotokos / icon,new,,https://www.saint.gr/1548/saint.aspx
 1551,Όσιος Ισίδωρος ο μωρός,May 10,,Saint,"same name, other date",isidore-and-the-72-martyrs-of-yuriev isidore-of-chios isidore-of-pelusium,https://www.saint.gr/1551/saint.aspx
-4257,Άγιος Συνέσιος του Ιρκούτσκ,May 10,,Saint,"same name, other date",synesios-of-konstamonitou,https://www.saint.gr/4257/saint.aspx
+4257,Άγιος Συνέσιος του Ιρκούτσκ,May 10,,Saint,"same name, other date",synesios-of-konstamonitou synesius-of-cyprus,https://www.saint.gr/4257/saint.aspx
 395,Όσιος Σωφρόνιος ο Έγκλειστος,May 11,,Saint,"same name, other date",barnabas-and-sophronius-of-sumela sophronius-of-jerusalem sophronius-of-st-annes-skete,https://www.saint.gr/395/saint.aspx
 397,Όσιος Νικόδημος Αρχιεπίσκοπος Σερβίας,May 11,,Saint,"same name, other date",nicodemus-the-pharisee nicodemus-of-tismana nikodemos-of-elbasan,https://www.saint.gr/397/saint.aspx
 398,"Άγιοι Βάσσος, Μάξιμος και Φάβιος οι Μάρτυρες",May 11,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides,https://www.saint.gr/398/saint.aspx
@@ -1753,10 +1753,10 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 420,Άγιος Βουκασίνος ο Οσιομάρτυρας,May 16,,Saint,mapped,vukasin-of-klepci,https://www.saint.gr/420/saint.aspx
 421,Άγιος Θεόδωρος ο Ιερομάρτυρας Επίσκοπος Βρσακ,May 16,,Saint,new (checked),,https://www.saint.gr/421/saint.aspx
 422,Όσιοι Κασσιανός και Λαυρέντιος,May 16,,Saint,"same name, other date",cassian-of-imola john-cassian kassiani,https://www.saint.gr/422/saint.aspx
-2248,Άγιος Περεγρίνος Επίσκοπος Τέρνι,May 16,,Saint,"same name, other date",isaurus-and-companions-of-apollonia,https://www.saint.gr/2248/saint.aspx
-2249,Άγιος Περεγρίνος της Ωξέρρης ο Μάρτυρας,May 16,,Saint,"same name, other date",isaurus-and-companions-of-apollonia,https://www.saint.gr/2249/saint.aspx
+2248,Άγιος Περεγρίνος Επίσκοπος Τέρνι,May 16,,Saint,mapped,peregrinus-of-terni,https://www.saint.gr/2248/saint.aspx
+2249,Άγιος Περεγρίνος της Ωξέρρης ο Μάρτυρας,May 16,,Saint,new (checked),,https://www.saint.gr/2249/saint.aspx
 2250,Άγιος Καραντόκιος ο Πρίγκιπας,May 16,,Relics / translation,new,,https://www.saint.gr/2250/saint.aspx
-2251,Άγιος Δομνόλος,May 16,,Saint,new,,https://www.saint.gr/2251/saint.aspx
+2251,Άγιος Δομνόλος,May 16,,Saint,mapped,domnolus-of-le-mans,https://www.saint.gr/2251/saint.aspx
 2252,Όσιος Φιδωλός,May 16,,Saint,new,,https://www.saint.gr/2252/saint.aspx
 2253,Όσιος Βρενδανός ο Αναχωρητής,May 16,,Saint,mapped,brendan-the-navigator,https://www.saint.gr/2253/saint.aspx
 2254,Άγιος Ονωράτος Επίσκοπος Αμιένης,May 16,,Saint,"same name, other date",honoratus-of-arles,https://www.saint.gr/2254/saint.aspx
@@ -1770,12 +1770,12 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1617,"Άγιοι Σολόχων, Παμφαμήρ και Παμφυλών",May 17,,Saint,mapped,solochon-pamphamer-and-pamphalon,https://www.saint.gr/1617/saint.aspx
 1618,Μνήμη της Αλώσεως και πυρπολήσεως της Ιερουσαλήμ από τους Πέρσες,May 17,,Saint,new,,https://www.saint.gr/1618/saint.aspx
 1619,Όσιοι Νεκτάριος και Θεοφάνης οι αυτάδελφοι κτήτορες της Μονής Βαρλαάμ Μετεώρων,May 17,,Saint,mapped,nektarios-and-theophanes-of-varlaam,https://www.saint.gr/1619/saint.aspx
-1620,"Άγιος Αθανάσιος ο Νέος, ο Θαυματουργός επίσκοπος Χριστιανουπόλεως",May 17,,Saint,"same name, other date",andronikos-and-athanasia aristocles-demetrian-and-athanasius athanasia-of-aegina,https://www.saint.gr/1620/saint.aspx
+1620,"Άγιος Αθανάσιος ο Νέος, ο Θαυματουργός επίσκοπος Χριστιανουπόλεως",May 17,,Saint,mapped,athanasius-of-christianoupolis,https://www.saint.gr/1620/saint.aspx
 1621,Άγιος Θεοδώρητος ο Πρεσβύτερος,May 17,,Saint,"same name, other date",constantine-michael-and-theodore-of-murom lambros-theodore-and-companion-of-vrachori michael-of-chernigov,https://www.saint.gr/1621/saint.aspx
 1623,Μετακομιδή των ιερών λειψάνων του Οσίου Αδριανού,May 17,,Relics / translation,mapped,adrian-of-ondrusov,https://www.saint.gr/1623/saint.aspx
 1624,Άγιος Νικόλαος ο Μεγαλομάρτυρας,May 17,,Saint,mapped,nicholas-of-sofia,https://www.saint.gr/1624/saint.aspx
 1625,Άγιος Ελεάζαρος,May 17,,Saint,new,,https://www.saint.gr/1625/saint.aspx
-1626,Όσιος Ιωνάς της Οδησσού,May 17,,Saint,"same name, other date",prophet-jonah jonah-of-manchuria jonah-of-leros,https://www.saint.gr/1626/saint.aspx
+1626,Όσιος Ιωνάς της Οδησσού,May 17,,Saint,mapped,jonah-of-odessa,https://www.saint.gr/1626/saint.aspx
 1627,Όσιος Μαϊδούλφος,May 17,,Saint,new,,https://www.saint.gr/1627/saint.aspx
 507,"Άγιοι Μάρτυρες, κληρικοί και λαϊκοί, οι αναιρεθέντες υπό τον αυτοκράτορα Ουάλη",May 18,,Saint,new,,https://www.saint.gr/507/saint.aspx
 508,Αγία Γαλακτία,May 18,,Saint,"same name, other date",galaktion-and-episteme galaktion-of-vologda,https://www.saint.gr/508/saint.aspx
@@ -1790,12 +1790,12 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2259,Άγιος Βενάντιος ο Μάρτυρας,May 18,,Saint,"same name, other date",venantius-fortunatus,https://www.saint.gr/2259/saint.aspx
 2260,Άγιος Θεόδοτος ο Μάρτυρας,May 18,,Saint,mapped,theodotus-of-ancyra,https://www.saint.gr/2260/saint.aspx
 2261,Άγιος Φήλικας ο Ιερομάρτυρας,May 18,,Saint,new,,https://www.saint.gr/2261/saint.aspx
-2262,Άγιος Διόσκορος ο Μάρτυρας,May 18,,Saint,"same name, other date",dioscorus-the-new-of-smyrna,https://www.saint.gr/2262/saint.aspx
+2262,Άγιος Διόσκορος ο Μάρτυρας,May 18,,Saint,mapped,dioscorus-of-cynopolis,https://www.saint.gr/2262/saint.aspx
 2263,Άγιος Ποταμών ο Ιερομάρτυρας Επίσκοπος Ηρακλείας,May 18,,Saint,new,,https://www.saint.gr/2263/saint.aspx
 2264,Όσιος Μακάριος ο Ιεραπόστολος,May 18,,Saint,"same name, other date",basil-the-blessed macarius-of-alexandria macarius-of-ierissos,https://www.saint.gr/2264/saint.aspx
 1631,"Άγιοι Πατρίκιος επίσκοπος Προύσας, Ακάκιος, Μένανδρος και Πολύαινος",May 19,,Saint,mapped,patrick-of-prusa,https://www.saint.gr/1631/saint.aspx
 1632,Όσιος Μέμνων ο Θαυματουργός,May 19,,Saint,"same name, other date",memnon-of-ephesus severus-and-memnon,https://www.saint.gr/1632/saint.aspx
-1633,Άγιος Ακόλουθος,May 19,,Saint,new,,https://www.saint.gr/1633/saint.aspx
+1633,Άγιος Ακόλουθος,May 19,,Saint,mapped,acoluthus-of-egypt,https://www.saint.gr/1633/saint.aspx
 1634,Αγία Κυριακή η Μάρτυρας,May 19,,Saint,mapped,cyriaca-and-companions-of-nicomedia,https://www.saint.gr/1634/saint.aspx
 1635,Αγία Θεοτίμη η Μάρτυρας,May 19,,Saint,new,,https://www.saint.gr/1635/saint.aspx
 1636,"Άγιοι Ιωάννης, Κόνων, Ιερεμίας, Μάρκος, Κύριλλος, Θεόκτιστος, Βαρνάβας, Μάξιμος, Θεόγνωστος, Ιωσήφ, Γεννάδιος, Γεράσιμος και Γερμανός οι Οσιομάρτυρες και Ομολογητές της Μονής Καντάρας Κύπρου",May 19,,Saint,mapped,thirteen-martyrs-of-kantara,https://www.saint.gr/1636/saint.aspx
@@ -1851,7 +1851,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1740,Αγία Σοφία η Ιατρός,May 22,,Saint,"same name, other date",gildas-the-wise sophia-and-her-daughters sophia-and-irene-of-egypt,https://www.saint.gr/1740/saint.aspx
 1741,Άγιος Ιωάννης ο Βλαδίμηρος ο βασιλεύς και θαυματουργός,May 22,,Saint,mapped,john-vladimir-of-serbia,https://www.saint.gr/1741/saint.aspx
 1742,Μνήμη της Θεοτόκου «εν Σοφιανοίς»,May 22,,Theotokos / icon,new,,https://www.saint.gr/1742/saint.aspx
-1743,Άγιος Παύλος ο Πελοποννήσιος ο Οσιομάρτυρας,May 22,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/1743/saint.aspx
+1743,Άγιος Παύλος ο Πελοποννήσιος ο Οσιομάρτυρας,May 22,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/1743/saint.aspx
 1744,Άγιοι Αιμίλιος και Κάστος οι Αφρικανοί,May 22,,Saint,mapped,castus-and-emilius-of-carthage,https://www.saint.gr/1744/saint.aspx
 1745,Άγιος Ζαχαρίας ο Νέος ο Ιερομάρτυρας του Προυσκέως,May 22,,Saint,"same name, other date",zacharias-and-elizabeth zacharias-of-vienne prophet-zechariah,https://www.saint.gr/1745/saint.aspx
 1746,Οσία Καλή,May 22,,Saint,new,,https://www.saint.gr/1746/saint.aspx
@@ -1902,14 +1902,14 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3937,Άγιος Αλφαίος ο Απόστολος,May 26,,Saint,mapped,alphaeus-abercius-and-helen,https://www.saint.gr/3937/saint.aspx
 3938,Άγιος Αβέρκιος,May 26,,Saint,mapped,alphaeus-abercius-and-helen,https://www.saint.gr/3938/saint.aspx
 3939,Αγία Ελένη,May 26,,Saint,mapped,alphaeus-abercius-and-helen,https://www.saint.gr/3939/saint.aspx
-3940,Άγιος Συνέσιος ο Επίσκοπος,May 26,,Saint,"same name, other date",synesios-of-konstamonitou,https://www.saint.gr/3940/saint.aspx
+3940,Άγιος Συνέσιος ο Επίσκοπος,May 26,,Saint,"same name, other date",synesios-of-konstamonitou synesius-of-cyprus,https://www.saint.gr/3940/saint.aspx
 3941,Άγιος Αλέξανδρος από την Θεσσαλονίκη ο Δερβίσης,May 26,,Saint,"same name, other date",alexander-hotovitzky alexander-nevsky alexander-of-alexandria,https://www.saint.gr/3941/saint.aspx
 3942,Άγιος Σιμίτριος ο Μάρτυρας και οι συν αυτώ Είκοσι τρείς Μάρτυρες,May 26,,Saint,new,,https://www.saint.gr/3942/saint.aspx
 3943,Άγιος Ζαχαρίας ο Ιερομάρτυρας,May 26,,Saint,mapped,zacharias-of-vienne,https://www.saint.gr/3943/saint.aspx
 3945,Όσιοι Φουγάτιος και Δαμιανός,May 26,,Saint,new,,https://www.saint.gr/3945/saint.aspx
 3946,Άγιος Πρίσκος ο Μάρτυρας και η συνοδεία αυτού,May 26,,Saint,new,,https://www.saint.gr/3946/saint.aspx
 3947,Άγιος Ιούλιος ο Μάρτυρας,May 26,,Saint,"same name, other date",julius-of-orta julius-the-veteran,https://www.saint.gr/3947/saint.aspx
-3948,"Άγιοι Φηλικίσσιμος, Ηρακλής και Παυλίνος οι Μάρτυρες",May 26,,Saint,"same name, other date",felicitas-herenia-and-companions-of-africa perpetua-and-felicity,https://www.saint.gr/3948/saint.aspx
+3948,"Άγιοι Φηλικίσσιμος, Ηρακλής και Παυλίνος οι Μάρτυρες",May 26,,Saint,mapped,felicissimus-heraclius-and-paulinus,https://www.saint.gr/3948/saint.aspx
 3949,Άγιος Γεώργιος ο Νεομάρτυρας εκ Βουλγαρίας,May 26,,Saint,mapped,george-of-sofia,https://www.saint.gr/3949/saint.aspx
 3950,Εύρεση των ιερών λειψάνων του Οσίου Μακαρίου,May 26,,Relics / translation,mapped,macarius-of-kalyazin,https://www.saint.gr/3950/saint.aspx
 1776,Άγιος Ελλάδιος,May 27,,Saint,"same name, other date",theophilus-and-helladius-of-libya,https://www.saint.gr/1776/saint.aspx
@@ -1979,9 +1979,9 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1488,Αγία Πετρονίλα,May 31,,Saint,mapped,petronilla-of-rome,https://www.saint.gr/1488/saint.aspx
 1489,Άγιος Ευστάθιος Πατριάρχης Κωνσταντινούπολης,May 31,,Saint,"same name, other date",anthony-john-and-eustathius-of-vilnius eustace-of-luxeuil eustathios-placidas,https://www.saint.gr/1489/saint.aspx
 1490,Άγιος Φιλόσοφος ο Ιερομάρτυρας και οι συν αυτώ Βόρις και Νικόλαος οι Μάρτυρες,May 31,,Saint,mapped,philosoph-ornatsky-and-sons,https://www.saint.gr/1490/saint.aspx
-1491,Άγιος Ιερόθεος ο Νέος ο Ιερομάρτυρας,May 31,,Saint,"same name, other date",hierotheos-of-athens,https://www.saint.gr/1491/saint.aspx
+1491,Άγιος Ιερόθεος ο Νέος ο Ιερομάρτυρας,May 31,,Saint,mapped,hierotheus-of-nikolsk,https://www.saint.gr/1491/saint.aspx
 1492,Άγιος Πασχάσιος,May 31,,Saint,mapped,paschasius-of-rome,https://www.saint.gr/1492/saint.aspx
-1493,Άγιος Λουπικίνος ο Επίσκοπος Βερόνας,May 31,,Saint,new,,https://www.saint.gr/1493/saint.aspx
+1493,Άγιος Λουπικίνος ο Επίσκοπος Βερόνας,May 31,,Saint,mapped,lupicinus-of-verona,https://www.saint.gr/1493/saint.aspx
 1494,Άγιος Κρήσκης ο Μάρτυρας,May 31,,Saint,"same name, other date",apostle-crescens,https://www.saint.gr/1494/saint.aspx
 4255,Άγιος Φιλόθεος Μητροπολίτης Τομπόλσκ,May 31,,Saint,"same name, other date",philotheos-of-meteora philotheos-kokkinos,https://www.saint.gr/4255/saint.aspx
 433,Άγιος Ουϊστάν,Jun 1,,Saint,mapped,wystan-of-repton,https://www.saint.gr/433/saint.aspx
@@ -2002,9 +2002,9 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4396,Άγιοι Ρεβεριανός και Παύλος και οι συν αυτοίς,Jun 1,,Saint,new,,https://www.saint.gr/4396/saint.aspx
 4397,Άγιος Κρεσκεντιανός ο μάρτυρας,Jun 1,,Saint,new,,https://www.saint.gr/4397/saint.aspx
 4398,Άγιος Πρόκλος ο μάρτυρας,Jun 1,,Saint,mapped,proclus-of-bologna,https://www.saint.gr/4398/saint.aspx
-4399,Άγιος Σεκούνδος ο Μάρτυρας,Jun 1,,Saint,"same name, other date",agapius-and-secundinus-of-numidia secundus-of-spain verulus-secundinus-and-companions,https://www.saint.gr/4399/saint.aspx
+4399,Άγιος Σεκούνδος ο Μάρτυρας,Jun 1,,Saint,mapped,secundus-of-amelia,https://www.saint.gr/4399/saint.aspx
 4400,Όσιος Ρουαδανός της Κορνουάλης,Jun 1,,Saint,new,,https://www.saint.gr/4400/saint.aspx
-4401,Άγιος Φορτουνάτος,Jun 1,,Saint,"same name, other date",hermagoras-and-fortunatus-of-aquileia venantius-fortunatus,https://www.saint.gr/4401/saint.aspx
+4401,Άγιος Φορτουνάτος,Jun 1,,Saint,mapped,fortunatus-of-spoleto,https://www.saint.gr/4401/saint.aspx
 4402,Άγιος Σίος ο οσιομάρτυρας ο εκ Γεωργίας,Jun 1,,Saint,"same name, other date",shio-mgvimeli,https://www.saint.gr/4402/saint.aspx
 4403,"Άγιοι Δαβίδ, Γαβριήλ και Παύλος οι εκ Γεωργίας",Jun 1,,Saint,"same name, other date",george-symeon-and-david-of-lesbos david-and-constantine-of-argveti davit-garejeli,https://www.saint.gr/4403/saint.aspx
 4404,Άγιος Ισχυρίων ο μάρτυρας και οι συν αυτώ,Jun 1,,Saint,new,,https://www.saint.gr/4404/saint.aspx
@@ -2034,13 +2034,13 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1753,Οσία Ιέρεια,Jun 3,,Saint,mapped,hieria-of-nisibis,https://www.saint.gr/1753/saint.aspx
 1754,Όσιος Πάππος,Jun 3,,Saint,new,,https://www.saint.gr/1754/saint.aspx
 1755,Άγιος Ιωσήφ Ιερομάρτυς Αρχιεπίσκοπος Θεσσαλονίκης,Jun 3,,Saint,"same name, other date",acepsimas-of-persia joseph-of-alaverdi joseph-of-arimathea,https://www.saint.gr/1755/saint.aspx
-1756,"Άγιος Δωρόθεος Μητροπολίτης Αδριανουπόλεως, ο Πρώιος",Jun 3,,Saint,"same name, other date",dorotheos-of-gaza dorotheus-of-tyre dorotheus-the-hermit-of-egypt,https://www.saint.gr/1756/saint.aspx
-1757,Άγιος Γρηγόριος Επίσκοπος Δέρκων,Jun 3,,Saint,"same name, other date",gregorios-of-kydonies gregory-of-agrigento gregory-of-argos,https://www.saint.gr/1757/saint.aspx
+1756,"Άγιος Δωρόθεος Μητροπολίτης Αδριανουπόλεως, ο Πρώιος",Jun 3,,Saint,"same name, other date",dorotheos-of-chiliokomon dorotheos-of-gaza dorotheus-of-tyre,https://www.saint.gr/1756/saint.aspx
+1757,Άγιος Γρηγόριος Επίσκοπος Δέρκων,Jun 3,,Saint,mapped,gregory-of-derkoi,https://www.saint.gr/1757/saint.aspx
 1758,Άγιος Κέβιν ο εξ Ιρλανδίας,Jun 3,,Saint,mapped,kevin-of-glendalough,https://www.saint.gr/1758/saint.aspx
 4408,Άγιος Αχιλλάς Επίσκοπος Αλεξανδρείας,Jun 3,,Saint,new,,https://www.saint.gr/4408/saint.aspx
 4409,Άγιοι Περγεντίνος και Λαυρεντίνος οι Μάρτυρες οι αυτάδελφοι,Jun 3,,Saint,new,,https://www.saint.gr/4409/saint.aspx
 4410,Άγιος Καικίλιος διδάσκαλος του Αγίου Κυπριανού,Jun 3,,Saint,"same name, other date",cecilia-of-rome,https://www.saint.gr/4410/saint.aspx
-4411,Άγιος Ιλάριος Επίσκοπος Καρκασσόν της Τουλούζης,Jun 3,,Saint,"same name, other date",hilarion-troitsky hilarion-of-crete hilarion-of-kiev,https://www.saint.gr/4411/saint.aspx
+4411,Άγιος Ιλάριος Επίσκοπος Καρκασσόν της Τουλούζης,Jun 3,,Saint,mapped,hilary-of-carcassonne,https://www.saint.gr/4411/saint.aspx
 4412,Αγία Γλοτίλδη η εκ Γαλλίας,Jun 3,,Saint,new,,https://www.saint.gr/4412/saint.aspx
 4413,Όσιος Λιφάρδος ο εν Ορλεάνη,Jun 3,,Saint,new,,https://www.saint.gr/4413/saint.aspx
 4414,Όσιος Ουρβίκιος,Jun 3,,Saint,new,,https://www.saint.gr/4414/saint.aspx
@@ -2061,7 +2061,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4423,Άγιος Έντφριθος Επίσκοπος Λιντισφέϊρν ο εξ Ιρλανδίας,Jun 4,,Saint,new,,https://www.saint.gr/4423/saint.aspx
 4424,Όσιος Πετρόκιος ο εξ Ουαλίας,Jun 4,,Saint,mapped,petroc-of-cornwall,https://www.saint.gr/4424/saint.aspx
 4425,"Όσιοι Κρουϊδανός, Δαγανός και Μεδανός οι εξ Ιρλανδίας",Jun 4,,Saint,new,,https://www.saint.gr/4425/saint.aspx
-4426,Όσιος Μεθόδιος ο εκ Ρωσίας,Jun 4,,Saint,"same name, other date",cyril-and-methodius methodius-of-constantinople methodius-of-olympus,https://www.saint.gr/4426/saint.aspx
+4426,Όσιος Μεθόδιος ο εκ Ρωσίας,Jun 4,,Saint,"same name, other date",cyril-and-methodius methodios-of-nyvritos methodius-of-constantinople,https://www.saint.gr/4426/saint.aspx
 4427,Άγιος Γεώργιος ο Ιερομάρτυρας ο εκ Κροατίας,Jun 4,,Saint,"same name, other date",angelis-argyros-and-companions queen-ketevan-companion-elizbar gabriel-kikodze,https://www.saint.gr/4427/saint.aspx
 4428,Άγιος Βασίλειος ο Ιερομάρτυρας Αρχιεπίσκοπος Τσέρνιγκωφ και οι συν αυτώ,Jun 4,,Saint,"same name, other date",basil-of-novgorod basil-of-amasea basil-of-ancyra,https://www.saint.gr/4428/saint.aspx
 4429,"Όσιοι Ελεάζαρος, Ναζάριος και Ευμένιος οι εν Μουρμάνσκ της Ρωσίας οι Θαυματουργοί",Jun 4,,Saint,new,,https://www.saint.gr/4429/saint.aspx
@@ -2104,7 +2104,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 519,Όσιος Θεόδωρος Επίσκοπος Ροστώφ και Σούζνταλ Ρωσίας,Jun 8,,Saint,"same name, other date",theodore-of-cyrene theodore-of-edessa theodore-of-rostov,https://www.saint.gr/519/saint.aspx
 520,Άγιος Θεοφάνης ο Νεομάρτυρας,Jun 8,,Saint,"same name, other date",nektarios-and-theophanes-of-varlaam theophan-the-recluse theophanes-and-pansemne-of-antioch,https://www.saint.gr/520/saint.aspx
 521,Σύναξη της Υπεραγίας Θεοτόκου και του Αρχαγγέλου Μιχαήλ στο Σωσθένειο,Jun 8,,Theotokos / icon,new,,https://www.saint.gr/521/saint.aspx
-522,Όσιος Παύλος ο Ομολογητής «ο εν Καϊουμά»,Jun 8,,Saint,"same name, other date",paul-the-confessor apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/522/saint.aspx
+522,Όσιος Παύλος ο Ομολογητής «ο εν Καϊουμά»,Jun 8,,Saint,"same name, other date",paul-the-confessor isidore-elias-and-paul-of-cordoba apostle-paul,https://www.saint.gr/522/saint.aspx
 523,Άγιος Ναυκράτιος,Jun 8,,Saint,mapped,naucratius-of-cappadocia,https://www.saint.gr/523/saint.aspx
 524,Άγιος Μάρκος,Jun 8,,Saint,"same name, other date",apostle-mark mark-of-arethusa gregory-palamas-companion-mark,https://www.saint.gr/524/saint.aspx
 525,Όσιος Αθρέ,Jun 8,,Saint,new,,https://www.saint.gr/525/saint.aspx
@@ -2118,7 +2118,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1128,Άγιος Κύριλλος Πατριάρχης Αλεξανδρείας,Jun 9,,Saint,mapped,cyril-of-alexandria,https://www.saint.gr/1128/saint.aspx
 1834,"Αγίες Θέκλα, Μαριάμνη, Μάρθα, Μαρία και Ενναθά οι πέντε κανονικές Παρθένες",Jun 9,,Saint,mapped,thecla-mariamne-and-companions-of-persia,https://www.saint.gr/1834/saint.aspx
 1835,Άγιος Αλέξανδρος επίσκοπος Προύσας,Jun 9,,Saint,new (checked),,https://www.saint.gr/1835/saint.aspx
-1837,Άγιος Ανανίας,Jun 9,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon three-holy-youths,https://www.saint.gr/1837/saint.aspx
+1837,Άγιος Ανανίας,Jun 9,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon ananias-of-malles,https://www.saint.gr/1837/saint.aspx
 1838,Όσιος Κύρος,Jun 9,,Saint,"same name, other date",cyrus-and-john-unmercenaries marana-and-cyra-of-beroea,https://www.saint.gr/1838/saint.aspx
 1839,Αγίες Τρεις Παρθενομάρτυρες από τη Χίο,Jun 9,,Saint,"same name, other date",thirty-three-martyrs-of-melitene three-holy-youths,https://www.saint.gr/1839/saint.aspx
 1840,"Άγιοι Ορέστης, Διομήδης και Ροδίων",Jun 9,,Saint,"same name, other date",eustratius-of-sebaste orestes-of-cappadocia reginos-and-orestes,https://www.saint.gr/1840/saint.aspx
@@ -2135,7 +2135,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1704,Εύρεση των ιερών λειψάνων του Αγίου Βασιλείου Επισκόπου Ριαζάν και Μουρώμ,Jun 10,,Relics / translation,mapped,basil-of-ryazan,https://www.saint.gr/1704/saint.aspx
 4108,Άγιος Ιωάννης Μαξίμοβιτς Μητροπολίτης Τομπόλσκ της Σιβηρίας,Jun 10,,Saint,mapped,john-of-tobolsk,https://www.saint.gr/4108/saint.aspx
 4260,Σύναξη πάντων των εν Σιβηρία Αγίων,Jun 10,,Synaxis,new,,https://www.saint.gr/4260/saint.aspx
-4320,Άγιος Σάββας ο Οσιομάρτυρας ο Σταγειρίτης,Jun 10,,Saint,"same name, other date",ilie-iorest-and-sava-brancovici sabas-the-younger sabbas-nigdelis,https://www.saint.gr/4320/saint.aspx
+4320,Άγιος Σάββας ο Οσιομάρτυρας ο Σταγειρίτης,Jun 10,,Saint,mapped,savvas-of-stagira,https://www.saint.gr/4320/saint.aspx
 567,"Άγιος Μητροφάνης Τσί-Σούνγκ και οι μαζί μ' αυτόν μαρτυρήσαντες: Τατιανή η Πρεσβυτέρα του, Ησαΐας και Ιωάννης οι γιοι του, Μαρία η νύφη του, Αγία Ία (ή Ίγια) η διδασκάλισσα και άλλοι 222 Κινέζοι Μάρτυρες",Jun 11,,Saint,mapped,mitrophan-and-the-martyrs-of-china,https://www.saint.gr/567/saint.aspx
 568,Όσιος Βαρνάβας ο θαυματουργός ο εν Λεμεσώ,Jun 11,,Saint,new (checked),,https://www.saint.gr/568/saint.aspx
 569,"Άγιος Θεόπεμπτος, μαζί με άλλους τέσσερις μάρτυρες",Jun 11,,Saint,"same name, other date",theopemptus-and-theonas-of-nicomedia,https://www.saint.gr/569/saint.aspx
@@ -2146,7 +2146,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4329,Άγιος Ζαφείριος ο Νεομάρτυς,Jun 11,,Saint,mapped,zafeirios-the-new-martyr,https://www.saint.gr/4329/saint.aspx
 446,Άγιος Ονούφριος ο εν Κορωνησία,Jun 12,,Saint,mapped,onuphrius-of-koronisia,https://www.saint.gr/446/saint.aspx
 454,"Άγιος Ιωάννης ο Τραπεζούντιος ο εν Ασπροκάστρω αθλήσας, ο Νεομάρτυρας",Jun 12,,Saint,"same name, other date",anthony-john-and-eustathius-of-vilnius cyrus-and-john-unmercenaries ioan-of-prislop,https://www.saint.gr/454/saint.aspx
-461,Άγιος Παύλος ο νέος Οσιομάρτυρας από τα Ιωάννινα,Jun 12,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/461/saint.aspx
+461,Άγιος Παύλος ο νέος Οσιομάρτυρας από τα Ιωάννινα,Jun 12,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/461/saint.aspx
 462,Άγιος Τιμόθεος ο νέος Οσιομάρτυρας που μαρτύρησε στη Θεσσαλονίκη,Jun 12,,Saint,"same name, other date",babylas-of-sicily dovmont-of-pskov apostle-timothy,https://www.saint.gr/462/saint.aspx
 463,Άγιος Βενέδικτος ο νέος Οσιομάρτυρας που μαρτύρησε στη Θεσσαλονίκη,Jun 12,,Saint,"same name, other date",benedict-biscop benedict-of-aniane benedict-of-nursia,https://www.saint.gr/463/saint.aspx
 464,Άγιος Συνέσιος ο νέος Οσιομάρτυρας πού μαρτύρησε στη Θεσσαλονίκη,Jun 12,,Saint,mapped,synesios-of-konstamonitou,https://www.saint.gr/464/saint.aspx
@@ -2165,7 +2165,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1850,Άγιος Αντίπατρος επίσκοπος Βόστρων,Jun 13,,Saint,new,,https://www.saint.gr/1850/saint.aspx
 1851,Άγιος Ευλόγιος Πατριάρχης Αντιόχειας,Jun 13,,Saint,"same name, other date",eulogius-of-alexandria eulogius-of-cordoba,https://www.saint.gr/1851/saint.aspx
 1852,Άγιοι Μύριοι Μάρτυρες,Jun 13,,Saint,new,,https://www.saint.gr/1852/saint.aspx
-1853,Άγιος Διόδωρος ο εξ Εμέσης,Jun 13,,Saint,"same name, other date",diodorus-diomedes-and-didymus-of-laodicea,https://www.saint.gr/1853/saint.aspx
+1853,Άγιος Διόδωρος ο εξ Εμέσης,Jun 13,,Saint,mapped,diodorus-of-emesa,https://www.saint.gr/1853/saint.aspx
 1854,Άγιος Τριφύλλιος Επίσκοπος Λήδρας,Jun 13,,Saint,mapped,triphyllius-of-leucosia,https://www.saint.gr/1854/saint.aspx
 1855,Εύρεσις ιερών λειψάνων ιερομάρτυρα Νικολάου του εν Καρυαίς Λέσβου,Jun 13,,Relics / translation,mapped,raphael-nicholas-and-irene,https://www.saint.gr/1855/saint.aspx
 4279,Όσιος Φιλόθεος ο εκ Σκλαταίνης,Jun 13,,Saint,"same name, other date",philotheos-of-meteora philotheos-kokkinos,https://www.saint.gr/4279/saint.aspx
@@ -2266,7 +2266,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1982,Άγιος Γεώργιος ο εν Κρήνη,Jun 25,,Saint,mapped,george-of-attalia,https://www.saint.gr/1982/saint.aspx
 1983,Άγιοι Πέτρος και Φεβρωνία οι θαυματουργοί,Jun 25,,Saint,mapped,peter-and-fevronia-of-murom,https://www.saint.gr/1983/saint.aspx
 1984,Άγιος Θεοδόσιος ο μάρτυρας,Jun 25,,Saint,"same name, other date",theodosia-of-constantinople theodosia-of-tyre theodosius-of-chernigov,https://www.saint.gr/1984/saint.aspx
-1985,Άγιος Μεθόδιος ο εν Νυβρίτω,Jun 25,,Saint,"same name, other date",cyril-and-methodius methodius-of-constantinople methodius-of-olympus,https://www.saint.gr/1985/saint.aspx
+1985,Άγιος Μεθόδιος ο εν Νυβρίτω,Jun 25,,Saint,mapped,methodios-of-nyvritos,https://www.saint.gr/1985/saint.aspx
 626,"Άγιοι Θεράπων, Μακάριος, Μάρκιος και Μαρκία",Jun 26,,Saint,"same name, other date",therapon-of-sardis,https://www.saint.gr/626/saint.aspx
 627,Άγιος Δαβίδ ο νέος Οσιομάρτυρας,Jun 26,,Saint,mapped,david-of-st-annes-skete,https://www.saint.gr/627/saint.aspx
 628,Όσιος Ανθίων,Jun 26,,Saint,new,,https://www.saint.gr/628/saint.aspx
@@ -2383,7 +2383,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1449,Σύναξη των Αγίων του Ραντονέζ,Jul 6,,Synaxis,"same name, other date",cyril-and-maria-of-radonezh dionysius-of-radonezh micah-of-radonezh,https://www.saint.gr/1449/saint.aspx
 2012,Άγιος Palladius απόστολος της Σκωτίας,Jul 6,,Saint,new,,https://www.saint.gr/2012/saint.aspx
 686,Άγιος Απολλώνιος,Jul 7,,Saint,"same name, other date",apollonia-of-alexandria apollonius-of-sardis philemon-apollonius-and-arrian,https://www.saint.gr/686/saint.aspx
-687,"Άγιοι Περεγρίνος, Λουκιανός, Πομπηίος, Ησύχιος, Παππίας, Σατορνίνος και Γερμανός",Jul 7,,Saint,"same name, other date",isaurus-and-companions-of-apollonia,https://www.saint.gr/687/saint.aspx
+687,"Άγιοι Περεγρίνος, Λουκιανός, Πομπηίος, Ησύχιος, Παππίας, Σατορνίνος και Γερμανός",Jul 7,,Saint,"same name, other date",isaurus-and-companions-of-apollonia peregrinus-of-terni,https://www.saint.gr/687/saint.aspx
 688,Άγιος Ευάγγελος,Jul 7,,Saint,new,,https://www.saint.gr/688/saint.aspx
 689,Άγιος Πολύκαρπος ο νέος,Jul 7,,Saint,"same name, other date",polycarp-of-alexandria polycarp-of-smyrna,https://www.saint.gr/689/saint.aspx
 690,Άγιος Ευστάθιος Ιερομάρτυρας,Jul 7,,Saint,"same name, other date",anthony-john-and-eustathius-of-vilnius eustace-of-luxeuil eustathios-placidas,https://www.saint.gr/690/saint.aspx
@@ -2409,7 +2409,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2015,Ανάμνηση των Εγκαινίων του Ναού της Υπεραγίας Θεοτόκου εν τη Πηγή,Jul 9,,Theotokos / icon,new,,https://www.saint.gr/2015/saint.aspx
 2016,Όσιος Φώτιος κτήτορας της Μονής Ακαπνίου στη Θεσσαλονίκη,Jul 9,,Saint,mapped,photius-of-akapniou,https://www.saint.gr/2016/saint.aspx
 2017,Όσιοι Διονύσιος «ο ρήτωρ» και ο υποτακτικός του Άγιος Μητροφάνης ο πνευματικός,Jul 9,,Saint,"same name, other date",alexander-dionysius-and-companions-of-thessaloniki cyriacus-dionysius-and-andrew-of-alexandria denis-of-paris,https://www.saint.gr/2017/saint.aspx
-2018,Άγιος Μεθόδιος ο νέος Ιερομάρτυρας,Jul 9,,Saint,"same name, other date",cyril-and-methodius methodius-of-constantinople methodius-of-olympus,https://www.saint.gr/2018/saint.aspx
+2018,Άγιος Μεθόδιος ο νέος Ιερομάρτυρας,Jul 9,,Saint,"same name, other date",cyril-and-methodius methodios-of-nyvritos methodius-of-constantinople,https://www.saint.gr/2018/saint.aspx
 54,Όσιοι Παρθένιος και Ευμένιος οι εν Γορτύνη της Νήσου Κρήτης,Jul 10,,Saint,"same name, other date",alexander-dionysius-and-companions-of-thessaloniki parthenios-partheniades parthenius-iii-of-constantinople,https://www.saint.gr/54/saint.aspx
 693,Όσιος Αντώνιος ο Ρώσος ο Εσφιγμενίτης,Jul 10,,Saint,mapped,anthony-of-kiev-caves,https://www.saint.gr/693/saint.aspx
 694,Σύναξη του Αγίου Ιωάννου του Θεολόγου εν τοις Βιάτου ή Βεώτου,Jul 10,,Synaxis,"same name, other date",apostle-john-the-theologian anthony-john-and-eustathius-of-vilnius cyrus-and-john-unmercenaries,https://www.saint.gr/694/saint.aspx
@@ -2483,7 +2483,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 722,Αγία Μαρίνα,Jul 17,,Saint,mapped,marina-the-great-martyr,https://www.saint.gr/722/saint.aspx
 2157,Ανακομιδή του Ιερού Λειψάνου του Οσίου Λαζάρου του Γαλησιώτου,Jul 17,,Relics / translation,mapped,lazarus-of-galesion,https://www.saint.gr/2157/saint.aspx
 2146,Άγιος Αιμιλιανός,Jul 18,,Saint,mapped,emilian-of-durostorum,https://www.saint.gr/2146/saint.aspx
-2147,"Άγιοι Παύλος, Ουαλεντίνη και Θέη",Jul 18,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/2147/saint.aspx
+2147,"Άγιοι Παύλος, Ουαλεντίνη και Θέη",Jul 18,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/2147/saint.aspx
 2148,Άγιος Υάκινθος από την Αμάστριδα,Jul 18,,Saint,mapped,hyacinth-of-amastris,https://www.saint.gr/2148/saint.aspx
 2149,Άγιος Μάρκελλος,Jul 18,,Saint,"same name, other date",marcellus-of-tangier marcellus-the-unsleeping markella-of-chios,https://www.saint.gr/2149/saint.aspx
 2150,Άγιοι Δάσιος και Μάρων,Jul 18,,Saint,"same name, other date",caesarius-dacius-and-companions dasius-of-durostorum gaius-dasius-and-zoticus,https://www.saint.gr/2150/saint.aspx
@@ -2564,7 +2564,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2160,"Άγιοι Ερμόλαος, Έρμιππος και Ερμοκράτης",Jul 26,,Saint,mapped,panteleimon-companions,https://www.saint.gr/2160/saint.aspx
 2161,Αγία Παρασκευή η Οσιομάρτυς,Jul 26,,Saint,mapped,paraskevi-of-rome,https://www.saint.gr/2161/saint.aspx
 2162,Αγία Ωραιοζήλη,Jul 26,,Saint,new,,https://www.saint.gr/2162/saint.aspx
-2163,Όσιος Ιγνάτιος ο Στειρωνίτης,Jul 26,,Saint,"same name, other date",kosmas-aitolos-companion-ignatios ignatius-brianchaninov ignatius-of-antioch,https://www.saint.gr/2163/saint.aspx
+2163,Όσιος Ιγνάτιος ο Στειρωνίτης,Jul 26,,Saint,"same name, other date",kosmas-aitolos-companion-ignatios ignatios-of-rethymno ignatius-brianchaninov,https://www.saint.gr/2163/saint.aspx
 2164,Άγιος Αππίων,Jul 26,,Saint,new,,https://www.saint.gr/2164/saint.aspx
 2165,Αγία Ιερουσαλήμ,Jul 26,,Saint,mapped,jerusalem-of-byzantium,https://www.saint.gr/2165/saint.aspx
 2166,Ανάμνηση των Εγκαινίων του Ναού του Αρχαγγέλου Μιχαήλ πέραν εν Σκάλλαις,Jul 26,,Saint,new,,https://www.saint.gr/2166/saint.aspx
@@ -2613,7 +2613,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2181,Άγιοι εννέα μάρτυρες που μαρτύρησαν στην Πέργη της Παμφυλίας,Aug 1,,Saint,"same name, other date",nine-martyrs-of-cyzicus,https://www.saint.gr/2181/saint.aspx
 2182,Άγιος Πάπας ο νέος,Aug 1,,Saint,"same name, other date",agapetus-of-rome liberius-pope-of-rome martin-the-confessor,https://www.saint.gr/2182/saint.aspx
 2183,Άγιος Ελεαζάρος,Aug 1,,Saint,new,,https://www.saint.gr/2183/saint.aspx
-2184,Άγιος Κήρυκος,Aug 1,,Saint,"same name, other date",julitta-and-cyricus,https://www.saint.gr/2184/saint.aspx
+2184,Άγιος Κήρυκος,Aug 1,,Saint,"same name, other date",cyricus-of-apros julitta-and-cyricus,https://www.saint.gr/2184/saint.aspx
 2185,Άγιος Θεόδωρος,Aug 1,,Saint,"same name, other date",constantine-michael-and-theodore-of-murom lambros-theodore-and-companion-of-vrachori michael-of-chernigov,https://www.saint.gr/2185/saint.aspx
 2186,Άγιος Πολύευκτος,Aug 1,,Saint,"same name, other date",polyeuctus-of-melitene,https://www.saint.gr/2186/saint.aspx
 2187,"Άγιοι Μήνης και Μηναίος και οι λοιποί εν τω Βιγλεντίω, πλησίον του χαλκού Τετραπύλου",Aug 1,,Saint,"same name, other date",menas-of-egypt menas-hermogenes-and-eugraphus,https://www.saint.gr/2187/saint.aspx
@@ -2729,7 +2729,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 968,Ανακομιδή και Μετάθεση Ιερού Λειψάνου του Οσίου Μαξίμου του Ομολογητή,Aug 13,,Relics / translation,mapped,maximus-the-confessor,https://www.saint.gr/968/saint.aspx
 969,Αγία Ευδοκία η βασίλισσα,Aug 13,,Saint,mapped,eudocia-the-empress,https://www.saint.gr/969/saint.aspx
 970,Όσιος Σέριδος ηγούμενος της Μονής στη Γάζα,Aug 13,,Saint,mapped,seridus-of-gaza,https://www.saint.gr/970/saint.aspx
-971,Όσιος Δωρόθεος,Aug 13,,Saint,"same name, other date",dorotheos-of-gaza dorotheus-of-tyre dorotheus-the-hermit-of-egypt,https://www.saint.gr/971/saint.aspx
+971,Όσιος Δωρόθεος,Aug 13,,Saint,"same name, other date",dorotheos-of-chiliokomon dorotheos-of-gaza dorotheus-of-tyre,https://www.saint.gr/971/saint.aspx
 972,Όσιος Δοσίθεος ο υποτακτικός του Οσίου Δωροθέου,Aug 13,,Saint,mapped,dorotheus-of-gaza-companion,https://www.saint.gr/972/saint.aspx
 973,"Αγία Ειρήνη η βασιλίσσα, της διά του αγίου και αγγελικού σχήματος μετονομασθείσης Ξένης Mοναχής",Aug 13,,Saint,"same name, other date",agape-irene-and-chionia irene-chrysovalantou irene-of-thessaloniki,https://www.saint.gr/973/saint.aspx
 974,Άγιος Κορωνάτος,Aug 13,,Saint,new,,https://www.saint.gr/974/saint.aspx
@@ -2857,7 +2857,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 792,Όσιος Δανιήλ ο Μετεωρίτης,Aug 16,,Saint,"same name, other date",prophet-daniel daniel-of-katounakia daniel-of-moscow,https://www.saint.gr/792/saint.aspx
 793,Όσιος Τιμόθεος επίσκοπος Ευρίπου κτίτορας της Ιεράς Μονής Πεντέλης,Aug 16,,Saint,"same name, other date",babylas-of-sicily dovmont-of-pskov apostle-timothy,https://www.saint.gr/793/saint.aspx
 794,"Εύρεσις των τιμίων λειψάνων των Αγίων Σεραφείμ, Δωρόθεου, Ιάκωβου, Δημήτριου, Βασίλειου και Σαράντη",Aug 16,,Relics / translation,new,,https://www.saint.gr/794/saint.aspx
-795,Άγιος Απόστολος ο Νέος,Aug 16,,Saint,"same name, other date",anthony-of-veria basil-the-younger cyprian-the-new,https://www.saint.gr/795/saint.aspx
+795,Άγιος Απόστολος ο Νέος,Aug 16,,Saint,"same name, other date",anthony-of-veria athanasius-of-christianoupolis basil-the-younger,https://www.saint.gr/795/saint.aspx
 796,Άγιος Σταμάτιος από τον Βόλο,Aug 16,,Saint,mapped,stamatius-of-volos,https://www.saint.gr/796/saint.aspx
 798,"Όσιος Γεράσιμος ο νέος ασκητής, που ασκήτευσε στη νήσο Κεφαλληνία",Aug 16,,Saint,mapped,gerasimos-of-kephalonia,https://www.saint.gr/798/saint.aspx
 799,"Άγιος Νικόδημος ο Μοναχός, ο εκ Μετεώρων",Aug 16,,Saint,"same name, other date",nicodemus-the-pharisee nicodemus-of-tismana nikodemos-of-elbasan,https://www.saint.gr/799/saint.aspx
@@ -2902,7 +2902,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2215,"Άγιοι Τιμόθεος, Αγάπιος και Θέκλα",Aug 19,,Saint,mapped,agapius-of-caesarea,https://www.saint.gr/2215/saint.aspx
 2216,Άγιοι Ευτυχιανός ο στρατιώτης και Στρατήγιος,Aug 19,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides eutychius-of-constantinople straton-and-companions-of-nicomedia,https://www.saint.gr/2216/saint.aspx
 2217,Όσιος Θεοφάνης ο νέος και θαυματουργός,Aug 19,,Saint,"same name, other date",nektarios-and-theophanes-of-varlaam theophan-the-recluse theophanes-and-pansemne-of-antioch,https://www.saint.gr/2217/saint.aspx
-3366,Όσιος Γεννάδιος της Κοστρομά,Aug 19,,Saint,"same name, other date",gennady-of-kostroma gennadius-and-maximus-of-constantinople gennadius-scholarios,https://www.saint.gr/3366/saint.aspx
+3366,Όσιος Γεννάδιος της Κοστρομά,Aug 19,,Saint,"same name, other date",gennady-of-kostroma gennadios-of-corfu gennadius-and-maximus-of-constantinople,https://www.saint.gr/3366/saint.aspx
 2299,Προφήτης Σαμουήλ,Aug 20,,Saint,mapped,prophet-samuel,https://www.saint.gr/2299/saint.aspx
 2300,Άγιοι Τριανταεπτά Μάρτυρες που μαρτύρησαν στη Βιζύη της Θράκης,Aug 20,,Saint,"same name, other date",triantafyllos-of-zagora,https://www.saint.gr/2300/saint.aspx
 2301,Άγιοι Σέβηρος και Μέμνων ο Κεντυρίων,Aug 20,,Saint,mapped,severus-and-memnon,https://www.saint.gr/2301/saint.aspx
@@ -2911,7 +2911,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2304,Άγιοι Ηλιόδωρος και Δοσάς,Aug 20,,Saint,"same name, other date",heliodorus-venustus-and-companions,https://www.saint.gr/2304/saint.aspx
 2305,Άγιοι Ρηγίνος και Ορέστης «οι εν Κύπρω»,Aug 20,,Saint,mapped,reginos-and-orestes,https://www.saint.gr/2305/saint.aspx
 2306,"Άγιος Θεοχάρης ο Νεαπολίτης, από τη Μικρά Ασία",Aug 20,,Saint,mapped,theochares-of-neapolis,https://www.saint.gr/2306/saint.aspx
-2308,Άγιος Ιερόθεος Α' Επίσκοπος Ουγγαρίας,Aug 20,,Saint,"same name, other date",hierotheos-of-athens,https://www.saint.gr/2308/saint.aspx
+2308,Άγιος Ιερόθεος Α' Επίσκοπος Ουγγαρίας,Aug 20,,Saint,"same name, other date",hierotheus-of-nikolsk hierotheos-of-athens,https://www.saint.gr/2308/saint.aspx
 2309,Άγιος Στέφανος Α' Βασιλεύς Ουγγαρίας,Aug 20,,Saint,mapped,stephen-of-hungary,https://www.saint.gr/2309/saint.aspx
 4220,Άγιος Οσγουΐνος,Aug 20,,Saint,mapped,oswin-of-deira,https://www.saint.gr/4220/saint.aspx
 825,Όσιος Αλέξανδρος «ο εν Ικονίω»,Aug 21,,Saint,"same name, other date",alexander-hotovitzky alexander-nevsky alexander-of-alexandria,https://www.saint.gr/825/saint.aspx
@@ -3064,7 +3064,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 915,Δίκαιοι Ελεάζαρ και Φινεές,Sep 2,,Saint,"same name, other date",eleazar-of-anzer holy-maccabean-martyrs,https://www.saint.gr/915/saint.aspx
 916,Αγία Παρθαγάπη,Sep 2,,Saint,new,,https://www.saint.gr/916/saint.aspx
 917,Άγιος Μελάνιππος,Sep 2,,Saint,"same name, other date",melaine-of-rennes,https://www.saint.gr/917/saint.aspx
-918,Άγιος Φιλάδελφος,Sep 2,,Saint,new,,https://www.saint.gr/918/saint.aspx
+918,Άγιος Φιλάδελφος,Sep 2,,Saint,"same name, other date",alphius-philadelphus-and-cyprian,https://www.saint.gr/918/saint.aspx
 919,Άγιος Ευτύχιος,Sep 2,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides eutychius-of-constantinople straton-and-companions-of-nicomedia,https://www.saint.gr/919/saint.aspx
 920,Άγιος Λεωνίδης,Sep 2,,Saint,"same name, other date",leonid-of-optina leonides-of-corinth-and-companions,https://www.saint.gr/920/saint.aspx
 921,Άγιος Ησύχιος,Sep 2,,Saint,"same name, other date",hesychius-of-jerusalem,https://www.saint.gr/921/saint.aspx
@@ -3208,8 +3208,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2375,Αγία Πουλχερία η βασίλισσα,Sep 10,,Saint,mapped,pulcheria-empress,https://www.saint.gr/2375/saint.aspx
 2376,Αγία Ία,Sep 10,,Saint,mapped,ia-of-persia,https://www.saint.gr/2376/saint.aspx
 2377,"Άγιοι Απελλής, Λουκάς και Κλήμης οι Απόστολοι",Sep 10,,Saint,new,,https://www.saint.gr/2377/saint.aspx
-2629,Όσιος Παύλος ο Υπάκουος ο «εν τω Σπηλαίω»,Sep 10,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/2629/saint.aspx
-2630,Άγιος Παύλος επίσκοπος Νικαίας,Sep 10,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/2630/saint.aspx
+2629,Όσιος Παύλος ο Υπάκουος ο «εν τω Σπηλαίω»,Sep 10,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/2629/saint.aspx
+2630,Άγιος Παύλος επίσκοπος Νικαίας,Sep 10,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/2630/saint.aspx
 4121,Σύναξη της Παναγίας της Σκριπούς στον Ορχομενό,Sep 10,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4121/saint.aspx
 4163,Όσιος Ησαΐας κτίτωρ της Ιεράς Βασιλικής και Σταυροπηγιακής Μονής Κύκκου,Sep 10,,Saint,"same name, other date",prophet-isaiah isaiah-of-rostov,https://www.saint.gr/4163/saint.aspx
 4392,Σύναξη της Παναγίας της Τρικεριώτισσας,Sep 10,,Theotokos / icon,mapped,theotokos,https://www.saint.gr/4392/saint.aspx
@@ -3241,7 +3241,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2425,"Άγιοι Λουκιανός, Ζωτικός και Ηλεί",Sep 13,,Saint,"same name, other date",lucian-of-antioch lucian-of-the-kiev-caves,https://www.saint.gr/2425/saint.aspx
 2426,Άγιος Αριστείδης,Sep 13,,Saint,mapped,aristides-of-athens,https://www.saint.gr/2426/saint.aspx
 2427,Όσιος Πέτρος «ὁ ἐν τὴ Ἀτρώα»,Sep 13,,Saint,mapped,peter-of-atroa,https://www.saint.gr/2427/saint.aspx
-2428,Όσιος Ιερόθεος ο Νέος ο Ιβηρίτης,Sep 13,,Saint,"same name, other date",hierotheos-of-athens,https://www.saint.gr/2428/saint.aspx
+2428,Όσιος Ιερόθεος ο Νέος ο Ιβηρίτης,Sep 13,,Saint,"same name, other date",hierotheos-of-athens hierotheus-of-nikolsk,https://www.saint.gr/2428/saint.aspx
 2429,Άγιος Μελέτιος Πηγάς,Sep 13,,Saint,mapped,meletios-pegas,https://www.saint.gr/2429/saint.aspx
 2430,Προεόρτια της Υψώσεως του Τιμίου και Ζωοποιού Σταυρού,Sep 13,,Saint,new,,https://www.saint.gr/2430/saint.aspx
 2391,Ύψωση του Τιμίου και Ζωοποιού Σταυρού,Sep 14,,Saint,new,,https://www.saint.gr/2391/saint.aspx
@@ -3321,7 +3321,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1010,Όσιος Ιωνάς ο Σαβαΐτης,Sep 21,,Saint,new (checked),,https://www.saint.gr/1010/saint.aspx
 1011,Προφήτης Ιωνάς,Sep 21,,Saint,mapped,prophet-jonah,https://www.saint.gr/1011/saint.aspx
 1012,Άγιος Κοδράτος ο Απόστολος «ὁ ἐν Μαγνησίᾳ»,Sep 21,,Saint,mapped,apostle-quadratus,https://www.saint.gr/1012/saint.aspx
-3425,Άγιος Πλάτων Αϊβαζίδης,Sep 21,,Saint,"same name, other date",plato-of-ancyra plato-of-sakkoudion,https://www.saint.gr/3425/saint.aspx
+3425,Άγιος Πλάτων Αϊβαζίδης,Sep 21,,Saint,"same name, other date",plato-of-ancyra plato-of-sakkoudion platon-of-banja-luka,https://www.saint.gr/3425/saint.aspx
 3443,Σύναξη της Παναγίας της Γιάτρισσας στη Θηρασία,Sep 21,,Theotokos / icon,new,,https://www.saint.gr/3443/saint.aspx
 2482,Άγιος Φωκάς Ιερομάρτυρας ο Θαυματουργός,Sep 22,,Saint,mapped,phocas-bishop-of-sinope,https://www.saint.gr/2482/saint.aspx
 2483,Άγιος Φωκάς ο κηπουρός,Sep 22,,Saint,mapped,phocas-the-gardener,https://www.saint.gr/2483/saint.aspx
@@ -3370,7 +3370,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4342,Όσιος Ιωάννης ο Σπηλεώτης ο εν της κώμης Σιάς ασκήσας,Sep 26,,Saint,new (checked),,https://www.saint.gr/4342/saint.aspx
 2517,Άγιος Καλλίστρατος και οι μαζί μ' αυτόν Σαράντα εννέα Μάρτυρες,Sep 27,,Saint,mapped,callistratus-and-companions,https://www.saint.gr/2517/saint.aspx
 2518,Αγία Επίχαρις,Sep 27,,Saint,mapped,epicharis-of-rome,https://www.saint.gr/2518/saint.aspx
-2519,Όσιος Ιγνάτιος ηγούμενος της Μονής Σωτήρος Χριστού της επιλεγόμενης του Βαθέος Ρύακος,Sep 27,,Feast of the Lord,"same name, other date",kosmas-aitolos-companion-ignatios ignatius-brianchaninov ignatius-of-antioch,https://www.saint.gr/2519/saint.aspx
+2519,Όσιος Ιγνάτιος ηγούμενος της Μονής Σωτήρος Χριστού της επιλεγόμενης του Βαθέος Ρύακος,Sep 27,,Feast of the Lord,"same name, other date",kosmas-aitolos-companion-ignatios ignatios-of-rethymno ignatius-brianchaninov,https://www.saint.gr/2519/saint.aspx
 2520,"Άγιοι Μάρκος, Αρίσταρχος και Ζήνων οι Απόστολοι από τους Εβδομήκοντα",Sep 27,,Saint,"same name, other date",apostle-mark mark-of-arethusa gregory-palamas-companion-mark,https://www.saint.gr/2520/saint.aspx
 2521,Άγιοι Φιλήμων ο Επίσκοπος και Φουρτουνιανός,Sep 27,,Saint,"same name, other date",philemon-apollonius-and-arrian philemon-apphia-and-archippus,https://www.saint.gr/2521/saint.aspx
 2522,Αγία Γαϊανή,Sep 27,,Saint,"same name, other date",hripsime-and-gaiane,https://www.saint.gr/2522/saint.aspx
@@ -3524,7 +3524,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2717,Άγιος Θεόδοτος επίσκοπος Εφέσου,Oct 12,,Saint,mapped,theodotus-of-ephesus,https://www.saint.gr/2717/saint.aspx
 2718,Αγία Μαλφεθά,Oct 12,,Saint,new,,https://www.saint.gr/2718/saint.aspx
 2719,Αγία Ανθία,Oct 12,,Saint,new,,https://www.saint.gr/2719/saint.aspx
-2720,Άγιοι Ιουβεντίνος και Μάξιμος,Oct 12,,Saint,"same name, other date",juvenal-of-jerusalem juvenaly-of-alaska,https://www.saint.gr/2720/saint.aspx
+2720,Άγιοι Ιουβεντίνος και Μάξιμος,Oct 12,,Saint,"same name, other date",juvenal-of-jerusalem juvenal-of-narni juvenaly-of-alaska,https://www.saint.gr/2720/saint.aspx
 2721,Άγιος Ιάσων επίσκοπος Δαμασκού,Oct 12,,Saint,mapped,jason-of-damascus,https://www.saint.gr/2721/saint.aspx
 2722,Άγιοι Ανδρομάχος και Διόδωρος,Oct 12,,Saint,new,,https://www.saint.gr/2722/saint.aspx
 2723,Όσιος Συμεών ο Νέος Θεολόγος,Oct 12,,Saint,mapped,symeon-the-new-theologian,https://www.saint.gr/2723/saint.aspx
@@ -3537,7 +3537,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2734,"Άγιοι Κάρπος, Πάπυλος, Αγαθόδωρος και Αγαθονίκη",Oct 13,,Saint,mapped,carpus-and-papylus,https://www.saint.gr/2734/saint.aspx
 2735,Άγιος Φλωρέντιος,Oct 13,,Saint,new,,https://www.saint.gr/2735/saint.aspx
 2736,Άγιος Μαρτύροχος,Oct 13,,Saint,"same name, other date",elisabeth-feodorovna-companion-barbara marcian-and-martyrius martyrius-of-zelenets,https://www.saint.gr/2736/saint.aspx
-2737,Άγιος Διόσκορος,Oct 13,,Saint,"same name, other date",dioscorus-the-new-of-smyrna,https://www.saint.gr/2737/saint.aspx
+2737,Άγιος Διόσκορος,Oct 13,,Saint,"same name, other date",dioscorus-of-cynopolis dioscorus-the-new-of-smyrna,https://www.saint.gr/2737/saint.aspx
 2738,Όσιος Νικήτας ο Ομολογητής και Πατρίκιος,Oct 13,,Saint,mapped,john-the-almoner-companion,https://www.saint.gr/2738/saint.aspx
 2739,Άγιος Βενιαμίν ο Διάκονος ο Ιερομάρτυρας που μαρτύρησε στην Περσία,Oct 13,,Saint,"same name, other date",veniamin-of-petrograd,https://www.saint.gr/2739/saint.aspx
 2740,Άγιος Αντίγονος,Oct 13,,Saint,new,,https://www.saint.gr/2740/saint.aspx
@@ -3662,8 +3662,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2808,"Άγιοι Παππίας, Διόδωρος και Κλαυδιανός",Oct 25,,Saint,new,,https://www.saint.gr/2808/saint.aspx
 2809,"Άγιοι Φαύστος, Βασίλειος και Λουκιανός",Oct 25,,Saint,new,,https://www.saint.gr/2809/saint.aspx
 2811,Άγιοι Νικηφόρος και Στέφανος,Oct 25,,Saint,"same name, other date",nicephorus-of-antioch nikephoros-of-chios nikephoros-of-constantinople,https://www.saint.gr/2811/saint.aspx
-2812,Άγιοι Φιλάδελφος και Πολύκαρπος,Oct 25,,Saint,new,,https://www.saint.gr/2812/saint.aspx
-2813,Όσιος Μακάριος επίσκοπος Πάφου της Κύπρου,Oct 25,,Saint,"same name, other date",basil-the-blessed macarius-of-alexandria macarius-of-ierissos,https://www.saint.gr/2813/saint.aspx
+2812,Άγιοι Φιλάδελφος και Πολύκαρπος,Oct 25,,Saint,"same name, other date",alphius-philadelphus-and-cyprian,https://www.saint.gr/2812/saint.aspx
+2813,Όσιος Μακάριος επίσκοπος Πάφου της Κύπρου,Oct 25,,Saint,mapped,makarios-of-paphos,https://www.saint.gr/2813/saint.aspx
 2814,Άγιοι Δύο Μάρτυρες από τη Θράκη,Oct 25,,Saint,"same name, other date",forty-two-martyrs-of-amorium,https://www.saint.gr/2814/saint.aspx
 2815,Αγία Χρυσάνθη,Oct 25,,Saint,"same name, other date",chrysanthus-and-daria,https://www.saint.gr/2815/saint.aspx
 1292,Άγιος Αντώνιος Επίσκοπος Βολογκντά της Ρωσίας,Oct 26,,Saint,"same name, other date",anthony-kauleas anthony-of-martqopi anthony-of-optina,https://www.saint.gr/1292/saint.aspx
@@ -3674,7 +3674,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2652,Αγία Λέπτινα,Oct 26,,Saint,new,,https://www.saint.gr/2652/saint.aspx
 2653,Άγιος Γλύκων,Oct 26,,Saint,new,,https://www.saint.gr/2653/saint.aspx
 2654,Μνήμη Μεγάλου Σεισμού,Oct 26,,Saint,new,,https://www.saint.gr/2654/saint.aspx
-2655,Άγιος Ιωάσαφ ο νέος οσιομάρτυρας,Oct 26,,Saint,"same name, other date",barlaam-and-josaphat joasaph-of-belgorod joasaph-of-meteora,https://www.saint.gr/2655/saint.aspx
+2655,Άγιος Ιωάσαφ ο νέος οσιομάρτυρας,Oct 26,,Saint,"same name, other date",barlaam-and-josaphat basil-of-mirozh-and-ioasaph-of-snetogorsk joasaph-bolotov,https://www.saint.gr/2655/saint.aspx
 2656,Αγία Λεωντίνη η μάρτυς,Oct 26,,Saint,new,,https://www.saint.gr/2656/saint.aspx
 2657,Όσιοι δύο Λεόντιοι οι εν Άθω,Oct 26,,Saint,"same name, other date",forty-two-martyrs-of-amorium,https://www.saint.gr/2657/saint.aspx
 2658,"Ανακομιδή των Ιερών Λειψάνων του νεομάρτυρος Γεωργίου, του εν Ιωαννίνοις",Oct 26,,Relics / translation,mapped,george-of-ioannina,https://www.saint.gr/2658/saint.aspx
@@ -3795,7 +3795,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2889,"Άγιοι Ερμάς, Πατρόβας, Λίνος, Γάιος και Φιλόλογος, Απόστολοι από τους Εβδομήκοντα",Nov 5,,Saint,mapped,apostle-hermas,https://www.saint.gr/2889/saint.aspx
 2890,Άγιοι Δομνίνος και οι συν αυτώ,Nov 5,,Saint,"same name, other date",domninus-of-thessaloniki,https://www.saint.gr/2890/saint.aspx
 2891,"Άγιοι Τιμόθεος, Θεόφιλος, Θεότιμος",Nov 5,,Saint,"same name, other date",babylas-of-sicily dovmont-of-pskov apostle-timothy,https://www.saint.gr/2891/saint.aspx
-2892,Άγιος Δωρόθεος ο Πρεσβύτερος,Nov 5,,Saint,"same name, other date",dorotheos-of-gaza dorotheus-of-tyre dorotheus-the-hermit-of-egypt,https://www.saint.gr/2892/saint.aspx
+2892,Άγιος Δωρόθεος ο Πρεσβύτερος,Nov 5,,Saint,"same name, other date",dorotheos-of-chiliokomon dorotheos-of-gaza dorotheus-of-tyre,https://www.saint.gr/2892/saint.aspx
 2893,Άγιοι Ευψύχιος και Καρτέριος,Nov 5,,Saint,"same name, other date",eupsychius-of-caesarea,https://www.saint.gr/2893/saint.aspx
 2894,Άγιος Σιλβάνος,Nov 5,,Saint,new,,https://www.saint.gr/2894/saint.aspx
 2895,Άγιος Πάμφιλος,Nov 5,,Saint,"same name, other date",pamphilus-of-caesarea,https://www.saint.gr/2895/saint.aspx
@@ -3879,7 +3879,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3016,Άγιος Λέων Πατριάρχης Κωνσταντινούπολης,Nov 12,,Saint,"same name, other date",leo-and-paregorius-of-patara leo-of-catania leo-the-great,https://www.saint.gr/3016/saint.aspx
 3017,Άγιος Σάββας Νιγδελής ο Σαμολαδάς ο Νεομάρτυρας,Nov 12,,Saint,mapped,sabbas-nigdelis,https://www.saint.gr/3017/saint.aspx
 3018,Άγιος Νικόλας ο Νεομάρτυρας από την Ενορία των Έξι Μαρμάρων,Nov 12,,Saint,mapped,nicholas-of-exi-marmara,https://www.saint.gr/3018/saint.aspx
-3019,Όσιος Ιωάσαφ ο επίσκοπος,Nov 12,,Saint,"same name, other date",barlaam-and-josaphat joasaph-of-belgorod joasaph-of-meteora,https://www.saint.gr/3019/saint.aspx
+3019,Όσιος Ιωάσαφ ο επίσκοπος,Nov 12,,Saint,"same name, other date",barlaam-and-josaphat basil-of-mirozh-and-ioasaph-of-snetogorsk joasaph-bolotov,https://www.saint.gr/3019/saint.aspx
 4074,Ανάμνηση Θαύματος Αγίου Σπυρίδωνα,Nov 12,,Commemoration (other),new,,https://www.saint.gr/4074/saint.aspx
 3021,Άγιος Ιωάννης ο Χρυσόστομος Αρχιεπίσκοπος Κωνσταντινούπολης,Nov 13,,Saint,mapped,john-chrysostom,https://www.saint.gr/3021/saint.aspx
 3022,Άγιος Δαμασκηνός ο Νέος Οσιομάρτυρας ο Κωνσταντινουπολίτης,Nov 13,,Saint,"same name, other date",damascene-of-gabrovo agathangelus-bishop-of-damascus apostle-ananias,https://www.saint.gr/3022/saint.aspx
@@ -4083,8 +4083,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3002,Όσιος Αντώνιος ο Νέος,Dec 1,,Saint,"same name, other date",anthony-of-veria anthony-kauleas anthony-of-martqopi,https://www.saint.gr/3002/saint.aspx
 3003,Άγιος Ονήσιμος Αρχιεπίσκοπος Εφέσου,Dec 1,,Saint,"same name, other date",apostle-onesimus,https://www.saint.gr/3003/saint.aspx
 3004,Άγιος Φιλάρετος ο Ελεήμων,Dec 1,,Saint,mapped,philaret-the-merciful,https://www.saint.gr/3004/saint.aspx
-3005,Άγιος Ανανίας ο Πέρσης,Dec 1,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon three-holy-youths,https://www.saint.gr/3005/saint.aspx
-3006,Άγιοι Ανανίας και Σολόχων Αρχιεπίσκοποι Εφέσου,Dec 1,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon three-holy-youths,https://www.saint.gr/3006/saint.aspx
+3005,Άγιος Ανανίας ο Πέρσης,Dec 1,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon ananias-of-malles,https://www.saint.gr/3005/saint.aspx
+3006,Άγιοι Ανανίας και Σολόχων Αρχιεπίσκοποι Εφέσου,Dec 1,,Saint,"same name, other date",apostle-ananias ananias-of-lacedaemon ananias-of-malles,https://www.saint.gr/3006/saint.aspx
 3007,Ανάμνηση των εγκαινίων του ναού του Αγίου Τρύφωνα Πλησίον της αγίας Ειρήνης αρχαίας και νέας,Dec 1,,Saint,new,,https://www.saint.gr/3007/saint.aspx
 3008,Άγιος Θεόκλητος Αρχιεπίσκοπος Λακεδαιμόνιας ο θαυματουργός,Dec 1,,Saint,mapped,theokletos-of-lacedaemon,https://www.saint.gr/3008/saint.aspx
 332,Όσιος Ιωαννίκιος ο εν Σερβία,Dec 2,,Saint,mapped,joanikije-of-devic,https://www.saint.gr/332/saint.aspx
@@ -4152,8 +4152,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3191,Άγιοι Δύο Ιερείς,Dec 7,,Saint,"same name, other date",forty-two-martyrs-of-amorium,https://www.saint.gr/3191/saint.aspx
 3192,Άγιοι Εξήκοντα Ιερείς,Dec 7,,Saint,new,,https://www.saint.gr/3192/saint.aspx
 3193,Αγία Ορθόδοξη Γυναίκα που μαρτύρησε στη Ρώμη,Dec 7,,Saint,new,,https://www.saint.gr/3193/saint.aspx
-3194,Όσιος Ιγνάτιος,Dec 7,,Saint,"same name, other date",kosmas-aitolos-companion-ignatios ignatius-brianchaninov ignatius-of-antioch,https://www.saint.gr/3194/saint.aspx
-3195,Όσιος Παύλος ο Υποτακτικός,Dec 7,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/3195/saint.aspx
+3194,Όσιος Ιγνάτιος,Dec 7,,Saint,"same name, other date",kosmas-aitolos-companion-ignatios ignatios-of-rethymno ignatius-brianchaninov,https://www.saint.gr/3194/saint.aspx
+3195,Όσιος Παύλος ο Υποτακτικός,Dec 7,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/3195/saint.aspx
 3196,"Άγιοι Πρίσκος, Μαρτίνος και Νικόλαος",Dec 7,,Saint,new,,https://www.saint.gr/3196/saint.aspx
 3197,Ανάμνηση των εγκαινίων του Ναού της Υπεραγίας Θεοτόκου «ἐν τοῖς Κουράτορος»,Dec 7,,Theotokos / icon,new,,https://www.saint.gr/3197/saint.aspx
 3198,Όσιος Ιωάννης ο Νηστευτής «ὁ ἐν τῷ Σπηλαίῳ»,Dec 7,,Saint,new (checked),,https://www.saint.gr/3198/saint.aspx
@@ -4181,7 +4181,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3218,Άγιος Μαριανός,Dec 10,,Saint,new,,https://www.saint.gr/3218/saint.aspx
 3219,Άγιος Ευγένιος,Dec 10,,Saint,"same name, other date",eugenios-of-trebizond eustratius-of-sebaste gregory-palamas-companion-mark,https://www.saint.gr/3219/saint.aspx
 3220,Σύναξη Αρχιστράτηγου Μιχαήλ «ἐν τοῖς Ἄδδα»,Dec 10,,Synaxis,new,,https://www.saint.gr/3220/saint.aspx
-4064,Άγιος Αθανάσιος Επίσκοπος Μεθώνης,Dec 10,,Saint,"same name, other date",andronikos-and-athanasia aristocles-demetrian-and-athanasius athanasia-of-aegina,https://www.saint.gr/4064/saint.aspx
+4064,Άγιος Αθανάσιος Επίσκοπος Μεθώνης,Dec 10,,Saint,"same name, other date",athanasius-of-christianoupolis andronikos-and-athanasia aristocles-demetrian-and-athanasius,https://www.saint.gr/4064/saint.aspx
 4070,Μετακομιδή του Ιερού Λειψάνου του Αγίου Νικολάου του εν Βουνένοις,Dec 10,,Relics / translation,new,,https://www.saint.gr/4070/saint.aspx
 3164,Όσιος Δανιήλ ο Στυλίτης,Dec 11,,Saint,mapped,daniel-the-stylite,https://www.saint.gr/3164/saint.aspx
 3165,Όσιος Λουκάς ο Νέος Στυλίτης,Dec 11,,Saint,mapped,luke-the-stylite,https://www.saint.gr/3165/saint.aspx
@@ -4211,7 +4211,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2479,Άγιος Κόλμαν του Τέρρυ-Γκλας,Dec 13,,Saint,"same name, other date",colman-of-cloyne colman-of-lindisfarne,https://www.saint.gr/2479/saint.aspx
 2623,Όσιος Μαρδάριος ο Έγκλειστος,Dec 13,,Saint,new (checked),,https://www.saint.gr/2623/saint.aspx
 3252,"Άγιοι Νεόφυτος, Ιγνάτιος, Προκόπιος και Νείλος, κτίτορες της Ιεράς Μονής Μαχαιρά",Dec 13,,Saint,mapped,founders-of-machairas,https://www.saint.gr/3252/saint.aspx
-3253,Άγιοι Ιουβενάλιος και Πέτρος και πάντες Άγιοι οι εν Αλάσκα,Dec 13,,Saint,"same name, other date",juvenal-of-jerusalem juvenaly-of-alaska,https://www.saint.gr/3253/saint.aspx
+3253,Άγιοι Ιουβενάλιος και Πέτρος και πάντες Άγιοι οι εν Αλάσκα,Dec 13,,Saint,"same name, other date",juvenal-of-jerusalem juvenal-of-narni juvenaly-of-alaska,https://www.saint.gr/3253/saint.aspx
 3254,Άγιος Γαβριήλ ο Ιερομάρτυρας Αρχιεπίσκοπος Πεκίου Σερβίας,Dec 13,,Saint,"same name, other date",gabriel-kikodze gabriel-of-georgia gabriel-ii-of-constantinople,https://www.saint.gr/3254/saint.aspx
 3255,Όσιος Αρσένιος που ασκήτευσε στο Λάτριο όρος,Dec 13,,Saint,"same name, other date",arsenie-boca arsenije-of-serbia arsenios-of-cappadocia,https://www.saint.gr/3255/saint.aspx
 3256,Όσιος Άρης,Dec 13,,Saint,mapped,ares-of-egypt,https://www.saint.gr/3256/saint.aspx
@@ -4295,7 +4295,7 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3309,Άγιος Σχίνων,Dec 23,,Saint,new,,https://www.saint.gr/3309/saint.aspx
 3310,Ανάμνηση των Εγκαινίων της Αγίας Σοφίας,Dec 23,,Saint,new,,https://www.saint.gr/3310/saint.aspx
 3311,Άγιος Ναούμ ο Θεοφόρος και θαυματουργός,Dec 23,,Saint,mapped,naum-of-ohrid,https://www.saint.gr/3311/saint.aspx
-3312,Όσιος Παύλος Αρχιεπίσκοπος Νεοκαισαρείας,Dec 23,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/3312/saint.aspx
+3312,Όσιος Παύλος Αρχιεπίσκοπος Νεοκαισαρείας,Dec 23,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/3312/saint.aspx
 3313,Άγιοι Δέκα Μάρτυρες που μαρτύρησαν στην Κρήτη,Dec 23,,Saint,mapped,ten-martyrs-of-crete,https://www.saint.gr/3313/saint.aspx
 870,Άγιος Αχμέτ ο Κάλφας ο Νεομάρτυρας,Dec 24,,Saint,new,,https://www.saint.gr/870/saint.aspx
 3221,Προεόρτια Χριστουγέννων,Dec 24,,Feast of the Lord,new,,https://www.saint.gr/3221/saint.aspx
@@ -4414,8 +4414,8 @@ saint_gr_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2408,"Άγιος Χρυσόστομος Σμύρνης και οι συν αυτώ Άγιοι Αρχιερείς Γρηγόριος Κυδωνιών, Αμβρόσιος Μοσχονησίων, Προκόπιος Ικονίου, Ευθύμιος Ζήλων καθώς και οι κληρικοί και λαϊκοί που σφαγιάσθηκαν κατά την Μικρασιατική Καταστροφή",movable: Sunday between Sep 7-13,,Saint,mapped,chrysostomos-of-smyrna,https://www.saint.gr/2408/saint.aspx
 4197,Σύναξις των εκ Θεσσαλιώτιδος Αγίων,movable: Sunday between Sep 15-21,,Synaxis,"same name, other date",anysia-of-thessaloniki anysius-of-thessaloniki argyrus-of-thessaloniki,https://www.saint.gr/4197/saint.aspx
 2527,Σύναξη της Υπεραγίας Θεοτόκου της Βουρλιώτισσας,movable: Sunday between Oct 1-7,,Theotokos / icon,new,,https://www.saint.gr/2527/saint.aspx
-4160,Σύναξη των εν Κύπρω Αγίων,movable: Sunday between Oct 1-7,,Synaxis,"same name, other date",arkadios-of-cyprus reginos-and-orestes,https://www.saint.gr/4160/saint.aspx
-4466,Άγιος Παύλος επίσκοπος Γορτύνης,movable: Sunday between Oct 1-7,,Saint,"same name, other date",apostle-paul paul-and-juliana-of-ptolemais paul-tatta-and-their-children,https://www.saint.gr/4466/saint.aspx
+4160,Σύναξη των εν Κύπρω Αγίων,movable: Sunday between Oct 1-7,,Synaxis,"same name, other date",arkadios-of-cyprus reginos-and-orestes synesius-of-cyprus,https://www.saint.gr/4160/saint.aspx
+4466,Άγιος Παύλος επίσκοπος Γορτύνης,movable: Sunday between Oct 1-7,,Saint,"same name, other date",isidore-elias-and-paul-of-cordoba apostle-paul paul-and-juliana-of-ptolemais,https://www.saint.gr/4466/saint.aspx
 2089,Μνήμη της Ζ' Οικουμενικής Συνόδου,movable: Sunday between Oct 11-17,,Saint,"same name, other date",oecumenius-of-trikka,https://www.saint.gr/2089/saint.aspx
 2690,Σύναξη της Υπεραγίας Θεοτόκου της «Ναυπακτιώτισσας»,movable: Sunday between Oct 7-13,,Theotokos / icon,new,,https://www.saint.gr/2690/saint.aspx
 4386,Σύναξη των εν Κίω Αγίων,movable: Sunday between Oct 11-17,,Synaxis,new,,https://www.saint.gr/4386/saint.aspx
