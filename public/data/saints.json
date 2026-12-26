@@ -767,6 +767,21 @@
     ]
   },
   {
+    "id": "agapius-of-galatista",
+    "name": "St. Agapius of Galatista",
+    "feastDay": "August 18",
+    "title": "Hieromartyr",
+    "icon": "agapius-of-galatista.jpg",
+    "bio": "Born around 1710 in Galatista in Chalkidiki, he went to Jerusalem as a young man, became a monk of the Brotherhood of the Holy Sepulchre and was ordained under Patriarch Parthenius. He died a martyr in 1752.",
+    "locations": [
+      {
+        "label": "Birthplace — Galatista, Chalkidiki",
+        "lat": 40.46722,
+        "lng": 23.27827
+      }
+    ]
+  },
+  {
     "id": "agafangel-of-yaroslavl",
     "name": "St. Agathangel of Yaroslavl, Confessor",
     "feastDay": "October 3",
@@ -803,6 +818,26 @@
         "label": "Place of martyrdom — Smyrna",
         "lat": 38.4237,
         "lng": 27.1428
+      }
+    ]
+  },
+  {
+    "id": "agathangelus-of-florina",
+    "name": "St. Agathangelus of Florina",
+    "feastDay": "February 17",
+    "title": "New Martyr",
+    "icon": "agathangelus-of-florina.jpg",
+    "bio": "A young shoemaker from Florina who worked in Monastir (Bitola). Protesting the forced conversions of Christians during Bayram, he went to Constantinople and obtained a decree against them; on his return he was seized, tortured and beheaded in 1727.",
+    "locations": [
+      {
+        "label": "Birthplace — Florina",
+        "lat": 40.78127,
+        "lng": 21.41523
+      },
+      {
+        "label": "Place of martyrdom — Monastir (Bitola)",
+        "lat": 41.0316,
+        "lng": 21.33025
       }
     ]
   },
@@ -1427,6 +1462,26 @@
     ]
   },
   {
+    "id": "alexander-the-dervish",
+    "name": "St. Alexander the Dervish",
+    "feastDay": "May 26",
+    "title": "New Martyr",
+    "icon": "alexander-the-dervish.jpg",
+    "bio": "From Thessaloniki, he went to Smyrna as a youth, where he accepted Islam, made the pilgrimage to Mecca and became a dervish. Years later he repented, went before the judge in Smyrna, confessed Christ and was beheaded there in 1794.",
+    "locations": [
+      {
+        "label": "Homeland — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      },
+      {
+        "label": "Place of martyrdom — Smyrna",
+        "lat": 38.4237,
+        "lng": 27.1428
+      }
+    ]
+  },
+  {
     "id": "alexander-dionysius-and-companions-of-thessaloniki",
     "name": "Sts. Alexander, Dionysius and Companions of Thessaloniki",
     "feastDay": "April 1",
@@ -2031,6 +2086,26 @@
     ]
   },
   {
+    "id": "anastasios-gounaras",
+    "name": "St. Anastasios Gounaras",
+    "feastDay": "July 8",
+    "title": "Hieromartyr",
+    "icon": "anastasios-gounaras.jpg",
+    "bio": "A priest from the village of Agios Vlasios in Thesprotia who served near Constantinople. Arrested in the city for confessing Christ before the Muslims, he was first sentenced to exile but was then beheaded outside the Yeni Cami mosque in 1743.",
+    "locations": [
+      {
+        "label": "Birthplace — Agios Vlasios, Thesprotia",
+        "lat": 39.55626,
+        "lng": 20.28254
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "anastasios-of-nafplio",
     "name": "St. Anastasios of Nafplio, New Martyr",
     "feastDay": "February 1",
@@ -2275,6 +2350,26 @@
         "label": "Monastic life — Jerusalem",
         "lat": 31.7683,
         "lng": 35.2137
+      }
+    ]
+  },
+  {
+    "id": "andrew-argentis",
+    "name": "St. Andrew Argentis",
+    "feastDay": "May 29",
+    "title": "New Martyr",
+    "icon": "andrew-argentis.jpg",
+    "bio": "From the Argentis family of Chios, he was beheaded in Constantinople in 1465 for refusing to renounce Christ, one of the first new martyrs after the fall of the city. His martyrdom was recorded by his contemporary George of Trebizond.",
+    "locations": [
+      {
+        "label": "Homeland — Chios",
+        "lat": 38.368,
+        "lng": 26.136
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -2802,6 +2897,26 @@
         "label": "Patriarchal see — Constantinople",
         "lat": 41.0086,
         "lng": 28.9802
+      }
+    ]
+  },
+  {
+    "id": "anthony-of-athens",
+    "name": "St. Anthony of Athens",
+    "feastDay": "February 5",
+    "title": "New Martyr",
+    "icon": "anthony-of-athens.jpg",
+    "bio": "Born in Athens to poor parents, he was enslaved as a youth and sold to a succession of Muslim masters who tried in vain to make him accept Islam. Bought at last by an Orthodox Christian in Constantinople, he was recognised there by a former master, refused to renounce Christ and was beheaded in 1774.",
+    "locations": [
+      {
+        "label": "Birthplace — Athens",
+        "lat": 37.9838,
+        "lng": 23.7275
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -3749,6 +3864,21 @@
     ]
   },
   {
+    "id": "arsenius-of-ikalto",
+    "name": "St. Arsenius of Ikalto",
+    "feastDay": "February 6",
+    "title": "Venerable",
+    "icon": "arsenius-of-ikalto.jpg",
+    "bio": "A Georgian churchman of the 11th and 12th centuries who spent time in Constantinople and brought the Byzantine theological tradition to Georgia. He is associated with the academy of the Ikalto Monastery, and he died in 1127.",
+    "locations": [
+      {
+        "label": "Academy — Ikalto Monastery, Kakheti",
+        "lat": 42,
+        "lng": 45.37
+      }
+    ]
+  },
+  {
     "id": "arsenius-of-konevits",
     "name": "St. Arsenius of Konevits",
     "feastDay": "June 12",
@@ -4142,6 +4272,26 @@
         "label": "Place of martyrdom — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "athanasius-of-attalia",
+    "name": "St. Athanasius of Attalia",
+    "feastDay": "January 7",
+    "title": "New Martyr",
+    "icon": "athanasius-of-attalia.jpg",
+    "bio": "Born in Attalia (Antalya), he lived in Smyrna. Accused by Muslims of having spoken the Islamic confession of faith, he insisted that his words had been only a doxology to God and refused to renounce Christ. He was beheaded in Smyrna in 1700.",
+    "locations": [
+      {
+        "label": "Birthplace — Attalia (Antalya)",
+        "lat": 36.8841,
+        "lng": 30.7056
+      },
+      {
+        "label": "Place of martyrdom — Smyrna",
+        "lat": 38.4237,
+        "lng": 27.1428
       }
     ]
   },
@@ -6599,6 +6749,21 @@
     ]
   },
   {
+    "id": "christos-and-panagos-of-elis",
+    "name": "Sts. Christos and Panagos of Elis",
+    "feastDay": "March 9",
+    "title": "New Martyrs",
+    "icon": "christos-and-panagos-of-elis.jpg",
+    "bio": "Panagos, a civic leader of Gastouni, and Christos, a priest from Andravida ordained in Patras, refused to renounce their faith and were beheaded by the Ottomans in 1716, Panagos on 1 March and Christos on 9 March. Both were buried in the Church of St. Nicholas in Gastouni.",
+    "locations": [
+      {
+        "label": "Burial — Church of St. Nicholas, Gastouni",
+        "lat": 37.8507,
+        "lng": 21.25424
+      }
+    ]
+  },
+  {
     "id": "christos-the-gardener",
     "name": "St. Christos the Gardener",
     "feastDay": "February 12",
@@ -7268,6 +7433,21 @@
         "lat": 42.3154,
         "lng": 43.3569,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "cosmas-of-zographou",
+    "name": "St. Cosmas of Zographou",
+    "feastDay": "September 22",
+    "title": "Venerable",
+    "icon": "cosmas-of-zographou.jpg",
+    "bio": "Born to a noble Bulgarian family, he left home secretly to avoid marriage and became a monk at the Zographou Monastery on Mount Athos. After a vision of the Theotokos at Vatopedi he withdrew with his abbot’s blessing to live as a hermit in a cave, and died in 1323.",
+    "locations": [
+      {
+        "label": "Monastery and hermitage — Zographou Monastery, Mount Athos",
+        "lat": 40.30648,
+        "lng": 24.16071
       }
     ]
   },
@@ -9898,6 +10078,21 @@
     ]
   },
   {
+    "id": "elias-of-trebizond",
+    "name": "St. Elias of Trebizond",
+    "feastDay": "February 27",
+    "title": "New Martyr",
+    "icon": "elias-of-trebizond.jpg",
+    "bio": "The son of a priest from the village of Kryoneri near Trebizond. Arrested and tortured by the Ottomans at Molos in Trebizond to make him accept Islam, he refused and was hanged in 1749. Christians buried his body at the Theoskepastos Monastery.",
+    "locations": [
+      {
+        "label": "Martyrdom and burial — Trebizond",
+        "lat": 41.0015,
+        "lng": 39.7178
+      }
+    ]
+  },
+  {
     "id": "elias-the-speleot",
     "name": "St. Elias the Speleot",
     "feastDay": "September 11",
@@ -10625,6 +10820,31 @@
         "label": "Place of martyrdom — Sebaste",
         "lat": 39.7477,
         "lng": 37.0179
+      }
+    ]
+  },
+  {
+    "id": "eugene-the-aetolian",
+    "name": "St. Eugene the Aetolian",
+    "feastDay": "August 5",
+    "title": "Venerable",
+    "icon": "eugene-the-aetolian.jpg",
+    "bio": "Born in Mega Dendro in Aetolia in the late 16th century, he became a monk and priest and one of the leading teachers of the Greeks under Ottoman rule. He built the church of the Holy Trinity in Karpenisi with a school beside it, and founded other schools, among them one at the Monastery of St. Paraskevi in Vrangiana, where he died.",
+    "locations": [
+      {
+        "label": "Birthplace — Mega Dendro, Aetolia",
+        "lat": 38.6339,
+        "lng": 21.6874
+      },
+      {
+        "label": "Church and school — Karpenisi",
+        "lat": 38.9152,
+        "lng": 21.7943
+      },
+      {
+        "label": "School and repose — Monastery of St. Paraskevi, Vrangiana",
+        "lat": 39.20848,
+        "lng": 21.6408
       }
     ]
   },
@@ -12682,6 +12902,26 @@
     ]
   },
   {
+    "id": "george-of-chios",
+    "name": "St. George of Chios",
+    "feastDay": "November 26",
+    "title": "New Martyr",
+    "icon": "george-of-chios.jpg",
+    "bio": "Born on Chios, he was caught stealing fruit as a boy in Kavala and accepted Islam to escape punishment. He returned to Chios and to the Christian faith, and his father sent him to Kydonies (Ayvalık) for safety. When his past became known he was arrested there and beheaded in 1807 for refusing to renounce Christ. His skull is kept in the Benaki Museum in Athens.",
+    "locations": [
+      {
+        "label": "Birthplace — Chios",
+        "lat": 38.368,
+        "lng": 26.136
+      },
+      {
+        "label": "Place of martyrdom — Kydonies (Ayvalık)",
+        "lat": 39.3167,
+        "lng": 26.6833
+      }
+    ]
+  },
+  {
     "id": "george-of-choziba",
     "name": "St. George of Choziba",
     "feastDay": "January 8",
@@ -12992,6 +13232,46 @@
         "label": "Monastery — near the Jordan River",
         "lat": 31.8394,
         "lng": 35.5451
+      }
+    ]
+  },
+  {
+    "id": "gerasimos-palladas",
+    "name": "St. Gerasimos Palladas",
+    "feastDay": "January 15",
+    "title": "Patriarch",
+    "icon": "gerasimos-palladas.jpg",
+    "bio": "Born in Crete in 1633, he could not return to the island after it fell to the Ottomans. He became Patriarch of Alexandria in 1688, resigned in old age and spent his last years at the Vatopedi Monastery on Mount Athos, where he died in 1714.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      },
+      {
+        "label": "Repose — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191
+      }
+    ]
+  },
+  {
+    "id": "gerasimos-of-karpenisi",
+    "name": "St. Gerasimos the New of Karpenisi",
+    "feastDay": "July 3",
+    "title": "Venerable Martyr",
+    "icon": "gerasimos-of-karpenisi.jpg",
+    "bio": "Born George in Megalo Chorio near Karpenisi, he went to Constantinople as a boy and was drawn into Islam there. Repenting, he left the city and later became a monk on Mount Athos, taking the name Gerasimos. He returned to Constantinople, renounced Islam and was beheaded there in 1812.",
+    "locations": [
+      {
+        "label": "Birthplace — Megalo Chorio, Evrytania",
+        "lat": 38.8267,
+        "lng": 21.74348
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -16043,6 +16323,21 @@
     ]
   },
   {
+    "id": "james-of-hamatoura",
+    "name": "St. James of Hamatoura",
+    "feastDay": "October 13",
+    "title": "Martyr",
+    "icon": "james-of-hamatoura.jpg",
+    "bio": "A monk of the Monastery of the Dormition at Hamatoura, on the mountain above Kousba in Lebanon. He revived monastic life there after the Mamluks destroyed the monastery, and was later put to death by the Mamluks for refusing to renounce Christ; they burned his body so that he would not receive a martyr’s burial.",
+    "locations": [
+      {
+        "label": "Monastery — Hamatoura, Kousba, Lebanon",
+        "lat": 34.30413,
+        "lng": 35.86759
+      }
+    ]
+  },
+  {
     "id": "james-of-nisibis",
     "name": "St. James of Nisibis",
     "feastDay": "January 13",
@@ -16323,6 +16618,26 @@
         "label": "Patriarchal see — Tarnovo",
         "lat": 43.0757,
         "lng": 25.6172
+      }
+    ]
+  },
+  {
+    "id": "joachim-of-ithaca",
+    "name": "St. Joachim of Ithaca",
+    "feastDay": "March 2",
+    "title": "Venerable",
+    "icon": "joachim-of-ithaca.jpg",
+    "bio": "Born Ioannis Patrikios on Ithaca in 1786, he became a monk at the Vatopedi Monastery on Mount Athos, taking the name Joachim. He later returned to his native island, where he ministered to the people for many years, and died there in 1868.",
+    "locations": [
+      {
+        "label": "Monastic tonsure — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191
+      },
+      {
+        "label": "Ministry and repose — Vathy, Ithaca",
+        "lat": 38.3667,
+        "lng": 20.7167
       }
     ]
   },
@@ -16672,6 +16987,36 @@
     ]
   },
   {
+    "id": "john-kaloktenes",
+    "name": "St. John Kaloktenes",
+    "feastDay": "April 29",
+    "title": "Metropolitan",
+    "icon": "john-kaloktenes.jpg",
+    "bio": "Metropolitan of Thebes in the 12th century, remembered for his care for the poor, for which he was called \"the New Merciful\". He is the patron saint of Thebes.",
+    "locations": [
+      {
+        "label": "Metropolis — Thebes, Boeotia",
+        "lat": 38.3217,
+        "lng": 23.3186
+      }
+    ]
+  },
+  {
+    "id": "john-kalphas",
+    "name": "St. John Kalphas",
+    "feastDay": "February 26",
+    "title": "New Martyr",
+    "icon": "john-kalphas.jpg",
+    "bio": "A skilled cabinetmaker of Galata in Constantinople who worked for Ottoman officials. A Muslim apprentice reported that he had spoken against Islam; he was beaten and imprisoned, confessed Christ, and was beheaded in Constantinople in 1575.",
+    "locations": [
+      {
+        "label": "Home and martyrdom — Galata, Constantinople",
+        "lat": 41.0256,
+        "lng": 28.9741
+      }
+    ]
+  },
+  {
     "id": "john-kochurov",
     "name": "St. John Kochurov, Protopriest and Martyr",
     "feastDay": "October 31",
@@ -16876,6 +17221,21 @@
     ]
   },
   {
+    "id": "john-of-monemvasia",
+    "name": "St. John of Monemvasia",
+    "feastDay": "October 21",
+    "title": "New Martyr",
+    "icon": "john-of-monemvasia.jpg",
+    "bio": "The son of a priest from the region of Monemvasia. In 1770 Albanian troops killed his father and carried him and his mother off to Larissa, where they were sold as slaves. His master tried to make him accept Islam and break the Church’s fasts; when he refused, the master stabbed him, and he died in 1773.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Larissa",
+        "lat": 39.639,
+        "lng": 22.4191
+      }
+    ]
+  },
+  {
     "id": "john-of-novgorod",
     "name": "St. John of Novgorod",
     "feastDay": "September 7",
@@ -16958,6 +17318,26 @@
     ]
   },
   {
+    "id": "john-of-tourkoleka",
+    "name": "St. John of Tourkoleka",
+    "feastDay": "October 16",
+    "title": "New Martyr",
+    "icon": "john-of-tourkoleka.jpg",
+    "bio": "Born in 1805 in the village of Tourkoleka in Arcadia, a brother of the revolutionary leader Nikitaras. In 1816, aged eleven, he was seized with his father on the way to Kythira and taken to Monemvasia, where after seeing his father killed he refused to renounce Christ and was beheaded.",
+    "locations": [
+      {
+        "label": "Birthplace — Tourkoleka, Arcadia",
+        "lat": 37.25261,
+        "lng": 22.11994
+      },
+      {
+        "label": "Place of martyrdom — Monemvasia",
+        "lat": 36.6872,
+        "lng": 23.0563
+      }
+    ]
+  },
+  {
     "id": "john-of-ustyug",
     "name": "St. John of Ustyug, Fool-for-Christ",
     "feastDay": "May 29",
@@ -17030,6 +17410,26 @@
       {
         "label": "Conception of St. John the Baptist",
         "feastDay": "September 23"
+      }
+    ]
+  },
+  {
+    "id": "john-the-bulgarian",
+    "name": "St. John the Bulgarian",
+    "feastDay": "March 5",
+    "title": "New Martyr",
+    "icon": "john-the-bulgarian.jpg",
+    "bio": "A young Bulgarian who had denied Christ, he repented and went to the Great Lavra on Mount Athos. He then went to Constantinople, entered Hagia Sophia, by then a mosque, made the sign of the Cross before the Muslims and confessed Christ, and was beheaded there in 1784.",
+    "locations": [
+      {
+        "label": "Repentance — Great Lavra, Mount Athos",
+        "lat": 40.17127,
+        "lng": 24.38256
+      },
+      {
+        "label": "Place of martyrdom — Hagia Sophia, Constantinople",
+        "lat": 41.0086,
+        "lng": 28.9802
       }
     ]
   },
@@ -18823,6 +19223,21 @@
     ]
   },
   {
+    "id": "leo-of-methoni",
+    "name": "St. Leo of Methoni",
+    "feastDay": "May 12",
+    "title": "Venerable",
+    "icon": "leo-of-methoni.jpg",
+    "bio": "An ascetic from Calabria in Italy. On a pilgrimage to the Holy Land he died at sea within sight of Methoni, and the sailors buried him on its shore. In the 12th century Bishop Nicholas of Methoni translated his relics, and his veneration spread from there.",
+    "locations": [
+      {
+        "label": "Burial and relics — Methoni, Messenia",
+        "lat": 36.8217,
+        "lng": 21.7069
+      }
+    ]
+  },
+  {
     "id": "leo-the-great",
     "name": "St. Leo the Great",
     "feastDay": "February 18",
@@ -20306,6 +20721,26 @@
         "label": "Episcopal see — Arethusa (Al-Rastan), Syria",
         "lat": 34.926,
         "lng": 36.733
+      }
+    ]
+  },
+  {
+    "id": "mark-of-chios",
+    "name": "St. Mark of Chios",
+    "feastDay": "June 5",
+    "title": "New Martyr",
+    "icon": "mark-of-chios.jpg",
+    "bio": "Born in Smyrna, he denied Christ as a young man and accepted Islam. Repenting, he later went to Chios, confessed Christ before the authorities and was beheaded there on 5 June 1801.",
+    "locations": [
+      {
+        "label": "Birthplace — Smyrna",
+        "lat": 38.4237,
+        "lng": 27.1428
+      },
+      {
+        "label": "Place of martyrdom — Chios",
+        "lat": 38.368,
+        "lng": 26.136
       }
     ]
   },
@@ -24520,6 +24955,26 @@
     ]
   },
   {
+    "id": "michael-choniates",
+    "name": "St. Michael Choniates",
+    "feastDay": "July 4",
+    "title": "Metropolitan",
+    "icon": "michael-choniates.jpg",
+    "bio": "Metropolitan of Athens from 1182 and brother of the historian Niketas Choniates. He defended the city against the warlord Leo Sgouros in 1203, and after the Latin conquest of 1204 he withdrew into exile on Kea, from where he continued to care for his flock.",
+    "locations": [
+      {
+        "label": "Metropolis — Athens",
+        "lat": 37.9838,
+        "lng": 23.7275
+      },
+      {
+        "label": "Exile — Kea",
+        "lat": 37.6397,
+        "lng": 24.342
+      }
+    ]
+  },
+  {
     "id": "michael-maleinos",
     "name": "St. Michael Maleinos",
     "feastDay": "July 12",
@@ -24552,6 +25007,21 @@
       {
         "label": "Feast on Bright Thursday",
         "paschaOffset": 4
+      }
+    ]
+  },
+  {
+    "id": "michael-mavroudis-of-adrianople",
+    "name": "St. Michael Mavroudis of Adrianople",
+    "feastDay": "February 17",
+    "title": "New Martyr",
+    "icon": "michael-mavroudis-of-adrianople.jpg",
+    "bio": "A prominent citizen of Adrianople, he was falsely accused of insulting Islam. The judge released him, but under pressure from his accusers imprisoned him and referred the case to the sultan. Refusing to renounce Christ, he was beheaded in 1490.",
+    "locations": [
+      {
+        "label": "Home and martyrdom — Adrianople (Edirne)",
+        "lat": 41.6771,
+        "lng": 26.5557
       }
     ]
   },
@@ -25945,6 +26415,21 @@
         "label": "Place of death — Tokyo, Japan",
         "lat": 35.6895,
         "lng": 139.6917
+      }
+    ]
+  },
+  {
+    "id": "nicholas-of-magnesia",
+    "name": "St. Nicholas of Magnesia",
+    "feastDay": "April 24",
+    "title": "New Martyr",
+    "icon": "nicholas-of-magnesia.jpg",
+    "bio": "A young man from Yayaköy near Magnesia, whose father oversaw the estates of the local agha. Arrested in Magnesia for wearing a Turkish fez and pressed by the judge to accept Islam, he refused and died a martyr there in 1776.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Magnesia (Manisa)",
+        "lat": 38.6191,
+        "lng": 27.4289
       }
     ]
   },
@@ -28067,6 +28552,32 @@
     ]
   },
   {
+    "id": "paul-of-the-peloponnese",
+    "name": "St. Paul of the Peloponnese",
+    "feastDay": "May 22",
+    "title": "Venerable Martyr",
+    "icon": "paul-of-the-peloponnese.jpg",
+    "bio": "Born in the village of Sopoto near Kalavryta, he renounced Christ as a young man and lived as a Muslim in Tripoli. Repenting, he became a monk on Mount Athos, then returned to Tripoli, confessed Christ before the judge and was beheaded there in 1818. His relics are kept at the Varson Monastery near Tripoli.",
+    "locations": [
+      {
+        "label": "Birthplace — Sopoto (Aroania), near Kalavryta",
+        "lat": 37.88519,
+        "lng": 22.01204
+      },
+      {
+        "label": "Place of martyrdom — Tripoli (Tripolitsa)",
+        "lat": 37.5089,
+        "lng": 22.3794
+      },
+      {
+        "label": "Relics — Varson Monastery, Arcadia",
+        "lat": 37.53181,
+        "lng": 22.46633,
+        "kind": "relics"
+      }
+    ]
+  },
+  {
     "id": "paul-of-thebes",
     "name": "St. Paul of Thebes",
     "feastDay": "January 15",
@@ -29573,6 +30084,21 @@
     ]
   },
   {
+    "id": "platon-aivazidis",
+    "name": "St. Platon Aivazidis",
+    "feastDay": "September 21",
+    "title": "Hieromartyr",
+    "icon": "platon-aivazidis.jpg",
+    "bio": "Born on Patmos, he became the close assistant of Germanos Karavangelis, then Metropolitan of Kastoria, and followed him when he became Metropolitan of Amaseia in Pontus. Accused by the Turkish authorities of stirring up the Greeks, he was hanged in Amaseia on 21 September 1921.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Amasea (Amasya)",
+        "lat": 40.6534,
+        "lng": 35.8331
+      }
+    ]
+  },
+  {
     "id": "platon-of-banja-luka",
     "name": "St. Platon of Banja Luka",
     "feastDay": "April 22",
@@ -30525,6 +31051,21 @@
     ]
   },
   {
+    "id": "romanos-of-lacedaemon",
+    "name": "St. Romanos of Lacedaemon",
+    "feastDay": "January 6",
+    "title": "Hieromartyr",
+    "icon": "romanos-of-lacedaemon.jpg",
+    "bio": "A priest from the village of Deminitza in Lacedaemon who lived in Constantinople. Pressed there to renounce Christ and accept Islam, he refused and was beheaded in 1695.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "romanos-the-melodist",
     "name": "St. Romanos the Melodist",
     "feastDay": "October 1",
@@ -31375,6 +31916,21 @@
         "label": "Episcopal see — Milan",
         "lat": 45.4642,
         "lng": 9.19
+      }
+    ]
+  },
+  {
+    "id": "senoch-of-tours",
+    "name": "St. Senoch of Tours",
+    "feastDay": "October 24",
+    "title": "Venerable",
+    "icon": "senoch-of-tours.jpg",
+    "bio": "Born in Poitou, he became a cleric and founded a monastery near Tours, where he lived as an ascetic and wonderworker. His friend Gregory of Tours, who was with him at his death in 576, wrote his life.",
+    "locations": [
+      {
+        "label": "Monastery — Saint-Senoch, Touraine",
+        "lat": 47.04638,
+        "lng": 0.9697
       }
     ]
   },
@@ -33165,6 +33721,26 @@
         "label": "See — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "symeon-of-trebizond",
+    "name": "St. Symeon of Trebizond",
+    "feastDay": "August 14",
+    "title": "New Martyr",
+    "icon": "symeon-of-trebizond.jpg",
+    "bio": "A goldsmith from Trebizond who worked in Constantinople. Falsely accused of a killing after a street brawl, he was offered his life if he accepted Islam, refused, and was hanged in Constantinople in 1653.",
+    "locations": [
+      {
+        "label": "Homeland — Trebizond",
+        "lat": 41.0015,
+        "lng": 39.7178
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -35591,6 +36167,26 @@
     ]
   },
   {
+    "id": "timothy-of-esphigmenou",
+    "name": "St. Timothy of Esphigmenou",
+    "feastDay": "October 29",
+    "title": "Venerable Martyr",
+    "icon": "timothy-of-esphigmenou.jpg",
+    "bio": "From the village of Paraora in Thrace, he was married with two daughters. When his wife was taken by a Muslim, he pretended to accept Islam to free her, and afterwards became a monk at the Esphigmenou Monastery on Mount Athos. Moved by the martyrdom of St. Agathangelus of Esphigmenou, he went to Adrianople, confessed Christ and was beheaded there in 1820.",
+    "locations": [
+      {
+        "label": "Monastery — Esphigmenou Monastery, Mount Athos",
+        "lat": 40.3527,
+        "lng": 24.1384
+      },
+      {
+        "label": "Place of martyrdom — Adrianople (Edirne)",
+        "lat": 41.6771,
+        "lng": 26.5557
+      }
+    ]
+  },
+  {
     "id": "timothy-of-euripos",
     "name": "St. Timothy of Euripos",
     "feastDay": "August 16",
@@ -36306,6 +36902,21 @@
         "label": "Bishopric — Poitiers",
         "lat": 46.5802,
         "lng": 0.3404
+      }
+    ]
+  },
+  {
+    "id": "venantius-of-camerino",
+    "name": "St. Venantius of Camerino",
+    "feastDay": "May 18",
+    "title": "Martyr",
+    "icon": "venantius-of-camerino.jpg",
+    "bio": "A young Christian martyred at Camerino in Italy around 250. After being tortured he was beheaded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Camerino, Italy",
+        "lat": 43.13576,
+        "lng": 13.0683
       }
     ]
   },
@@ -37098,6 +37709,21 @@
     ]
   },
   {
+    "id": "zacharias-of-corinth",
+    "name": "St. Zacharias of Corinth",
+    "feastDay": "March 30",
+    "title": "Hieromartyr",
+    "icon": "zacharias-of-corinth.jpg",
+    "bio": "Metropolitan of Corinth, falsely accused by the Ottomans of aiding the Venetians during Morosini’s campaign in Greece. Tortured and pressed to accept Islam, he refused and was beheaded in Corinth on 30 March 1684.",
+    "locations": [
+      {
+        "label": "Metropolis and martyrdom — Corinth",
+        "lat": 37.9061,
+        "lng": 22.9088
+      }
+    ]
+  },
+  {
     "id": "zacharias-of-vienne",
     "name": "St. Zacharias of Vienne",
     "feastDay": "May 26",
@@ -37109,6 +37735,21 @@
         "label": "Episcopal see — Vienne",
         "lat": 45.5256,
         "lng": 4.8744
+      }
+    ]
+  },
+  {
+    "id": "zacharias-of-patras",
+    "name": "St. Zacharias, New Martyr of Patras",
+    "feastDay": "January 20",
+    "title": "New Martyr",
+    "icon": "zacharias-of-patras.jpg",
+    "bio": "As a young man he accepted Islam and worked as a furrier in Patras. Repenting, he confessed to a spiritual father, went before the judge and declared that he was a Christian. He was tortured and died a martyr in Patras in 1782.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Patras",
+        "lat": 38.2466,
+        "lng": 21.7346
       }
     ]
   },
@@ -37239,6 +37880,21 @@
         "label": "Place of martyrdom — Aegae, Cilicia",
         "lat": 36.75,
         "lng": 35.8
+      }
+    ]
+  },
+  {
+    "id": "zenobius-of-florence",
+    "name": "St. Zenobius of Florence",
+    "feastDay": "May 25",
+    "title": "Bishop",
+    "icon": "zenobius-of-florence.jpg",
+    "bio": "Bishop of Florence in the late 4th century, known for his preaching and a friend of St. Ambrose of Milan. He is honoured as a wonderworker.",
+    "locations": [
+      {
+        "label": "Episcopal see — Florence, Italy",
+        "lat": 43.7696,
+        "lng": 11.2558
       }
     ]
   },
