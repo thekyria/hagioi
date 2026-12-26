@@ -262,7 +262,7 @@ Done so far:
   - Bios: English and Greek give the same years; every year appears in both saint.gr and Wikipedia, except Maximus III's 1482 and Joasaph Bolotov's 1794, which come from the Wikipedia articles rather than the day-page lines. The 20 longest bios from batches 6–7 were re-read against both sources.
   - Ptolemais: Wikipedia's two lines for Paul and Juliana disagree (Syria on August 17, Egypt on March 4) and saint.gr names only Ptolemais. The OCA life gives "the Phoenician city of Ptolemais", so the marker stays at Ptolemais (Acre).
   - Duplicates: name-and-place matching flagged two pairs, both distinct in both sources: Agathangelus the martyr (February 7) and Agathangelus the bishop of Damascus (February 8, c. 325 per Wikipedia), and Patriarchs Thomas I (March 21) and Thomas II (November 15).
-  - Coordinates: all 46 newly introduced exact points were reverse-geocoded (OpenStreetMap) and fall in the place their label names; the 7 new region centres were checked by hand.
+  - Coordinates: all 45 newly introduced exact points were reverse-geocoded (OpenStreetMap) and fall in the place their label names; the 7 new region centres were checked by hand.
 
 ## Audit of the original entries
 
