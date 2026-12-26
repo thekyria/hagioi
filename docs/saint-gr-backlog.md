@@ -37,8 +37,12 @@ To refresh it, run `npm run backlog:saint-gr` (see the comment at the top of
   - `same name, other date`: a hagioi saint shares the first name but on a different date.
     Usually a different saint, sometimes the same one under another calendar.
   - `same date+name`: a hagioi saint with the same first name is commemorated on the same day
-    (or the same Pascha offset). Probably already present, but not always (e.g. two Sylvesters
-    on Jan 2).
+    (or the same Pascha offset), counting its `otherFeasts` (second commemorations, relics; not
+    icons). Probably already present, but not always (e.g. two Sylvesters on Jan 2). On the same
+    day names are also compared by rough sound, so spelling variants match: names saint.gr writes
+    in Latin letters (Cuthbert / Κουθβέρτος), one vowel apart (Σαρβάτος / Σερβάτιος), and number
+    words (Σαράντα / Τεσσαράκοντα). This also matches some different saints with similar names
+    (Φωτεινός / Φωτεινή).
 - `hagioi_candidates`: for `mapped`, the hagioi `id`(s) the entry maps to; otherwise the `id`s
   that triggered the status (for "other date", the top 3 by shared name words).
 
@@ -64,11 +68,11 @@ the backlog is added to hagioi, or an existing saint is found to match one.
 
 | Status | Entries |
 |---|---|
-| mapped | 1885 |
-| new (checked) | 227 |
-| new | 909 |
-| same name, other date | 1400 |
-| same date+name | 10 |
+| mapped | 1902 |
+| new (checked) | 236 |
+| new | 897 |
+| same name, other date | 1385 |
+| same date+name | 11 |
 | **total** | **4431** |
 
 | Category | Entries |
