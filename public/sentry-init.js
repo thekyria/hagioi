@@ -5,7 +5,7 @@
 // "Near me" lookup are close to the viewer's location).
 // The DSN only says where to send events; it is public by design.
 (() => {
-    const SENTRY_DSN = '';
+    const SENTRY_DSN = 'https://da5bc37f4b2df1cc665d2d65be1f9e3d@o4512667246264320.ingest.de.sentry.io/4512667258126416';
     // Share of page loads whose timings are sent. Errors are always sent.
     const TRACES_SAMPLE_RATE = 0.1;
 
