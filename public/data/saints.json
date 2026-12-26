@@ -3368,7 +3368,7 @@
     "bio": "Born in 1667 in Agios Lavrentios on Mount Pelion, he went to work in Constantinople at the age of fifteen. There he was tortured and beheaded in 1686, aged nineteen. His head was later brought back to his homeland.",
     "locations": [
       {
-        "label": "Birthplace — Agios Lavrentios, Pelion",
+        "label": "Birthplace and relics — Agios Lavrentios, Pelion",
         "lat": 39.3616,
         "lng": 23.0595
       },
@@ -3376,6 +3376,13 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of his relics from Constantinople (1796)",
+        "feastDay": "November 3",
+        "location": 0
       }
     ]
   },
@@ -5224,6 +5231,12 @@
         "label": "Studies — Athens",
         "lat": 37.9838,
         "lng": 23.7275
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Miracle at Nicaea",
+        "feastDay": "January 19"
       }
     ]
   },
@@ -11003,6 +11016,13 @@
         "lat": 40.9923,
         "lng": 29.0244
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Miracle at the Council of Chalcedon",
+        "feastDay": "July 11",
+        "location": 0
+      }
     ]
   },
   {
@@ -16484,7 +16504,7 @@
   {
     "id": "jason-and-sosipater",
     "name": "Sts. Jason and Sosipater",
-    "feastDay": "April 28",
+    "feastDay": "April 29",
     "title": "Apostles of the Seventy",
     "icon": "jason-and-sosipater.jpg",
     "bio": "Kinsmen of St. Paul — Jason, bishop of Tarsus, and Sosipater of Iconium — who brought the Gospel to Corfu, where they converted Kerkyra, daughter of the island's ruler, who was martyred; they are honoured as the island's apostles.",
@@ -16603,6 +16623,12 @@
         "label": "Tradition — Jerusalem",
         "lat": 31.7683,
         "lng": 35.2137
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Conception of the Theotokos by St. Anna",
+        "feastDay": "December 9"
       }
     ]
   },
@@ -16913,6 +16939,15 @@
       {
         "label": "Translation of relics to Constantinople",
         "feastDay": "January 27"
+      },
+      {
+        "label": "Commemoration of his ordination as presbyter",
+        "feastDay": "February 26"
+      },
+      {
+        "label": "Commemoration of his ordination as Archbishop of Constantinople",
+        "feastDay": "December 15",
+        "location": 2
       }
     ],
     "title": "Archbishop of Constantinople",
@@ -17410,6 +17445,19 @@
       {
         "label": "Conception of St. John the Baptist",
         "feastDay": "September 23"
+      },
+      {
+        "label": "Nativity of St. John the Baptist",
+        "feastDay": "June 24",
+        "location": 0
+      },
+      {
+        "label": "First and second finding of his head",
+        "feastDay": "February 24"
+      },
+      {
+        "label": "Third finding of his head",
+        "feastDay": "May 25"
       }
     ]
   },
@@ -25194,6 +25242,12 @@
         "lat": 51.3333,
         "lng": 1.3167
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "February 20"
+      }
     ]
   },
   {
@@ -27172,6 +27226,12 @@
         "lat": 41.8433,
         "lng": 44.7192
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Entry into Georgia",
+        "feastDay": "May 19"
+      }
     ]
   },
   {
@@ -28966,6 +29026,12 @@
         "label": "Episcopate — Antioch",
         "lat": 36.2021,
         "lng": 36.1603
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Veneration of his precious chains",
+        "feastDay": "January 16"
       }
     ]
   },
@@ -31176,7 +31242,7 @@
     "feastDay": "June 1",
     "title": "Venerable, Hermit",
     "icon": "ronan-of-locronan.jpg",
-    "bio": "An Irish hermit of the 6th century who settled in the forest of Nevet in Brittany. The town of Locronan grew around his hermitage, and pilgrims still walk in procession, the Troménie, along the circuit he is said to have walked each day in prayer.",
+    "bio": "A hermit of the 6th century who settled in the forest of Nevet in Brittany. The town of Locronan grew around his hermitage, and pilgrims still walk in procession, the Troménie, along the circuit he is said to have walked each day in prayer.",
     "locations": [
       {
         "label": "Hermitage — Locronan",
@@ -34978,6 +35044,12 @@
         "label": "Place of martyrdom — Amasea",
         "lat": 40.65,
         "lng": 35.8333
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Miracle of the kollyva (Saturday of the first week of Great Lent)",
+        "paschaOffset": -43
       }
     ]
   },
