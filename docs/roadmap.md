@@ -438,6 +438,8 @@ The 252 rows with the longest saint.gr lives, out of 1,260.
   - 2883 (Porphyrius the mime, November 4): saint.gr and Wikipedia disagree on the place and the reign.
   - 3860, 2219, 2314, 4324, 4364, 4119: conflicting or unclear sources.
 
+Later re-check of chunk 1: all 172 new bios were compared with the calendar line that was on hand. Two real conflicts were fixed (a year for Theodosius of Argos, a century for Isaiah of Kykkos). This catches contradictions, not every single-source detail, because many of these entries were sourced from longer pages that were not reopened.
+
 ### Full pass over "same name, other date", chunk 2 of 5
 
 The next 252 rows by the length of the saint.gr life.
