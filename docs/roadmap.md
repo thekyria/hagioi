@@ -479,6 +479,16 @@ The last 252 rows (most saint.gr entries say only that nothing is known).
 - **Duplicates:** a Luke of Triglia added in this chunk was merged into `luke-of-the-deep-stream` (saint.gr says they are probably the same).
 - **Whole pass:** of the 1,260 rows, 684 are linked to an entry, 567 are checked and not added, and 9 (from chunk 1) are left open.
 
+### Re-check of chunks 1-4 for years and places
+
+The bios and location labels of the 506 new entries from chunks 1-4 were compared with their saint.gr text (by script, with the flagged ones read; a few places were checked against the saint.gr entry of a companion saint).
+
+- **Removed (3):** saint.gr names no place for them (David and Tarichan; Aquilina and Callinice; Claudius, Hilaria and their sons). Their rows are now "checked, not added", so the pass totals are 681 rows linked and 570 not added.
+- **Trimmed (20):** years, centuries, a ruler or a place that saint.gr doesn't give.
+- **Kept on purpose:** the province or country of a town or monastery that saint.gr names (geography, not a new claim), and a few names that carry a place from the second source (Andrew of Syracuse, Innocent of Komel, Stephen of Piperi, the New Martyrs of Chełm and Podlasie).
+- **Limit:** the script matches word stems and numbers, so it can miss a detail. Other kinds of detail (family, rank, how a saint died) were not audited.
+- **Result:** 2,910 entries.
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.
