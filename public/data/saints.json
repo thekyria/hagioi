@@ -2027,7 +2027,7 @@
     "feastDay": "January 26",
     "title": "Venerable",
     "icon": "ammonas-of-egypt.jpg",
-    "bio": "A 4th-century Egyptian monk, disciple of St. Anthony the Great, who succeeded him as a guide of monks.",
+    "bio": "A 4th-century Egyptian monk, disciple of St. Anthony the Great.",
     "locations": [
       {
         "label": "Monastic life — Egypt",
@@ -2967,7 +2967,7 @@
     "feastDay": "March 16",
     "title": "Venerable, Wonderworker",
     "icon": "aninas-of-mesopotamia.jpg",
-    "bio": "Orphaned at fifteen, he withdrew to the desert of Mesopotamia, where he lived as an ascetic and wonderworker.",
+    "bio": "An ascetic and wonderworker of the desert of Mesopotamia.",
     "locations": [
       {
         "label": "Ascetic life — Mesopotamia",
@@ -5015,7 +5015,7 @@
     "feastDay": "April 17",
     "title": "Martyr",
     "icon": "azat-the-eunuch.jpg",
-    "bio": "A eunuch of the Persian king Shapur II, much loved by him, who confessed Christ and was put to death with many other Christians. The king so regretted his death that he halted the persecution.",
+    "bio": "A eunuch of the Persian king Shapur II, much loved by him, who confessed Christ and was put to death with many other Christians.",
     "locations": [
       {
         "label": "Place of martyrdom — Persia",
@@ -5093,7 +5093,7 @@
     "feastDay": "April 9",
     "title": "Venerable Martyr",
     "icon": "badimus-of-persia.jpg",
-    "bio": "A Persian noble who gave up his wealth, became a priest and gathered seven disciples. Under King Shapur II he was imprisoned with them for refusing to deny Christ, and all were beheaded around 376.",
+    "bio": "A Persian noble who gave up his wealth, became a priest and gathered seven disciples. Under King Shapur II he was imprisoned with them for refusing to deny Christ, and all were beheaded.",
     "locations": [
       {
         "label": "Place of martyrdom — Persia",
@@ -5890,9 +5890,9 @@
     "id": "batas-of-nisibis",
     "name": "St. Batas the Persian",
     "feastDay": "May 1",
-    "title": "Venerable Hieromartyr",
+    "title": "Hieromartyr",
     "icon": "batas-of-nisibis.jpg",
-    "bio": "A Persian who left his family at thirty to become a monk. In the persecution of the 4th century he stayed in his monastery when the other monks fled, was arrested and brought before the governor of Nisibis, and was tortured and beheaded for refusing to worship the sun.",
+    "bio": "A Persian monk who was martyred under the governor of Nisibis in the 4th century.",
     "locations": [
       {
         "label": "Place of martyrdom — Nisibis (Nusaybin)",
@@ -6296,7 +6296,7 @@
     "feastDay": "February 11",
     "title": "Hieromartyr",
     "icon": "blaise-of-sebaste.jpg",
-    "bio": "Bishop of Sebaste in Armenia and a physician who was said to heal both people and wild animals, he withdrew to a cave during a persecution where he continued his healing ministry. He was arrested, tortured with iron combs, and beheaded, and is invoked to this day against ailments of the throat.",
+    "bio": "Bishop of Sebaste in Armenia and a physician who was said to heal both people and wild animals, he withdrew to a cave during a persecution where he continued his healing ministry. He was arrested, tortured with iron combs, and beheaded together with two youths, and is invoked to this day against ailments of the throat.",
     "locations": [
       {
         "label": "Episcopal see — Sebaste (Sivas)",
@@ -6466,6 +6466,22 @@
         "label": "Monastery — Iken (Icanho), Suffolk",
         "lat": 52.1508,
         "lng": 1.5269
+      }
+    ]
+  },
+  {
+    "id": "boyan-enravota-of-bulgaria",
+    "name": "St. Boyan (Enravota) of Bulgaria",
+    "feastDay": "March 28",
+    "title": "Martyr",
+    "icon": "boyan-enravota-of-bulgaria.jpg",
+    "bio": "A Bulgarian prince who became a Christian and was put to death for the faith around 833.",
+    "locations": [
+      {
+        "label": "Homeland — Bulgaria",
+        "lat": 43,
+        "lng": 25.6,
+        "kind": "region"
       }
     ]
   },
@@ -9819,7 +9835,7 @@
     "feastDay": "October 3",
     "title": "Hieromartyr",
     "icon": "dionysius-the-areopagite.jpg",
-    "bio": "A judge of the Areopagus court in Athens who was converted by hearing the Apostle Paul's sermon on the “Unknown God”, he became the first bishop of Athens. Tradition holds he later traveled west to preach the Gospel and was martyred in Lutetia (Paris).",
+    "bio": "A judge of the Areopagus court in Athens who was converted by hearing the Apostle Paul's sermon on the “Unknown God”, he became the first bishop of Athens. Tradition holds he later traveled west to preach the Gospel and was martyred in Lutetia (Paris) together with the priest Rusticus and the deacon Eleutherius.",
     "locations": [
       {
         "label": "Conversion and episcopal see — Athens",
@@ -10135,6 +10151,22 @@
         "label": "Episcopal see — Le Mans, France",
         "lat": 48.0094,
         "lng": 0.1997
+      }
+    ]
+  },
+  {
+    "id": "donagus-of-libya",
+    "name": "St. Donagus of Libya",
+    "feastDay": "June 28",
+    "title": "Hieromartyr, Bishop",
+    "icon": "donagus-of-libya.jpg",
+    "bio": "A bishop in Libya who was martyred by fire.",
+    "locations": [
+      {
+        "label": "Episcopal see — Libya",
+        "lat": 32.5,
+        "lng": 21.5,
+        "kind": "region"
       }
     ]
   },
@@ -10777,7 +10809,7 @@
     "feastDay": "December 15",
     "title": "Hieromartyr, Bishop",
     "icon": "eleftherios-of-illyricum.jpg",
-    "bio": "Born in Rome to a Christian mother, St. Anthia, he was consecrated Bishop of Illyricum at a young age. Under Emperor Hadrian he was brought back to Rome and, after enduring many torments, was beheaded together with his mother in the 2nd century.",
+    "bio": "Born in Rome to a Christian mother, St. Anthia, he was consecrated Bishop of Illyricum at a young age. Under Emperor Hadrian he was brought back to Rome and, after enduring many torments, was beheaded in the 2nd century together with his mother, the eparch Coremon and two executioners.",
     "locations": [
       {
         "label": "Birthplace and martyrdom — Rome",
@@ -11442,6 +11474,12 @@
     "id": "ethelbert-of-east-anglia",
     "name": "St. Ethelbert of East Anglia",
     "feastDay": "May 20",
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 29"
+      }
+    ],
     "title": "King and Martyr",
     "icon": "ethelbert-of-east-anglia.jpg",
     "bio": "A young king of East Anglia who in 794 went to the Mercian court to seek the hand of King Offa's daughter and was treacherously beheaded there. Miracles at his tomb made him widely venerated, and Hereford Cathedral is dedicated to him with the Theotokos.",
@@ -11812,6 +11850,22 @@
         "label": "Miracle at the Council of Chalcedon",
         "feastDay": "July 11",
         "location": 0
+      }
+    ]
+  },
+  {
+    "id": "euphemianus-of-cyprus",
+    "name": "St. Euphemianus of Cyprus",
+    "feastDay": "November 14",
+    "title": "Venerable, Wonderworker",
+    "icon": "euphemianus-of-cyprus.jpg",
+    "bio": "One of the ascetics who came to Cyprus from Palestine in the 12th century and lived as hermits on the island.",
+    "locations": [
+      {
+        "label": "Ascetic life — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
       }
     ]
   },
@@ -12265,7 +12319,7 @@
     "id": "euthalia-of-sicily",
     "name": "St. Euthalia of Sicily",
     "feastDay": "March 2",
-    "title": "Virgin-martyr",
+    "title": "Virgin Martyr",
     "icon": "euthalia-of-sicily.jpg",
     "bio": "A young woman of Sicily who became a Christian with her mother. Her pagan brother, enraged at their conversion, put her to death.",
     "locations": [
@@ -12785,6 +12839,21 @@
     ]
   },
   {
+    "id": "faustus-gaius-eusebius-and-chaeremon-of-alexandria",
+    "name": "Sts. Faustus, Gaius, Eusebius and Chaeremon of Alexandria",
+    "feastDay": "October 4",
+    "title": "Martyrs",
+    "icon": "faustus-gaius-eusebius-and-chaeremon-of-alexandria.jpg",
+    "bio": "Four deacons of Alexandria, martyred for the faith in the 3rd century.",
+    "locations": [
+      {
+        "label": "Ministry — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
     "id": "febronia-of-nisibis",
     "name": "St. Febronia of Nisibis",
     "feastDay": "June 25",
@@ -13019,7 +13088,7 @@
     "feastDay": "September 17",
     "title": "Martyrs",
     "icon": "fifty-martyrs-of-palestine.jpg",
-    "bio": "Christians of Palestine who were sent to labour in the mines for their faith and, when they would not give it up, were burned alive.",
+    "bio": "Christians of Palestine who were burned alive for the faith.",
     "locations": [
       {
         "label": "Place of martyrdom — Palestine",
@@ -14712,6 +14781,22 @@
         "label": "Place of martyrdom — Kldekari fortress, Georgia",
         "lat": 41.7,
         "lng": 44.3
+      }
+    ]
+  },
+  {
+    "id": "golinduch-of-persia",
+    "name": "St. Golinduch of Persia",
+    "feastDay": "July 13",
+    "title": "Martyr",
+    "icon": "golinduch-of-persia.jpg",
+    "bio": "A Persian woman who became a Christian, taking the name Mary at baptism, and suffered for the faith in the 6th century.",
+    "locations": [
+      {
+        "label": "Homeland — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -19630,7 +19715,7 @@
     "feastDay": "December 21",
     "title": "Great Martyr",
     "icon": "juliana-of-nicomedia.jpg",
-    "bio": "A young Christian woman tortured and beheaded at Nicomedia after refusing to marry a pagan official and to renounce her faith.",
+    "bio": "A young Christian woman tortured and beheaded at Nicomedia after refusing to marry a pagan official and to renounce her faith. Five hundred men and 130 women were martyred with her.",
     "locations": [
       {
         "label": "Place of martyrdom — Nicomedia",
@@ -20860,7 +20945,7 @@
     "feastDay": "October 16",
     "title": "Martyr",
     "icon": "longinus-the-centurion.jpg",
-    "bio": "The centurion who stood at the Cross and confessed 'Truly this was the Son of God', later preaching Christ in his native Cappadocia, where he was beheaded.",
+    "bio": "The centurion who stood at the Cross and confessed 'Truly this was the Son of God', later preaching Christ in his native Cappadocia, where he was beheaded together with two soldiers.",
     "locations": [
       {
         "label": "Confession at the Cross — Golgotha, Jerusalem",
@@ -27580,6 +27665,22 @@
     ]
   },
   {
+    "id": "mirax-of-egypt",
+    "name": "St. Mirax of Egypt",
+    "feastDay": "December 11",
+    "title": "Martyr",
+    "icon": "mirax-of-egypt.jpg",
+    "bio": "An Egyptian Christian martyred in the 7th century.",
+    "locations": [
+      {
+        "label": "Homeland — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "mirian-of-georgia",
     "name": "St. Mirian III of Georgia",
     "feastDay": "October 1",
@@ -28202,7 +28303,7 @@
     "feastDay": "June 10",
     "title": "Martyr",
     "icon": "neaniscus-of-alexandria.jpg",
-    "bio": "A learned young Christian of Alexandria, betrayed by a servant girl to the governor. After tortures failed to make him deny Christ, he was beheaded.",
+    "bio": "A learned young Christian of Alexandria, martyred for the faith.",
     "locations": [
       {
         "label": "Place of martyrdom — Alexandria",
@@ -29797,6 +29898,21 @@
         "label": "Shrine — Nidaros (Trondheim)",
         "lat": 63.4269,
         "lng": 10.3969
+      }
+    ]
+  },
+  {
+    "id": "olbian-of-anaea-and-disciples",
+    "name": "St. Olbian of Anaea and His Disciples",
+    "feastDay": "May 29",
+    "title": "Hieromartyr and Martyrs",
+    "icon": "olbian-of-anaea-and-disciples.jpg",
+    "bio": "Bishop of Anaea in Asia Minor, martyred with his disciples in the persecution of Diocletian.",
+    "locations": [
+      {
+        "label": "Episcopal see — Anaea (Kadıkalesi), near Kuşadası",
+        "lat": 37.7914,
+        "lng": 27.2705
       }
     ]
   },
@@ -32354,7 +32470,7 @@
     "feastDay": "February 26",
     "title": "Equal-to-the-Apostles",
     "icon": "photini-the-samaritan.jpg",
-    "bio": "The Samaritan woman who met Christ at Jacob's Well, was converted, and became a fervent evangelist, later martyred in Rome under Nero.",
+    "bio": "The Samaritan woman who met Christ at Jacob's Well, was converted, and became a fervent evangelist, later martyred in Rome under Nero with her sisters Phota and Photis and others.",
     "locations": [
       {
         "label": "Meeting with Christ — Sychar, Samaria",
@@ -32430,7 +32546,7 @@
     "feastDay": "June 30",
     "title": "Apostle of the Seventy",
     "icon": "apostle-phygellus.jpg",
-    "bio": "Named among the Seventy Apostles. An old synaxarion records that he followed the teaching of Simon Magus and became bishop of Ephesus.",
+    "bio": "Named among the Seventy Apostles and remembered as bishop of Ephesus.",
     "locations": [
       {
         "label": "Bishop — Ephesus",
@@ -33776,7 +33892,7 @@
     "feastDay": "November 18",
     "title": "Deacon and Martyr",
     "icon": "romanus-of-caesarea.jpg",
-    "bio": "A deacon of Caesarea in Palestine who, during the persecution of Diocletian, went to Antioch and urged Christians who were about to sacrifice not to deny Christ. His tongue was cut out, yet he went on speaking and praising God, and he was strangled in prison in 303.",
+    "bio": "A deacon of Caesarea in Palestine who, during the persecution of Diocletian, went to Antioch and urged Christians who were about to sacrifice not to deny Christ. His tongue was cut out, yet he went on speaking and praising God, and he was strangled in prison in 303. A small child who confessed Christ at his trial was martyred with him.",
     "locations": [
       {
         "label": "Deacon — Caesarea Maritima",
@@ -34133,6 +34249,21 @@
         "lat": 32.4279,
         "lng": 53.688,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "salumptinus-of-jerusalem",
+    "name": "St. Salumptinus of Jerusalem",
+    "feastDay": "July 24",
+    "title": "Bishop",
+    "icon": "salumptinus-of-jerusalem.jpg",
+    "bio": "A bishop of Jerusalem. Nothing more is known of his life.",
+    "locations": [
+      {
+        "label": "Episcopal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
       }
     ]
   },
@@ -34592,6 +34723,21 @@
         "label": "Episcopal see — Milan",
         "lat": 45.4642,
         "lng": 9.19
+      }
+    ]
+  },
+  {
+    "id": "sennouphios-of-latomos",
+    "name": "St. Sennouphios of Latomos",
+    "feastDay": "March 25",
+    "title": "Venerable",
+    "icon": "sennouphios-of-latomos.jpg",
+    "bio": "A monk who, guided by a vision, came to the Latomos Monastery in Thessaloniki, where a hidden image of Christ was revealed to him.",
+    "locations": [
+      {
+        "label": "Latomos Monastery (Hosios David), Thessaloniki",
+        "lat": 40.6407,
+        "lng": 22.9537
       }
     ]
   },
@@ -35822,6 +35968,21 @@
         "label": "Episcopal see — Colophon",
         "lat": 38.1078,
         "lng": 27.1408
+      }
+    ]
+  },
+  {
+    "id": "sozomen-of-karpasia",
+    "name": "St. Sozomen of Karpasia",
+    "feastDay": "November 20",
+    "title": "Wonderworker",
+    "icon": "sozomen-of-karpasia.jpg",
+    "bio": "A wonderworker from Karpasia in Cyprus.",
+    "locations": [
+      {
+        "label": "Homeland — Karpasia (Agios Philon), Cyprus",
+        "lat": 35.6202,
+        "lng": 34.3786
       }
     ]
   },
@@ -39510,7 +39671,7 @@
     "feastDay": "June 18",
     "title": "Martyrs",
     "icon": "two-martyrs-of-cyprus.jpg",
-    "bio": "Two Christians of Cyprus who were martyred after their feet were burned. Their names are not recorded.",
+    "bio": "Two Christians martyred in Cyprus. Their names are not recorded.",
     "locations": [
       {
         "label": "Place of martyrdom — Cyprus",
@@ -39541,12 +39702,28 @@
     "feastDay": "January 26",
     "title": "Martyrs",
     "icon": "two-martyrs-of-phrygia.jpg",
-    "bio": "Two Christians who were tortured and beaten to death for the faith in Phrygia. Their names are not recorded.",
+    "bio": "Two Christians martyred for the faith in Phrygia. Their names are not recorded.",
     "locations": [
       {
         "label": "Place of martyrdom — Phrygia",
         "lat": 38.9,
         "lng": 30.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "two-martyrs-of-thrace",
+    "name": "The Two Martyrs of Thrace",
+    "feastDay": "October 25",
+    "title": "Martyrs",
+    "icon": "two-martyrs-of-thrace.jpg",
+    "bio": "Two Christians martyred in Thrace by being crushed between two large stones. Their names are not recorded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Thrace",
+        "lat": 41.7,
+        "lng": 26.3,
         "kind": "region"
       }
     ]
@@ -39904,6 +40081,28 @@
         "label": "Place of martyrdom — Camerino, Italy",
         "lat": 43.13576,
         "lng": 13.0683
+      }
+    ]
+  },
+  {
+    "id": "venantius-of-gaul",
+    "name": "St. Venantius of Gaul",
+    "feastDay": "May 30",
+    "title": "Venerable",
+    "icon": "venantius-of-gaul.jpg",
+    "bio": "Born in Gaul, he set out with St. Honoratus to visit the monasteries of the East and reposed in peace in Greece.",
+    "locations": [
+      {
+        "label": "Homeland — Gaul",
+        "lat": 46.6,
+        "lng": 2.4,
+        "kind": "region"
+      },
+      {
+        "label": "Repose — Greece",
+        "lat": 39,
+        "lng": 22,
+        "kind": "region"
       }
     ]
   },
