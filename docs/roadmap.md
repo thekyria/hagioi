@@ -451,6 +451,14 @@ The next 252 rows by the length of the saint.gr life.
   - 3686 (Zebinas and companions): saint.gr names no place.
   - 2235 (Theodosius of Orov): the place is only hinted at in the name.
 
+### Full pass over "same name, other date", chunk 3 of 5
+
+The next 252 rows by the length of the saint.gr life (short lives now).
+
+- **Result:** 103 rows linked (most of them to new entries), 149 checked and not added. 92 new entries (2,767 in all). Most of the rows not added name no place in saint.gr.
+- **Checks before merging:** every new bio was compared with its second source and about 15 of the 92 were trimmed; a random sample of 20 then showed no further problem.
+- **Weak points:** a few places rest on a reading of the sources (the see of Panedus is uncertain even on saint.gr; Basil and Gregory the Wonderworkers are placed at the Augaron monastery, which only saint.gr names).
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.
