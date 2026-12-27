@@ -419,7 +419,10 @@ Done so far:
   - Result: 193 are now mapped, and 3 related rows that weren't `null` (76, 1039, 3663) were linked with them. 170 saints were added. 19 rows went to saints already in hagioi.
   - 69 stay `null`: no place in the sources, a place only one source gives, sources that disagree on it, a place that can't be located, or a row that isn't a saint (Theophany 1083, the Sunday of the Paralytic 505).
   - Dates, centuries and places that only one source gives, or that the sources disagree on, were left out of the new bios. Some bios written in earlier parts of this pass were trimmed for the same reason.
-  - Not done: the regenerated backlog marks 13 more rows "same date+name". These are matcher guesses against the new saints and haven't been checked, except 3663 (now linked). At least one may be a companion (1877, James of Brylev).
+  - Follow-up, the 13 "same date+name" rows: none are left.
+    - Added: Gregory the Recluse of the Kiev Caves, Gregory, bishop of Moesia (region marker at 43.7, 24.5), Alexander of Pydna, James of Brylev, Michael and Thomas of Solvychegodsk (saint.gr marks their existence or details as not cross-checked; Wikipedia's July 3 page lists them) and Constantine of Kappa.
+    - Linked: John Theristes (2510's saint, with February 23 as a second date; both sources name Stylos, so the Calabria region marker became Stilo), Sebastian the duke to Photini (now named in the bio), Sophronius the Recluse and Joseph of Volokolamsk (saint.gr's "en Velon": its Kassian page calls that Joseph the abbot of Volokolamsk).
+    - `null`: Paul and Simon (1194) and Theodota (660), with no place in either source, and John of Patalaria (2201), whose monastery we couldn't locate.
 
 ## Audit of the original entries
 

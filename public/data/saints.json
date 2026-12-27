@@ -1710,6 +1710,21 @@
     ]
   },
   {
+    "id": "alexander-of-pydna",
+    "name": "St. Alexander of Pydna",
+    "feastDay": "March 14",
+    "title": "Martyr",
+    "icon": "alexander-of-pydna.jpg",
+    "bio": "A martyr who was beheaded at Pydna in Macedonia for confessing Christ.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Pydna",
+        "lat": 40.3975,
+        "lng": 22.6168
+      }
+    ]
+  },
+  {
     "id": "alexander-of-svir",
     "name": "St. Alexander of Svir",
     "feastDay": "August 30",
@@ -8455,6 +8470,21 @@
         "label": "Place of martyrdom — Rhodes",
         "lat": 36.4349,
         "lng": 28.2176
+      }
+    ]
+  },
+  {
+    "id": "constantine-of-kappa",
+    "name": "St. Constantine of Kappa",
+    "feastDay": "August 18",
+    "title": "New Martyr",
+    "icon": "constantine-of-kappa.jpg",
+    "bio": "Born a Muslim, he was baptised at the age of twenty by a monk of the monastery of St. Nicholas at Kappa in Thessaly and was martyred in 1610.",
+    "locations": [
+      {
+        "label": "Baptism and martyrdom — Kappa, Karditsa",
+        "lat": 39.4152,
+        "lng": 21.7546
       }
     ]
   },
@@ -16404,6 +16434,21 @@
     ]
   },
   {
+    "id": "gregory-the-recluse-of-the-kiev-caves",
+    "name": "St. Gregory the Recluse of the Kiev Caves",
+    "feastDay": "January 8",
+    "title": "Venerable",
+    "icon": "gregory-the-recluse-of-the-kiev-caves.jpg",
+    "bio": "A recluse of the Kiev Caves Lavra in the 14th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "gregory-the-theologian",
     "name": "St. Gregory the Theologian",
     "feastDay": "January 25",
@@ -16481,6 +16526,22 @@
         "label": "Ministry — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "gregory-of-moesia",
+    "name": "St. Gregory, Bishop of Moesia",
+    "feastDay": "January 8",
+    "title": "Bishop",
+    "icon": "gregory-of-moesia.jpg",
+    "bio": "A bishop of Moesia who died in 1012.",
+    "locations": [
+      {
+        "label": "Episcopal see — Moesia",
+        "lat": 43.7,
+        "lng": 24.5,
+        "kind": "region"
       }
     ]
   },
@@ -18882,6 +18943,21 @@
     ]
   },
   {
+    "id": "james-of-brylev",
+    "name": "St. James of Brylev",
+    "feastDay": "April 11",
+    "title": "Venerable",
+    "icon": "james-of-brylev.jpg",
+    "bio": "A fellow ascetic of St. James of Zhelezny Borok in the 15th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Zhelezny Borok Monastery, near Buy",
+        "lat": 58.45,
+        "lng": 41.5
+      }
+    ]
+  },
+  {
     "id": "james-of-hamatoura",
     "name": "St. James of Hamatoura",
     "feastDay": "October 13",
@@ -20625,10 +20701,15 @@
     "bio": "A monk in Calabria, called Theristes, \"the Harvester\".",
     "locations": [
       {
-        "label": "Monastic life — Calabria",
-        "lat": 39,
-        "lng": 16.5,
-        "kind": "region"
+        "label": "Monastic life — Stilo, Calabria",
+        "lat": 38.4766,
+        "lng": 16.4673
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "February 23"
       }
     ]
   },
@@ -29212,6 +29293,21 @@
     ]
   },
   {
+    "id": "michael-and-thomas-of-solvychegodsk",
+    "name": "Sts. Michael and Thomas of Solvychegodsk",
+    "feastDay": "July 3",
+    "title": "Fools-for-Christ",
+    "icon": "michael-and-thomas-of-solvychegodsk.jpg",
+    "bio": "Two Russian fools-for-Christ of Solvychegodsk.",
+    "locations": [
+      {
+        "label": "Life — Solvychegodsk",
+        "lat": 61.3313,
+        "lng": 46.9189
+      }
+    ]
+  },
+  {
     "id": "michael-choniates",
     "name": "St. Michael Choniates",
     "feastDay": "July 4",
@@ -34745,7 +34841,7 @@
     "feastDay": "February 26",
     "title": "Equal-to-the-Apostles",
     "icon": "photini-the-samaritan.jpg",
-    "bio": "The Samaritan woman who met Christ at Jacob's Well, was converted, and became a fervent evangelist, later martyred in Rome under Nero with her sisters Phota and Photis and others.",
+    "bio": "The Samaritan woman who met Christ at Jacob's Well, was converted, and became a fervent evangelist, later martyred in Rome under Nero with her sisters Phota and Photis, the duke Sebastian and others.",
     "locations": [
       {
         "label": "Meeting with Christ — Sychar, Samaria",
