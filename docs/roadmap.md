@@ -461,6 +461,15 @@ The next 252 rows by the length of the saint.gr life (short lives now).
 - **Checks before merging:** every new bio was compared with its second source and about 15 of the 92 were trimmed; a random sample of 20 then showed no further problem.
 - **Weak points:** a few places rest on a reading of the sources (the see of Panedus is uncertain even on saint.gr; Basil and Gregory the Wonderworkers are placed at the Augaron monastery, which only saint.gr names).
 
+### Full pass over "same name, other date", chunk 4 of 5
+
+The next 252 rows (saint.gr lives of a line or two).
+
+- **Result:** 110 rows linked, 142 checked and not added. 86 new entries. One earlier duplicate was also merged (Peter of Galatia is Peter the Hesychast), so the total is 2,852. Rows not added mostly name no place in saint.gr, or have no second source.
+- **Checks before merging:** every new bio was compared with saint.gr and about a dozen were trimmed; two entries were dropped (no agreed place); a random sample of 20 then showed no further problem.
+- **Duplicates:** the checks by name pattern missed two (Paphnutius of Jerusalem, caught before commit; Peter of Galatia, from an earlier chunk). A sweep of everything added in chunks 1-4 by shared name, date and place found them; it cannot find a duplicate filed under a quite different name.
+- **To check:** `acacius-of-melitene` (April 18, 5th century) has March 31 as a second date, which may belong to Acacius the Confessor (251), a different person.
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.
