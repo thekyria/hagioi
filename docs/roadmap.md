@@ -425,6 +425,19 @@ Done so far:
     - `null`: Paul and Simon (1194) and Theodota (660), with no place in either source, and John of Patalaria (2201), whose monastery we couldn't locate.
   - Follow-up, the new bios re-read against saint.gr and a second source: two dates that only one source supports were trimmed (Elias, Probus and Ares; Macarius the Deacon of the Kiev Caves). Pachomius (Kedrov) keeps 1937 (saint.gr and an archive record), although Wikipedia's May 15 list says 1938.
 
+### Full pass over "same name, other date", chunk 1 of 5
+
+The 252 rows with the longest saint.gr lives, out of 1,260.
+
+- **Result:** 188 rows linked, 55 checked and not added, 9 left open. 172 new entries (2,518 in all).
+- **Sample before merging:** 25 new entries re-read against both sources; 2 had a detail that only one source gives (8%). Both were trimmed. A search for years that are not in both sources, and a second look at story details, led to further trims. Other single-source details probably remain at a similar rate among the entries not sampled.
+- **Not added:** synaxes and Sunday commemorations, rows with no place in saint.gr, and rows with no second source.
+- **Left open:**
+  - 3823 (Emperor Paul I of Russia): saint.gr lists him as a saint, but no other source found calls him one.
+  - 3882 (Nestor and Tribimius): possibly the same Nestor as `nestor-of-magydos`; the sources differ on his rank and death.
+  - 2883 (Porphyrius the mime, November 4): saint.gr and Wikipedia disagree on the place and the reign.
+  - 3860, 2219, 2314, 4324, 4364, 4119: conflicting or unclear sources.
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.
