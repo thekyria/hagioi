@@ -1,5 +1,36 @@
 [
   {
+    "id": "martyrs-of-africa-under-huneric",
+    "name": "The 362 Martyrs of Africa",
+    "feastDay": "December 7",
+    "title": "Martyrs",
+    "icon": "martyrs-of-africa-under-huneric.jpg",
+    "bio": "Three hundred lay people and sixty-two clergy put to death in North Africa in the late 5th century, in the reign of Zeno, under the persecution of the Vandal ruler Huneric. Sixty of the clergy had their tongues cut out.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "prophet-aaron",
+    "name": "Holy Prophet Aaron",
+    "feastDay": "March 12",
+    "title": "Prophet",
+    "icon": "prophet-aaron.jpg",
+    "bio": "Elder brother of the prophet Moses, of the tribe of Levi, and the first high priest of Israel. He stood beside Moses during the Exodus from Egypt, died before Israel entered the Promised Land and was buried on Mount Hor, near Petra.",
+    "locations": [
+      {
+        "label": "Burial — Mount Hor (Jabal Harun), near Petra",
+        "lat": 30.3168,
+        "lng": 35.4067
+      }
+    ]
+  },
+  {
     "id": "abban-of-abingdon",
     "name": "St. Abbán of Abingdon",
     "feastDay": "May 13",
@@ -11,6 +42,44 @@
         "label": "Mission — Abingdon",
         "lat": 51.6708,
         "lng": -1.2828
+      }
+    ]
+  },
+  {
+    "id": "abdas-and-abdiesus-of-persia",
+    "name": "Sts. Abdas and Abdiesus of Persia",
+    "feastDay": "May 16",
+    "title": "Hieromartyrs",
+    "icon": "abdas-and-abdiesus-of-persia.jpg",
+    "bio": "Two bishops in Persia, Abdas and Abdiesus, martyred under King Shapur II together with 38 other Christians, among them priests, deacons, monks and virgins.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "abdas-and-benjamin-of-persia",
+    "name": "Sts. Abdas and Benjamin of Persia",
+    "feastDay": "March 31",
+    "otherFeasts": [
+      {
+        "label": "Commemoration of St. Abdas",
+        "feastDay": "September 5"
+      }
+    ],
+    "title": "Hieromartyr and Martyr",
+    "icon": "abdas-and-benjamin-of-persia.jpg",
+    "bio": "Abdas, a bishop in Persia, and the deacon Benjamin were put to death with many other Christians in the persecution of the Persian king Yazdegerd I in the early 5th century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -642,6 +711,21 @@
         "label": "Episcopal see and monastery — Ferns, Ireland",
         "lat": 52.5898,
         "lng": -6.4953
+      }
+    ]
+  },
+  {
+    "id": "aeros-of-jerusalem",
+    "name": "St. Aeros of Jerusalem",
+    "feastDay": "December 8",
+    "title": "Archbishop",
+    "icon": "aeros-of-jerusalem.jpg",
+    "bio": "An archbishop of the Church of Jerusalem, remembered in its ancient calendar. Nothing more is known of his life.",
+    "locations": [
+      {
+        "label": "Episcopal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
       }
     ]
   },
@@ -1922,6 +2006,38 @@
     ]
   },
   {
+    "id": "ammon-and-alexander-of-cyprus",
+    "name": "Sts. Ammon and Alexander of Cyprus",
+    "feastDay": "February 9",
+    "title": "Martyrs",
+    "icon": "ammon-and-alexander-of-cyprus.jpg",
+    "bio": "Martyrs of Cyprus, put to death for Christ on the island, probably under Decius (249–251).",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "ammonas-of-egypt",
+    "name": "St. Ammonas of Egypt",
+    "feastDay": "January 26",
+    "title": "Venerable",
+    "icon": "ammonas-of-egypt.jpg",
+    "bio": "A 4th-century Egyptian monk, disciple of St. Anthony the Great, who succeeded him as a guide of monks.",
+    "locations": [
+      {
+        "label": "Monastic life — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "prophet-amos",
     "name": "Holy Prophet Amos",
     "feastDay": "June 15",
@@ -2842,6 +2958,22 @@
         "label": "See of Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ]
+  },
+  {
+    "id": "aninas-of-mesopotamia",
+    "name": "St. Aninas of Mesopotamia",
+    "feastDay": "March 16",
+    "title": "Venerable, Wonderworker",
+    "icon": "aninas-of-mesopotamia.jpg",
+    "bio": "Orphaned at fifteen, he withdrew to the desert of Mesopotamia, where he lived as an ascetic and wonderworker.",
+    "locations": [
+      {
+        "label": "Ascetic life — Mesopotamia",
+        "lat": 34.5,
+        "lng": 43,
+        "kind": "region"
       }
     ]
   },
@@ -4276,6 +4408,21 @@
     ]
   },
   {
+    "id": "asenetha-of-goritsy",
+    "name": "St. Asenetha of Goritsy",
+    "feastDay": "April 19",
+    "title": "Fool-for-Christ",
+    "icon": "asenetha-of-goritsy.jpg",
+    "bio": "A Russian fool-for-Christ of Goritsy, who died in 1892.",
+    "locations": [
+      {
+        "label": "Goritsy, Vologda region",
+        "lat": 59.8643,
+        "lng": 38.2595
+      }
+    ]
+  },
+  {
     "id": "ashot-kuropalates",
     "name": "St. Ashot Kuropalates",
     "feastDay": "January 27",
@@ -4669,6 +4816,22 @@
     ]
   },
   {
+    "id": "audatus-of-phrygia",
+    "name": "St. Audatus of Phrygia",
+    "feastDay": "February 7",
+    "title": "Martyr",
+    "icon": "audatus-of-phrygia.jpg",
+    "bio": "A martyr of the 4th century in Phrygia. Nothing more is known of his life.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Phrygia",
+        "lat": 38.9,
+        "lng": 30.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "augustine-of-canterbury",
     "name": "St. Augustine of Canterbury",
     "feastDay": "May 26",
@@ -4709,6 +4872,21 @@
     ]
   },
   {
+    "id": "austregisilus-of-bourges",
+    "name": "St. Austregisilus of Bourges",
+    "feastDay": "May 20",
+    "title": "Bishop",
+    "icon": "austregisilus-of-bourges.jpg",
+    "bio": "Born in Bourges, he became its bishop in 612 and died in peace in 624.",
+    "locations": [
+      {
+        "label": "Birthplace and episcopal see — Bourges",
+        "lat": 47.0812,
+        "lng": 2.3991
+      }
+    ]
+  },
+  {
     "id": "austremonius-of-clermont",
     "name": "St. Austremonius of Clermont",
     "feastDay": "November 1",
@@ -4725,6 +4903,22 @@
         "label": "Shrine — Issoire",
         "lat": 45.5442,
         "lng": 3.2492
+      }
+    ]
+  },
+  {
+    "id": "autonomus-of-italy",
+    "name": "St. Autonomus",
+    "feastDay": "September 12",
+    "title": "Hieromartyr",
+    "icon": "autonomus-of-italy.jpg",
+    "bio": "A bishop in Italy who left his see in the persecution of Diocletian and went to Asia Minor, where he preached the Gospel and brought many to Christ. He was martyred there.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Bithynia",
+        "lat": 40.4,
+        "lng": 30,
+        "kind": "region"
       }
     ]
   },
@@ -4816,6 +5010,38 @@
     ]
   },
   {
+    "id": "azat-the-eunuch",
+    "name": "St. Azat the Eunuch",
+    "feastDay": "April 17",
+    "title": "Martyr",
+    "icon": "azat-the-eunuch.jpg",
+    "bio": "A eunuch of the Persian king Shapur II, much loved by him, who confessed Christ and was put to death with many other Christians. The king so regretted his death that he halted the persecution.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "azes-of-isauria",
+    "name": "St. Azes of Isauria",
+    "feastDay": "November 19",
+    "title": "Martyr, Wonderworker",
+    "icon": "azes-of-isauria.jpg",
+    "bio": "A soldier from Isauria who left the army to live in the desert, where he worked many miracles. Arrested under Diocletian, he brought many of the soldiers sent for him to Christ and was beheaded.",
+    "locations": [
+      {
+        "label": "Homeland — Isauria",
+        "lat": 37.1,
+        "lng": 32.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "babylas-of-antioch",
     "name": "St. Babylas of Antioch",
     "feastDay": "September 4",
@@ -4857,6 +5083,22 @@
         "label": "Mission and martyrdom — Sicily",
         "lat": 37.5,
         "lng": 14,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "badimus-of-persia",
+    "name": "St. Badimus of Persia",
+    "feastDay": "April 9",
+    "title": "Venerable Martyr",
+    "icon": "badimus-of-persia.jpg",
+    "bio": "A Persian noble who gave up his wealth, became a priest and gathered seven disciples. Under King Shapur II he was imprisoned with them for refusing to deny Christ, and all were beheaded around 376.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
         "kind": "region"
       }
     ]
@@ -5645,6 +5887,21 @@
     ]
   },
   {
+    "id": "batas-of-nisibis",
+    "name": "St. Batas the Persian",
+    "feastDay": "May 1",
+    "title": "Venerable Hieromartyr",
+    "icon": "batas-of-nisibis.jpg",
+    "bio": "A Persian who left his family at thirty to become a monk. In the persecution of the 4th century he stayed in his monastery when the other monks fled, was arrested and brought before the governor of Nisibis, and was tortured and beheaded for refusing to worship the sun.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nisibis (Nusaybin)",
+        "lat": 37.0764,
+        "lng": 41.2186
+      }
+    ]
+  },
+  {
     "id": "bathild-of-chelles",
     "name": "St. Bathild of Chelles",
     "feastDay": "January 30",
@@ -6049,6 +6306,22 @@
     ]
   },
   {
+    "id": "bodfan-of-wales",
+    "name": "St. Bodfan",
+    "feastDay": "June 2",
+    "title": "Venerable",
+    "icon": "bodfan-of-wales.jpg",
+    "bio": "A 7th-century monk from Wales who died in peace.",
+    "locations": [
+      {
+        "label": "Life — Wales",
+        "lat": 52.4,
+        "lng": -3.7,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "boisil-of-melrose",
     "name": "St. Boisil of Melrose",
     "feastDay": "July 7",
@@ -6403,6 +6676,21 @@
         "label": "Monastery — Llancarfan",
         "lat": 51.4167,
         "lng": -3.3667
+      }
+    ]
+  },
+  {
+    "id": "caerellius-publius-gaius-and-serapion",
+    "name": "Sts. Caerellius, Publius, Gaius and Serapion",
+    "feastDay": "February 28",
+    "title": "Martyrs",
+    "icon": "caerellius-publius-gaius-and-serapion.jpg",
+    "bio": "Martyrs of Alexandria.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
       }
     ]
   },
@@ -7191,6 +7479,21 @@
     ]
   },
   {
+    "id": "clateus-of-brescia",
+    "name": "St. Clateus of Brescia",
+    "feastDay": "June 4",
+    "title": "Hieromartyr",
+    "icon": "clateus-of-brescia.jpg",
+    "bio": "One of the first bishops of Brescia in Lombardy, martyred under Nero.",
+    "locations": [
+      {
+        "label": "Episcopal see — Brescia",
+        "lat": 45.5416,
+        "lng": 10.2118
+      }
+    ]
+  },
+  {
     "id": "claudius-asterius-neon-and-neonilla",
     "name": "Sts. Claudius, Asterius, Neon and Neonilla",
     "feastDay": "October 30",
@@ -7851,6 +8154,21 @@
     ]
   },
   {
+    "id": "crescentian-of-saldo",
+    "name": "St. Crescentian",
+    "feastDay": "June 1",
+    "title": "Martyr",
+    "icon": "crescentian-of-saldo.jpg",
+    "bio": "A soldier martyred under Diocletian in 287 at Saldo, near Città di Castello in Italy.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Saldo, near Città di Castello",
+        "lat": 43.4574,
+        "lng": 12.2403
+      }
+    ]
+  },
+  {
     "id": "ten-martyrs-of-crete",
     "name": "The Ten Martyrs of Crete",
     "feastDay": "December 23",
@@ -7866,6 +8184,22 @@
     ]
   },
   {
+    "id": "cronan-disciple-of-kevin",
+    "name": "St. Cronan, disciple of St. Kevin",
+    "feastDay": "June 3",
+    "title": "Venerable",
+    "icon": "cronan-disciple-of-kevin.jpg",
+    "bio": "An Irish monk among the disciples of St. Kevin, who died in 617.",
+    "locations": [
+      {
+        "label": "Monastic life — Ireland",
+        "lat": 53.4129,
+        "lng": -8.2439,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "cronides-leontius-and-serapion",
     "name": "Sts. Cronides, Leontius and Serapion",
     "feastDay": "September 13",
@@ -7877,6 +8211,21 @@
         "label": "Place of martyrdom — Alexandria",
         "lat": 31.2001,
         "lng": 29.9187
+      }
+    ]
+  },
+  {
+    "id": "cumein-of-iona",
+    "name": "St. Cumein of Iona",
+    "feastDay": "February 24",
+    "title": "Abbot",
+    "icon": "cumein-of-iona.jpg",
+    "bio": "Abbot of the monastery of Iona; he died in 669.",
+    "locations": [
+      {
+        "label": "Abbot — Iona, Scotland",
+        "lat": 56.3286,
+        "lng": -6.3925
       }
     ]
   },
@@ -9036,6 +9385,21 @@
         "label": "Burial place — Saint-Denis",
         "lat": 48.9362,
         "lng": 2.3574
+      }
+    ]
+  },
+  {
+    "id": "derfel-of-llandderfel",
+    "name": "St. Derfel (Tervillius)",
+    "feastDay": "April 6",
+    "title": "Venerable",
+    "icon": "derfel-of-llandderfel.jpg",
+    "bio": "A Welsh prince, son of King Joel II, who left the world to live as a hermit at Llandderfel in Gwynedd. He died in 660.",
+    "locations": [
+      {
+        "label": "Hermitage — Llandderfel, Gwynedd, Wales",
+        "lat": 52.9217,
+        "lng": -3.5174
       }
     ]
   },
@@ -10353,6 +10717,21 @@
         "label": "Place of martyrdom — Nicomedia (İzmit)",
         "lat": 40.767,
         "lng": 29.918
+      }
+    ]
+  },
+  {
+    "id": "eighty-clergy-martyred-off-dakibyza",
+    "name": "The Eighty Clergy Martyred off Dakibyza",
+    "feastDay": "May 18",
+    "title": "Martyrs",
+    "icon": "eighty-clergy-martyred-off-dakibyza.jpg",
+    "bio": "Eighty Orthodox clergy who went to the Arian emperor Valens at Nicomedia to plead for the Orthodox faith. On his orders they were put on a ship that was set on fire at sea off Dakibyza.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — off Dakibyza (Gebze)",
+        "lat": 40.8007,
+        "lng": 29.4318
       }
     ]
   },
@@ -11883,6 +12262,22 @@
     ]
   },
   {
+    "id": "euthalia-of-sicily",
+    "name": "St. Euthalia of Sicily",
+    "feastDay": "March 2",
+    "title": "Virgin-martyr",
+    "icon": "euthalia-of-sicily.jpg",
+    "bio": "A young woman of Sicily who became a Christian with her mother. Her pagan brother, enraged at their conversion, put her to death.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Sicily",
+        "lat": 37.5,
+        "lng": 14,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "euthymios-of-mount-athos-neomartyr",
     "name": "St. Euthymios of Mount Athos, New Martyr",
     "feastDay": "March 22",
@@ -12375,6 +12770,21 @@
     ]
   },
   {
+    "id": "faustus-abibus-and-companions-of-alexandria",
+    "name": "Sts. Faustus, Abibus and Companions of Alexandria",
+    "feastDay": "September 6",
+    "title": "Martyrs",
+    "icon": "faustus-abibus-and-companions-of-alexandria.jpg",
+    "bio": "Christians of Alexandria beheaded in the persecution of Decius around 250: the priest Faustus, the deacon Abibus, Calodote, the senator Sarapabon and others with them.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
     "id": "febronia-of-nisibis",
     "name": "St. Febronia of Nisibis",
     "feastDay": "June 25",
@@ -12477,6 +12887,22 @@
     ]
   },
   {
+    "id": "felix-and-gennadius-of-africa",
+    "name": "Sts. Felix and Gennadius",
+    "feastDay": "May 16",
+    "title": "Martyrs",
+    "icon": "felix-and-gennadius-of-africa.jpg",
+    "bio": "Martyrs of Roman Africa.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "felix-and-regula",
     "name": "Sts. Felix and Regula",
     "feastDay": "September 11",
@@ -12568,6 +12994,38 @@
         "label": "Abbacy — Isle-Aumont, near Troyes",
         "lat": 48.2129,
         "lng": 4.1243
+      }
+    ]
+  },
+  {
+    "id": "fifteen-thousand-martyrs-of-pisidia",
+    "name": "The Fifteen Thousand Martyrs of Pisidia",
+    "feastDay": "July 16",
+    "title": "Martyrs",
+    "icon": "fifteen-thousand-martyrs-of-pisidia.jpg",
+    "bio": "A great number of Christians of Pisidia put to death by the sword.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Pisidia",
+        "lat": 37.8,
+        "lng": 30.8,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "fifty-martyrs-of-palestine",
+    "name": "The Fifty Martyrs of Palestine",
+    "feastDay": "September 17",
+    "title": "Martyrs",
+    "icon": "fifty-martyrs-of-palestine.jpg",
+    "bio": "Christians of Palestine who were sent to labour in the mines for their faith and, when they would not give it up, were burned alive.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Palestine",
+        "lat": 31.5,
+        "lng": 34.9,
+        "kind": "region"
       }
     ]
   },
@@ -12748,6 +13206,21 @@
         "label": "'Robber Council' — Ephesus",
         "lat": 37.9407,
         "lng": 27.343
+      }
+    ]
+  },
+  {
+    "id": "flavius-augustus-and-augustine-of-nicomedia",
+    "name": "Sts. Flavius, Augustus and Augustine of Nicomedia",
+    "feastDay": "May 7",
+    "title": "Hieromartyr and Martyrs",
+    "icon": "flavius-augustus-and-augustine-of-nicomedia.jpg",
+    "bio": "Flavius, bishop of Nicomedia, was martyred under Diocletian together with the brothers Augustus and Augustine.",
+    "locations": [
+      {
+        "label": "Episcopal see — Nicomedia",
+        "lat": 40.7654,
+        "lng": 29.9408
       }
     ]
   },
@@ -14192,6 +14665,22 @@
     ]
   },
   {
+    "id": "gobdelas-dadas-and-casdoe",
+    "name": "Sts. Gobdelas, Dadas and Casdoe",
+    "feastDay": "September 29",
+    "title": "Martyrs",
+    "icon": "gobdelas-dadas-and-casdoe.jpg",
+    "bio": "Gobdelas, a son of the Persian king Shapur II, was brought to Christ by Dadas, an officer of his father. Both were tortured and put to death, as was his sister Casdoe, whom Gobdelas brought to the faith.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "gobnait-of-ballyvourney",
     "name": "St. Gobnait of Ballyvourney",
     "feastDay": "February 11",
@@ -15026,6 +15515,21 @@
     ]
   },
   {
+    "id": "hannah-mother-of-samuel",
+    "name": "St. Hannah, Mother of the Prophet Samuel",
+    "feastDay": "December 9",
+    "title": "Righteous",
+    "icon": "hannah-mother-of-samuel.jpg",
+    "bio": "Wife of Elkanah, she was long childless and prayed with tears at the house of the Lord in Shiloh. God gave her a son, Samuel, whom she brought to the priest Eli at Shiloh and dedicated to the Lord, singing her hymn of thanksgiving.",
+    "locations": [
+      {
+        "label": "Dedication of Samuel — Shiloh",
+        "lat": 32.0556,
+        "lng": 35.2897
+      }
+    ]
+  },
+  {
     "id": "helen-of-anjou",
     "name": "St. Helen of Anjou, Queen of Serbia",
     "feastDay": "October 30",
@@ -15485,6 +15989,21 @@
     "locations": [
       {
         "label": "Ministry — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
+    "id": "hezekiah-king-of-judah",
+    "name": "St. Hezekiah, King of Judah",
+    "feastDay": "August 28",
+    "title": "Righteous",
+    "icon": "hezekiah-king-of-judah.jpg",
+    "bio": "King of Judah in the time of the prophets Isaiah and Micah. He cast out idolatry, fortified Jerusalem, withstood the Assyrian king Sennacherib and was buried in Jerusalem among the tombs of the sons of David.",
+    "locations": [
+      {
+        "label": "Reign and burial — Jerusalem",
         "lat": 31.7683,
         "lng": 35.2137
       }
@@ -15973,6 +16492,37 @@
         "lat": 50.0267,
         "lng": 5.3744,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "huldah-the-prophetess",
+    "name": "St. Huldah the Prophetess",
+    "feastDay": "April 10",
+    "title": "Prophetess",
+    "icon": "huldah-the-prophetess.jpg",
+    "bio": "A prophetess of the Old Testament who lived in Jerusalem in the days of King Josiah. When the book of the Law was found in the Temple, the king sent his men to her, and she foretold the judgment that would come on Judah.",
+    "locations": [
+      {
+        "label": "Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
+    "id": "hundred-fifty-three-martyrs-of-thrace",
+    "name": "The Hundred and Fifty-Three Martyrs of Thrace",
+    "feastDay": "July 27",
+    "title": "Martyrs",
+    "icon": "hundred-fifty-three-martyrs-of-thrace.jpg",
+    "bio": "Christians of Thrace who were drowned in the sea for the faith. Their number recalls the 153 fish of the miraculous catch in the Gospel of John.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Thrace",
+        "lat": 41.7,
+        "lng": 26.3,
+        "kind": "region"
       }
     ]
   },
@@ -16790,6 +17340,28 @@
         "label": "Place of martyrdom — Apollonia, Albania",
         "lat": 40.7234,
         "lng": 19.4718
+      }
+    ]
+  },
+  {
+    "id": "ischyrion-of-egypt",
+    "name": "St. Ischyrion and those with him",
+    "feastDay": "June 1",
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "December 22"
+      }
+    ],
+    "title": "Martyrs",
+    "icon": "ischyrion-of-egypt.jpg",
+    "bio": "An Egyptian officer martyred in 250, under Decius, together with five of his soldiers, for confessing Christ.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -19558,6 +20130,21 @@
     ]
   },
   {
+    "id": "kournoutas-of-achera",
+    "name": "St. Kournoutas",
+    "feastDay": "September 12",
+    "title": "Venerable",
+    "icon": "kournoutas-of-achera.jpg",
+    "bio": "One of the saints who came to Cyprus from Palestine. He lived as a hermit at Achera, near Agrokipia, and many ruined churches on the island bear his name.",
+    "locations": [
+      {
+        "label": "Hermitage — Achera, near Agrokipia, Cyprus",
+        "lat": 35.045,
+        "lng": 33.1549
+      }
+    ]
+  },
+  {
     "id": "kuksha-of-odessa",
     "name": "St. Kuksha of Odessa",
     "feastDay": "December 11",
@@ -20118,6 +20705,21 @@
         "label": "Martyrdom — Corinth",
         "lat": 37.9061,
         "lng": 22.9088
+      }
+    ]
+  },
+  {
+    "id": "two-leontii-of-athos",
+    "name": "Sts. Leontius and Leontius of Mount Athos",
+    "feastDay": "October 26",
+    "title": "Venerable",
+    "icon": "two-leontii-of-athos.jpg",
+    "bio": "Two monks of Mount Athos named Leontius. Nothing more is known of their lives.",
+    "locations": [
+      {
+        "label": "Monastic life — Mount Athos",
+        "lat": 40.157,
+        "lng": 24.3266
       }
     ]
   },
@@ -21013,6 +21615,22 @@
     ]
   },
   {
+    "id": "maglorius-of-sark",
+    "name": "St. Maglorius of Sark",
+    "feastDay": "October 24",
+    "title": "Saint",
+    "icon": "maglorius-of-sark.jpg",
+    "bio": "A saint linked with the island of Sark in the Channel Islands, who died in 575.",
+    "locations": [
+      {
+        "label": "Life — Sark",
+        "lat": 49.43,
+        "lng": -2.36,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "maildulf-of-malmesbury",
     "name": "St. Maildulf of Malmesbury",
     "feastDay": "May 17",
@@ -21429,6 +22047,21 @@
         "label": "Ministry — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "marcius-and-marcia",
+    "name": "Sts. Marcius and Marcia",
+    "feastDay": "June 27",
+    "title": "Martyrs",
+    "icon": "marcius-and-marcia.jpg",
+    "bio": "Marcius confessed Christ before Perinius, the ruler of Iconium, and was flayed, burned and finally beheaded. Marcia was also put to death by the sword.",
+    "locations": [
+      {
+        "label": "Place of martyrdom of Marcius — Iconium (Konya)",
+        "lat": 37.8714,
+        "lng": 32.4846
       }
     ]
   },
@@ -25640,6 +26273,21 @@
     ]
   },
   {
+    "id": "matronian-and-anthony-of-melitene",
+    "name": "Sts. Matronian and Anthony of Melitene",
+    "feastDay": "November 7",
+    "title": "Martyrs",
+    "icon": "matronian-and-anthony-of-melitene.jpg",
+    "bio": "Brothers of the martyr Hieron, beheaded for Christ at Melitene.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Melitene (Malatya)",
+        "lat": 38.3554,
+        "lng": 38.3335
+      }
+    ]
+  },
+  {
     "id": "apostle-matthew",
     "name": "Apostle and Evangelist Matthew",
     "feastDay": "November 16",
@@ -25692,6 +26340,22 @@
         "label": "Martyrdom — Jerusalem",
         "lat": 31.7683,
         "lng": 35.2137
+      }
+    ]
+  },
+  {
+    "id": "maughold-of-man",
+    "name": "St. Maughold",
+    "feastDay": "April 25",
+    "title": "Bishop",
+    "icon": "maughold-of-man.jpg",
+    "bio": "An Irish robber converted by St. Patrick. After his baptism he left Ireland for the Isle of Man, where he became bishop and spread the faith. He died in peace.",
+    "locations": [
+      {
+        "label": "Bishop — Isle of Man",
+        "lat": 54.23,
+        "lng": -4.53,
+        "kind": "region"
       }
     ]
   },
@@ -26240,6 +26904,21 @@
     ]
   },
   {
+    "id": "meliton-of-beirut",
+    "name": "St. Meliton of Beirut",
+    "feastDay": "January 3",
+    "title": "Venerable",
+    "icon": "meliton-of-beirut.jpg",
+    "bio": "A monk from Berytus (Beirut) who died in peace in 537.",
+    "locations": [
+      {
+        "label": "Homeland — Berytus (Beirut)",
+        "lat": 33.8938,
+        "lng": 35.5018
+      }
+    ]
+  },
+  {
     "id": "mellitus-of-canterbury",
     "name": "St. Mellitus of Canterbury",
     "feastDay": "April 24",
@@ -26271,6 +26950,21 @@
         "label": "Episcopal see — Ephesus",
         "lat": 37.9411,
         "lng": 27.3419
+      }
+    ]
+  },
+  {
+    "id": "menander-of-hermopolis",
+    "name": "St. Menander of Hermopolis",
+    "feastDay": "March 31",
+    "title": "Martyr",
+    "icon": "menander-of-hermopolis.jpg",
+    "bio": "A martyr of Hermopolis in Egypt, dragged naked over sharp stones until he died, in the reign of Julian the Apostate (361–363).",
+    "locations": [
+      {
+        "label": "Hermopolis, Egypt",
+        "lat": 27.7815,
+        "lng": 30.8041
       }
     ]
   },
@@ -26870,6 +27564,22 @@
     ]
   },
   {
+    "id": "milus-of-persia",
+    "name": "St. Milus of Persia",
+    "feastDay": "November 10",
+    "title": "Hieromartyr, Wonderworker",
+    "icon": "milus-of-persia.jpg",
+    "bio": "A Persian who became a monk and then a bishop, preaching in Persia and working miracles. He was martyred in the 4th century together with two of his disciples.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "mirian-of-georgia",
     "name": "St. Mirian III of Georgia",
     "feastDay": "October 1",
@@ -27281,6 +27991,21 @@
     ]
   },
   {
+    "id": "moses-the-wonderworker-of-the-kiev-caves",
+    "name": "St. Moses the Wonderworker of the Kiev Caves",
+    "feastDay": "July 28",
+    "title": "Venerable, Wonderworker",
+    "icon": "moses-the-wonderworker-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra who wore chains and a heavy cross as part of his ascetic struggle. God gave him the gift of working miracles.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "mstislav-the-great",
     "name": "St. Mstislav the Great",
     "feastDay": "April 15",
@@ -27468,6 +28193,21 @@
         "label": "Cathedral founded — Curtea de Argeș",
         "lat": 45.1475,
         "lng": 24.6775
+      }
+    ]
+  },
+  {
+    "id": "neaniscus-of-alexandria",
+    "name": "St. Neaniscus the Wise",
+    "feastDay": "June 10",
+    "title": "Martyr",
+    "icon": "neaniscus-of-alexandria.jpg",
+    "bio": "A learned young Christian of Alexandria, betrayed by a servant girl to the governor. After tortures failed to make him deny Christ, he was beheaded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
       }
     ]
   },
@@ -27806,6 +28546,21 @@
         "label": "Place of martyrdom — Cathedral of St. Minas, Heraklion",
         "lat": 35.3376,
         "lng": 25.1309
+      }
+    ]
+  },
+  {
+    "id": "new-martyrs-of-butovo",
+    "name": "The New Martyrs of Butovo",
+    "feastDay": "May 12",
+    "title": "New Martyrs",
+    "icon": "new-martyrs-of-butovo.jpg",
+    "bio": "Bishops, clergy and lay people of the Russian Orthodox Church shot at the Butovo firing range near Moscow during the Soviet persecution, in their thousands.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Butovo firing range, near Moscow",
+        "lat": 55.5332,
+        "lng": 37.5957
       }
     ]
   },
@@ -28838,6 +29593,22 @@
     ]
   },
   {
+    "id": "ninnoc-of-brittany",
+    "name": "St. Ninnoc",
+    "feastDay": "June 4",
+    "title": "Venerable, Abbess",
+    "icon": "ninnoc-of-brittany.jpg",
+    "bio": "A 5th-century holy woman from Britain who followed St. Germanus of Auxerre to Brittany, where she became abbess of a monastery.",
+    "locations": [
+      {
+        "label": "Abbess — Brittany",
+        "lat": 48.1,
+        "lng": -2.8,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "nino",
     "name": "St. Nino, Equal-to-the-Apostles",
     "feastDay": "January 14",
@@ -29714,6 +30485,21 @@
         "label": "Episcopal see and martyrdom — Taormina, Sicily",
         "lat": 37.8516,
         "lng": 15.2853
+      }
+    ]
+  },
+  {
+    "id": "panegyrius-of-malounta",
+    "name": "St. Panegyrius of Malounta",
+    "feastDay": "May 15",
+    "title": "Venerable, Wonderworker",
+    "icon": "panegyrius-of-malounta.jpg",
+    "bio": "A wonderworker of Cyprus, honoured at Malounta near Nicosia, where he lived as an ascetic. No life of him survives.",
+    "locations": [
+      {
+        "label": "Hermitage — near Malounta, Cyprus",
+        "lat": 35.0355,
+        "lng": 33.1833
       }
     ]
   },
@@ -31639,6 +32425,37 @@
     ]
   },
   {
+    "id": "apostle-phygellus",
+    "name": "Apostle Phygellus",
+    "feastDay": "June 30",
+    "title": "Apostle of the Seventy",
+    "icon": "apostle-phygellus.jpg",
+    "bio": "Named among the Seventy Apostles. An old synaxarion records that he followed the teaching of Simon Magus and became bishop of Ephesus.",
+    "locations": [
+      {
+        "label": "Bishop — Ephesus",
+        "lat": 37.9411,
+        "lng": 27.3419
+      }
+    ]
+  },
+  {
+    "id": "piamun-of-egypt",
+    "name": "St. Piamun of Egypt",
+    "feastDay": "March 3",
+    "title": "Venerable",
+    "icon": "piamun-of-egypt.jpg",
+    "bio": "A 4th-century virgin of Egypt who lived a life of prayer with her mother and died in peace.",
+    "locations": [
+      {
+        "label": "Life — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "pierius-of-antioch",
     "name": "St. Pierius of Antioch",
     "feastDay": "June 27",
@@ -31765,6 +32582,21 @@
     ]
   },
   {
+    "id": "plantinus-irene-and-marina-of-raithu",
+    "name": "Sts. Plantinus, Irene and Marina of Raithu",
+    "feastDay": "October 21",
+    "title": "Saints",
+    "icon": "plantinus-irene-and-marina-of-raithu.jpg",
+    "bio": "Saints of Raithu, on the Sinai coast of the Red Sea, remembered together. Nothing else is known of their lives.",
+    "locations": [
+      {
+        "label": "Raithu (El Tor)",
+        "lat": 28.2414,
+        "lng": 33.6222
+      }
+    ]
+  },
+  {
     "id": "plato-of-ancyra",
     "name": "St. Plato of Ancyra",
     "feastDay": "November 18",
@@ -31872,6 +32704,21 @@
         "label": "Life — Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ]
+  },
+  {
+    "id": "plotinus-and-saturninus-of-carthage",
+    "name": "Sts. Plotinus and Saturninus",
+    "feastDay": "February 12",
+    "title": "Martyrs",
+    "icon": "plotinus-and-saturninus-of-carthage.jpg",
+    "bio": "Martyrs put to death by the sword at Carthage.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Carthage",
+        "lat": 36.8528,
+        "lng": 10.3233
       }
     ]
   },
@@ -32564,6 +33411,22 @@
         "label": "Place of martyrdom — Africa",
         "lat": 35.8,
         "lng": 9.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "quintus-of-phrygia",
+    "name": "St. Quintus of Phrygia",
+    "feastDay": "March 2",
+    "title": "Confessor, Wonderworker",
+    "icon": "quintus-of-phrygia.jpg",
+    "bio": "A 3rd-century Christian from Phrygia who confessed Christ in the reign of Aurelian and is honoured as a wonderworker.",
+    "locations": [
+      {
+        "label": "Homeland — Phrygia",
+        "lat": 38.9,
+        "lng": 30.6,
         "kind": "region"
       }
     ]
@@ -34152,6 +35015,36 @@
     ]
   },
   {
+    "id": "seventy-martyrs-of-scythopolis",
+    "name": "The Seventy Martyrs of Scythopolis",
+    "feastDay": "June 28",
+    "title": "Martyrs",
+    "icon": "seventy-martyrs-of-scythopolis.jpg",
+    "bio": "Seventy Christians put to death by the sword at Scythopolis in Palestine.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Scythopolis (Beit She'an)",
+        "lat": 32.5,
+        "lng": 35.5
+      }
+    ]
+  },
+  {
+    "id": "seventy-three-martyrs-of-sirmium",
+    "name": "The Seventy-Three Martyrs of Sirmium",
+    "feastDay": "February 23",
+    "title": "Martyrs",
+    "icon": "seventy-three-martyrs-of-sirmium.jpg",
+    "bio": "Christians martyred at Sirmium in 303, under Diocletian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Sirmium (Sremska Mitrovica)",
+        "lat": 44.9706,
+        "lng": 19.6125
+      }
+    ]
+  },
+  {
     "id": "severian-of-sebaste",
     "name": "St. Severian of Sebaste",
     "feastDay": "September 9",
@@ -34944,6 +35837,22 @@
         "label": "Martyrdom — Pompeiopolis, Cilicia",
         "lat": 36.7333,
         "lng": 34.5333
+      }
+    ]
+  },
+  {
+    "id": "speusippus-elasippus-mesippus-and-neonilla",
+    "name": "Sts. Speusippus, Elasippus, Mesippus and Neonilla",
+    "feastDay": "January 16",
+    "title": "Martyrs",
+    "icon": "speusippus-elasippus-mesippus-and-neonilla.jpg",
+    "bio": "Triplet brothers from Cappadocia, brought to Christ by their Christian grandmother Neonilla. When their new faith became known they confessed Christ and were put to death.",
+    "locations": [
+      {
+        "label": "Homeland — Cappadocia",
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
       }
     ]
   },
@@ -36005,6 +36914,37 @@
         "label": "Episcopal see — Rome",
         "lat": 41.8859,
         "lng": 12.5058
+      }
+    ]
+  },
+  {
+    "id": "ten-thousand-ascetics-of-the-thebaid",
+    "name": "The Ten Thousand Ascetics of the Thebaid",
+    "feastDay": "August 7",
+    "title": "Venerable",
+    "icon": "ten-thousand-ascetics-of-the-thebaid.jpg",
+    "bio": "A great multitude of monks of the Thebaid in Upper Egypt, who died in peace.",
+    "locations": [
+      {
+        "label": "Ascetic life — Thebaid, Egypt",
+        "lat": 26.2,
+        "lng": 32.4,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "ten-thousand-fathers-of-nitria",
+    "name": "The Ten Thousand Fathers of Nitria",
+    "feastDay": "July 10",
+    "title": "Venerable Martyrs",
+    "icon": "ten-thousand-fathers-of-nitria.jpg",
+    "bio": "Monks of the Nitrian desert in Egypt, who lived in caves and huts and were killed by fire on the orders of Theophilus, archbishop of Alexandria, around 398.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nitria, Egypt",
+        "lat": 30.8783,
+        "lng": 30.3708
       }
     ]
   },
@@ -37627,6 +38567,21 @@
     ]
   },
   {
+    "id": "theoprobus-of-karpasia",
+    "name": "St. Theoprobus of Karpasia",
+    "feastDay": "January 4",
+    "title": "Bishop",
+    "icon": "theoprobus-of-karpasia.jpg",
+    "bio": "Bishop of Karpasia in Cyprus in the 4th century. Nothing more is known of his life.",
+    "locations": [
+      {
+        "label": "Episcopal see — Karpasia (Agios Philon), Cyprus",
+        "lat": 35.6202,
+        "lng": 34.3786
+      }
+    ]
+  },
+  {
     "id": "theosebia-the-deaconess",
     "name": "St. Theosebia the Deaconess",
     "feastDay": "January 10",
@@ -37740,6 +38695,21 @@
         "label": "Place of martyrdom — Nicosia",
         "lat": 35.1725,
         "lng": 33.365
+      }
+    ]
+  },
+  {
+    "id": "thirty-seven-martyrs-of-thrace",
+    "name": "The Thirty-Seven Martyrs of Thrace",
+    "feastDay": "August 20",
+    "title": "Martyrs",
+    "icon": "thirty-seven-martyrs-of-thrace.jpg",
+    "bio": "Christians from Byzantium and Philippopolis, arrested at Bizye in Thrace for openly confessing Christ. Their hands and feet were cut off and they were thrown into a burning furnace.",
+    "locations": [
+      {
+        "label": "Place of arrest — Bizye (Vize), Thrace",
+        "lat": 41.5667,
+        "lng": 27.7667
       }
     ]
   },
@@ -37885,6 +38855,21 @@
         "label": "Fiery furnace — Babylon",
         "lat": 32.5422,
         "lng": 44.4211
+      }
+    ]
+  },
+  {
+    "id": "three-hundred-sixty-six-martyrs-of-nicomedia",
+    "name": "The Three Hundred and Sixty-Six Martyrs of Nicomedia",
+    "feastDay": "August 31",
+    "title": "Martyrs",
+    "icon": "three-hundred-sixty-six-martyrs-of-nicomedia.jpg",
+    "bio": "Christians put to death by the sword at Nicomedia. Their commemoration closes the Church year.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nicomedia",
+        "lat": 40.7654,
+        "lng": 29.9408
       }
     ]
   },
@@ -38475,6 +39460,21 @@
     ]
   },
   {
+    "id": "twenty-five-martyrs-of-nicomedia",
+    "name": "The Twenty-Five Martyrs of Nicomedia",
+    "feastDay": "July 1",
+    "title": "Martyrs",
+    "icon": "twenty-five-martyrs-of-nicomedia.jpg",
+    "bio": "Twenty-five Christians burned to death for the faith at Nicomedia.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nicomedia",
+        "lat": 40.7654,
+        "lng": 29.9408
+      }
+    ]
+  },
+  {
     "id": "twenty-six-martyrs-of-zographou",
     "name": "The Twenty-Six Martyrs of Zographou",
     "feastDay": "September 22",
@@ -38486,6 +39486,83 @@
         "label": "Martyrdom — Zographou Monastery, Mount Athos",
         "lat": 40.3236,
         "lng": 24.1764
+      }
+    ]
+  },
+  {
+    "id": "two-martyrs-of-ascalon",
+    "name": "The Two Martyrs of Ascalon",
+    "feastDay": "April 6",
+    "title": "Martyrs",
+    "icon": "two-martyrs-of-ascalon.jpg",
+    "bio": "Two Christians who were martyred at Ascalon in Palestine after being buried up to their waists in the ground.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Ascalon (Ashkelon)",
+        "lat": 31.6577,
+        "lng": 34.5444
+      }
+    ]
+  },
+  {
+    "id": "two-martyrs-of-cyprus",
+    "name": "The Two Martyrs of Cyprus",
+    "feastDay": "June 18",
+    "title": "Martyrs",
+    "icon": "two-martyrs-of-cyprus.jpg",
+    "bio": "Two Christians of Cyprus who were martyred after their feet were burned. Their names are not recorded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "two-martyrs-of-parium",
+    "name": "The Two Martyrs of Parium",
+    "feastDay": "January 23",
+    "title": "Martyrs",
+    "icon": "two-martyrs-of-parium.jpg",
+    "bio": "Two Christians who were cast into a pit and died there for the faith at Parium, a port on the Hellespont between Cyzicus and Lampsacus. Their names are not recorded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Parium, Hellespont",
+        "lat": 40.4194,
+        "lng": 27.0694
+      }
+    ]
+  },
+  {
+    "id": "two-martyrs-of-phrygia",
+    "name": "The Two Martyrs of Phrygia",
+    "feastDay": "January 26",
+    "title": "Martyrs",
+    "icon": "two-martyrs-of-phrygia.jpg",
+    "bio": "Two Christians who were tortured and beaten to death for the faith in Phrygia. Their names are not recorded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Phrygia",
+        "lat": 38.9,
+        "lng": 30.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "two-martyrs-of-tyre",
+    "name": "The Two Martyrs of Tyre",
+    "feastDay": "August 8",
+    "title": "Martyrs",
+    "icon": "two-martyrs-of-tyre.jpg",
+    "bio": "Two Christians of Tyre who were dragged along the ground until they died. Their names are not recorded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Tyre",
+        "lat": 33.2704,
+        "lng": 35.2038
       }
     ]
   },
@@ -38591,6 +39668,21 @@
         "label": "Petition to the emperor — Nicomedia",
         "lat": 40.767,
         "lng": 29.918
+      }
+    ]
+  },
+  {
+    "id": "urbicius-of-meung",
+    "name": "St. Urbicius of Meung",
+    "feastDay": "June 3",
+    "title": "Venerable, Abbot",
+    "icon": "urbicius-of-meung.jpg",
+    "bio": "A 6th-century monk who lived as an ascetic with St. Liphardus and succeeded him as abbot of the monastery of Meung-sur-Loire.",
+    "locations": [
+      {
+        "label": "Monastery — Meung-sur-Loire",
+        "lat": 47.8269,
+        "lng": 1.6968
       }
     ]
   },
