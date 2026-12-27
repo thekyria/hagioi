@@ -7658,7 +7658,7 @@
     "feastDay": "March 3",
     "title": "Martyr",
     "icon": "basiliskos-of-comana-companion.jpg",
-    "bio": "A companion martyr venerated with Sts. Eutropius and Cleonicus of Comana Pontica under Emperor Maximian.",
+    "bio": "A martyr of Comana Pontica under Emperor Maximian, venerated with Sts. Cleonicus and Basiliscus.",
     "locations": [
       {
         "label": "Place of martyrdom — Comana Pontica",
@@ -41412,21 +41412,6 @@
     ]
   },
   {
-    "id": "peter-cetinjski",
-    "name": "St. Peter II of Cetinje",
-    "feastDay": "October 31",
-    "title": "Bishop and Ruler",
-    "icon": "peter-cetinjski.jpg",
-    "bio": "Prince-Bishop of Montenegro and celebrated poet-philosopher who guided his people through Ottoman-era struggles.",
-    "locations": [
-      {
-        "label": "Ministry — Cetinje",
-        "lat": 42.3906,
-        "lng": 18.9219
-      }
-    ]
-  },
-  {
     "id": "peter-mogila",
     "name": "St. Peter Mogila",
     "feastDay": "December 31",
@@ -49142,21 +49127,6 @@
     ]
   },
   {
-    "id": "theodore-of-perge",
-    "name": "St. Theodore of Perge",
-    "feastDay": "April 21",
-    "title": "Martyr",
-    "icon": "theodore-of-perge.jpg",
-    "bio": "A martyr of Perge in Pamphylia venerated for miracles worked in the pagan temple before his execution.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Perge, Pamphylia",
-        "lat": 36.9614,
-        "lng": 30.8514
-      }
-    ]
-  },
-  {
     "id": "theodore-of-perge-and-companions",
     "name": "Sts. Theodore of Perge and Companions",
     "feastDay": "April 19",
@@ -49168,6 +49138,12 @@
         "label": "Place of martyrdom — Perge, Pamphylia",
         "lat": 36.9611,
         "lng": 30.8542
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "April 21"
       }
     ]
   },

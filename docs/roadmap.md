@@ -489,6 +489,15 @@ The bios and location labels of the 506 new entries from chunks 1-4 were compare
 - **Limit:** the script matches word stems and numbers, so it can miss a detail. Other kinds of detail (family, rank, how a saint died) were not audited.
 - **Result:** 2,910 entries.
 
+### Duplicate sweep
+
+All entries were compared in pairs by name (English and Greek), feast days, place and century; about 500 candidate pairs were read. It cannot find a saint filed under a quite different name, date and place.
+
+- **Removed (2):** `theodore-of-perge` (April 21), the same martyr as `theodore-of-perge-and-companions`, which now has April 21 as a second date (OCA lists the group then); and `peter-cetinjski`, "St. Peter II of Cetinje" (October 31). The saint is Peter I (`peter-of-cetinje`, October 18, which is October 31 in the civil calendar); no source was found for a canonisation of Peter II.
+- **Fixed:** Eutropius of Comana's bio named Eutropius among their own companions.
+- **Left as is:** Benjamin the Deacon and Pancratius of Taormina also appear in a group entry on another day; Constantine of Cornwall and of Strathclyde, and the two Basils of Ancyra, may each be one person, but saint.gr lists them separately.
+- **Result:** 2,908 entries.
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.
