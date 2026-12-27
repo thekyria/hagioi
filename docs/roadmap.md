@@ -438,6 +438,19 @@ The 252 rows with the longest saint.gr lives, out of 1,260.
   - 2883 (Porphyrius the mime, November 4): saint.gr and Wikipedia disagree on the place and the reign.
   - 3860, 2219, 2314, 4324, 4364, 4119: conflicting or unclear sources.
 
+### Full pass over "same name, other date", chunk 2 of 5
+
+The next 252 rows by the length of the saint.gr life.
+
+- **Result:** 183 rows linked (158 of them to new entries), 69 checked and not added. 157 new entries (2,675 in all).
+- **Checks before merging:** in a random sample of 25 new entries, about 5 had a detail that only one source gives (20%). That was too many, so every new bio in the chunk was then compared with its second source, and about a third of them were trimmed (dates, places, story details). The second source is often a one-line calendar entry, so many bios are now very short.
+- **Not added:** synaxes and Sunday commemorations, rows with no place in saint.gr, and rows with no second source.
+- **Left open:**
+  - 197 (120 martyrs of Persia, April 6): saint.gr says they may be the same as St. Sadoth's companions.
+  - 4343 (Isidore): place unknown.
+  - 3686 (Zebinas and companions): saint.gr names no place.
+  - 2235 (Theodosius of Orov): the place is only hinted at in the name.
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.
