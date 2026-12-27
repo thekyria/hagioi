@@ -423,6 +423,7 @@ Done so far:
     - Added: Gregory the Recluse of the Kiev Caves, Gregory, bishop of Moesia (region marker at 43.7, 24.5), Alexander of Pydna, James of Brylev, Michael and Thomas of Solvychegodsk (saint.gr marks their existence or details as not cross-checked; Wikipedia's July 3 page lists them) and Constantine of Kappa.
     - Linked: John Theristes (2510's saint, with February 23 as a second date; both sources name Stylos, so the Calabria region marker became Stilo), Sebastian the duke to Photini (now named in the bio), Sophronius the Recluse and Joseph of Volokolamsk (saint.gr's "en Velon": its Kassian page calls that Joseph the abbot of Volokolamsk).
     - `null`: Paul and Simon (1194) and Theodota (660), with no place in either source, and John of Patalaria (2201), whose monastery we couldn't locate.
+  - Follow-up, the new bios re-read against saint.gr and a second source: two dates that only one source supports were trimmed (Elias, Probus and Ares; Macarius the Deacon of the Kiev Caves). Pachomius (Kedrov) keeps 1937 (saint.gr and an archive record), although Wikipedia's May 15 list says 1938.
 
 ## Audit of the original entries
 
