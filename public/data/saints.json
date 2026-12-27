@@ -23749,6 +23749,102 @@
         "lat": 31.7795,
         "lng": 35.2397,
         "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Mesopanditissa — Santa Maria della Salute, Venice",
+        "lat": 45.43057,
+        "lng": 12.33473,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Orfani — Agarathos Monastery, Crete",
+        "lat": 35.22703,
+        "lng": 25.24957,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of Pera Panagia — Panagia, Kasos",
+        "lat": 35.4128,
+        "lng": 26.93144,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Eleousa — Kastro tis Orias, Kythnos",
+        "lat": 37.46304,
+        "lng": 24.41052,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Palaiokastro — near Xirokampos, Leros",
+        "lat": 37.11038,
+        "lng": 26.86817,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Myrtidiotissa — Kamari, Santorini",
+        "lat": 36.37615,
+        "lng": 25.48063,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Palaioforitissa — Church of the Palaioforitissa (Pantanassa), Veria",
+        "lat": 40.52142,
+        "lng": 22.20626,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Potamitissa — Mandraki, Nisyros",
+        "lat": 36.61074,
+        "lng": 27.13081,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Yellow Rock (Kitrinopetritissa) — St. George Monastery, Yellow Rock, Australia",
+        "lat": -33.6959,
+        "lng": 150.6352,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Pserimos — Church of the Dormition, Pserimos",
+        "lat": 36.93959,
+        "lng": 27.14007,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Kyra-Panagia — Kyra Panagia, Karpathos",
+        "lat": 35.58677,
+        "lng": 27.17783,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Vlassarou — Church of St. Philip, Monastiraki, Athens",
+        "lat": 37.9761,
+        "lng": 23.72331,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos \"Assuage My Sorrows\" — Church of St. Nicholas in Kuznetsy, Moscow",
+        "lat": 55.73666,
+        "lng": 37.6326,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos of Saidnaya — Christian Quarter, Old City of Jerusalem",
+        "lat": 31.7783,
+        "lng": 35.22885,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos Gourlomata — Drymonas, Leros",
+        "lat": 37.143,
+        "lng": 26.82691,
+        "kind": "icon"
+      },
+      {
+        "label": "Icon of the Theotokos tou Vounou — Old Alonnisos (Chora), Alonnisos",
+        "lat": 39.14984,
+        "lng": 23.84458,
+        "kind": "icon"
       }
     ],
     "otherFeasts": [
@@ -25369,6 +25465,86 @@
         "label": "Synaxis of the Theotokos of Gethsemane (first feast day of the Chernigov-Gethsemane icon)",
         "feastDay": "April 16",
         "location": 3
+      },
+      {
+        "label": "Synaxis of the Theotokos Mesopanditissa (from Crete)",
+        "feastDay": "January 13",
+        "location": 271
+      },
+      {
+        "label": "Synaxis of the Theotokos Orfani at Agarathos Monastery",
+        "feastDay": "August 15",
+        "location": 272
+      },
+      {
+        "label": "Synaxis of Pera Panagia in Kasos",
+        "feastDay": "August 15",
+        "location": 273
+      },
+      {
+        "label": "Synaxis of the Theotokos Eleousa at the Kastro, Kythnos",
+        "feastDay": "August 23",
+        "location": 274
+      },
+      {
+        "label": "Synaxis of the Theotokos of Palaiokastro, Xirokampos, Leros",
+        "feastDay": "August 15",
+        "location": 275
+      },
+      {
+        "label": "Synaxis of the Theotokos Myrtidiotissa in Kamari, Santorini",
+        "feastDay": "September 24",
+        "location": 276
+      },
+      {
+        "label": "Synaxis of the Theotokos Palaioforitissa in Veria",
+        "feastDay": "August 23",
+        "location": 277
+      },
+      {
+        "label": "Synaxis of the Theotokos Potamitissa in Nisyros",
+        "feastDay": "September 8",
+        "location": 278
+      },
+      {
+        "label": "Synaxis of the Theotokos of Yellow Rock (Kitrinopetritissa) in Australia",
+        "feastDay": "October 4",
+        "location": 279
+      },
+      {
+        "label": "Synaxis of the Theotokos of the island of Pserimos",
+        "feastDay": "August 15",
+        "location": 280
+      },
+      {
+        "label": "Synaxis of the Kyra-Panagia in Karpathos",
+        "feastDay": "August 23",
+        "location": 281
+      },
+      {
+        "label": "Synaxis of the Theotokos Vlassarou in Athens",
+        "feastDay": "November 21",
+        "location": 282
+      },
+      {
+        "label": "Synaxis of the Theotokos \"Assuage My Sorrows\" (Paramythia) in Moscow",
+        "feastDay": "January 25",
+        "location": 283
+      },
+      {
+        "label": "Synaxis of the Theotokos of Saidnaya in the Old City of Jerusalem",
+        "feastDay": "February 2",
+        "location": 284
+      },
+      {
+        "label": "Synaxis of the Theotokos Gourlomata in Leros",
+        "feastDay": "August 15",
+        "location": 285
+      },
+      {
+        "label": "Synaxis of the Theotokos tou Vounou in Alonnisos",
+        "feastDay": "August 15",
+        "location": 286
       }
     ]
   },
