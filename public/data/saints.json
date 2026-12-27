@@ -6296,7 +6296,7 @@
     "feastDay": "February 11",
     "title": "Hieromartyr",
     "icon": "blaise-of-sebaste.jpg",
-    "bio": "Bishop of Sebaste in Armenia and a physician who was said to heal both people and wild animals, he withdrew to a cave during a persecution where he continued his healing ministry. He was arrested, tortured with iron combs, and beheaded, and is invoked to this day against ailments of the throat.",
+    "bio": "Bishop of Sebaste in Armenia and a physician who was said to heal both people and wild animals, he withdrew to a cave during a persecution where he continued his healing ministry. He was arrested, tortured with iron combs, and beheaded together with two youths, and is invoked to this day against ailments of the throat.",
     "locations": [
       {
         "label": "Episcopal see — Sebaste (Sivas)",
@@ -10155,6 +10155,22 @@
     ]
   },
   {
+    "id": "donagus-of-libya",
+    "name": "St. Donagus of Libya",
+    "feastDay": "June 28",
+    "title": "Hieromartyr, Bishop",
+    "icon": "donagus-of-libya.jpg",
+    "bio": "A bishop in Libya who was martyred by fire.",
+    "locations": [
+      {
+        "label": "Episcopal see — Libya",
+        "lat": 32.5,
+        "lng": 21.5,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "donald-of-ogilvy",
     "name": "St. Donald of Ogilvy and his nine daughters",
     "feastDay": "July 15",
@@ -10793,7 +10809,7 @@
     "feastDay": "December 15",
     "title": "Hieromartyr, Bishop",
     "icon": "eleftherios-of-illyricum.jpg",
-    "bio": "Born in Rome to a Christian mother, St. Anthia, he was consecrated Bishop of Illyricum at a young age. Under Emperor Hadrian he was brought back to Rome and, after enduring many torments, was beheaded together with his mother in the 2nd century.",
+    "bio": "Born in Rome to a Christian mother, St. Anthia, he was consecrated Bishop of Illyricum at a young age. Under Emperor Hadrian he was brought back to Rome and, after enduring many torments, was beheaded in the 2nd century together with his mother, the eparch Coremon and two executioners.",
     "locations": [
       {
         "label": "Birthplace and martyrdom — Rome",
@@ -19699,7 +19715,7 @@
     "feastDay": "December 21",
     "title": "Great Martyr",
     "icon": "juliana-of-nicomedia.jpg",
-    "bio": "A young Christian woman tortured and beheaded at Nicomedia after refusing to marry a pagan official and to renounce her faith.",
+    "bio": "A young Christian woman tortured and beheaded at Nicomedia after refusing to marry a pagan official and to renounce her faith. Five hundred men and 130 women were martyred with her.",
     "locations": [
       {
         "label": "Place of martyrdom — Nicomedia",
@@ -20929,7 +20945,7 @@
     "feastDay": "October 16",
     "title": "Martyr",
     "icon": "longinus-the-centurion.jpg",
-    "bio": "The centurion who stood at the Cross and confessed 'Truly this was the Son of God', later preaching Christ in his native Cappadocia, where he was beheaded.",
+    "bio": "The centurion who stood at the Cross and confessed 'Truly this was the Son of God', later preaching Christ in his native Cappadocia, where he was beheaded together with two soldiers.",
     "locations": [
       {
         "label": "Confession at the Cross — Golgotha, Jerusalem",
@@ -32454,7 +32470,7 @@
     "feastDay": "February 26",
     "title": "Equal-to-the-Apostles",
     "icon": "photini-the-samaritan.jpg",
-    "bio": "The Samaritan woman who met Christ at Jacob's Well, was converted, and became a fervent evangelist, later martyred in Rome under Nero.",
+    "bio": "The Samaritan woman who met Christ at Jacob's Well, was converted, and became a fervent evangelist, later martyred in Rome under Nero with her sisters Phota and Photis and others.",
     "locations": [
       {
         "label": "Meeting with Christ — Sychar, Samaria",
@@ -33876,7 +33892,7 @@
     "feastDay": "November 18",
     "title": "Deacon and Martyr",
     "icon": "romanus-of-caesarea.jpg",
-    "bio": "A deacon of Caesarea in Palestine who, during the persecution of Diocletian, went to Antioch and urged Christians who were about to sacrifice not to deny Christ. His tongue was cut out, yet he went on speaking and praising God, and he was strangled in prison in 303.",
+    "bio": "A deacon of Caesarea in Palestine who, during the persecution of Diocletian, went to Antioch and urged Christians who were about to sacrifice not to deny Christ. His tongue was cut out, yet he went on speaking and praising God, and he was strangled in prison in 303. A small child who confessed Christ at his trial was martyred with him.",
     "locations": [
       {
         "label": "Deacon — Caesarea Maritima",
@@ -34233,6 +34249,21 @@
         "lat": 32.4279,
         "lng": 53.688,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "salumptinus-of-jerusalem",
+    "name": "St. Salumptinus of Jerusalem",
+    "feastDay": "July 24",
+    "title": "Bishop",
+    "icon": "salumptinus-of-jerusalem.jpg",
+    "bio": "A bishop of Jerusalem. Nothing more is known of his life.",
+    "locations": [
+      {
+        "label": "Episcopal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
       }
     ]
   },
@@ -40050,6 +40081,28 @@
         "label": "Place of martyrdom — Camerino, Italy",
         "lat": 43.13576,
         "lng": 13.0683
+      }
+    ]
+  },
+  {
+    "id": "venantius-of-gaul",
+    "name": "St. Venantius of Gaul",
+    "feastDay": "May 30",
+    "title": "Venerable",
+    "icon": "venantius-of-gaul.jpg",
+    "bio": "Born in Gaul, he set out with St. Honoratus to visit the monasteries of the East and reposed in peace in Greece.",
+    "locations": [
+      {
+        "label": "Homeland — Gaul",
+        "lat": 46.6,
+        "lng": 2.4,
+        "kind": "region"
+      },
+      {
+        "label": "Repose — Greece",
+        "lat": 39,
+        "lng": 22,
+        "kind": "region"
       }
     ]
   },
