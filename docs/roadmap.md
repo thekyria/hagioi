@@ -466,7 +466,7 @@ The next 252 rows by the length of the saint.gr life (short lives now).
 The next 252 rows (saint.gr lives of a line or two).
 
 - **Result:** 110 rows linked, 142 checked and not added. 86 new entries. One earlier duplicate was also merged (Peter of Galatia is Peter the Hesychast), so the total is 2,852. Rows not added mostly name no place in saint.gr, or have no second source.
-- **Checks before merging:** every new bio was compared with saint.gr and about a dozen were trimmed; two entries were dropped (no agreed place); a random sample of 20 then showed no further problem.
+- **Checks before merging:** every new bio was compared with saint.gr and nine were trimmed; two entries were dropped (no agreed place); a random sample of 20 then showed no further problem.
 - **Duplicates:** the checks by name pattern missed two (Paphnutius of Jerusalem, caught before commit; Peter of Galatia, from an earlier chunk). A sweep of everything added in chunks 1-4 by shared name, date and place found them; it cannot find a duplicate filed under a quite different name.
 - **To check:** `acacius-of-melitene` (April 18, 5th century) has March 31 as a second date, which may belong to Acacius the Confessor (251), a different person.
 
