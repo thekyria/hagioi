@@ -31,6 +31,22 @@
     ]
   },
   {
+    "id": "abbakum-of-cyprus",
+    "name": "St. Abbakum of Cyprus",
+    "feastDay": "December 2",
+    "title": "Venerable",
+    "icon": "abbakum-of-cyprus.jpg",
+    "bio": "An ascetic of Cyprus.",
+    "locations": [
+      {
+        "label": "Asceticism — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "abban-of-abingdon",
     "name": "St. Abbán of Abingdon",
     "feastDay": "May 13",
@@ -176,6 +192,21 @@
         "label": "Poitiers",
         "lat": 46.5802,
         "lng": 0.3404
+      }
+    ]
+  },
+  {
+    "id": "abraham-and-coprius-of-pechenga",
+    "name": "Sts. Abraham and Coprius of Pechenga",
+    "feastDay": "February 4",
+    "title": "Venerable",
+    "icon": "abraham-and-coprius-of-pechenga.jpg",
+    "bio": "Monks of the Pechenga Monastery in the Vologda region in the 15th century.",
+    "locations": [
+      {
+        "label": "Monastery — Pechenga, near Gryazovets",
+        "lat": 58.8842,
+        "lng": 40.2515
       }
     ]
   },
@@ -700,6 +731,21 @@
     ]
   },
   {
+    "id": "adrian-son-of-probus",
+    "name": "St. Adrian, Son of Probus",
+    "feastDay": "August 26",
+    "title": "Martyr",
+    "icon": "adrian-son-of-probus.jpg",
+    "bio": "A son of the emperor Probus, martyred at Nicomedia in the early 4th century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nicomedia",
+        "lat": 40.7654,
+        "lng": 29.9408
+      }
+    ]
+  },
+  {
     "id": "maedoc-of-ferns",
     "name": "St. Aed (Máedóc) of Ferns",
     "feastDay": "January 31",
@@ -883,6 +929,21 @@
         "label": "Place of martyrdom — Caesarea in Palestine",
         "lat": 32.5,
         "lng": 34.8917
+      }
+    ]
+  },
+  {
+    "id": "agapius-and-porphyrius-of-thera",
+    "name": "Sts. Agapius and Porphyrius of Thera",
+    "feastDay": "August 18",
+    "title": "Venerable",
+    "icon": "agapius-and-porphyrius-of-thera.jpg",
+    "bio": "Two Kollyvades ascetics who founded a hermitage on Mesa Vouno in Santorini in the 19th century.",
+    "locations": [
+      {
+        "label": "Hermitage — Mesa Vouno, Santorini",
+        "lat": 36.3635,
+        "lng": 25.4782
       }
     ]
   },
@@ -1116,6 +1177,21 @@
         "label": "Monastery of St. Symeon — near Aleppo, Syria",
         "lat": 36.3342,
         "lng": 36.8439
+      }
+    ]
+  },
+  {
+    "id": "agathon-of-the-kiev-caves",
+    "name": "St. Agathon of the Kiev Caves",
+    "feastDay": "February 20",
+    "title": "Venerable",
+    "icon": "agathon-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 14th century, venerated as a wonderworker.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -1381,6 +1457,27 @@
     ]
   },
   {
+    "id": "alexander-and-dionysius-the-basilikoi",
+    "name": "Sts. Alexander and Dionysius the Basilikoi",
+    "feastDay": "March 13",
+    "title": "Martyrs",
+    "icon": "alexander-and-dionysius-the-basilikoi.jpg",
+    "bio": "Martyrs of Thessaloniki known as the Basilikoi, the emperor's men.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "March 14"
+      }
+    ]
+  },
+  {
     "id": "alexander-hotovitzky",
     "name": "St. Alexander Hotovitzky",
     "feastDay": "August 7",
@@ -1493,6 +1590,21 @@
     ]
   },
   {
+    "id": "alexander-of-corinth",
+    "name": "St. Alexander of Corinth",
+    "feastDay": "November 24",
+    "title": "Martyr",
+    "icon": "alexander-of-corinth.jpg",
+    "bio": "A martyr who suffered at Corinth around 360.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Corinth",
+        "lat": 37.9061,
+        "lng": 22.9088
+      }
+    ]
+  },
+  {
     "id": "alexander-of-drizipara",
     "name": "St. Alexander of Drizipara",
     "feastDay": "February 25",
@@ -1509,6 +1621,21 @@
         "label": "Place of martyrdom — Drizipara (Büyükkarıştıran), Thrace",
         "lat": 41.3003,
         "lng": 27.543
+      }
+    ]
+  },
+  {
+    "id": "alexander-of-iconium",
+    "name": "St. Alexander of Iconium",
+    "feastDay": "August 21",
+    "title": "Venerable",
+    "icon": "alexander-of-iconium.jpg",
+    "bio": "A venerable ascetic of Iconium, of whose life no details are known.",
+    "locations": [
+      {
+        "label": "Life — Iconium (Konya)",
+        "lat": 37.8714,
+        "lng": 32.4846
       }
     ]
   },
@@ -1564,6 +1691,21 @@
         "label": "Monastic tonsure — Kirillo-Belozersky Monastery",
         "lat": 59.8586,
         "lng": 38.3753
+      }
+    ]
+  },
+  {
+    "id": "alexander-of-prusa",
+    "name": "St. Alexander of Prusa",
+    "feastDay": "June 9",
+    "title": "Hieromartyr, Bishop",
+    "icon": "alexander-of-prusa.jpg",
+    "bio": "A bishop of Prusa who was martyred.",
+    "locations": [
+      {
+        "label": "Episcopal see and martyrdom — Prusa (Bursa)",
+        "lat": 40.1885,
+        "lng": 29.061
       }
     ]
   },
@@ -1699,6 +1841,21 @@
     ]
   },
   {
+    "id": "alexandra-of-alexandria",
+    "name": "St. Alexandra of Alexandria",
+    "feastDay": "March 3",
+    "title": "Venerable",
+    "icon": "alexandra-of-alexandria.jpg",
+    "bio": "An ascetic woman of Alexandria.",
+    "locations": [
+      {
+        "label": "Asceticism — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
     "id": "alexios-man-of-god",
     "name": "St. Alexios, Man of God",
     "feastDay": "March 17",
@@ -1766,6 +1923,21 @@
         "label": "Ministry — Minneapolis, USA",
         "lat": 44.9778,
         "lng": -93.265
+      }
+    ]
+  },
+  {
+    "id": "alexius-buy-of-voronezh",
+    "name": "St. Alexius (Buy) of Voronezh",
+    "feastDay": "February 12",
+    "title": "Hieromartyr, Bishop",
+    "icon": "alexius-buy-of-voronezh.jpg",
+    "bio": "Bishop of Voronezh, a new hieromartyr of the Soviet persecution who died in 1930.",
+    "locations": [
+      {
+        "label": "Episcopal see — Voronezh",
+        "lat": 51.672,
+        "lng": 39.1843
       }
     ]
   },
@@ -2018,6 +2190,21 @@
         "lat": 35.1264,
         "lng": 33.4299,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "ammon-the-recluse-of-the-kiev-caves",
+    "name": "St. Ammon the Recluse of the Kiev Caves",
+    "feastDay": "October 4",
+    "title": "Venerable",
+    "icon": "ammon-the-recluse-of-the-kiev-caves.jpg",
+    "bio": "A recluse of the Kiev Caves Lavra.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -2380,6 +2567,21 @@
     ]
   },
   {
+    "id": "anastasius-i-of-antioch",
+    "name": "St. Anastasius I of Antioch",
+    "feastDay": "April 20",
+    "title": "Patriarch",
+    "icon": "anastasius-i-of-antioch.jpg",
+    "bio": "Patriarch of Antioch in the 6th century, who died in 599.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
+      }
+    ]
+  },
+  {
     "id": "anastasius-ii-of-jerusalem",
     "name": "St. Anastasius II of Jerusalem",
     "feastDay": "February 10",
@@ -2421,6 +2623,21 @@
         "label": "Monastery of St. Catherine — Mount Sinai",
         "lat": 28.5559,
         "lng": 33.976
+      }
+    ]
+  },
+  {
+    "id": "anastasius-the-deacon-of-the-kiev-caves",
+    "name": "St. Anastasius the Deacon of the Kiev Caves",
+    "feastDay": "January 22",
+    "title": "Venerable",
+    "icon": "anastasius-the-deacon-of-the-kiev-caves.jpg",
+    "bio": "A deacon of the Kiev Caves Lavra in the 12th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -2824,6 +3041,12 @@
         "lat": 30.35,
         "lng": 30.3333
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "March 2"
+      }
     ]
   },
   {
@@ -3156,6 +3379,21 @@
     ]
   },
   {
+    "id": "anthony-kantakouzenos-of-meteora",
+    "name": "St. Anthony Kantakouzenos of Meteora",
+    "feastDay": "January 17",
+    "title": "Venerable, Abbot",
+    "icon": "anthony-kantakouzenos-of-meteora.jpg",
+    "bio": "Founder and abbot of the Monastery of St. Stephen at Meteora in the 15th century.",
+    "locations": [
+      {
+        "label": "Abbacy — Monastery of St. Stephen, Meteora",
+        "lat": 39.7117,
+        "lng": 21.638
+      }
+    ]
+  },
+  {
     "id": "anthony-kauleas",
     "name": "St. Anthony Kauleas",
     "feastDay": "February 12",
@@ -3187,6 +3425,21 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "anthony-of-krasny-kholm",
+    "name": "St. Anthony of Krasny Kholm",
+    "feastDay": "January 17",
+    "title": "Venerable, Abbot",
+    "icon": "anthony-of-krasny-kholm.jpg",
+    "bio": "A 15th-century monk of the monastery of St. Nicholas at Krasny Kholm in the Tver land.",
+    "locations": [
+      {
+        "label": "Monastery — Krasny Kholm, Tver region",
+        "lat": 58.0565,
+        "lng": 37.1147
       }
     ]
   },
@@ -3269,6 +3522,12 @@
         "lat": 59.2205,
         "lng": 39.8915
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "January 17"
+      }
     ]
   },
   {
@@ -3309,6 +3568,21 @@
         "label": "Monastery founded — Novgorod",
         "lat": 58.5397,
         "lng": 31.2961
+      }
+    ]
+  },
+  {
+    "id": "anthony-archbishop-of-novgorod",
+    "name": "St. Anthony, Archbishop of Novgorod",
+    "feastDay": "January 17",
+    "title": "Archbishop",
+    "icon": "anthony-archbishop-of-novgorod.jpg",
+    "bio": "Archbishop of Novgorod, who died in the early 1230s.",
+    "locations": [
+      {
+        "label": "Episcopal see — Novgorod",
+        "lat": 58.5215,
+        "lng": 31.2755
       }
     ]
   },
@@ -3778,6 +4052,21 @@
     ]
   },
   {
+    "id": "arcadius-of-vyazniki",
+    "name": "St. Arcadius of Vyazniki",
+    "feastDay": "January 26",
+    "title": "Venerable",
+    "icon": "arcadius-of-vyazniki.jpg",
+    "bio": "A monk of Vyazniki who died in 1592.",
+    "locations": [
+      {
+        "label": "Monastic life — Vyazniki",
+        "lat": 56.2469,
+        "lng": 42.1586
+      }
+    ]
+  },
+  {
     "id": "archil-of-georgia",
     "name": "St. Archil II of Kakheti",
     "feastDay": "June 21",
@@ -3820,6 +4109,21 @@
         "label": "Martyrdom — Najran",
         "lat": 17.5656,
         "lng": 44.2289
+      }
+    ]
+  },
+  {
+    "id": "arethas-the-recluse-of-the-kiev-caves",
+    "name": "St. Arethas the Recluse of the Kiev Caves",
+    "feastDay": "October 24",
+    "title": "Venerable",
+    "icon": "arethas-the-recluse-of-the-kiev-caves.jpg",
+    "bio": "A recluse of the Kiev Caves Lavra.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -4192,6 +4496,21 @@
     ]
   },
   {
+    "id": "arsenius-autoreianos",
+    "name": "St. Arsenius Autoreianos",
+    "feastDay": "October 28",
+    "title": "Patriarch of Constantinople",
+    "icon": "arsenius-autoreianos.jpg",
+    "bio": "Patriarch of Constantinople in the 13th century, who opposed Michael VIII Palaiologos and died in exile in 1273.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "arsenius-of-alexandria",
     "name": "St. Arsenius of Alexandria",
     "feastDay": "July 11",
@@ -4242,6 +4561,21 @@
     ]
   },
   {
+    "id": "arsenius-of-novgorod-fool",
+    "name": "St. Arsenius of Novgorod, Fool-for-Christ",
+    "feastDay": "May 8",
+    "title": "Fool-for-Christ",
+    "icon": "arsenius-of-novgorod-fool.jpg",
+    "bio": "A fool-for-Christ of Novgorod who died in 1570; May 8 marks the translation of his relics in 1785.",
+    "locations": [
+      {
+        "label": "Life — Novgorod",
+        "lat": 58.5215,
+        "lng": 31.2755
+      }
+    ]
+  },
+  {
     "id": "arsenius-of-tver",
     "name": "St. Arsenius of Tver",
     "feastDay": "March 2",
@@ -4253,6 +4587,21 @@
         "label": "Bishop — Tver",
         "lat": 56.8587,
         "lng": 35.9176
+      }
+    ]
+  },
+  {
+    "id": "arsenius-of-varnakova",
+    "name": "St. Arsenius of Varnakova",
+    "feastDay": "May 8",
+    "title": "Venerable",
+    "icon": "arsenius-of-varnakova.jpg",
+    "bio": "Founder of the Varnakova Monastery of the Theotokos in Phocis in 1077.",
+    "locations": [
+      {
+        "label": "Monastery founded — Varnakova, Phocis",
+        "lat": 38.47448,
+        "lng": 21.96579
       }
     ]
   },
@@ -4705,6 +5054,26 @@
     ]
   },
   {
+    "id": "athanasius-of-syandem",
+    "name": "St. Athanasius of Syandem",
+    "feastDay": "January 18",
+    "title": "Venerable",
+    "icon": "athanasius-of-syandem.jpg",
+    "bio": "A monk of Valaam who later headed an ascetic life at Syandem in the Vologda region, where he died in 1550.",
+    "locations": [
+      {
+        "label": "Monastic life — Valaam Monastery",
+        "lat": 61.3891,
+        "lng": 30.9452
+      },
+      {
+        "label": "Monastery and repose — Syamzha, Vologda region",
+        "lat": 60.0217,
+        "lng": 41.0605
+      }
+    ]
+  },
+  {
     "id": "athenagoras-of-athens",
     "name": "St. Athenagoras of Athens",
     "feastDay": "July 24",
@@ -4832,6 +5201,21 @@
     ]
   },
   {
+    "id": "augustina-of-byzantium",
+    "name": "St. Augustina of Byzantium",
+    "feastDay": "May 8",
+    "title": "Martyr",
+    "icon": "augustina-of-byzantium.jpg",
+    "bio": "A woman martyred at Byzantium.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Byzantium (Constantinople)",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "augustine-of-canterbury",
     "name": "St. Augustine of Canterbury",
     "feastDay": "May 26",
@@ -4940,6 +5324,21 @@
         "label": "Hermitage — Mount Auxentios (Kayışdağı), Bithynia",
         "lat": 40.9823,
         "lng": 29.17
+      }
+    ]
+  },
+  {
+    "id": "auxentius-of-katirli",
+    "name": "St. Auxentius of Katirli",
+    "feastDay": "February 14",
+    "title": "Venerable",
+    "icon": "auxentius-of-katirli.jpg",
+    "bio": "An ascetic of Mount Katirli near Nicomedia in the 18th century, known as a wonderworker.",
+    "locations": [
+      {
+        "label": "Asceticism — Katirli, near Nicomedia",
+        "lat": 40.6203,
+        "lng": 28.9564
       }
     ]
   },
@@ -5206,6 +5605,21 @@
     ]
   },
   {
+    "id": "barlaam-of-the-kiev-caves",
+    "name": "St. Barlaam, Abbot of the Kiev Caves",
+    "feastDay": "November 19",
+    "title": "Venerable, Abbot",
+    "icon": "barlaam-of-the-kiev-caves.jpg",
+    "bio": "Abbot of the Kiev Caves Lavra.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "apostle-barnabas",
     "name": "Apostle Barnabas",
     "feastDay": "June 11",
@@ -5258,6 +5672,21 @@
         "label": "Skete — Gethsemane, near Sergiev Posad",
         "lat": 56.3,
         "lng": 38.1333
+      }
+    ]
+  },
+  {
+    "id": "barnabas-of-vasa",
+    "name": "St. Barnabas of Vasa",
+    "feastDay": "June 11",
+    "title": "Venerable",
+    "icon": "barnabas-of-vasa.jpg",
+    "bio": "A monk venerated as a wonderworker, who lived as an ascetic at Vasa near Limassol in Cyprus.",
+    "locations": [
+      {
+        "label": "Hermitage — Vasa, near Limassol, Cyprus",
+        "lat": 34.84,
+        "lng": 32.7863
       }
     ]
   },
@@ -5518,6 +5947,21 @@
     ]
   },
   {
+    "id": "basil-of-kadom",
+    "name": "St. Basil of Kadom",
+    "feastDay": "May 2",
+    "title": "Fool-for-Christ",
+    "icon": "basil-of-kadom.jpg",
+    "bio": "A fool-for-Christ of Kadom who died in 1848.",
+    "locations": [
+      {
+        "label": "Life — Kadom",
+        "lat": 54.5591,
+        "lng": 42.4683
+      }
+    ]
+  },
+  {
     "id": "basil-of-mangazeya",
     "name": "St. Basil of Mangazeya",
     "feastDay": "March 22",
@@ -5555,6 +5999,21 @@
         "label": "Monastery of Ioasaph — Snetogorsk Monastery, Pskov",
         "lat": 57.8349,
         "lng": 28.2632
+      }
+    ]
+  },
+  {
+    "id": "basil-of-moldovita",
+    "name": "St. Basil of Moldovița",
+    "feastDay": "April 15",
+    "title": "Venerable, Abbot",
+    "icon": "basil-of-moldovita.jpg",
+    "bio": "Abbot of Moldovița Monastery in the mid-15th century, venerated as a wonderworker.",
+    "locations": [
+      {
+        "label": "Abbacy — Moldovița Monastery",
+        "lat": 47.657,
+        "lng": 25.5715
       }
     ]
   },
@@ -5718,6 +6177,36 @@
         "label": "Ascetic life and repose — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "basil-the-martyr-of-ancyra",
+    "name": "St. Basil, Martyr of Ancyra",
+    "feastDay": "January 2",
+    "title": "Martyr",
+    "icon": "basil-the-martyr-of-ancyra.jpg",
+    "bio": "A Christian of Ancyra who was martyred under Julian the Apostate around 362.",
+    "locations": [
+      {
+        "label": "Homeland — Ancyra (Ankara)",
+        "lat": 39.9334,
+        "lng": 32.8597
+      }
+    ]
+  },
+  {
+    "id": "basil-of-yaroslavl",
+    "name": "St. Basil, Prince of Yaroslavl",
+    "feastDay": "July 3",
+    "title": "Prince",
+    "icon": "basil-of-yaroslavl.jpg",
+    "bio": "A holy prince of Yaroslavl.",
+    "locations": [
+      {
+        "label": "Principality — Yaroslavl",
+        "lat": 57.6261,
+        "lng": 39.8845
       }
     ]
   },
@@ -6094,6 +6583,21 @@
         "label": "Ministry — Petrograd (St. Petersburg)",
         "lat": 59.9343,
         "lng": 30.3351
+      }
+    ]
+  },
+  {
+    "id": "benjamin-of-the-kiev-caves",
+    "name": "St. Benjamin of the Kiev Caves",
+    "feastDay": "October 13",
+    "title": "Venerable",
+    "icon": "benjamin-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 14th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -6861,6 +7365,21 @@
     ]
   },
   {
+    "id": "callistus-ii-xanthopoulos",
+    "name": "St. Callistus II Xanthopoulos",
+    "feastDay": "November 22",
+    "title": "Patriarch of Constantinople",
+    "icon": "callistus-ii-xanthopoulos.jpg",
+    "bio": "Patriarch of Constantinople in 1397, remembered for his piety.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "canice-of-aghaboe",
     "name": "St. Canice of Aghaboe",
     "feastDay": "October 11",
@@ -6999,6 +7518,21 @@
         "label": "School and martyrdom — Imola",
         "lat": 44.3533,
         "lng": 11.7141
+      }
+    ]
+  },
+  {
+    "id": "cassian-the-greek-of-uglich",
+    "name": "St. Cassian the Greek of Uglich",
+    "feastDay": "October 2",
+    "title": "Venerable",
+    "icon": "cassian-the-greek-of-uglich.jpg",
+    "bio": "A Greek who became a monk at Uglich in Russia and died in 1504.",
+    "locations": [
+      {
+        "label": "Monastic life — Uglich",
+        "lat": 57.5281,
+        "lng": 38.3311
       }
     ]
   },
@@ -7401,6 +7935,21 @@
     ]
   },
   {
+    "id": "christos-of-preveza",
+    "name": "St. Christos of Preveza",
+    "feastDay": "August 5",
+    "title": "New Martyr",
+    "icon": "christos-of-preveza.jpg",
+    "bio": "A new martyr from Preveza, put to death on Kos in 1668.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Kos",
+        "lat": 36.8938,
+        "lng": 27.2877
+      }
+    ]
+  },
+  {
     "id": "christos-the-gardener",
     "name": "St. Christos the Gardener",
     "feastDay": "February 12",
@@ -7760,6 +8309,38 @@
     ]
   },
   {
+    "id": "conon-of-cyprus",
+    "name": "St. Conon of Cyprus",
+    "feastDay": "March 5",
+    "title": "Venerable",
+    "icon": "conon-of-cyprus.jpg",
+    "bio": "An ascetic of Cyprus in the 4th century.",
+    "locations": [
+      {
+        "label": "Asceticism — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "conon-of-isauria",
+    "name": "St. Conon of Isauria",
+    "feastDay": "March 5",
+    "title": "Martyr",
+    "icon": "conon-of-isauria.jpg",
+    "bio": "A Christian of Isauria in the 1st century who suffered for the faith; his father Nestor was martyred.",
+    "locations": [
+      {
+        "label": "Homeland — Isauria",
+        "lat": 37.1,
+        "lng": 32.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "conon-of-palestine",
     "name": "St. Conon of Palestine",
     "feastDay": "February 19",
@@ -7796,6 +8377,21 @@
     ]
   },
   {
+    "id": "constantia-of-paphos",
+    "name": "St. Constantia of Paphos",
+    "feastDay": "August 25",
+    "title": "Righteous",
+    "icon": "constantia-of-paphos.jpg",
+    "bio": "A woman of Paphos and disciple of St. Hilarion the Great, who kept watch at his grave.",
+    "locations": [
+      {
+        "label": "Life — Paphos",
+        "lat": 34.7667,
+        "lng": 32.4167
+      }
+    ]
+  },
+  {
     "id": "constantine-brancoveanu-and-sons",
     "name": "Sts. Constantine Brâncoveanu and his Sons",
     "feastDay": "August 16",
@@ -7827,6 +8423,27 @@
     ]
   },
   {
+    "id": "constantine-i-of-constantinople",
+    "name": "St. Constantine I of Constantinople",
+    "feastDay": "July 29",
+    "title": "Patriarch of Constantinople",
+    "icon": "constantine-i-of-constantinople.jpg",
+    "bio": "Patriarch of Constantinople in the 670s.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "August 9"
+      }
+    ]
+  },
+  {
     "id": "constantine-of-hydra",
     "name": "St. Constantine of Hydra, New Martyr",
     "feastDay": "November 14",
@@ -7838,6 +8455,21 @@
         "label": "Place of martyrdom — Rhodes",
         "lat": 36.4349,
         "lng": 28.2176
+      }
+    ]
+  },
+  {
+    "id": "constantine-fool-of-torzhok",
+    "name": "St. Constantine of Torzhok",
+    "feastDay": "May 21",
+    "title": "Fool-for-Christ",
+    "icon": "constantine-fool-of-torzhok.jpg",
+    "bio": "A fool-for-Christ who lived in the Torzhok district of Russia in the 16th century.",
+    "locations": [
+      {
+        "label": "Life — Torzhok",
+        "lat": 57.0417,
+        "lng": 34.9603
       }
     ]
   },
@@ -7919,6 +8551,12 @@
         "lat": 55.5795,
         "lng": 42.0523
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Commemoration of Prince Constantine",
+        "feastDay": "July 3"
+      }
     ]
   },
   {
@@ -7988,6 +8626,21 @@
         "label": "Monastery — Komel forest, Vologda region",
         "lat": 59.2,
         "lng": 40
+      }
+    ]
+  },
+  {
+    "id": "cornelius-of-paleostrov",
+    "name": "St. Cornelius of Paleostrov",
+    "feastDay": "May 19",
+    "title": "Venerable",
+    "icon": "cornelius-of-paleostrov.jpg",
+    "bio": "Founder of the Paleostrov Monastery on Lake Onega, who died in 1420.",
+    "locations": [
+      {
+        "label": "Monastery — Palei Island, Lake Onega",
+        "lat": 62.5,
+        "lng": 35.28
       }
     ]
   },
@@ -8151,6 +8804,22 @@
         "label": "See — Maiuma, near Gaza",
         "lat": 31.53,
         "lng": 34.44
+      }
+    ]
+  },
+  {
+    "id": "cosmas-damian-and-brothers-of-cilicia",
+    "name": "Sts. Cosmas, Damian and Brothers of Cilicia",
+    "feastDay": "October 17",
+    "title": "Martyrs",
+    "icon": "cosmas-damian-and-brothers-of-cilicia.jpg",
+    "bio": "Cosmas, Damian, Leontius, Anthimus and Eutropius, brothers and unmercenary physicians martyred in Cilicia.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cilicia",
+        "lat": 36.9,
+        "lng": 34.9,
+        "kind": "region"
       }
     ]
   },
@@ -8362,6 +9031,21 @@
     ]
   },
   {
+    "id": "cyprian-of-suzdal",
+    "name": "St. Cyprian of Suzdal",
+    "feastDay": "October 2",
+    "title": "Fool-for-Christ",
+    "icon": "cyprian-of-suzdal.jpg",
+    "bio": "A fool-for-Christ of Suzdal.",
+    "locations": [
+      {
+        "label": "Life — Suzdal",
+        "lat": 56.4277,
+        "lng": 40.4428
+      }
+    ]
+  },
+  {
     "id": "cyprian-the-new",
     "name": "St. Cyprian the New",
     "feastDay": "July 5",
@@ -8569,6 +9253,21 @@
     ]
   },
   {
+    "id": "cyril-of-astrakhan",
+    "name": "St. Cyril of Astrakhan",
+    "feastDay": "March 18",
+    "title": "Venerable",
+    "icon": "cyril-of-astrakhan.jpg",
+    "bio": "A Russian monk of Astrakhan who died in 1576.",
+    "locations": [
+      {
+        "label": "Monastic life — Astrakhan",
+        "lat": 46.3497,
+        "lng": 48.0303
+      }
+    ]
+  },
+  {
     "id": "cyril-of-belozersk",
     "name": "St. Cyril of Belozersk",
     "feastDay": "June 9",
@@ -8650,6 +9349,12 @@
         "label": "Monastery — Novoye Lake",
         "lat": 60,
         "lng": 37
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Translation of relics",
+        "feastDay": "November 7"
       }
     ]
   },
@@ -9289,6 +9994,21 @@
     ]
   },
   {
+    "id": "demetrius-gagastathis",
+    "name": "St. Demetrius Gagastathis",
+    "feastDay": "January 29",
+    "title": "Venerable",
+    "icon": "demetrius-gagastathis.jpg",
+    "bio": "A village priest of Platanos near Trikala who died in 1975.",
+    "locations": [
+      {
+        "label": "Parish — Platanos, Trikala",
+        "lat": 39.6601,
+        "lng": 21.7686
+      }
+    ]
+  },
+  {
     "id": "demetrius-ii-of-georgia",
     "name": "St. Demetrius II the Self-Sacrificer",
     "feastDay": "March 12",
@@ -9316,6 +10036,21 @@
         "lat": 38.3667,
         "lng": 26.1333
       },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "demetrius-of-galata",
+    "name": "St. Demetrius of Constantinople",
+    "feastDay": "January 27",
+    "title": "New Martyr",
+    "icon": "demetrius-of-galata.jpg",
+    "bio": "A new martyr at Constantinople, put to death in 1784.",
+    "locations": [
       {
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
@@ -9366,6 +10101,21 @@
           "onOrAfter": "May 25"
         },
         "location": 1
+      }
+    ]
+  },
+  {
+    "id": "demetrius-evanthia-and-demetrian",
+    "name": "Sts. Demetrius, Evanthia and Demetrian",
+    "feastDay": "September 11",
+    "title": "Martyrs",
+    "icon": "demetrius-evanthia-and-demetrian.jpg",
+    "bio": "Demetrius, his wife Evanthia and their son Demetrian, martyred at Skepsis on the Hellespont.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Skepsis (near Bayramiç)",
+        "lat": 39.8086,
+        "lng": 26.613
       }
     ]
   },
@@ -9451,6 +10201,21 @@
         "label": "Episcopal see — Langres",
         "lat": 47.8625,
         "lng": 5.3331
+      }
+    ]
+  },
+  {
+    "id": "desiderius-of-vienne",
+    "name": "St. Desiderius of Vienne",
+    "feastDay": "May 23",
+    "title": "Hieromartyr, Bishop",
+    "icon": "desiderius-of-vienne.jpg",
+    "bio": "Bishop of Vienne in Gaul around 600, who died a martyr.",
+    "locations": [
+      {
+        "label": "Episcopal see — Vienne",
+        "lat": 45.5256,
+        "lng": 4.8744
       }
     ]
   },
@@ -9862,6 +10627,12 @@
         "lat": 31.2001,
         "lng": 29.9187
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "October 3"
+      }
     ]
   },
   {
@@ -9876,6 +10647,21 @@
         "label": "Place of martyrdom — Ioannina",
         "lat": 39.665,
         "lng": 20.8537
+      }
+    ]
+  },
+  {
+    "id": "dionysius-the-recluse-of-the-kiev-caves",
+    "name": "St. Dionysius the Recluse of the Kiev Caves",
+    "feastDay": "October 3",
+    "title": "Venerable",
+    "icon": "dionysius-the-recluse-of-the-kiev-caves.jpg",
+    "bio": "A recluse of the Kiev Caves Lavra in the 15th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -10008,6 +10794,21 @@
         "label": "Repose — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "dometius-of-philotheou",
+    "name": "St. Dometius of Philotheou",
+    "feastDay": "August 7",
+    "title": "Venerable",
+    "icon": "dometius-of-philotheou.jpg",
+    "bio": "An ascetic of Philotheou Monastery on Mount Athos in the 16th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Philotheou Monastery, Mount Athos",
+        "lat": 40.2254,
+        "lng": 24.2914
       }
     ]
   },
@@ -10849,6 +11650,21 @@
     ]
   },
   {
+    "id": "eleutherius-of-byzantium",
+    "name": "St. Eleutherius of Byzantium",
+    "feastDay": "December 15",
+    "title": "Martyr",
+    "icon": "eleutherius-of-byzantium.jpg",
+    "bio": "A martyr from Byzantium.",
+    "locations": [
+      {
+        "label": "Homeland — Byzantium (Constantinople)",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "elias-ardounis",
     "name": "St. Elias Ardounis",
     "feastDay": "January 31",
@@ -10949,6 +11765,22 @@
         "label": "Repose — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "elias-probus-and-ares",
+    "name": "Sts. Elias, Probus and Ares",
+    "feastDay": "December 19",
+    "title": "Martyrs",
+    "icon": "elias-probus-and-ares.jpg",
+    "bio": "Three Christians from Egypt who were martyred for their faith in the early 4th century.",
+    "locations": [
+      {
+        "label": "Homeland — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -11250,6 +12082,26 @@
         "label": "Monastery — Torzhok",
         "lat": 57.0417,
         "lng": 34.9603
+      }
+    ]
+  },
+  {
+    "id": "ephraim-of-pereyaslav",
+    "name": "St. Ephraim of Pereyaslav",
+    "feastDay": "January 28",
+    "title": "Bishop",
+    "icon": "ephraim-of-pereyaslav.jpg",
+    "bio": "A monk of the Kiev Caves Lavra who became bishop of Pereyaslavl and died around 1098.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      },
+      {
+        "label": "Episcopal see — Pereiaslav",
+        "lat": 50.0644,
+        "lng": 31.4447
       }
     ]
   },
@@ -11665,6 +12517,21 @@
     ]
   },
   {
+    "id": "eugene-i-of-rome",
+    "name": "St. Eugene I of Rome",
+    "feastDay": "June 2",
+    "title": "Pope of Rome",
+    "icon": "eugene-i-of-rome.jpg",
+    "bio": "Pope of Rome in the middle of the 7th century.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "eugene-the-aetolian",
     "name": "St. Eugene the Aetolian",
     "feastDay": "August 5",
@@ -12021,6 +12888,21 @@
     ]
   },
   {
+    "id": "euprepius-anastasii-and-theodore",
+    "name": "Sts. Euprepius, Theodore and the Two Anastasii",
+    "feastDay": "September 20",
+    "title": "Confessors",
+    "icon": "euprepius-anastasii-and-theodore.jpg",
+    "bio": "Disciples of St. Maximus the Confessor who suffered for the faith with him in the 7th century.",
+    "locations": [
+      {
+        "label": "Place of exile — Lazica",
+        "lat": 42.25,
+        "lng": 41.6667
+      }
+    ]
+  },
+  {
     "id": "eupsychius-of-caesarea",
     "name": "St. Eupsychius of Caesarea",
     "feastDay": "April 9",
@@ -12047,6 +12929,22 @@
         "label": "Episcopal see — Lampsacus (Lapseki)",
         "lat": 40.3439,
         "lng": 26.6855
+      }
+    ]
+  },
+  {
+    "id": "eusebius-of-phoenicia",
+    "name": "St. Eusebius of Phoenicia",
+    "feastDay": "September 21",
+    "title": "Martyr",
+    "icon": "eusebius-of-phoenicia.jpg",
+    "bio": "A martyr who suffered in Phoenicia.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Phoenicia",
+        "lat": 34,
+        "lng": 35.9,
+        "kind": "region"
       }
     ]
   },
@@ -12197,6 +13095,21 @@
         "label": "Exile — Trajanopolis, Thrace",
         "lat": 40.9,
         "lng": 25.94
+      }
+    ]
+  },
+  {
+    "id": "eustathius-of-kios",
+    "name": "St. Eustathius of Kios",
+    "feastDay": "March 29",
+    "title": "Bishop and Confessor",
+    "icon": "eustathius-of-kios.jpg",
+    "bio": "Bishop of Kios in Bithynia and a confessor.",
+    "locations": [
+      {
+        "label": "Episcopal see — Kios (Gemlik)",
+        "lat": 40.4302,
+        "lng": 29.1571
       }
     ]
   },
@@ -12572,6 +13485,21 @@
     ]
   },
   {
+    "id": "euthymius-and-lawrence-of-the-kiev-caves",
+    "name": "Sts. Euthymius the Silent and Lawrence the Recluse",
+    "feastDay": "January 20",
+    "title": "Venerable",
+    "icon": "euthymius-and-lawrence-of-the-kiev-caves.jpg",
+    "bio": "Two monks of the Kiev Caves Lavra: Euthymius kept silence, and Lawrence lived as a recluse.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "eutychius-of-constantinople",
     "name": "St. Eutychius of Constantinople",
     "feastDay": "April 6",
@@ -12790,6 +13718,21 @@
         "label": "Martyrdom — Mar Saba Monastery, Judean desert",
         "lat": 31.7053,
         "lng": 35.3311
+      }
+    ]
+  },
+  {
+    "id": "fathers-of-the-monastery-of-st-theodosius",
+    "name": "Holy Fathers Slain at the Monastery of St. Theodosius",
+    "feastDay": "January 13",
+    "title": "Venerable Martyrs",
+    "icon": "fathers-of-the-monastery-of-st-theodosius.jpg",
+    "bio": "Monks of the Monastery of St. Theodosius in Palestine, killed when the Persians invaded in 614.",
+    "locations": [
+      {
+        "label": "Martyrdom — Monastery of St. Theodosius",
+        "lat": 31.7069,
+        "lng": 35.2806
       }
     ]
   },
@@ -13013,6 +13956,21 @@
         "label": "Tomb — Cimitile, near Nola",
         "lat": 40.9419,
         "lng": 14.5258
+      }
+    ]
+  },
+  {
+    "id": "feodor-i-of-russia",
+    "name": "St. Feodor I of Russia",
+    "feastDay": "January 7",
+    "title": "Tsar",
+    "icon": "feodor-i-of-russia.jpg",
+    "bio": "Son of Ivan the Terrible and the last tsar of the Rurik dynasty, who died in 1598.",
+    "locations": [
+      {
+        "label": "Reign — Moscow",
+        "lat": 55.7558,
+        "lng": 37.6173
       }
     ]
   },
@@ -13687,6 +14645,26 @@
     ]
   },
   {
+    "id": "gabriel-petrov-of-novgorod",
+    "name": "St. Gabriel, Metropolitan of Novgorod",
+    "feastDay": "January 26",
+    "title": "Metropolitan",
+    "icon": "gabriel-petrov-of-novgorod.jpg",
+    "bio": "Metropolitan of Novgorod and Saint Petersburg, who died in 1801.",
+    "locations": [
+      {
+        "label": "Episcopal see — Saint Petersburg",
+        "lat": 59.9311,
+        "lng": 30.3609
+      },
+      {
+        "label": "Episcopal see — Novgorod",
+        "lat": 58.5215,
+        "lng": 31.2755
+      }
+    ]
+  },
+  {
     "id": "gaius-dasius-and-zoticus",
     "name": "Sts. Gaius, Dasius and Zoticus",
     "feastDay": "October 21",
@@ -13878,6 +14856,21 @@
         "label": "Patriarchal see — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "gennadius-of-vatopedi",
+    "name": "St. Gennadius of Vatopedi",
+    "feastDay": "November 17",
+    "title": "Venerable",
+    "icon": "gennadius-of-vatopedi.jpg",
+    "bio": "A monk of Vatopedi Monastery on Mount Athos.",
+    "locations": [
+      {
+        "label": "Monastic life — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191
       }
     ]
   },
@@ -14161,6 +15154,21 @@
     ]
   },
   {
+    "id": "george-of-neapolis",
+    "name": "St. George of Neapolis",
+    "feastDay": "November 3",
+    "title": "Hieromartyr",
+    "icon": "george-of-neapolis.jpg",
+    "bio": "A priest of Neapolis (Nevşehir) in Asia Minor, martyred in 1797.",
+    "locations": [
+      {
+        "label": "Parish and homeland — Neapolis (Nevşehir)",
+        "lat": 38.7235,
+        "lng": 34.7194
+      }
+    ]
+  },
+  {
     "id": "george-of-rapsani",
     "name": "St. George of Rapsani",
     "feastDay": "March 5",
@@ -14192,6 +15200,21 @@
         "label": "Place of martyrdom — Sofia",
         "lat": 42.6977,
         "lng": 23.3219
+      }
+    ]
+  },
+  {
+    "id": "george-of-shenkursk",
+    "name": "St. George of Shenkursk",
+    "feastDay": "April 23",
+    "title": "Venerable",
+    "icon": "george-of-shenkursk.jpg",
+    "bio": "An ascetic of Shenkursk.",
+    "locations": [
+      {
+        "label": "Asceticism — Shenkursk",
+        "lat": 62.1059,
+        "lng": 42.9076
       }
     ]
   },
@@ -14319,6 +15342,10 @@
       {
         "label": "St. George of Mytilene",
         "feastDay": "April 7"
+      },
+      {
+        "label": "Commemoration of St. Symeon",
+        "feastDay": "September 1"
       }
     ]
   },
@@ -14415,6 +15442,22 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "gerasimus-of-euboea",
+    "name": "St. Gerasimus of Euboea",
+    "feastDay": "December 7",
+    "title": "Righteous",
+    "icon": "gerasimus-of-euboea.jpg",
+    "bio": "An ascetic born on Euboea who preached in Greece during the Frankish rule, around 1320.",
+    "locations": [
+      {
+        "label": "Homeland — Euboea",
+        "lat": 38.6,
+        "lng": 23.9,
+        "kind": "region"
       }
     ]
   },
@@ -14827,6 +15870,27 @@
         "label": "Mission — Great Moravia",
         "lat": 49.05,
         "lng": 17.4
+      }
+    ]
+  },
+  {
+    "id": "gordian-and-epimachus-of-rome",
+    "name": "Sts. Gordian and Epimachus of Rome",
+    "feastDay": "May 9",
+    "title": "Martyrs",
+    "icon": "gordian-and-epimachus-of-rome.jpg",
+    "bio": "Two martyrs of Rome who are commemorated together.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "October 31"
       }
     ]
   },
@@ -15245,6 +16309,21 @@
     ]
   },
   {
+    "id": "gregory-the-byzantine-of-the-great-lavra",
+    "name": "St. Gregory the Byzantine of the Great Lavra",
+    "feastDay": "April 6",
+    "title": "Venerable",
+    "icon": "gregory-the-byzantine-of-the-great-lavra.jpg",
+    "bio": "A monk from Constantinople who lived near the Great Lavra on Mount Athos in the 14th century and taught St. Gregory Palamas.",
+    "locations": [
+      {
+        "label": "Monastic life — near the Great Lavra, Mount Athos",
+        "lat": 40.17127,
+        "lng": 24.38256
+      }
+    ]
+  },
+  {
     "id": "gregory-the-dialogist",
     "name": "St. Gregory the Dialogist",
     "feastDay": "March 12",
@@ -15372,6 +16451,21 @@
         "label": "See — Neocaesarea (Niksar)",
         "lat": 40.5919,
         "lng": 36.95
+      }
+    ]
+  },
+  {
+    "id": "gregory-the-wonderworker-of-the-kiev-caves",
+    "name": "St. Gregory the Wonderworker of the Kiev Caves",
+    "feastDay": "January 8",
+    "title": "Venerable",
+    "icon": "gregory-the-wonderworker-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the late 11th century, venerated as a wonderworker.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -15626,6 +16720,22 @@
         "label": "Monastery and burial — Gradac, Serbia",
         "lat": 43.3833,
         "lng": 20.5244
+      }
+    ]
+  },
+  {
+    "id": "helen-of-decani",
+    "name": "St. Helen of Dečani",
+    "feastDay": "May 21",
+    "title": "Righteous",
+    "icon": "helen-of-decani.jpg",
+    "bio": "A Serbian princess of the 14th century, honoured at the Dečani Monastery.",
+    "locations": [
+      {
+        "label": "Relics — Dečani Monastery",
+        "lat": 42.5464,
+        "lng": 20.27,
+        "kind": "relics"
       }
     ]
   },
@@ -16246,6 +17356,27 @@
     ]
   },
   {
+    "id": "hilarion-of-gdov",
+    "name": "St. Hilarion of Gdov",
+    "feastDay": "March 28",
+    "title": "Venerable",
+    "icon": "hilarion-of-gdov.jpg",
+    "bio": "A monk of the Pskov lands near Gdov and disciple of St. Euphrosynus, who died in 1476.",
+    "locations": [
+      {
+        "label": "Monastic life — near Gdov",
+        "lat": 58.7431,
+        "lng": 27.8154
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "October 21"
+      }
+    ]
+  },
+  {
     "id": "hilarion-of-kiev",
     "name": "St. Hilarion of Kiev",
     "feastDay": "October 21",
@@ -16369,6 +17500,21 @@
         "label": "Dalmatou Monastery, Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "hilarion-the-schemamonk-of-the-kiev-caves",
+    "name": "St. Hilarion the Schemamonk of the Kiev Caves",
+    "feastDay": "October 21",
+    "title": "Venerable",
+    "icon": "hilarion-the-schemamonk-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 11th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -16699,6 +17845,21 @@
         "label": "Monastery — Rufinianae, near Chalcedon",
         "lat": 40.9833,
         "lng": 29.0333
+      }
+    ]
+  },
+  {
+    "id": "hypatius-the-healer-of-the-kiev-caves",
+    "name": "St. Hypatius the Healer",
+    "feastDay": "March 31",
+    "title": "Venerable",
+    "icon": "hypatius-the-healer-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra, known for healing the sick.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -17221,6 +18382,21 @@
     ]
   },
   {
+    "id": "irenaeus-peregrinus-and-irene",
+    "name": "Sts. Irenaeus, Peregrinus and Irene",
+    "feastDay": "May 5",
+    "title": "Martyrs",
+    "icon": "irenaeus-peregrinus-and-irene.jpg",
+    "bio": "Three martyrs who suffered at Thessaloniki.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      }
+    ]
+  },
+  {
     "id": "irene-chrysovalantou",
     "name": "St. Irene Chrysovalantou",
     "feastDay": "July 28",
@@ -17410,6 +18586,21 @@
         "label": "Episcopal see — Rostov",
         "lat": 57.1856,
         "lng": 39.4142
+      }
+    ]
+  },
+  {
+    "id": "isaiah-of-the-kiev-caves",
+    "name": "St. Isaiah of the Kiev Caves",
+    "feastDay": "May 15",
+    "title": "Venerable",
+    "icon": "isaiah-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra, venerated as a wonderworker, who died in 1115.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -17706,6 +18897,21 @@
     ]
   },
   {
+    "id": "james-of-kastoria-and-disciples",
+    "name": "Sts. James of Kastoria and His Two Disciples",
+    "feastDay": "November 1",
+    "title": "Venerable Martyrs",
+    "icon": "james-of-kastoria-and-disciples.jpg",
+    "bio": "James, a monk of Mount Athos, and his disciples James the Deacon and Dionysius, put to death in 1520.",
+    "locations": [
+      {
+        "label": "Monastic life — Mount Athos",
+        "lat": 40.2577,
+        "lng": 24.2449
+      }
+    ]
+  },
+  {
     "id": "james-of-nisibis",
     "name": "St. James of Nisibis",
     "feastDay": "January 13",
@@ -17727,6 +18933,21 @@
     ]
   },
   {
+    "id": "james-of-zhelezny-borok",
+    "name": "St. James of Zhelezny Borok",
+    "feastDay": "April 11",
+    "title": "Venerable, Abbot",
+    "icon": "james-of-zhelezny-borok.jpg",
+    "bio": "Abbot of the Zhelezny Borok Monastery near Kostroma, who died in 1442.",
+    "locations": [
+      {
+        "label": "Monastery — Zhelezny Borok, near Buy",
+        "lat": 58.45,
+        "lng": 41.5
+      }
+    ]
+  },
+  {
     "id": "james-the-persian",
     "name": "St. James the Persian",
     "feastDay": "November 27",
@@ -17738,6 +18959,21 @@
         "label": "Place of martyrdom — Beth Lapat, Persia",
         "lat": 32.6597,
         "lng": 48.7169
+      }
+    ]
+  },
+  {
+    "id": "james-of-rostov-1392",
+    "name": "St. James the Wonderworker of Rostov",
+    "feastDay": "November 27",
+    "title": "Bishop",
+    "icon": "james-of-rostov-1392.jpg",
+    "bio": "A bishop of Rostov venerated as a wonderworker, who died in 1392.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rostov",
+        "lat": 57.1856,
+        "lng": 39.4142
       }
     ]
   },
@@ -17906,6 +19142,21 @@
         "label": "Exile and death — Tahpanhes, Egypt",
         "lat": 30.866,
         "lng": 32.173
+      }
+    ]
+  },
+  {
+    "id": "jeremiah-of-damascus",
+    "name": "St. Jeremiah of Damascus",
+    "feastDay": "May 29",
+    "title": "Venerable",
+    "icon": "jeremiah-of-damascus.jpg",
+    "bio": "A venerable ascetic from Damascus.",
+    "locations": [
+      {
+        "label": "Homeland — Damascus",
+        "lat": 33.5138,
+        "lng": 36.2765
       }
     ]
   },
@@ -18254,6 +19505,21 @@
     ]
   },
   {
+    "id": "john-arnaoutogiannis",
+    "name": "St. John Arnaoutogiannis",
+    "feastDay": "May 19",
+    "title": "New Martyr",
+    "icon": "john-arnaoutogiannis.jpg",
+    "bio": "An Albanian soldier who was baptised, served as a field guard near Phaistos in Crete and was martyred in 1845.",
+    "locations": [
+      {
+        "label": "Home — Agios Ioannis, Phaistos, Crete",
+        "lat": 35.0512,
+        "lng": 24.8142
+      }
+    ]
+  },
+  {
     "id": "john-calybites",
     "name": "St. John Calybites",
     "feastDay": "January 15",
@@ -18434,6 +19700,21 @@
     ]
   },
   {
+    "id": "john-karastamatis",
+    "name": "St. John Karastamatis of Santa Cruz",
+    "feastDay": "May 19",
+    "title": "Hieromartyr",
+    "icon": "john-karastamatis.jpg",
+    "bio": "An Orthodox priest who was slain at Santa Cruz, California, in 1985.",
+    "locations": [
+      {
+        "label": "Parish and death — Santa Cruz, California",
+        "lat": 36.9741,
+        "lng": -122.0308
+      }
+    ]
+  },
+  {
     "id": "john-kochurov",
     "name": "St. John Kochurov, Protopriest and Martyr",
     "feastDay": "October 31",
@@ -18584,6 +19865,21 @@
     ]
   },
   {
+    "id": "john-early-patriarch-of-jerusalem",
+    "name": "St. John of Jerusalem, Patriarch",
+    "feastDay": "March 30",
+    "title": "Patriarch",
+    "icon": "john-early-patriarch-of-jerusalem.jpg",
+    "bio": "An early patriarch of Jerusalem.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
     "id": "john-of-kazan",
     "name": "St. John of Kazan",
     "feastDay": "January 24",
@@ -18595,6 +19891,21 @@
         "label": "Place of martyrdom — Kazan",
         "lat": 55.7963,
         "lng": 49.1088
+      }
+    ]
+  },
+  {
+    "id": "john-of-konitsa",
+    "name": "St. John of Konitsa",
+    "feastDay": "September 23",
+    "title": "New Martyr",
+    "icon": "john-of-konitsa.jpg",
+    "bio": "Born to Muslim parents at Konitsa, he became a Christian and was beheaded in 1814.",
+    "locations": [
+      {
+        "label": "Homeland — Konitsa, Epirus",
+        "lat": 40.05,
+        "lng": 20.75
       }
     ]
   },
@@ -18630,6 +19941,27 @@
         "label": "Hermitage — Lycopolis (Asyut), Egypt",
         "lat": 27.1809,
         "lng": 31.1837
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "February 6"
+      }
+    ]
+  },
+  {
+    "id": "john-of-manglisi",
+    "name": "St. John of Manglisi",
+    "feastDay": "March 28",
+    "title": "Bishop",
+    "icon": "john-of-manglisi.jpg",
+    "bio": "Bishop of Manglisi in eastern Georgia, who died in 1751.",
+    "locations": [
+      {
+        "label": "Episcopal see — Manglisi",
+        "lat": 41.6987,
+        "lng": 44.3831
       }
     ]
   },
@@ -18683,6 +20015,21 @@
     ]
   },
   {
+    "id": "john-of-polybotus",
+    "name": "St. John of Polybotus",
+    "feastDay": "December 4",
+    "title": "Bishop",
+    "icon": "john-of-polybotus.jpg",
+    "bio": "Bishop of Polybotus in Phrygia in the late 7th and early 8th century, venerated as a wonderworker.",
+    "locations": [
+      {
+        "label": "Episcopal see — Polybotus (Bolvadin), Phrygia",
+        "lat": 38.7116,
+        "lng": 31.0455
+      }
+    ]
+  },
+  {
     "id": "john-of-rila",
     "name": "St. John of Rila",
     "feastDay": "October 19",
@@ -18710,6 +20057,21 @@
     ]
   },
   {
+    "id": "john-of-serres",
+    "name": "St. John of Serres",
+    "feastDay": "May 12",
+    "title": "New Martyr",
+    "icon": "john-of-serres.jpg",
+    "bio": "A new martyr from Serres in the 15th century.",
+    "locations": [
+      {
+        "label": "Homeland — Serres",
+        "lat": 41.0856,
+        "lng": 23.5484
+      }
+    ]
+  },
+  {
     "id": "john-maximovitch",
     "name": "St. John of Shanghai and San Francisco",
     "feastDay": "July 2",
@@ -18731,6 +20093,21 @@
         "label": "Place of death — Seattle, USA",
         "lat": 47.6062,
         "lng": -122.3321
+      }
+    ]
+  },
+  {
+    "id": "john-of-shumen",
+    "name": "St. John of Shumen",
+    "feastDay": "May 14",
+    "title": "New Martyr",
+    "icon": "john-of-shumen.jpg",
+    "bio": "A goldsmith from Shumen in Bulgaria, martyred in 1802.",
+    "locations": [
+      {
+        "label": "Homeland — Shumen",
+        "lat": 43.3088,
+        "lng": 27.0197
       }
     ]
   },
@@ -18785,6 +20162,21 @@
     ]
   },
   {
+    "id": "john-of-verkhoturye",
+    "name": "St. John of Verkhoturye",
+    "feastDay": "April 16",
+    "title": "Fool-for-Christ",
+    "icon": "john-of-verkhoturye.jpg",
+    "bio": "A fool-for-Christ who lived at Verkhoturye in the Urals around 1700.",
+    "locations": [
+      {
+        "label": "Asceticism — Verkhoturye, Urals",
+        "lat": 58.8628,
+        "lng": 60.8044
+      }
+    ]
+  },
+  {
     "id": "ioane-zedazneli",
     "name": "St. John of Zedazeni",
     "feastDay": "May 7",
@@ -18796,6 +20188,37 @@
         "label": "Monastery — Zedazeni, near Mtskheta",
         "lat": 41.85,
         "lng": 44.7167
+      }
+    ]
+  },
+  {
+    "id": "john-psychaites",
+    "name": "St. John Psychaites",
+    "feastDay": "May 7",
+    "title": "Confessor",
+    "icon": "john-psychaites.jpg",
+    "bio": "A monk of the Psychaites monastery who confessed the holy icons against the iconoclast emperors.",
+    "locations": [
+      {
+        "label": "Monastery of Psychaita — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "john-shavteli",
+    "name": "St. John Shavteli",
+    "feastDay": "April 1",
+    "title": "Venerable",
+    "icon": "john-shavteli.jpg",
+    "bio": "A Georgian monk of the 12th and 13th centuries.",
+    "locations": [
+      {
+        "label": "Monastic life — Georgia",
+        "lat": 42.3154,
+        "lng": 43.3569,
+        "kind": "region"
       }
     ]
   },
@@ -18859,6 +20282,22 @@
     ]
   },
   {
+    "id": "john-and-james-of-persia",
+    "name": "Sts. John the Bishop and James the Presbyter of Persia",
+    "feastDay": "November 1",
+    "title": "Hieromartyrs",
+    "icon": "john-and-james-of-persia.jpg",
+    "bio": "A bishop and a presbyter martyred in Persia under Shapur II in the 4th century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "john-the-bulgarian",
     "name": "St. John the Bulgarian",
     "feastDay": "March 5",
@@ -18879,6 +20318,41 @@
     ]
   },
   {
+    "id": "john-the-cave-dweller-of-sia",
+    "name": "St. John the Cave-Dweller of Sia",
+    "feastDay": "September 26",
+    "title": "Venerable",
+    "icon": "john-the-cave-dweller-of-sia.jpg",
+    "bio": "An ascetic who lived in a cave near the village of Sia in Cyprus.",
+    "locations": [
+      {
+        "label": "Hermitage — Sia, Cyprus",
+        "lat": 34.9554,
+        "lng": 33.3899
+      }
+    ]
+  },
+  {
+    "id": "john-the-chozebite-of-caesarea",
+    "name": "St. John the Chozebite, Bishop of Caesarea",
+    "feastDay": "October 3",
+    "title": "Bishop",
+    "icon": "john-the-chozebite-of-caesarea.jpg",
+    "bio": "A monk of Choziba who became bishop of Caesarea in Palestine.",
+    "locations": [
+      {
+        "label": "Monastic life — Choziba Monastery, Wadi Qelt",
+        "lat": 31.8443,
+        "lng": 35.4143
+      },
+      {
+        "label": "Episcopal see — Caesarea in Palestine",
+        "lat": 32.5,
+        "lng": 34.8917
+      }
+    ]
+  },
+  {
     "id": "john-the-dwarf",
     "name": "St. John the Dwarf",
     "feastDay": "November 9",
@@ -18894,6 +20368,22 @@
     ]
   },
   {
+    "id": "john-the-egyptian-and-forty-martyrs",
+    "name": "Sts. John the Egyptian and Forty Martyrs",
+    "feastDay": "September 20",
+    "title": "Martyrs",
+    "icon": "john-the-egyptian-and-forty-martyrs.jpg",
+    "bio": "John, a confessor from Egypt, beheaded with forty other Christians around 295.",
+    "locations": [
+      {
+        "label": "Homeland — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "john-the-faster",
     "name": "St. John the Faster",
     "feastDay": "September 2",
@@ -18905,6 +20395,21 @@
         "label": "Patriarchate — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "john-the-faster-of-the-kiev-caves",
+    "name": "St. John the Faster of the Kiev Caves",
+    "feastDay": "December 7",
+    "title": "Venerable",
+    "icon": "john-the-faster-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra, known as the Faster.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -18955,6 +20460,21 @@
         "label": "Monastery founded — Iviron, Mount Athos",
         "lat": 40.2533,
         "lng": 24.2867
+      }
+    ]
+  },
+  {
+    "id": "john-the-monk-and-john-the-new-of-ephesus",
+    "name": "Sts. John the Monk and John the New of Ephesus",
+    "feastDay": "August 3",
+    "title": "Bishops",
+    "icon": "john-the-monk-and-john-the-new-of-ephesus.jpg",
+    "bio": "Two bishops of Ephesus who share a commemoration.",
+    "locations": [
+      {
+        "label": "Episcopal see — Ephesus",
+        "lat": 37.9411,
+        "lng": 27.3419
       }
     ]
   },
@@ -19113,6 +20633,37 @@
     ]
   },
   {
+    "id": "john-triantaphyllides",
+    "name": "St. John Triantaphyllides",
+    "feastDay": "June 13",
+    "title": "Venerable",
+    "icon": "john-triantaphyllides.jpg",
+    "bio": "A priest of the Chaldia district in Asia Minor, known for his charity and called the Merciful, who died in 1903.",
+    "locations": [
+      {
+        "label": "Ministry — Chaldia, Pontus",
+        "lat": 40.5,
+        "lng": 39.5,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "john-v-and-george-of-constantinople",
+    "name": "Sts. John V and George of Constantinople",
+    "feastDay": "August 18",
+    "title": "Patriarchs",
+    "icon": "john-v-and-george-of-constantinople.jpg",
+    "bio": "Two patriarchs of Constantinople of the later 7th century.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "john-vladimir-of-serbia",
     "name": "St. John Vladimir of Serbia",
     "feastDay": "May 22",
@@ -19153,6 +20704,22 @@
     ]
   },
   {
+    "id": "john-catholicos-of-georgia",
+    "name": "St. John, Catholicos of Georgia",
+    "feastDay": "March 3",
+    "title": "Patriarch",
+    "icon": "john-catholicos-of-georgia.jpg",
+    "bio": "Catholicos of Georgia in the 11th century, who died in 1048.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Georgia",
+        "lat": 42.3154,
+        "lng": 43.3569,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "john-heraclemon-andrew-and-theophilus",
     "name": "Sts. John, Heraclemon, Andrew and Theophilus",
     "feastDay": "December 2",
@@ -19164,6 +20731,42 @@
         "label": "Homeland — Oxyrhynchus (el-Bahnasa), Egypt",
         "lat": 28.5425,
         "lng": 30.6503
+      }
+    ]
+  },
+  {
+    "id": "john-moses-antiochus-and-antoninus",
+    "name": "Sts. John, Moses, Antiochus and Antoninus",
+    "feastDay": "February 23",
+    "title": "Venerable",
+    "icon": "john-moses-antiochus-and-antoninus.jpg",
+    "bio": "Four ascetics who lived in the mountains of Syria near Cyrrhus.",
+    "locations": [
+      {
+        "label": "Asceticism — near Cyrrhus, Syria",
+        "lat": 36.7444,
+        "lng": 36.9589
+      }
+    ]
+  },
+  {
+    "id": "john-peter-and-antoninus-of-syracuse",
+    "name": "Sts. John, Peter and Antoninus of Syracuse",
+    "feastDay": "September 23",
+    "title": "Martyrs",
+    "icon": "john-peter-and-antoninus-of-syracuse.jpg",
+    "bio": "John and his sons Peter and Antoninus of Syracuse, martyred in Africa in the 9th century.",
+    "locations": [
+      {
+        "label": "Homeland — Syracuse, Sicily",
+        "lat": 37.0755,
+        "lng": 15.2866
+      },
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
       }
     ]
   },
@@ -19290,6 +20893,52 @@
         "label": "Burial — Ust-Vym",
         "lat": 62.2244,
         "lng": 50.3972
+      }
+    ]
+  },
+  {
+    "id": "jonah-fool-of-peshnosha",
+    "name": "St. Jonah of Peshnosha",
+    "feastDay": "June 15",
+    "title": "Fool-for-Christ",
+    "icon": "jonah-fool-of-peshnosha.jpg",
+    "bio": "A Russian monk and fool-for-Christ of the Peshnosha Monastery.",
+    "locations": [
+      {
+        "label": "Monastic life — Peshnosha Monastery",
+        "lat": 56.456,
+        "lng": 37.2299
+      }
+    ]
+  },
+  {
+    "id": "jonah-the-sabaite",
+    "name": "St. Jonah the Sabaite",
+    "feastDay": "September 21",
+    "title": "Venerable",
+    "icon": "jonah-the-sabaite.jpg",
+    "bio": "A priest-monk of the Lavra of St. Sabbas in the 9th century, father of Sts. Theophanes the Hymnographer and Theodore the Branded.",
+    "locations": [
+      {
+        "label": "Monastic life — Mar Saba Monastery",
+        "lat": 31.7053,
+        "lng": 35.3311
+      }
+    ]
+  },
+  {
+    "id": "jonas-barachisius-and-companions",
+    "name": "Sts. Jonas, Barachisius and Companions",
+    "feastDay": "March 29",
+    "title": "Martyrs",
+    "icon": "jonas-barachisius-and-companions.jpg",
+    "bio": "Jonas and Barachisius, martyred with their companions in Persia under Shapur II around 330.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
       }
     ]
   },
@@ -19576,6 +21225,12 @@
         "label": "Ministry and martyrdom — Antinoë, Egypt",
         "lat": 27.8097,
         "lng": 30.8786
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Commemoration of Julian and his companions",
+        "feastDay": "June 21"
       }
     ]
   },
@@ -20684,6 +22339,21 @@
     ]
   },
   {
+    "id": "leo-i-the-emperor",
+    "name": "St. Leo I, Emperor",
+    "feastDay": "January 20",
+    "title": "Emperor",
+    "icon": "leo-i-the-emperor.jpg",
+    "bio": "Roman emperor at Constantinople, who died in 474.",
+    "locations": [
+      {
+        "label": "Reign — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "leo-of-catania",
     "name": "St. Leo of Catania",
     "feastDay": "February 20",
@@ -20845,6 +22515,62 @@
     ]
   },
   {
+    "id": "leontius-of-vlacherna",
+    "name": "St. Leontius of Vlacherna",
+    "feastDay": "Bright Wednesday",
+    "title": "Venerable",
+    "icon": "leontius-of-vlacherna.jpg",
+    "bio": "An ascetic from Stemnitsa who lived at Vlacherna in Arcadia before 1770.",
+    "locations": [
+      {
+        "label": "Homeland — Stemnitsa",
+        "lat": 37.5561,
+        "lng": 22.0831
+      },
+      {
+        "label": "Asceticism — Vlacherna, Arcadia",
+        "lat": 37.7216,
+        "lng": 22.2495
+      }
+    ],
+    "paschaOffset": 3
+  },
+  {
+    "id": "leontius-the-canonarch-of-the-kiev-caves",
+    "name": "St. Leontius the Canonarch",
+    "feastDay": "June 18",
+    "title": "Venerable",
+    "icon": "leontius-the-canonarch-of-the-kiev-caves.jpg",
+    "bio": "A canonarch of the Kiev Caves Lavra in the 14th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
+    "id": "leontius-the-myrrh-gusher-of-dionysiou",
+    "name": "St. Leontius the Myrrh-Gusher",
+    "feastDay": "June 18",
+    "title": "Venerable",
+    "icon": "leontius-the-myrrh-gusher-of-dionysiou.jpg",
+    "bio": "Born at Argos, he became a monk of Dionysiou Monastery on Mount Athos and died in 1605; myrrh is said to have flowed from his relics.",
+    "locations": [
+      {
+        "label": "Birthplace — Argos",
+        "lat": 37.635,
+        "lng": 22.7285
+      },
+      {
+        "label": "Monastic life — Dionysiou Monastery, Mount Athos",
+        "lat": 40.168,
+        "lng": 24.2739
+      }
+    ]
+  },
+  {
     "id": "leonty-of-rostov",
     "name": "St. Leonty of Rostov",
     "feastDay": "May 23",
@@ -20957,6 +22683,21 @@
         "lat": 38.6431,
         "lng": 34.8286,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "longinus-the-gatekeeper-of-the-kiev-caves",
+    "name": "St. Longinus the Gatekeeper",
+    "feastDay": "October 16",
+    "title": "Venerable",
+    "icon": "longinus-the-gatekeeper-of-the-kiev-caves.jpg",
+    "bio": "Gatekeeper of the Kiev Caves Lavra.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -21388,6 +23129,21 @@
     ]
   },
   {
+    "id": "macarius-kalogeras",
+    "name": "St. Macarius Kalogeras",
+    "feastDay": "January 19",
+    "title": "Venerable",
+    "icon": "macarius-kalogeras.jpg",
+    "bio": "A deacon-monk of Patmos who founded the Patmian School in 1713 and died in 1737.",
+    "locations": [
+      {
+        "label": "Patmian School — Patmos",
+        "lat": 37.3086,
+        "lng": 26.5459
+      }
+    ]
+  },
+  {
     "id": "macarius-of-alexandria",
     "name": "St. Macarius of Alexandria",
     "feastDay": "January 19",
@@ -21565,6 +23321,36 @@
         "label": "Martyrdom — Smolensk",
         "lat": 54.7826,
         "lng": 32.0453
+      }
+    ]
+  },
+  {
+    "id": "macarius-the-deacon-of-the-kiev-caves",
+    "name": "St. Macarius the Deacon of the Kiev Caves",
+    "feastDay": "January 19",
+    "title": "Venerable",
+    "icon": "macarius-the-deacon-of-the-kiev-caves.jpg",
+    "bio": "A deacon of the Kiev Caves Lavra in the 13th and 14th centuries.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
+    "id": "macarius-the-faster-of-the-kiev-caves",
+    "name": "St. Macarius the Faster of the Kiev Caves",
+    "feastDay": "January 19",
+    "title": "Venerable",
+    "icon": "macarius-the-faster-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 12th century, known for his fasting.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -22136,6 +23922,21 @@
     ]
   },
   {
+    "id": "marciana-the-empress",
+    "name": "St. Marciana the Empress",
+    "feastDay": "January 27",
+    "title": "Righteous",
+    "icon": "marciana-the-empress.jpg",
+    "bio": "Wife of the emperor Justin I, remembered for her piety.",
+    "locations": [
+      {
+        "label": "Life — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "marcius-and-marcia",
     "name": "Sts. Marcius and Marcia",
     "feastDay": "June 27",
@@ -22167,6 +23968,21 @@
         "label": "Monastery and burial — Libertyville, Illinois",
         "lat": 42.2831,
         "lng": -87.9531
+      }
+    ]
+  },
+  {
+    "id": "mardarius-the-recluse-of-the-kiev-caves",
+    "name": "St. Mardarius the Recluse",
+    "feastDay": "December 13",
+    "title": "Venerable",
+    "icon": "mardarius-the-recluse-of-the-kiev-caves.jpg",
+    "bio": "A recluse of the Kiev Caves Lavra in the 13th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -22474,6 +24290,21 @@
     ]
   },
   {
+    "id": "mark-stephen-and-mark-of-antioch",
+    "name": "Sts. Mark, Stephen and Mark of Antioch in Pisidia",
+    "feastDay": "November 22",
+    "title": "Martyrs",
+    "icon": "mark-stephen-and-mark-of-antioch.jpg",
+    "bio": "Three martyrs of Antioch in Pisidia, beheaded around 290 under Diocletian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Antioch in Pisidia",
+        "lat": 38.3049,
+        "lng": 31.1898
+      }
+    ]
+  },
+  {
     "id": "markella-of-chios",
     "name": "St. Markella of Chios",
     "feastDay": "July 22",
@@ -22742,6 +24573,21 @@
         "label": "Monastery and repose — Zelenets, near Volkhov",
         "lat": 60.2,
         "lng": 32.07
+      }
+    ]
+  },
+  {
+    "id": "martyrius-the-deacon-and-martyrius-the-recluse",
+    "name": "Sts. Martyrius the Deacon and Martyrius the Recluse",
+    "feastDay": "October 25",
+    "title": "Venerable",
+    "icon": "martyrius-the-deacon-and-martyrius-the-recluse.jpg",
+    "bio": "Two monks of the Kiev Caves Lavra who shared a name.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -27190,6 +29036,21 @@
     ]
   },
   {
+    "id": "mercurius-the-faster-of-the-kiev-caves",
+    "name": "St. Mercurius the Faster",
+    "feastDay": "November 24",
+    "title": "Venerable",
+    "icon": "mercurius-the-faster-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 14th century, known for his fasting.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "mertius-of-mauretania",
     "name": "St. Mertius of Mauretania",
     "feastDay": "January 12",
@@ -27692,6 +29553,21 @@
         "label": "Rule — Mtskheta",
         "lat": 41.8458,
         "lng": 44.7183
+      }
+    ]
+  },
+  {
+    "id": "misael-of-abalak",
+    "name": "St. Misael of Abalak",
+    "feastDay": "December 17",
+    "title": "Venerable",
+    "icon": "misael-of-abalak.jpg",
+    "bio": "A monk of the Abalak Monastery in Siberia.",
+    "locations": [
+      {
+        "label": "Monastic life — Abalak Monastery",
+        "lat": 58.1303,
+        "lng": 68.5959
       }
     ]
   },
@@ -28519,6 +30395,21 @@
     ]
   },
   {
+    "id": "neophytus-of-vatopedi",
+    "name": "St. Neophytus of Vatopedi",
+    "feastDay": "January 21",
+    "title": "Venerable",
+    "icon": "neophytus-of-vatopedi.jpg",
+    "bio": "A monk of Vatopedi Monastery on Mount Athos.",
+    "locations": [
+      {
+        "label": "Monastic life — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191
+      }
+    ]
+  },
+  {
     "id": "neot-of-cornwall",
     "name": "St. Neot",
     "feastDay": "July 31",
@@ -28666,6 +30557,32 @@
     ]
   },
   {
+    "id": "new-martyrs-of-samothrace",
+    "name": "Sts. New Martyrs of Samothrace",
+    "feastDay": "April 6",
+    "title": "New Martyrs",
+    "icon": "new-martyrs-of-samothrace.jpg",
+    "bio": "Manuel, Theodore, two named George and Michael, from Samothrace, martyred at Makri in Thrace.",
+    "locations": [
+      {
+        "label": "Homeland — Samothrace",
+        "lat": 40.4731,
+        "lng": 25.5248
+      },
+      {
+        "label": "Place of martyrdom — Makri, Thrace",
+        "lat": 40.8543,
+        "lng": 25.7454
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Commemoration on Thomas Sunday",
+        "paschaOffset": 7
+      }
+    ]
+  },
+  {
     "id": "nicander-and-hermas-of-myra",
     "name": "Sts. Nicander and Hermas of Myra",
     "feastDay": "November 4",
@@ -28733,6 +30650,21 @@
     ]
   },
   {
+    "id": "nicephorus-and-gennadius-of-vazhe-lake",
+    "name": "Sts. Nicephorus and Gennadius of Vazhe Lake",
+    "feastDay": "February 9",
+    "title": "Venerable",
+    "icon": "nicephorus-and-gennadius-of-vazhe-lake.jpg",
+    "bio": "Two ascetic monks of Vazhe Lake in northern Russia in the 16th century.",
+    "locations": [
+      {
+        "label": "Hermitage — Vazhe Lake",
+        "lat": 61.338,
+        "lng": 33.4369
+      }
+    ]
+  },
+  {
     "id": "nicephorus-of-antioch",
     "name": "St. Nicephorus of Antioch",
     "feastDay": "February 9",
@@ -28759,6 +30691,21 @@
         "label": "Episcopal see — Chalcedon",
         "lat": 40.99,
         "lng": 29.028
+      }
+    ]
+  },
+  {
+    "id": "nicetas-of-chytri",
+    "name": "St. Nicetas of Chytri",
+    "feastDay": "September 15",
+    "title": "Bishop",
+    "icon": "nicetas-of-chytri.jpg",
+    "bio": "A bishop of Chytri in Cyprus.",
+    "locations": [
+      {
+        "label": "Episcopal see — Chytri (Kythrea), Cyprus",
+        "lat": 35.2464,
+        "lng": 33.4813
       }
     ]
   },
@@ -28840,6 +30787,21 @@
         "label": "Home — Thessaloniki",
         "lat": 40.6401,
         "lng": 22.9444
+      }
+    ]
+  },
+  {
+    "id": "nicholas-karamanos",
+    "name": "St. Nicholas Karamanos",
+    "feastDay": "December 6",
+    "title": "New Martyr",
+    "icon": "nicholas-karamanos.jpg",
+    "bio": "A man of Smyrna who was martyred there in 1657.",
+    "locations": [
+      {
+        "label": "Home and martyrdom — Smyrna",
+        "lat": 38.4237,
+        "lng": 27.1428
       }
     ]
   },
@@ -29052,6 +31014,26 @@
     ]
   },
   {
+    "id": "nicholas-of-trebizond",
+    "name": "St. Nicholas of Trebizond",
+    "feastDay": "February 14",
+    "title": "Hieromartyr, Bishop",
+    "icon": "nicholas-of-trebizond.jpg",
+    "bio": "A monk from Trebizond who became a bishop in the region of Amisos and was martyred by the Turks in 1920.",
+    "locations": [
+      {
+        "label": "Homeland — Trebizond",
+        "lat": 41.0015,
+        "lng": 39.7178
+      },
+      {
+        "label": "Episcopal ministry — Amisos (Samsun) region",
+        "lat": 41.2867,
+        "lng": 36.33
+      }
+    ]
+  },
+  {
     "id": "nicholas-planas",
     "name": "St. Nicholas Planas",
     "feastDay": "March 2",
@@ -29183,6 +31165,21 @@
         "label": "Monastery founded — Tismana, Romania",
         "lat": 45.0469,
         "lng": 22.9497
+      }
+    ]
+  },
+  {
+    "id": "nicodemus-of-vatopedi",
+    "name": "St. Nicodemus of Vatopedi",
+    "feastDay": "July 11",
+    "title": "Venerable",
+    "icon": "nicodemus-of-vatopedi.jpg",
+    "bio": "An ascetic who lived near Vatopedi Monastery on Mount Athos and guided the young St. Gregory Palamas.",
+    "locations": [
+      {
+        "label": "Hermitage — near Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191
       }
     ]
   },
@@ -29488,6 +31485,22 @@
         "label": "Repose — Sparta",
         "lat": 37.0733,
         "lng": 22.4287
+      }
+    ]
+  },
+  {
+    "id": "nikon-and-199-disciples",
+    "name": "St. Nikon and the 199 Disciples",
+    "feastDay": "March 23",
+    "title": "Venerable Martyrs",
+    "icon": "nikon-and-199-disciples.jpg",
+    "bio": "Nikon, a monk, and his 199 disciples, martyred in Sicily.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Sicily",
+        "lat": 37.5,
+        "lng": 14,
+        "kind": "region"
       }
     ]
   },
@@ -30329,6 +32342,57 @@
     ]
   },
   {
+    "id": "pachomius-kedrov-of-chernigov",
+    "name": "St. Pachomius (Kedrov) of Chernigov",
+    "feastDay": "May 15",
+    "title": "Hieromartyr, Bishop",
+    "icon": "pachomius-kedrov-of-chernigov.jpg",
+    "bio": "Born Peter Kedrov in 1876, he became archbishop of Chernigov, was repeatedly arrested under the Soviet regime and died in 1937.",
+    "locations": [
+      {
+        "label": "Episcopal see — Chernigov",
+        "lat": 51.4982,
+        "lng": 31.2893
+      }
+    ]
+  },
+  {
+    "id": "pachomius-of-keno",
+    "name": "St. Pachomius of Keno",
+    "feastDay": "May 15",
+    "title": "Venerable",
+    "icon": "pachomius-of-keno.jpg",
+    "bio": "A monk of a monastery by Lake Keno in northern Russia in the 16th century.",
+    "locations": [
+      {
+        "label": "Monastery — Lake Keno",
+        "lat": 62.0777,
+        "lng": 38.1925
+      }
+    ]
+  },
+  {
+    "id": "pachomius-of-nerekhta",
+    "name": "St. Pachomius of Nerekhta",
+    "feastDay": "March 23",
+    "title": "Venerable, Abbot",
+    "icon": "pachomius-of-nerekhta.jpg",
+    "bio": "Founder and abbot of a monastery near Nerekhta, who died in 1384.",
+    "locations": [
+      {
+        "label": "Monastery — near Nerekhta",
+        "lat": 57.4607,
+        "lng": 40.5738
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 15"
+      }
+    ]
+  },
+  {
     "id": "pachomius-the-great",
     "name": "St. Pachomius the Great",
     "feastDay": "May 15",
@@ -30429,6 +32493,21 @@
     ]
   },
   {
+    "id": "paisius-fool-of-the-kiev-caves",
+    "name": "St. Paisius of the Kiev Caves",
+    "feastDay": "April 17",
+    "title": "Fool-for-Christ",
+    "icon": "paisius-fool-of-the-kiev-caves.jpg",
+    "bio": "A fool-for-Christ of the Kiev Caves Lavra who died in 1893.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "paisius-of-uglich",
     "name": "St. Paisius of Uglich",
     "feastDay": "June 6",
@@ -30525,6 +32604,21 @@
     ]
   },
   {
+    "id": "pambo-the-recluse-of-the-kiev-caves",
+    "name": "St. Pambo the Recluse",
+    "feastDay": "July 18",
+    "title": "Venerable",
+    "icon": "pambo-the-recluse-of-the-kiev-caves.jpg",
+    "bio": "A recluse of the Kiev Caves Lavra who died in 1241.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "pamphilus-of-caesarea",
     "name": "St. Pamphilus of Caesarea",
     "feastDay": "February 16",
@@ -30536,6 +32630,26 @@
         "label": "Ministry — Caesarea Maritima",
         "lat": 32.5,
         "lng": 34.8908
+      }
+    ]
+  },
+  {
+    "id": "panagiotes-of-caesarea",
+    "name": "St. Panagiotes of Caesarea",
+    "feastDay": "June 24",
+    "title": "New Martyr",
+    "icon": "panagiotes-of-caesarea.jpg",
+    "bio": "A new martyr from Caesarea in Cappadocia, martyred at Constantinople in 1765.",
+    "locations": [
+      {
+        "label": "Homeland — Caesarea in Cappadocia",
+        "lat": 38.7225,
+        "lng": 35.4875
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -30601,6 +32715,21 @@
         "label": "Episcopal see and martyrdom — Taormina, Sicily",
         "lat": 37.8516,
         "lng": 15.2853
+      }
+    ]
+  },
+  {
+    "id": "pancratius-of-the-kiev-caves",
+    "name": "St. Pancratius of the Kiev Caves",
+    "feastDay": "February 9",
+    "title": "Venerable",
+    "icon": "pancratius-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -31110,6 +33239,21 @@
     ]
   },
   {
+    "id": "paul-the-fool-of-corinth",
+    "name": "St. Paul of Corinth, Fool-for-Christ",
+    "feastDay": "November 6",
+    "title": "Fool-for-Christ",
+    "icon": "paul-the-fool-of-corinth.jpg",
+    "bio": "A fool-for-Christ from Corinth.",
+    "locations": [
+      {
+        "label": "Homeland — Corinth",
+        "lat": 37.9061,
+        "lng": 22.9088
+      }
+    ]
+  },
+  {
     "id": "paul-of-gortyna",
     "name": "St. Paul of Gortyna",
     "feastDay": "First Sunday of October",
@@ -31155,6 +33299,21 @@
         "label": "Pavlo-Obnorsky Monastery — Vologda region",
         "lat": 58.73,
         "lng": 40.4
+      }
+    ]
+  },
+  {
+    "id": "paul-of-simonov-monastery",
+    "name": "St. Paul of Simonov Monastery",
+    "feastDay": "February 3",
+    "title": "Venerable",
+    "icon": "paul-of-simonov-monastery.jpg",
+    "bio": "A disciple of St. Paisius Velichkovsky who lived at the Simonov Monastery and died in 1825.",
+    "locations": [
+      {
+        "label": "Monastic life — Simonov Monastery, Moscow",
+        "lat": 55.7145,
+        "lng": 37.6553
       }
     ]
   },
@@ -31460,6 +33619,21 @@
     ]
   },
   {
+    "id": "pelagia-the-virgin-of-antioch",
+    "name": "St. Pelagia the Virgin of Antioch",
+    "feastDay": "October 8",
+    "title": "Virgin Martyr",
+    "icon": "pelagia-the-virgin-of-antioch.jpg",
+    "bio": "A virgin martyr of Antioch.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
+      }
+    ]
+  },
+  {
     "id": "pelagius-of-cordoba",
     "name": "St. Pelagius of Córdoba",
     "feastDay": "June 26",
@@ -31493,6 +33667,21 @@
         "lat": 26.8206,
         "lng": 30.8025,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "peregrine-of-auxerre",
+    "name": "St. Peregrine of Auxerre",
+    "feastDay": "May 16",
+    "title": "Martyr",
+    "icon": "peregrine-of-auxerre.jpg",
+    "bio": "A martyr of the 3rd or early 4th century venerated as of Auxerre.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Auxerre",
+        "lat": 47.7982,
+        "lng": 3.5731
       }
     ]
   },
@@ -31806,6 +33995,21 @@
     ]
   },
   {
+    "id": "peter-of-sinope",
+    "name": "St. Peter of Sinope",
+    "feastDay": "June 30",
+    "title": "Martyr",
+    "icon": "peter-of-sinope.jpg",
+    "bio": "A martyr from Sinope who was dragged to death.",
+    "locations": [
+      {
+        "label": "Home — Sinope, Pontus",
+        "lat": 42.0231,
+        "lng": 35.1531
+      }
+    ]
+  },
+  {
     "id": "peter-the-aleut",
     "name": "St. Peter the Aleut",
     "feastDay": "September 24",
@@ -31837,6 +34041,62 @@
         "label": "Hermitage — Mount Athos",
         "lat": 40.157,
         "lng": 24.3266
+      }
+    ]
+  },
+  {
+    "id": "peter-the-hesychast-of-antioch",
+    "name": "St. Peter the Hesychast",
+    "feastDay": "November 25",
+    "title": "Venerable",
+    "icon": "peter-the-hesychast-of-antioch.jpg",
+    "bio": "An ascetic who lived in Galatia and then near Antioch.",
+    "locations": [
+      {
+        "label": "Early monastic life — Galatia",
+        "lat": 39.75,
+        "lng": 33.3,
+        "kind": "region"
+      },
+      {
+        "label": "Asceticism — near Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
+      }
+    ]
+  },
+  {
+    "id": "peter-the-peloponnesian",
+    "name": "St. Peter the Peloponnesian",
+    "feastDay": "January 1",
+    "title": "New Martyr",
+    "icon": "peter-the-peloponnesian.jpg",
+    "bio": "A new martyr from Tripoli in the Peloponnese, martyred at Temisi in Asia Minor in 1776.",
+    "locations": [
+      {
+        "label": "Birthplace — Tripoli (Tripolitsa)",
+        "lat": 37.5089,
+        "lng": 22.3794
+      },
+      {
+        "label": "Place of martyrdom — Temisi (Ödemiş)",
+        "lat": 38.2221,
+        "lng": 27.9655
+      }
+    ]
+  },
+  {
+    "id": "peter-the-tax-collector",
+    "name": "St. Peter the Tax Collector",
+    "feastDay": "January 20",
+    "title": "Venerable",
+    "icon": "peter-the-tax-collector.jpg",
+    "bio": "Known as the Tax Collector, he lived in the reign of Justinian I and is remembered for his repentance.",
+    "locations": [
+      {
+        "label": "Life — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -32096,6 +34356,21 @@
       {
         "label": "Translation of relics",
         "feastDay": "July 31"
+      }
+    ]
+  },
+  {
+    "id": "philip-i-of-moscow",
+    "name": "St. Philip I of Moscow",
+    "feastDay": "May 27",
+    "title": "Metropolitan",
+    "icon": "philip-i-of-moscow.jpg",
+    "bio": "Metropolitan of Moscow who died in 1473.",
+    "locations": [
+      {
+        "label": "Episcopal see — Moscow",
+        "lat": 55.7558,
+        "lng": 37.6173
       }
     ]
   },
@@ -32900,6 +35175,21 @@
     ]
   },
   {
+    "id": "polycarp-of-bryansk",
+    "name": "St. Polycarp of Bryansk",
+    "feastDay": "February 23",
+    "title": "Venerable",
+    "icon": "polycarp-of-bryansk.jpg",
+    "bio": "A monk of Bryansk who died around 1620.",
+    "locations": [
+      {
+        "label": "Monastic life — Bryansk",
+        "lat": 53.2424,
+        "lng": 34.3668
+      }
+    ]
+  },
+  {
     "id": "polycarp-of-smyrna",
     "name": "St. Polycarp of Smyrna",
     "feastDay": "February 23",
@@ -33257,6 +35547,21 @@
         "label": "Ministry — Iconium (Konya)",
         "lat": 37.8667,
         "lng": 32.4833
+      }
+    ]
+  },
+  {
+    "id": "procopius-of-ustya",
+    "name": "St. Procopius of Ustya",
+    "feastDay": "July 8",
+    "title": "Fool-for-Christ",
+    "icon": "procopius-of-ustya.jpg",
+    "bio": "A fool-for-Christ of Ustya in the Vologda region.",
+    "locations": [
+      {
+        "label": "Life — Ustya, northern Russia",
+        "lat": 61.0905,
+        "lng": 43.1715
       }
     ]
   },
@@ -34167,6 +36472,42 @@
     ]
   },
   {
+    "id": "sabbas-of-the-kiev-caves",
+    "name": "St. Sabbas of the Kiev Caves",
+    "feastDay": "April 24",
+    "title": "Venerable",
+    "icon": "sabbas-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 13th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
+    "id": "sabbas-of-vatopedi",
+    "name": "St. Sabbas of Vatopedi",
+    "feastDay": "June 15",
+    "title": "Fool-for-Christ",
+    "icon": "sabbas-of-vatopedi.jpg",
+    "bio": "A monk of Vatopedi Monastery on Mount Athos in the 14th century who lived for a time as a fool-for-Christ.",
+    "locations": [
+      {
+        "label": "Monastic life — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "October 11"
+      }
+    ]
+  },
+  {
     "id": "sabbas-of-vishera",
     "name": "St. Sabbas of Vishera",
     "feastDay": "October 1",
@@ -34646,6 +36987,27 @@
     ]
   },
   {
+    "id": "sebastian-of-poshekhonye",
+    "name": "St. Sebastian of Poshekhonye",
+    "feastDay": "December 18",
+    "title": "Venerable, Abbot",
+    "icon": "sebastian-of-poshekhonye.jpg",
+    "bio": "A Russian monk of the Poshekhonye region around 1500.",
+    "locations": [
+      {
+        "label": "Monastery — Poshekhonye region",
+        "lat": 58.5033,
+        "lng": 39.1196
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "February 26"
+      }
+    ]
+  },
+  {
     "id": "secundus-of-amelia",
     "name": "St. Secundus of Amelia",
     "feastDay": "June 1",
@@ -34874,6 +37236,21 @@
     ]
   },
   {
+    "id": "seraphima-of-sezenovo",
+    "name": "St. Seraphima of Sezenovo",
+    "feastDay": "February 13",
+    "title": "Venerable",
+    "icon": "seraphima-of-sezenovo.jpg",
+    "bio": "A nun of the convent at Sezenovo in Russia, who died in 1877.",
+    "locations": [
+      {
+        "label": "Convent — Sezenovo",
+        "lat": 53.0761,
+        "lng": 39.3105
+      }
+    ]
+  },
+  {
     "id": "serapion-of-novgorod",
     "name": "St. Serapion of Novgorod",
     "feastDay": "March 16",
@@ -35062,6 +37439,41 @@
         "label": "Ascetic life and burial — Shukhtovo, near Cherepovets",
         "lat": 59.3381,
         "lng": 37.5949
+      }
+    ]
+  },
+  {
+    "id": "sergius-the-confessor-of-constantinople",
+    "name": "St. Sergius the Confessor of Constantinople",
+    "feastDay": "May 13",
+    "title": "Confessor",
+    "icon": "sergius-the-confessor-of-constantinople.jpg",
+    "bio": "A layman of Constantinople who suffered for the holy icons under the emperor Theophilos.",
+    "locations": [
+      {
+        "label": "Life — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "sergius-the-magistros",
+    "name": "St. Sergius the Magistros",
+    "feastDay": "June 28",
+    "title": "Righteous",
+    "icon": "sergius-the-magistros.jpg",
+    "bio": "A magistrate from the region of Amastris on the Black Sea who founded the Nikitiatos Monastery near Nicomedia.",
+    "locations": [
+      {
+        "label": "Homeland — near Amastris (Amasra)",
+        "lat": 41.7469,
+        "lng": 32.3864
+      },
+      {
+        "label": "Monastery founded — Nicomedia",
+        "lat": 40.7654,
+        "lng": 29.9408
       }
     ]
   },
@@ -35901,6 +38313,27 @@
     ]
   },
   {
+    "id": "sophronius-the-recluse-of-kiev",
+    "name": "St. Sophronius the Recluse",
+    "feastDay": "March 11",
+    "title": "Venerable",
+    "icon": "sophronius-the-recluse-of-kiev.jpg",
+    "bio": "A recluse of the Kiev Caves Lavra in the 13th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 11"
+      }
+    ]
+  },
+  {
     "id": "sophronius-of-cyprus",
     "name": "St. Sophronius, Bishop of Cyprus",
     "feastDay": "December 8",
@@ -35998,6 +38431,22 @@
         "label": "Martyrdom — Pompeiopolis, Cilicia",
         "lat": 36.7333,
         "lng": 34.5333
+      }
+    ]
+  },
+  {
+    "id": "sozon-of-cyprus",
+    "name": "St. Sozon of Cyprus",
+    "feastDay": "September 7",
+    "title": "Martyr",
+    "icon": "sozon-of-cyprus.jpg",
+    "bio": "A local martyr of the Church of Cyprus.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
       }
     ]
   },
@@ -36593,6 +39042,21 @@
     ]
   },
   {
+    "id": "sylvester-of-the-kiev-caves",
+    "name": "St. Sylvester of the Kiev Caves",
+    "feastDay": "January 2",
+    "title": "Venerable",
+    "icon": "sylvester-of-the-kiev-caves.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 12th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
     "id": "symeon-metaphrastes",
     "name": "St. Symeon Metaphrastes",
     "feastDay": "November 9",
@@ -36689,6 +39153,21 @@
     ]
   },
   {
+    "id": "symeon-of-tver",
+    "name": "St. Symeon of Tver",
+    "feastDay": "February 3",
+    "title": "Bishop",
+    "icon": "symeon-of-tver.jpg",
+    "bio": "A bishop of Tver who died in 1289.",
+    "locations": [
+      {
+        "label": "Episcopal see — Tver",
+        "lat": 56.8587,
+        "lng": 35.9176
+      }
+    ]
+  },
+  {
     "id": "symeon-stylite-the-younger",
     "name": "St. Symeon Stylite the Younger",
     "feastDay": "May 24",
@@ -36746,6 +39225,21 @@
       {
         "label": "Second commemoration",
         "feastDay": "October 12"
+      }
+    ]
+  },
+  {
+    "id": "symeon-the-studite-the-reverent",
+    "name": "St. Symeon the Studite, the Reverent",
+    "feastDay": "March 12",
+    "title": "Venerable",
+    "icon": "symeon-the-studite-the-reverent.jpg",
+    "bio": "A monk of the Studion Monastery in the 10th century and the spiritual father of St. Symeon the New Theologian.",
+    "locations": [
+      {
+        "label": "Monastic life — Studion Monastery, Constantinople",
+        "lat": 41,
+        "lng": 28.9286
       }
     ]
   },
@@ -37456,6 +39950,21 @@
     ]
   },
   {
+    "id": "theodora-of-nizhny-novgorod",
+    "name": "St. Theodora of Nizhny Novgorod",
+    "feastDay": "April 16",
+    "title": "Venerable",
+    "icon": "theodora-of-nizhny-novgorod.jpg",
+    "bio": "A princess of Nizhny Novgorod, known in the world as Vassa, who became a nun in the 14th century.",
+    "locations": [
+      {
+        "label": "Monastic life — Nizhny Novgorod",
+        "lat": 56.3265,
+        "lng": 44.0051
+      }
+    ]
+  },
+  {
     "id": "theodora-of-sihla",
     "name": "St. Theodora of Sihla",
     "feastDay": "August 7",
@@ -37583,6 +40092,36 @@
         "label": "Exile — Aphusia Island",
         "lat": 40.4,
         "lng": 28.9
+      }
+    ]
+  },
+  {
+    "id": "theodore-i-of-alexandria",
+    "name": "St. Theodore I of Alexandria",
+    "feastDay": "December 3",
+    "title": "Hieromartyr, Patriarch",
+    "icon": "theodore-i-of-alexandria.jpg",
+    "bio": "Patriarch of Alexandria in the early 7th century, who died a martyr.",
+    "locations": [
+      {
+        "label": "Patriarchal see and martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
+    "id": "theodore-i-of-constantinople",
+    "name": "St. Theodore I of Constantinople",
+    "feastDay": "December 27",
+    "title": "Patriarch of Constantinople",
+    "icon": "theodore-i-of-constantinople.jpg",
+    "bio": "Patriarch of Constantinople under Constantine IV in the 7th century.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -37767,6 +40306,21 @@
     ]
   },
   {
+    "id": "theodore-of-rostov-and-suzdal",
+    "name": "St. Theodore of Rostov and Suzdal",
+    "feastDay": "June 8",
+    "title": "Bishop",
+    "icon": "theodore-of-rostov-and-suzdal.jpg",
+    "bio": "A bishop of Rostov and Suzdal who died around 1023.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rostov",
+        "lat": 57.1856,
+        "lng": 39.4142
+      }
+    ]
+  },
+  {
     "id": "theodore-of-sanaxar",
     "name": "St. Theodore of Sanaxar",
     "feastDay": "February 19",
@@ -37873,6 +40427,21 @@
     ]
   },
   {
+    "id": "theodore-of-vrsac",
+    "name": "St. Theodore of Vršac",
+    "feastDay": "May 16",
+    "title": "Hieromartyr, Bishop",
+    "icon": "theodore-of-vrsac.jpg",
+    "bio": "Bishop of Vršac in the Banat in the late 16th century, tortured and put to death by the Turks.",
+    "locations": [
+      {
+        "label": "Episcopal see — Vršac",
+        "lat": 45.12,
+        "lng": 21.2988
+      }
+    ]
+  },
+  {
     "id": "theodore-stratelates",
     "name": "St. Theodore Stratelates",
     "feastDay": "February 8",
@@ -37900,6 +40469,52 @@
     ]
   },
   {
+    "id": "theodore-hadji-of-mytilene",
+    "name": "St. Theodore the Hadji of Mytilene",
+    "feastDay": "January 30",
+    "title": "New Martyr",
+    "icon": "theodore-hadji-of-mytilene.jpg",
+    "bio": "A new martyr from Lesbos in the 18th century.",
+    "locations": [
+      {
+        "label": "Homeland — Mytilene, Lesbos",
+        "lat": 39.1092,
+        "lng": 26.5544
+      }
+    ]
+  },
+  {
+    "id": "theodore-martyr-of-alexandria",
+    "name": "St. Theodore the Martyr of Alexandria",
+    "feastDay": "September 12",
+    "title": "Martyr",
+    "icon": "theodore-martyr-of-alexandria.jpg",
+    "bio": "A martyr of Alexandria.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
+    "id": "theodore-the-philosopher-of-kama",
+    "name": "St. Theodore the Philosopher of Kama",
+    "feastDay": "April 21",
+    "title": "Martyr",
+    "icon": "theodore-the-philosopher-of-kama.jpg",
+    "bio": "Known as the Philosopher, he was martyred by the Mongols on the Kama in 1323.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Kama River region",
+        "lat": 55.6,
+        "lng": 50.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "theodore-the-sanctified",
     "name": "St. Theodore the Sanctified of Tabennisi",
     "feastDay": "May 16",
@@ -37911,6 +40526,21 @@
         "label": "Pachomian monasteries — Tabennisi, Egypt",
         "lat": 26.15,
         "lng": 32.62
+      }
+    ]
+  },
+  {
+    "id": "theodore-the-silent",
+    "name": "St. Theodore the Silent",
+    "feastDay": "February 17",
+    "title": "Venerable",
+    "icon": "theodore-the-silent.jpg",
+    "bio": "A monk of the Kiev Caves Lavra in the 13th century who practised silence.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
       }
     ]
   },
@@ -38092,6 +40722,28 @@
         "lat": 32.5,
         "lng": 34.8908
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 29"
+      }
+    ]
+  },
+  {
+    "id": "theodosius-of-antioch",
+    "name": "St. Theodosius of Antioch",
+    "feastDay": "February 5",
+    "title": "Venerable",
+    "icon": "theodosius-of-antioch.jpg",
+    "bio": "An ascetic who lived in the mountains of Cilicia.",
+    "locations": [
+      {
+        "label": "Asceticism — Cilicia",
+        "lat": 36.9,
+        "lng": 34.9,
+        "kind": "region"
+      }
     ]
   },
   {
@@ -38167,6 +40819,26 @@
         "label": "Monastery founded — Totma",
         "lat": 59.9733,
         "lng": 42.7586
+      }
+    ]
+  },
+  {
+    "id": "theodosius-of-trebizond",
+    "name": "St. Theodosius of Trebizond",
+    "feastDay": "January 11",
+    "title": "Bishop",
+    "icon": "theodosius-of-trebizond.jpg",
+    "bio": "Abbot of Philotheou Monastery on Mount Athos who became metropolitan of Trebizond in the 14th century.",
+    "locations": [
+      {
+        "label": "Abbacy — Philotheou Monastery, Mount Athos",
+        "lat": 40.2254,
+        "lng": 24.2914
+      },
+      {
+        "label": "Episcopal see — Trebizond",
+        "lat": 41.0015,
+        "lng": 39.7178
       }
     ]
   },
@@ -38284,6 +40956,36 @@
         "label": "Episcopal see — Ephesus",
         "lat": 37.9411,
         "lng": 27.3419
+      }
+    ]
+  },
+  {
+    "id": "theodotus-theodota-and-companions",
+    "name": "Sts. Theodotus, Theodota and Companions",
+    "feastDay": "July 3",
+    "title": "Martyrs",
+    "icon": "theodotus-theodota-and-companions.jpg",
+    "bio": "Theodotus, Theodota, Golinduc, Diomedes, Eulampius and Asclepiades, imprisoned with St. Hyacinth and martyred under Trajan.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Caesarea in Cappadocia",
+        "lat": 38.7225,
+        "lng": 35.4875
+      }
+    ]
+  },
+  {
+    "id": "theodoulos-the-stylite-eparch",
+    "name": "St. Theodoulos the Stylite",
+    "feastDay": "December 3",
+    "title": "Venerable",
+    "icon": "theodoulos-the-stylite-eparch.jpg",
+    "bio": "A former eparch of Constantinople who left his office and became a stylite.",
+    "locations": [
+      {
+        "label": "Eparch — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -38806,6 +41508,12 @@
         "lat": 59.0778,
         "lng": 42.2862
       }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "May 27"
+      }
     ]
   },
   {
@@ -39031,6 +41739,36 @@
         "label": "Place of martyrdom — Nicomedia",
         "lat": 40.7654,
         "lng": 29.9408
+      }
+    ]
+  },
+  {
+    "id": "three-dragged-martyrs-of-melitene",
+    "name": "Sts. Three Martyrs Dragged to Death at Melitene",
+    "feastDay": "July 21",
+    "title": "Martyrs",
+    "icon": "three-dragged-martyrs-of-melitene.jpg",
+    "bio": "Three martyrs of Melitene who were dragged to death.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Melitene (Malatya)",
+        "lat": 38.3554,
+        "lng": 38.3335
+      }
+    ]
+  },
+  {
+    "id": "three-martyrs-of-melitene",
+    "name": "Sts. Three Martyrs of Melitene",
+    "feastDay": "October 31",
+    "title": "Martyrs",
+    "icon": "three-martyrs-of-melitene.jpg",
+    "bio": "Three holy martyrs who suffered at Melitene.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Melitene (Malatya)",
+        "lat": 38.3554,
+        "lng": 38.3335
       }
     ]
   },
@@ -39375,6 +42113,21 @@
     "locations": [
       {
         "label": "Monastic life and burial — Kiev Caves Lavra",
+        "lat": 50.4344,
+        "lng": 30.5575
+      }
+    ]
+  },
+  {
+    "id": "titus-the-soldier-of-the-kiev-caves",
+    "name": "St. Titus the Soldier",
+    "feastDay": "February 27",
+    "title": "Venerable",
+    "icon": "titus-the-soldier-of-the-kiev-caves.jpg",
+    "bio": "A soldier who became a monk of the Kiev Caves Lavra.",
+    "locations": [
+      {
+        "label": "Monastic life — Kiev Caves Lavra",
         "lat": 50.4344,
         "lng": 30.5575
       }
