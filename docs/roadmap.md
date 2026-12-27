@@ -438,6 +438,8 @@ The 252 rows with the longest saint.gr lives, out of 1,260.
   - 2883 (Porphyrius the mime, November 4): saint.gr and Wikipedia disagree on the place and the reign.
   - 3860, 2219, 2314, 4324, 4364, 4119: conflicting or unclear sources.
 
+Later re-check of chunk 1: all 172 new bios were compared with the calendar line that was on hand. Two real conflicts were fixed (a year for Theodosius of Argos, a century for Isaiah of Kykkos). This catches contradictions, not every single-source detail, because many of these entries were sourced from longer pages that were not reopened.
+
 ### Full pass over "same name, other date", chunk 2 of 5
 
 The next 252 rows by the length of the saint.gr life.
@@ -450,6 +452,14 @@ The next 252 rows by the length of the saint.gr life.
   - 4343 (Isidore): place unknown.
   - 3686 (Zebinas and companions): saint.gr names no place.
   - 2235 (Theodosius of Orov): the place is only hinted at in the name.
+
+### Full pass over "same name, other date", chunk 3 of 5
+
+The next 252 rows by the length of the saint.gr life (short lives now).
+
+- **Result:** 103 rows linked (most of them to new entries), 149 checked and not added. 92 new entries (2,767 in all). Most of the rows not added name no place in saint.gr.
+- **Checks before merging:** every new bio was compared with its second source and about 15 of the 92 were trimmed; a random sample of 20 then showed no further problem.
+- **Weak points:** a few places rest on a reading of the sources (the see of Panedus is uncertain even on saint.gr; Basil and Gregory the Wonderworkers are placed at the Augaron monastery, which only saint.gr names).
 
 ## Audit of the original entries
 
