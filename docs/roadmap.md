@@ -470,6 +470,15 @@ The next 252 rows (saint.gr lives of a line or two).
 - **Duplicates:** the checks by name pattern missed two (Paphnutius of Jerusalem, caught before commit; Peter of Galatia, from an earlier chunk). A sweep of everything added in chunks 1-4 by shared name, date and place found them; it cannot find a duplicate filed under a quite different name.
 - **To check:** `acacius-of-melitene` (April 18, 5th century) has March 31 as a second date, which may belong to Acacius the Confessor (251), a different person.
 
+### Full pass over "same name, other date", chunk 5 of 5
+
+The last 252 rows (most saint.gr entries say only that nothing is known).
+
+- **Result:** 100 rows linked, 152 checked and not added. 61 new entries (2,913 in all). Most rows not added have no second source or name no place in saint.gr.
+- **Checks before merging:** bios and places of the new entries were compared again with saint.gr. Years, centuries and places that only the second source gives were removed, which leaves many bios at a few words. Two entries were dropped because saint.gr names no place (Thomas of Syria, Peter Skipetrov). A random sample of 20 then showed no further problem.
+- **Duplicates:** a Luke of Triglia added in this chunk was merged into `luke-of-the-deep-stream` (saint.gr says they are probably the same).
+- **Whole pass:** of the 1,260 rows, 684 are linked to an entry, 567 are checked and not added, and 9 (from chunk 1) are left open.
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.
