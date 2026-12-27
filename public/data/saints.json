@@ -1209,7 +1209,7 @@
     "feastDay": "March 1",
     "title": "Venerable",
     "icon": "agapius-of-kolitsou-and-companions.jpg",
-    "bio": "Agapius and four other monks of the Vatopedi Skete of Kolitsou on Mount Athos, of the 13th century.",
+    "bio": "Agapius and four other monks of the Vatopedi Skete of Kolitsou on Mount Athos.",
     "locations": [
       {
         "label": "Monastic life — Vatopedi, Mount Athos",
@@ -2902,7 +2902,7 @@
     "feastDay": "December 1",
     "title": "Hieromartyr",
     "icon": "ananias-of-persia-the-hieromartyr.jpg",
-    "bio": "A Christian from Arbela in Persia, martyred under Shapur II.",
+    "bio": "A Christian from Arbela in Persia who died a martyr.",
     "locations": [
       {
         "label": "Homeland — Arbela (Erbil)",
@@ -3498,7 +3498,7 @@
     "feastDay": "September 23",
     "title": "Martyr",
     "icon": "andrew-of-syracuse.jpg",
-    "bio": "A Christian of Syracuse who was martyred in Africa in the ninth century.",
+    "bio": "A Christian who was martyred in Africa in the ninth century.",
     "locations": [
       {
         "label": "Place of martyrdom — Africa",
@@ -4443,7 +4443,7 @@
     "feastDay": "December 1",
     "title": "Venerable",
     "icon": "anthony-the-new-of-kios.jpg",
-    "bio": "A monk of Kios in Bithynia in the 9th century.",
+    "bio": "A monk of Kios in Bithynia.",
     "locations": [
       {
         "label": "Monastic life — Kios (Gemlik)",
@@ -5044,22 +5044,6 @@
       {
         "label": "Also commemorated (at Lefkada)",
         "feastDay": "July 14"
-      }
-    ]
-  },
-  {
-    "id": "aquilina-and-callinice",
-    "name": "Sts. Aquilina and Callinice",
-    "feastDay": "May 9",
-    "title": "Martyrs",
-    "icon": "aquilina-and-callinice.jpg",
-    "bio": "Two women brought to faith in Christ through St. Christopher and martyred.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Lycia",
-        "lat": 36.5,
-        "lng": 29.8,
-        "kind": "region"
       }
     ]
   },
@@ -8323,7 +8307,7 @@
     "feastDay": "February 3",
     "title": "Martyr",
     "icon": "blaise-the-herdsman-of-caesarea.jpg",
-    "bio": "A herdsman of Caesarea in Cappadocia, martyred about the 3rd century.",
+    "bio": "A herdsman of Caesarea in Cappadocia who died a martyr.",
     "locations": [
       {
         "label": "Homeland and martyrdom — Caesarea, Cappadocia",
@@ -9813,21 +9797,6 @@
         "label": "Homeland — Laranda (Karaman)",
         "lat": 37.1797,
         "lng": 33.3384
-      }
-    ]
-  },
-  {
-    "id": "claudius-hilaria-and-companions",
-    "name": "Sts. Claudius, Hilaria and their sons",
-    "feastDay": "March 19",
-    "title": "Martyrs",
-    "icon": "claudius-hilaria-and-companions.jpg",
-    "bio": "A tribune, his wife Hilaria and their sons Jason and Maurus, converted by the witness of Sts. Chrysanthus and Daria and martyred.",
-    "locations": [
-      {
-        "label": "Place of martyrdom — Rome",
-        "lat": 41.9028,
-        "lng": 12.4964
       }
     ]
   },
@@ -13830,7 +13799,7 @@
     "feastDay": "June 5",
     "title": "Martyrs",
     "icon": "ten-martyrs-of-egypt.jpg",
-    "bio": "Ten Christians put to death for their faith in Egypt in the early 4th century.",
+    "bio": "Ten Christians put to death for their faith in Egypt.",
     "locations": [
       {
         "label": "Place of martyrdom — Egypt",
@@ -14388,7 +14357,7 @@
     "feastDay": "February 10",
     "title": "Martyrs",
     "icon": "ennatha-and-valentina-of-palestine.jpg",
-    "bio": "Virgins martyred in Palestine in the early 4th century.",
+    "bio": "Virgins martyred in Palestine under the governor Firmilian.",
     "locations": [
       {
         "label": "Place of martyrdom — Palestine",
@@ -21240,9 +21209,9 @@
     "bio": "Three deacons who were martyred in Africa.",
     "locations": [
       {
-        "label": "Place of martyrdom — Mauretania",
-        "lat": 34.8,
-        "lng": -0.5,
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
         "kind": "region"
       }
     ]
@@ -24992,7 +24961,7 @@
     "feastDay": "July 18",
     "title": "Confessor",
     "icon": "john-of-chalcedon-the-confessor.jpg",
-    "bio": "Metropolitan of Chalcedon who confessed the Orthodox veneration of icons in the ninth century.",
+    "bio": "Metropolitan of Chalcedon who confessed the Orthodox veneration of icons.",
     "locations": [
       {
         "label": "Episcopal see — Chalcedon",
@@ -28550,7 +28519,7 @@
     "bio": "Born with the name Onuphrius, he became a monk of the monastery of the Entry of the Theotokos at Zhabyn and was its abbot, known as a wonderworker.",
     "locations": [
       {
-        "label": "Zhabyn Monastery — near Belev",
+        "label": "Zhabyn Monastery",
         "lat": 53.79,
         "lng": 36.15
       }
@@ -30083,7 +30052,7 @@
     "feastDay": "July 2",
     "title": "Martyrs",
     "icon": "anthimus-the-elder-and-companions.jpg",
-    "bio": "Anthimus, Paul, Belon, Theonas, Heron and thirty-six Egyptians, martyred at Thessalonica in the early fourth century.",
+    "bio": "Anthimus, Paul, Belon, Theonas, Heron and thirty-six Egyptians, martyred at Thessalonica under the emperor Maximian.",
     "locations": [
       {
         "label": "Place of martyrdom — Thessalonica",
@@ -30594,22 +30563,6 @@
     ]
   },
   {
-    "id": "david-and-tarichan-of-georgia",
-    "name": "Martyrs David and Tarichan",
-    "feastDay": "May 18",
-    "title": "Martyrs",
-    "icon": "david-and-tarichan-of-georgia.jpg",
-    "bio": "Two Georgian martyrs who were put to death in 693.",
-    "locations": [
-      {
-        "label": "Homeland — Georgia",
-        "lat": 42.3154,
-        "lng": 43.3569,
-        "kind": "region"
-      }
-    ]
-  },
-  {
     "id": "david-gabriel-and-paul-of-georgia",
     "name": "Martyrs David, Gabriel and Paul of Georgia",
     "feastDay": "June 1",
@@ -30817,12 +30770,12 @@
     "feastDay": "February 17",
     "title": "Martyrs",
     "icon": "romulus-secundian-and-donatus-of-venice.jpg",
-    "bio": "Martyrs who suffered near Venice in the year 304.",
+    "bio": "Martyrs who suffered at Venice in the year 304.",
     "locations": [
       {
-        "label": "Place of martyrdom — Concordia, near Venice",
-        "lat": 45.757,
-        "lng": 12.847
+        "label": "Place of martyrdom — Venice",
+        "lat": 45.4343,
+        "lng": 12.339
       }
     ]
   },
@@ -37433,12 +37386,12 @@
     },
     "title": "New Martyrs",
     "icon": "new-martyrs-of-chelm-and-podlasie.jpg",
-    "bio": "Priests, a monk and lay people, among them Basil Martysz, Paul Szwajko and his wife Joanna, and the monk Ignatius of Jableczna, killed in eastern Poland in the years around the Second World War.",
+    "bio": "Priests, a monk and lay people, among them Basil Martysz, Paul Szwajko and his wife Joanna, and the monk Ignatius of Jableczna, killed in Poland in the years around the Second World War.",
     "locations": [
       {
-        "label": "Place of martyrdom — Chełm and Podlasie, Poland",
-        "lat": 51.6,
-        "lng": 23.3,
+        "label": "Place of martyrdom — Poland",
+        "lat": 52,
+        "lng": 19.3,
         "kind": "region"
       }
     ]
@@ -38837,7 +38790,7 @@
     "feastDay": "February 22",
     "title": "Martyrs",
     "icon": "nine-child-martyrs-of-kola.jpg",
-    "bio": "Nine children of the Kola valley in Georgia, killed by their own parents for receiving baptism, about the 6th century.",
+    "bio": "Nine children of the Kola valley in Georgia, killed by their own parents for receiving baptism.",
     "locations": [
       {
         "label": "Place of martyrdom — Kola region",
@@ -41565,7 +41518,7 @@
     "feastDay": "October 4",
     "title": "Hieromartyr",
     "icon": "peter-of-capitolias.jpg",
-    "bio": "A cleric from Capitolias, east of the Jordan, martyred in the early eighth century.",
+    "bio": "A cleric from Capitolias, east of the Jordan, who died a martyr.",
     "locations": [
       {
         "label": "Homeland — Capitolias (Beit Ras)",
@@ -41598,7 +41551,7 @@
     "bio": "A churchman of Damascus put to death by the sword in the eighth century.",
     "locations": [
       {
-        "label": "Episcopal see — Damascus",
+        "label": "Homeland — Damascus",
         "lat": 33.5138,
         "lng": 36.2765
       }
@@ -47202,7 +47155,7 @@
     "feastDay": "February 27",
     "title": "Venerable",
     "icon": "stephen-of-constantinople-monk.jpg",
-    "bio": "A monk of Constantinople in the early seventh century.",
+    "bio": "A monk of Constantinople.",
     "locations": [
       {
         "label": "Monastic life — Constantinople",
@@ -47317,12 +47270,13 @@
     "feastDay": "May 20",
     "title": "Venerable, Abbot",
     "icon": "stephen-of-piperi.jpg",
-    "bio": "A monastic of Piperi who reposed in the seventeenth century.",
+    "bio": "A monk from Montenegro who lived in the seventeenth century.",
     "locations": [
       {
-        "label": "Monastery — Piperi",
-        "lat": 42.56,
-        "lng": 19.24
+        "label": "Homeland — Montenegro",
+        "lat": 42.8,
+        "lng": 19.2,
+        "kind": "region"
       }
     ]
   },
@@ -47623,7 +47577,7 @@
     "feastDay": "December 15",
     "title": "Venerable Martyr",
     "icon": "susanna-of-palestine.jpg",
-    "bio": "A woman of Palestine who lived for years as a monk under the name John and was martyred in the early 4th century.",
+    "bio": "A woman of Palestine who lived for years as a monk under the name John and was martyred.",
     "locations": [
       {
         "label": "Life and martyrdom — Palestine",
@@ -49421,7 +49375,7 @@
     "feastDay": "November 3",
     "title": "Bishop and Confessor",
     "icon": "theodore-of-ancyra-the-confessor.jpg",
-    "bio": "A bishop of Ancyra who confessed the faith in the eighth or ninth century.",
+    "bio": "A bishop of Ancyra who confessed the faith.",
     "locations": [
       {
         "label": "Episcopal see — Ancyra",
