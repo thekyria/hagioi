@@ -615,6 +615,22 @@
     ]
   },
   {
+    "id": "adrian-polyeuctus-plato-and-george-of-megara",
+    "name": "Sts. Adrian, Polyeuctus, Plato and George of Megara",
+    "feastDay": "February 1",
+    "title": "Martyrs",
+    "icon": "adrian-polyeuctus-plato-and-george-of-megara.jpg",
+    "bio": "Martyrs whose time and manner of death are unknown. In the 17th century, under Ottoman rule, workmen digging foundations in Megara found a marble slab carved with their names, with their relics beneath it. The relics were later stolen.",
+    "locations": [
+      {
+        "label": "Tomb and relics — Megara",
+        "lat": 37.9966,
+        "lng": 23.3445,
+        "kind": "relics"
+      }
+    ]
+  },
+  {
     "id": "maedoc-of-ferns",
     "name": "St. Aed (Máedóc) of Ferns",
     "feastDay": "January 31",
@@ -746,6 +762,28 @@
         "label": "Kiev Caves Lavra",
         "lat": 50.4344,
         "lng": 30.5575
+      }
+    ]
+  },
+  {
+    "id": "agapetus-the-confessor",
+    "name": "St. Agapetus the Confessor",
+    "feastDay": "February 18",
+    "title": "Bishop and Confessor",
+    "icon": "agapetus-the-confessor.jpg",
+    "bio": "Born in Cappadocia, he became a monk in Phrygia and was known for working miracles. Under Licinius he was forced into the army, where he saw fellow Christians tortured for their faith. Released, he returned to his monastery and was later chosen bishop of the nearby city (Synaos in the Greek synaxaria, Synnada in other sources), where he died in peace.",
+    "locations": [
+      {
+        "label": "Homeland — Cappadocia",
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
+      },
+      {
+        "label": "Monastery and episcopal see — Phrygia",
+        "lat": 38.9,
+        "lng": 30.6,
+        "kind": "region"
       }
     ]
   },
@@ -1367,6 +1405,26 @@
         "label": "First Ecumenical Council — Nicaea",
         "lat": 40.4292,
         "lng": 29.7211
+      }
+    ]
+  },
+  {
+    "id": "alexander-of-drizipara",
+    "name": "St. Alexander of Drizipara",
+    "feastDay": "February 25",
+    "title": "Martyr",
+    "icon": "alexander-of-drizipara.jpg",
+    "bio": "Arrested for his faith in the persecution of the early 4th century, he was tortured at Marcianopolis in Thrace and then beheaded at Drizipara.",
+    "locations": [
+      {
+        "label": "Tortured — Marcianopolis (Devnya)",
+        "lat": 43.2184,
+        "lng": 27.5565
+      },
+      {
+        "label": "Place of martyrdom — Drizipara (Büyükkarıştıran), Thrace",
+        "lat": 41.3003,
+        "lng": 27.543
       }
     ]
   },
@@ -2768,6 +2826,26 @@
     ]
   },
   {
+    "id": "anicetus-of-rome",
+    "name": "St. Anicetus of Rome",
+    "feastDay": "April 17",
+    "title": "Pope of Rome",
+    "icon": "anicetus-of-rome.jpg",
+    "bio": "Born in Emesa in Syria, he was bishop of Rome in the mid-2nd century. St. Polycarp of Smyrna came to Rome to discuss with him the date of Pascha; they kept their own customs but remained in communion.",
+    "locations": [
+      {
+        "label": "Birthplace — Emesa (Homs)",
+        "lat": 34.7324,
+        "lng": 36.7137
+      },
+      {
+        "label": "See of Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "anna-of-kashin",
     "name": "St. Anna of Kashin",
     "feastDay": "October 2",
@@ -3047,6 +3125,21 @@
     ]
   },
   {
+    "id": "anthony-of-vologda",
+    "name": "St. Anthony of Vologda",
+    "feastDay": "October 26",
+    "title": "Bishop",
+    "icon": "anthony-of-vologda.jpg",
+    "bio": "A Russian hierarch who became bishop of Vologda in the 1580s and died there in 1588.",
+    "locations": [
+      {
+        "label": "Episcopal see — Vologda",
+        "lat": 59.2205,
+        "lng": 39.8915
+      }
+    ]
+  },
+  {
     "id": "anthony-the-great",
     "name": "St. Anthony the Great",
     "feastDay": "January 17",
@@ -3154,6 +3247,21 @@
     ]
   },
   {
+    "id": "antiochus-and-cyriacus-of-sebaste",
+    "name": "Sts. Antiochus the Physician and Cyriacus",
+    "feastDay": "July 16",
+    "title": "Martyrs",
+    "icon": "antiochus-and-cyriacus-of-sebaste.jpg",
+    "bio": "Antiochus, a physician from Sebaste in Cappadocia and a brother of St. Plato, healed the sick in body and soul. He was arrested, tortured and finally beheaded. Cyriacus, the executioner, came to believe in Christ at his death, confessed his faith and was beheaded too.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Sebaste (Sivas)",
+        "lat": 39.7477,
+        "lng": 37.0179
+      }
+    ]
+  },
+  {
     "id": "antipa-of-calapodesti",
     "name": "St. Antipa of Calapodești",
     "feastDay": "January 10",
@@ -3200,6 +3308,27 @@
         "label": "Episcopal see — Bostra (Bosra), Arabia",
         "lat": 32.5186,
         "lng": 36.4817
+      }
+    ]
+  },
+  {
+    "id": "antonina-of-nicaea",
+    "name": "St. Antonina of Nicaea",
+    "feastDay": "March 1",
+    "otherFeasts": [
+      {
+        "label": "Second commemoration",
+        "feastDay": "June 12"
+      }
+    ],
+    "title": "Martyr",
+    "icon": "antonina-of-nicaea.jpg",
+    "bio": "A Christian of Nicaea in Bithynia under the emperors Diocletian and Maximian. She confessed Christ openly, was tortured, imprisoned and laid on a red-hot grill, and was finally sewn into a sack and drowned.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nicaea",
+        "lat": 40.4292,
+        "lng": 29.7211
       }
     ]
   },
@@ -4617,6 +4746,26 @@
         "label": "Hermitage — Mount Auxentios (Kayışdağı), Bithynia",
         "lat": 40.9823,
         "lng": 29.17
+      }
+    ]
+  },
+  {
+    "id": "auxentius-the-new-martyr",
+    "name": "St. Auxentius the New Martyr",
+    "feastDay": "January 25",
+    "title": "New Martyr",
+    "icon": "auxentius-the-new-martyr.jpg",
+    "bio": "Born in 1690 in the Vellas area of Epirus, near Ioannina, he went to Constantinople as a young man. Repenting of a careless life, he confessed Christ before the Ottoman authorities and was beheaded there on 25 January 1720.",
+    "locations": [
+      {
+        "label": "Birthplace — Vellas area (Kalpaki), Epirus",
+        "lat": 39.8713,
+        "lng": 20.6257
+      },
+      {
+        "label": "Place of martyrdom — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -6879,6 +7028,21 @@
       {
         "label": "Translation of relics to Patmos",
         "feastDay": "October 21"
+      }
+    ]
+  },
+  {
+    "id": "christopher-of-antioch",
+    "name": "St. Christopher of Antioch",
+    "feastDay": "May 21",
+    "title": "Hieromartyr, Patriarch",
+    "icon": "christopher-of-antioch.jpg",
+    "bio": "Elected Patriarch of Antioch in 960, under Arab rule. In 967 he was murdered, accused of siding with the Byzantine emperor Nikephoros Phokas, and his body was thrown into the Orontes. Christians recovered it and buried it in a monastery outside the city.",
+    "locations": [
+      {
+        "label": "Patriarchal see and martyrdom — Antioch",
+        "lat": 36.2021,
+        "lng": 36.1603
       }
     ]
   },
@@ -9321,6 +9485,21 @@
     ]
   },
   {
+    "id": "dionysius-skylosophos",
+    "name": "St. Dionysius the Philosopher (Skylosophos)",
+    "feastDay": "October 10",
+    "title": "Hieromartyr, Metropolitan",
+    "icon": "dionysius-skylosophos.jpg",
+    "bio": "A learned Metropolitan of Larissa, called the Philosopher and, mockingly, \"Skylosophos\". He led a failed Christian uprising against Ottoman rule in Thessaly in 1600 and another in Epirus in 1611, when he entered Ioannina; captured there, he was put to death by being flayed alive.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Ioannina",
+        "lat": 39.665,
+        "lng": 20.8537
+      }
+    ]
+  },
+  {
     "id": "dioscorus-of-cynopolis",
     "name": "St. Dioscorus of Cynopolis",
     "feastDay": "May 18",
@@ -9531,6 +9710,21 @@
         "label": "Place of martyrdom — Anazarbus",
         "lat": 37.2636,
         "lng": 35.9033
+      }
+    ]
+  },
+  {
+    "id": "domnina-the-younger-of-syria",
+    "name": "St. Domnina the Younger of Syria",
+    "feastDay": "March 1",
+    "title": "Venerable",
+    "icon": "domnina-the-younger-of-syria.jpg",
+    "bio": "Born to a wealthy, devout family in Cyrrhus in Syria, she lived a life of prayer and almsgiving in the 5th century. Theodoret, bishop of Cyrrhus, held her up as an example to young women and wrote of her in his history of the ascetics.",
+    "locations": [
+      {
+        "label": "Cyrrhus, Syria",
+        "lat": 36.7444,
+        "lng": 36.9589
       }
     ]
   },
@@ -11039,6 +11233,21 @@
     ]
   },
   {
+    "id": "eudoxius-romulus-zeno-and-macarius-of-melitene",
+    "name": "Sts. Eudoxius, Romulus, Zeno, Macarius and the Martyrs of Melitene",
+    "feastDay": "September 6",
+    "title": "Martyrs",
+    "icon": "eudoxius-romulus-zeno-and-macarius-of-melitene.jpg",
+    "bio": "Eudoxius, a Christian army commander, was arrested by the governor of Melitene in the persecution of the early 4th century and beheaded with his companions Zeno and Macarius and 1,104 soldiers. Romulus, an officer of Emperor Trajan, is commemorated with them, together with 11,000 Christian soldiers put to death at Melitene.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Melitene (Malatya)",
+        "lat": 38.3554,
+        "lng": 38.3335
+      }
+    ]
+  },
+  {
     "id": "eugene-the-aetolian",
     "name": "St. Eugene the Aetolian",
     "feastDay": "August 5",
@@ -11524,6 +11733,21 @@
     ]
   },
   {
+    "id": "eustathius-of-ancyra",
+    "name": "St. Eustathius of Ancyra",
+    "feastDay": "July 28",
+    "title": "Martyr",
+    "icon": "eustathius-of-ancyra.jpg",
+    "bio": "A Christian of Ancyra denounced to the governor Cornelius. He confessed Christ, was beaten, and was dragged to the Sangarius river and thrown into it, but was saved by God. He died a martyr soon after.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Ancyra (Ankara)",
+        "lat": 39.9334,
+        "lng": 32.8597
+      }
+    ]
+  },
+  {
     "id": "eustathius-of-antioch",
     "name": "St. Eustathius of Antioch",
     "feastDay": "February 21",
@@ -11750,6 +11974,41 @@
         "label": "Monastery and martyrdom — Vatopedi Monastery, Mount Athos",
         "lat": 40.31417,
         "lng": 24.21191
+      }
+    ]
+  },
+  {
+    "id": "euthymius-i-of-constantinople",
+    "name": "St. Euthymius I of Constantinople",
+    "feastDay": "August 5",
+    "title": "Patriarch of Constantinople",
+    "icon": "euthymius-i-of-constantinople.jpg",
+    "bio": "A monk and spiritual father of Emperor Leo VI the Wise, who made him synkellos. He was Patriarch of Constantinople from 907 to 912; deposed after Leo's death, he was exiled to the monastery of Agathou, where he died on 5 August 917.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "euthymius-of-madytos",
+    "name": "St. Euthymius of Madytos",
+    "feastDay": "May 5",
+    "title": "Bishop, Wonderworker",
+    "icon": "euthymius-of-madytos.jpg",
+    "bio": "Born in Epivates in Thrace in the early 10th century, he was a brother of St. Paraskeva of Epivates. After his father's death he was placed in a monastery in Constantinople, where he stayed thirty years, and then lived as a hermit. He was made bishop of Madytos on the Hellespont and was known as a wonderworker.",
+    "locations": [
+      {
+        "label": "Birthplace — Epivates, Thrace",
+        "lat": 40.95,
+        "lng": 27.9
+      },
+      {
+        "label": "Episcopal see — Madytos (Eceabat)",
+        "lat": 40.1852,
+        "lng": 26.3591
       }
     ]
   },
@@ -12866,6 +13125,26 @@
     ]
   },
   {
+    "id": "gabriel-of-pec",
+    "name": "St. Gabriel of Peć",
+    "feastDay": "December 13",
+    "title": "Hieromartyr, Patriarch",
+    "icon": "gabriel-of-pec.jpg",
+    "bio": "Archbishop of Peć and Serbian Patriarch. While he was away collecting alms for his Church in Wallachia and Russia, a rival accused him of plotting against the Ottomans and took his throne. Summoned to Prusa, he was pressed to deny Christ in return for honours; he refused and was hanged there in 1659.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Patriarchate of Peć",
+        "lat": 42.6614,
+        "lng": 20.2658
+      },
+      {
+        "label": "Place of martyrdom — Prusa (Bursa)",
+        "lat": 40.1885,
+        "lng": 29.061
+      }
+    ]
+  },
+  {
     "id": "gaius-dasius-and-zoticus",
     "name": "Sts. Gaius, Dasius and Zoticus",
     "feastDay": "October 21",
@@ -13114,6 +13393,26 @@
         "label": "Place of martyrdom — Lydda (Diospolis)",
         "lat": 31.9516,
         "lng": 34.8878
+      }
+    ]
+  },
+  {
+    "id": "george-konissky-of-mogilev",
+    "name": "St. George (Konissky) of Mogilev",
+    "feastDay": "February 13",
+    "title": "Archbishop",
+    "icon": "george-konissky-of-mogilev.jpg",
+    "bio": "Born Grigory Konissky on 20 November 1717 in Nizhyn, he became a monk and was later Archbishop of Belarus, with his see at Mogilev. He died in peace in 1795.",
+    "locations": [
+      {
+        "label": "Birthplace — Nizhyn",
+        "lat": 51.0465,
+        "lng": 31.8806
+      },
+      {
+        "label": "Archiepiscopal see — Mogilev",
+        "lat": 53.909,
+        "lng": 30.343
       }
     ]
   },
@@ -14018,6 +14317,27 @@
         "label": "See — Agrigento, Sicily",
         "lat": 37.3111,
         "lng": 13.5766
+      }
+    ]
+  },
+  {
+    "id": "gregory-of-akritas",
+    "name": "St. Gregory of Akritas",
+    "feastDay": "January 5",
+    "title": "Venerable",
+    "icon": "gregory-of-akritas.jpg",
+    "bio": "Born on Crete, he went as a young man to the Holy Land and later to Rome, where he became a monk. Metropolitan Michael of Synnada brought him to Constantinople and placed him in the Akritas monastery on the Sea of Marmara, where he lived in asceticism until his death in the early 9th century.",
+    "locations": [
+      {
+        "label": "Birthplace — Crete",
+        "lat": 35.2401,
+        "lng": 24.8093,
+        "kind": "region"
+      },
+      {
+        "label": "Akritas Monastery, Cape Akritas (Tuzla), near Constantinople",
+        "lat": 40.8162,
+        "lng": 29.3034
       }
     ]
   },
@@ -15053,6 +15373,28 @@
     ]
   },
   {
+    "id": "hermogenes-of-samos",
+    "name": "St. Hermogenes of Samos",
+    "feastDay": "October 5",
+    "title": "Hieromartyr, Bishop",
+    "icon": "hermogenes-of-samos.jpg",
+    "bio": "A bishop of Samos who died a martyr. His relics were carried by the sea to Cyprus and came ashore near Kourion, where the church of Agios Ermogenis near Episkopi stands over his grave; he is honoured as a local saint of Cyprus.",
+    "locations": [
+      {
+        "label": "Episcopal see — Samos",
+        "lat": 37.73,
+        "lng": 26.82,
+        "kind": "region"
+      },
+      {
+        "label": "Relics — Agios Ermogenis church, near Kourion (Episkopi), Cyprus",
+        "lat": 34.6623,
+        "lng": 32.8912,
+        "kind": "relics"
+      }
+    ]
+  },
+  {
     "id": "hermogenes-of-tobolsk",
     "name": "St. Hermogenes of Tobolsk, Hieromartyr",
     "feastDay": "June 16",
@@ -15406,6 +15748,27 @@
     ]
   },
   {
+    "id": "hilarion-the-new-of-dalmatou",
+    "name": "St. Hilarion the New of Dalmatou",
+    "feastDay": "June 6",
+    "title": "Venerable, Abbot",
+    "icon": "hilarion-the-new-of-dalmatou.jpg",
+    "bio": "Born in 775 in Cappadocia, he became a monk in Constantinople and later abbot of the Dalmatou monastery. He defended the holy icons and was exiled and mistreated under the iconoclast emperors; freed under Empress Theodora, he led his monastery again until his death in 845.",
+    "locations": [
+      {
+        "label": "Homeland — Cappadocia",
+        "lat": 38.6431,
+        "lng": 34.8286,
+        "kind": "region"
+      },
+      {
+        "label": "Dalmatou Monastery, Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "hilary-of-arles",
     "name": "St. Hilary of Arles",
     "feastDay": "May 5",
@@ -15443,7 +15806,7 @@
   {
     "id": "hilary-of-poitiers",
     "name": "St. Hilary of Poitiers",
-    "feastDay": "January 14",
+    "feastDay": "January 13",
     "title": "Bishop of Poitiers",
     "icon": "hilary-of-poitiers.jpg",
     "bio": "Bishop of Gaul exiled for opposing Arianism, whose treatise On the Trinity defended the divinity of Christ in the Latin West.",
@@ -15629,6 +15992,21 @@
     ]
   },
   {
+    "id": "hyacinth-of-caesarea",
+    "name": "St. Hyacinth of Caesarea",
+    "feastDay": "July 3",
+    "title": "Martyr",
+    "icon": "hyacinth-of-caesarea.jpg",
+    "bio": "From Caesarea in Cappadocia, he served in the imperial palace as chamberlain (cubicularius) under Emperor Trajan. When he confessed that he was a Christian he was imprisoned and, refusing the food offered to idols that was all he was given, died of hunger in the early 2nd century.",
+    "locations": [
+      {
+        "label": "Birthplace — Caesarea in Cappadocia",
+        "lat": 38.7312,
+        "lng": 35.4787
+      }
+    ]
+  },
+  {
     "id": "hyginus-of-rome",
     "name": "St. Hyginus of Rome",
     "feastDay": "January 11",
@@ -15640,6 +16018,22 @@
         "label": "Episcopal see — Rome",
         "lat": 41.8859,
         "lng": 12.5058
+      }
+    ]
+  },
+  {
+    "id": "hypatius-and-andrew-of-lydia",
+    "name": "Sts. Hypatius and Andrew of Lydia",
+    "feastDay": "September 20",
+    "title": "Confessors",
+    "icon": "hypatius-and-andrew-of-lydia.jpg",
+    "bio": "Hypatius, a bishop in Lydia, where he came from, and Andrew, a presbyter, defended the holy icons under the iconoclast emperor Leo III the Isaurian. Arrested for resisting his decrees, they were tortured and put to death.",
+    "locations": [
+      {
+        "label": "Homeland — Lydia",
+        "lat": 38.6,
+        "lng": 28.3,
+        "kind": "region"
       }
     ]
   },
@@ -17188,6 +17582,21 @@
     ]
   },
   {
+    "id": "john-joachim-of-zichna",
+    "name": "St. John (Joachim) of Zichna",
+    "feastDay": "December 12",
+    "title": "Bishop",
+    "icon": "john-joachim-of-zichna.jpg",
+    "bio": "Orphaned young, he was raised by his uncle, the monk Ioannikios, founder of the Monastery of St. John the Forerunner on Mount Menoikion near Serres. Joachim became bishop of Zichna, then resigned, retired to the monastery and enlarged it. Taking the monastic name John, he died there in December 1333.",
+    "locations": [
+      {
+        "label": "Monastery of St. John the Forerunner, Mount Menoikion, near Serres",
+        "lat": 41.1364,
+        "lng": 23.6192
+      }
+    ]
+  },
+  {
     "id": "john-calybites",
     "name": "St. John Calybites",
     "feastDay": "January 15",
@@ -17284,6 +17693,21 @@
         "label": "Monastery — Mount Sinai",
         "lat": 28.5392,
         "lng": 33.9734
+      }
+    ]
+  },
+  {
+    "id": "john-iii-scholasticus",
+    "name": "St. John III Scholasticus",
+    "feastDay": "February 21",
+    "title": "Patriarch of Constantinople",
+    "icon": "john-iii-scholasticus.jpg",
+    "bio": "From a village near Antioch, he studied law and worked as a lawyer, then left it for the Church and was sent to Constantinople as the representative (apocrisiarius) of the Patriarch of Antioch. He became Patriarch of Constantinople in 565 and died in 577.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -17499,6 +17923,21 @@
         "label": "Exile and repose — Amastris",
         "lat": 41.7469,
         "lng": 32.3864
+      }
+    ]
+  },
+  {
+    "id": "john-of-kazan",
+    "name": "St. John of Kazan",
+    "feastDay": "January 24",
+    "title": "Martyr",
+    "icon": "john-of-kazan.jpg",
+    "bio": "Martyred in Kazan in 1529. Little else is known of his life.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Kazan",
+        "lat": 55.7963,
+        "lng": 49.1088
       }
     ]
   },
@@ -19683,6 +20122,26 @@
     ]
   },
   {
+    "id": "leontius-of-monemvasia",
+    "name": "St. Leontius of Monemvasia",
+    "feastDay": "December 11",
+    "title": "Venerable",
+    "icon": "leontius-of-monemvasia.jpg",
+    "bio": "Born Leo in Monemvasia to a prominent family, he studied in Constantinople. After losing his wife and children he became a monk, lived for a time on Mount Athos and then settled on a mountain near Aigio, preaching in the towns of Achaia and gathering disciples. The Monastery of the Taxiarchs was later built at the place of his asceticism.",
+    "locations": [
+      {
+        "label": "Birthplace — Monemvasia",
+        "lat": 36.6872,
+        "lng": 23.0563
+      },
+      {
+        "label": "Monastery of the Taxiarchs, near Aigio",
+        "lat": 38.1743,
+        "lng": 22.0378
+      }
+    ]
+  },
+  {
     "id": "leontius-of-radauti",
     "name": "St. Leontius of Rădăuți",
     "feastDay": "July 1",
@@ -20309,6 +20768,31 @@
         "label": "Metropolitan see — Kiev",
         "lat": 50.4501,
         "lng": 30.5234
+      }
+    ]
+  },
+  {
+    "id": "macarius-of-kios",
+    "name": "St. Macarius of Kios",
+    "feastDay": "October 6",
+    "title": "Venerable Martyr",
+    "icon": "macarius-of-kios.jpg",
+    "bio": "Born Manuel in Kios in Bithynia, he was forcibly circumcised by the Turks as a youth and fled to Mount Athos, where he became a monk at the Skete of St. Anne under the name Macarius. After about twelve years he returned to Prusa to confess Christ and was put to death there on 6 October 1590. His head was sent to the Skete of St. Anne.",
+    "locations": [
+      {
+        "label": "Birthplace — Kios (Gemlik)",
+        "lat": 40.4302,
+        "lng": 29.1571
+      },
+      {
+        "label": "Monastic life and relics — Skete of St. Anne, Mount Athos",
+        "lat": 40.1405,
+        "lng": 24.2967
+      },
+      {
+        "label": "Place of martyrdom — Prusa (Bursa)",
+        "lat": 40.1885,
+        "lng": 29.061
       }
     ]
   },
@@ -25001,6 +25485,26 @@
     ]
   },
   {
+    "id": "matthew-of-crete",
+    "name": "St. Matthew of Crete",
+    "feastDay": "August 18",
+    "title": "New Martyr",
+    "icon": "matthew-of-crete.jpg",
+    "bio": "Born around 1670 in Gerakari, in the Amari district of Crete. Under Ottoman rule he was led to embrace Islam, but he repented, returned to the Church and confessed Christ openly, for which he was beheaded in Rethymno. He was buried in his village.",
+    "locations": [
+      {
+        "label": "Birthplace and burial — Gerakari, Amari, Crete",
+        "lat": 35.2142,
+        "lng": 24.6092
+      },
+      {
+        "label": "Place of martyrdom — Rethymno, Crete",
+        "lat": 35.3689,
+        "lng": 24.4739
+      }
+    ]
+  },
+  {
     "id": "apostle-matthias",
     "name": "Apostle Matthias",
     "feastDay": "August 9",
@@ -25047,6 +25551,26 @@
         "label": "Abbey (tradition) — Glanfeuil, Loire",
         "lat": 47.3417,
         "lng": -0.3367
+      }
+    ]
+  },
+  {
+    "id": "maximian-of-constantinople",
+    "name": "St. Maximian of Constantinople",
+    "feastDay": "April 21",
+    "title": "Patriarch of Constantinople",
+    "icon": "maximian-of-constantinople.jpg",
+    "bio": "Born in Rome, he came to Constantinople and was ordained presbyter by Patriarch Sisinnius. After Nestorius was deposed he became patriarch on 25 October 431, and he led the Church in peace until his death in 434.",
+    "locations": [
+      {
+        "label": "Birthplace — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -25575,6 +26099,26 @@
     ]
   },
   {
+    "id": "menas-of-constantinople",
+    "name": "St. Menas of Constantinople",
+    "feastDay": "August 25",
+    "title": "Patriarch of Constantinople",
+    "icon": "menas-of-constantinople.jpg",
+    "bio": "From Alexandria, he became Patriarch of Constantinople in 536 under Justinian, consecrated by Pope Agapetus of Rome after the deposition of Anthimus. He led the Church for sixteen years and died in peace.",
+    "locations": [
+      {
+        "label": "Birthplace — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      },
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "menas-of-egypt",
     "name": "St. Menas of Egypt",
     "feastDay": "November 11",
@@ -26029,6 +26573,21 @@
     ]
   },
   {
+    "id": "michael-of-zobe-and-companions",
+    "name": "St. Michael of Zobe and the 36 Monks",
+    "feastDay": "October 1",
+    "title": "Venerable Martyrs",
+    "icon": "michael-of-zobe-and-companions.jpg",
+    "bio": "Michael was abbot of the monastery of Zobe near Sebastopolis in Armenia. Around 790, under Constantine VI and Irene, an Arab emir named Aleim raided the region, seized Michael and thirty-six of his monks and urged them to deny Christ. Michael encouraged his monks to stand firm, and all were beheaded.",
+    "locations": [
+      {
+        "label": "Zobe Monastery, near Sebastopolis (Sulusaray)",
+        "lat": 39.9975,
+        "lng": 36.0836
+      }
+    ]
+  },
+  {
     "id": "michael-paknanas-of-athens",
     "name": "St. Michael Paknanas of Athens",
     "feastDay": "July 9",
@@ -26476,6 +27035,22 @@
         "label": "Hermitage — Optina Pustyn",
         "lat": 54.05,
         "lng": 35.9833
+      }
+    ]
+  },
+  {
+    "id": "moses-of-white-lake",
+    "name": "St. Moses of White Lake",
+    "feastDay": "February 23",
+    "title": "Venerable",
+    "icon": "moses-of-white-lake.jpg",
+    "bio": "A monk of the Holy Trinity monastery at White Lake (Beloozero) in northern Russia, who lived in the late 15th and early 16th centuries and died in peace.",
+    "locations": [
+      {
+        "label": "Monastic life — White Lake (Beloozero)",
+        "lat": 60.1806,
+        "lng": 37.6239,
+        "kind": "region"
       }
     ]
   },
@@ -27541,6 +28116,21 @@
         "label": "Monastic life — Kozheozersky Monastery, Russia",
         "lat": 63.1567,
         "lng": 38.0828
+      }
+    ]
+  },
+  {
+    "id": "nicodemus-of-serbia",
+    "name": "St. Nicodemus of Serbia",
+    "feastDay": "May 11",
+    "title": "Archbishop",
+    "icon": "nicodemus-of-serbia.jpg",
+    "bio": "Abbot of Hilandar Monastery on Mount Athos, he became Archbishop of Serbia in 1316. In 1319 he translated the Typikon of St. Sabbas of Jerusalem into Slavonic and made it the rule of the Serbian Church. He died in peace in the mid-1320s.",
+    "locations": [
+      {
+        "label": "Abbot — Hilandar Monastery, Mount Athos",
+        "lat": 40.34058,
+        "lng": 24.12116
       }
     ]
   },
@@ -31221,6 +31811,21 @@
     ]
   },
   {
+    "id": "polyeuctus-of-constantinople",
+    "name": "St. Polyeuctus of Constantinople",
+    "feastDay": "February 5",
+    "title": "Patriarch of Constantinople",
+    "icon": "polyeuctus-of-constantinople.jpg",
+    "bio": "A monk known for his learning and simple life, he became Patriarch of Constantinople in 956. In 957 he baptized the Russian princess Olga in Constantinople, and he led the Church until his death in 970.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    ]
+  },
+  {
     "id": "polyeuctus-of-melitene",
     "name": "St. Polyeuctus of Melitene",
     "feastDay": "January 9",
@@ -31419,6 +32024,21 @@
       {
         "label": "Second commemoration",
         "feastDay": "January 15"
+      }
+    ]
+  },
+  {
+    "id": "prochorus-the-georgian",
+    "name": "St. Prochorus the Georgian",
+    "feastDay": "February 12",
+    "title": "Venerable, Abbot",
+    "icon": "prochorus-the-georgian.jpg",
+    "bio": "A Georgian monk of the 11th century who led the Monastery of the Cross in Jerusalem, a home of Georgian monks, and is remembered as its restorer. He died in peace in 1066.",
+    "locations": [
+      {
+        "label": "Monastery of the Cross, Jerusalem",
+        "lat": 31.7721,
+        "lng": 35.2082
       }
     ]
   },
@@ -33341,6 +33961,21 @@
     ]
   },
   {
+    "id": "seven-women-martyrs-of-sebaste",
+    "name": "The Seven Women Martyrs of Sebaste",
+    "feastDay": "February 11",
+    "title": "Martyrs",
+    "icon": "seven-women-martyrs-of-sebaste.jpg",
+    "bio": "Seven women who followed St. Blaise, bishop of Sebaste, during his martyrdom around 316. Moved by his suffering, they confessed Christ before the governor and were beheaded.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Sebaste (Sivas)",
+        "lat": 39.7477,
+        "lng": 37.0179
+      }
+    ]
+  },
+  {
     "id": "severian-of-sebaste",
     "name": "St. Severian of Sebaste",
     "feastDay": "September 9",
@@ -33911,6 +34546,21 @@
         "lat": 26.8206,
         "lng": 30.8025,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "sophia-of-ainos",
+    "name": "St. Sophia of Ainos",
+    "feastDay": "June 4",
+    "title": "Venerable",
+    "icon": "sophia-of-ainos.jpg",
+    "bio": "Born in Ainos in Thrace to a wealthy family, she married and had six children, but lost all of them. She found consolation in caring for orphans and widows, became a nun at the end of her life and died in peace at the age of fifty-three.",
+    "locations": [
+      {
+        "label": "Ainos (Enez), Thrace",
+        "lat": 40.725,
+        "lng": 26.0846
       }
     ]
   },
@@ -34758,6 +35408,37 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "symeon-of-trier",
+    "name": "St. Symeon of Trier",
+    "feastDay": "May 1",
+    "title": "Venerable",
+    "icon": "symeon-of-trier.jpg",
+    "bio": "A Greek from Sicily who studied in Constantinople and became a monk in Palestine and then at Mount Sinai. He brought relics of St. Catherine from Sinai to the West, to Rouen and Trier, and died in 1035.",
+    "locations": [
+      {
+        "label": "Homeland — Sicily",
+        "lat": 37.5,
+        "lng": 14,
+        "kind": "region"
+      },
+      {
+        "label": "Monastic life — St. Catherine's Monastery, Sinai",
+        "lat": 28.5561,
+        "lng": 33.975
+      },
+      {
+        "label": "Brought relics of St. Catherine — Rouen",
+        "lat": 49.4431,
+        "lng": 1.0993
+      },
+      {
+        "label": "Brought relics of St. Catherine — Trier",
+        "lat": 49.7499,
+        "lng": 6.6371
       }
     ]
   },
@@ -36821,6 +37502,21 @@
     ]
   },
   {
+    "id": "therapon-of-monza",
+    "name": "St. Therapon of Monza",
+    "feastDay": "December 12",
+    "title": "Venerable",
+    "icon": "therapon-of-monza.jpg",
+    "bio": "A Russian monk of the Monza monastery on the Monza River, near Soligalich in the Kostroma region. He died in 1597.",
+    "locations": [
+      {
+        "label": "Monza Monastery, near Soligalich",
+        "lat": 59.0778,
+        "lng": 42.2862
+      }
+    ]
+  },
+  {
     "id": "therapon-of-sardis",
     "name": "St. Therapon of Sardis",
     "feastDay": "May 27",
@@ -38762,6 +39458,27 @@
     ]
   },
   {
+    "id": "zacharias-of-jerusalem",
+    "name": "St. Zacharias of Jerusalem",
+    "feastDay": "February 21",
+    "title": "Patriarch",
+    "icon": "zacharias-of-jerusalem.jpg",
+    "bio": "Patriarch of Jerusalem from 609. When the Persians took Jerusalem in 614, he was carried off to Persia as a captive together with the True Cross. After Emperor Heraclius defeated the Persians he returned with the Cross to his see, and he died in peace in the early 630s.",
+    "locations": [
+      {
+        "label": "Patriarchal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      {
+        "label": "Captivity — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "zacharias-of-vienne",
     "name": "St. Zacharias of Vienne",
     "feastDay": "May 26",
@@ -39024,6 +39741,21 @@
         "lat": 36.9,
         "lng": 34.9,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "zosimus-of-syracuse",
+    "name": "St. Zosimus of Syracuse",
+    "feastDay": "January 21",
+    "title": "Bishop",
+    "icon": "zosimus-of-syracuse.jpg",
+    "bio": "Born in Sicily to parents who had land near the monastery of St. Lucy at Syracuse, he grew up among its monks, became their abbot and was later chosen bishop of Syracuse by the people. He served as teacher and pastor until his peaceful death in the 7th century.",
+    "locations": [
+      {
+        "label": "Monastery of St. Lucy and episcopal see — Syracuse",
+        "lat": 37.0755,
+        "lng": 15.2866
       }
     ]
   },
