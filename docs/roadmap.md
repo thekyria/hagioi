@@ -498,6 +498,15 @@ All entries were compared in pairs by name (English and Greek), feast days, plac
 - **Left as is:** Benjamin the Deacon and Pancratius of Taormina also appear in a group entry on another day; Constantine of Cornwall and of Strathclyde, and the two Basils of Ancyra, may each be one person, but saint.gr lists them separately.
 - **Result:** 2,908 entries.
 
+### The twelve rows left for a decision
+
+Chunk 1's nine open rows, the Belt (866), the Pantanassa of Mystras (4363) and the Kalyviani synaxis (4463).
+
+- **Added (8):** the Belt as a relics place at Vatopedi (August 31); the Pantanassa of Mystras on Bright Monday (the label notes the Saint George exception, which the app can't compute); the 1832 plague commemoration on `theodore-of-mytilene`; the finding of St. Symeon's skull, with Flamouri Monastery, on `symeon-of-philotheou`; and four new entries, George the Sweet, the 26 Martyrs of Gothia (region Crimea, as OCA and Mystagogy have it; saint.gr says only Gothia), Porphyrius the mime (homeland Ephesus; other sources put the martyrdom in Caesarea) and Philothea of Molyvoton.
+- **One exception to the region rule:** Molyvoton is a named village that can't be located, so Philothea has a Pamphylia region marker (decided by the maintainer). Some identify Philothea with Philothea of Arges.
+- **Not added (4):** Emperor Paul I (no canonisation found), Nestor and Tribimius (saint.gr says this is probably `nestor-of-magydos`), the August 4 translation of St. Eudokia's relics (saint.gr's text mixes two women) and the Kalyviani synaxis.
+- **Result:** 2,912 entries.
+
 ## Audit of the original entries
 
 The 1,408 saints that were in hagioi before the saint.gr work record no sources, and the batches kept finding mistakes in them (Abo's and Arsenios of Paros' dates, Niphon's bio). To size the problem, a random sample of 50 of the 531 entries not linked to saint.gr (seeded shuffle) was checked against Wikipedia, OCA and saint.gr. Most of the pool are Western, Russian or Serbian saints that saint.gr doesn't list, so "not linked" alone isn't a fault.

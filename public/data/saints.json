@@ -18566,6 +18566,21 @@
     ]
   },
   {
+    "id": "george-the-sweet-of-thessaloniki",
+    "name": "St. George the Sweet of Thessaloniki",
+    "feastDay": "July 10",
+    "title": "Archbishop",
+    "icon": "george-the-sweet-of-thessaloniki.jpg",
+    "bio": "Archbishop of Thessaloniki in the 11th century, known as the Sweet. He is listed in the Synodikon of the Church of Thessaloniki and painted in the main church of Vatopedi Monastery; little else is known of him.",
+    "locations": [
+      {
+        "label": "Episcopal see — Thessaloniki",
+        "lat": 40.6401,
+        "lng": 22.9444
+      }
+    ]
+  },
+  {
     "id": "george-of-atsquri",
     "name": "St. George, Bishop of Atsquri",
     "feastDay": "April 2",
@@ -32643,6 +32658,18 @@
         "lat": 39.14984,
         "lng": 23.84458,
         "kind": "icon"
+      },
+      {
+        "label": "Relics of the Holy Belt of the Theotokos — Vatopedi Monastery, Mount Athos",
+        "lat": 40.31417,
+        "lng": 24.21191,
+        "kind": "relics"
+      },
+      {
+        "label": "Icon of the Theotokos Pantanassa — Mystras",
+        "lat": 37.07315,
+        "lng": 22.36876,
+        "kind": "icon"
       }
     ],
     "otherFeasts": [
@@ -34343,6 +34370,16 @@
         "label": "Synaxis of the Theotokos tou Vounou in Alonnisos",
         "feastDay": "August 15",
         "location": 286
+      },
+      {
+        "label": "Deposition of the Holy Belt of the Theotokos",
+        "feastDay": "August 31",
+        "location": 287
+      },
+      {
+        "label": "Synaxis of the Theotokos Pantanassa (Thomas Sunday if Bright Monday is Saint George)",
+        "paschaOffset": 1,
+        "location": 288
       }
     ]
   },
@@ -42413,6 +42450,22 @@
     ]
   },
   {
+    "id": "philothea-of-molyvoton",
+    "name": "St. Philothea of Molyvoton",
+    "feastDay": "May 28",
+    "title": "Venerable",
+    "icon": "philothea-of-molyvoton.jpg",
+    "bio": "Born at Molyvoton in Pamphylia, she was married at fourteen and lived with her husband in chastity. Once widowed, she freed her servants, gave away her wealth and lived as an ascetic on an island in a nearby lake.",
+    "locations": [
+      {
+        "label": "Ascetic life — Pamphylia",
+        "lat": 37,
+        "lng": 31,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "philothei-of-athens",
     "name": "St. Philothei of Athens",
     "feastDay": "February 19",
@@ -43284,6 +43337,21 @@
         "label": "Episcopal see — Gaza",
         "lat": 31.5017,
         "lng": 34.4668
+      }
+    ]
+  },
+  {
+    "id": "porphyrius-the-mime",
+    "name": "St. Porphyrius the Mime",
+    "feastDay": "November 4",
+    "title": "Martyr",
+    "icon": "porphyrius-the-mime.jpg",
+    "bio": "A mime from Ephesus who mocked Christian rites on the stage, then became a Christian himself and was beheaded for refusing to give up his faith.",
+    "locations": [
+      {
+        "label": "Homeland — Ephesus",
+        "lat": 37.9411,
+        "lng": 27.3419
       }
     ]
   },
@@ -47694,6 +47762,18 @@
         "label": "Abbacy — Philotheou Monastery, Mount Athos",
         "lat": 40.2254,
         "lng": 24.2914
+      },
+      {
+        "label": "Monastery and relics — Flamouri Monastery, Pelion",
+        "lat": 39.51663,
+        "lng": 22.99492
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Finding of the skull of St. Symeon (1952)",
+        "feastDay": "August 22",
+        "location": 1
       }
     ]
   },
@@ -49073,6 +49153,10 @@
       {
         "label": "Translation of relics",
         "feastDay": "April 30"
+      },
+      {
+        "label": "Commemoration of the deliverance of Mytilene from the plague (1832)",
+        "paschaOffset": 21
       }
     ]
   },
@@ -51799,6 +51883,22 @@
         "label": "Place of martyrdom — Nicomedia",
         "lat": 40.7654,
         "lng": 29.9408
+      }
+    ]
+  },
+  {
+    "id": "twenty-six-martyrs-of-gothia",
+    "name": "The Twenty-Six Martyrs of Gothia",
+    "feastDay": "March 26",
+    "title": "Martyrs",
+    "icon": "twenty-six-martyrs-of-gothia.jpg",
+    "bio": "Christians of Gothia, among them two priests and a monk with laymen and women, burned in their church under the Gothic persecutor Jungerich in the 370s. Their relics were gathered by a Christian Gothic queen, and some were later brought to Cyzicus.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Gothia, Crimea",
+        "lat": 45.3,
+        "lng": 34.4,
+        "kind": "region"
       }
     ]
   },
