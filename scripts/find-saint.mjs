@@ -17,6 +17,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseCsvLine } from "./lib/csv.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => readFileSync(path.join(ROOT, p), "utf8");
@@ -118,23 +119,6 @@ function backlog() {
     for (const line of lines.slice(1)) rows.push(Object.fromEntries(parseCsvLine(line).map((v, i) => [head[i], v])));
     return rows;
 }
-function parseCsvLine(line) {
-    const out = [];
-    let cur = "", quoted = false;
-    for (let i = 0; i < line.length; i++) {
-        const c = line[i];
-        if (quoted) {
-            if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; }
-            else if (c === '"') quoted = false;
-            else cur += c;
-        } else if (c === '"') quoted = true;
-        else if (c === ",") { out.push(cur); cur = ""; }
-        else cur += c;
-    }
-    out.push(cur);
-    return out;
-}
-
 // ------------------------------------------------------------------ search
 
 const describe = (s) => {

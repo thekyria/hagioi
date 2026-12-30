@@ -17,9 +17,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import {
-    compare, decodeEntities, loadHagioi, nameWords, primary, soundsAlike, stem,
-} from "./saint-gr-backlog.mjs";
+import { nameWords, primary, soundsAlike, stem } from "./lib/greek-names.mjs";
+import { compare, decodeEntities, loadHagioi } from "./saint-gr-backlog.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.monasticrepublic.com/synaxaristis";

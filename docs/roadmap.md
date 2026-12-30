@@ -18,13 +18,17 @@ Still open:
 - **Load time** hasn't been measured at the current size (see "Load measurement").
 - **Marker descriptions** are decided in direction, not planned (see below).
 
-## Second source list: monasticrepublic.com
+## Source list: monasticrepublic.com
 
 `docs/monasticrepublic-backlog.csv` lists the commemorations on monasticrepublic.com's synaxarion (see `docs/monasticrepublic-backlog.md`). No saints have been added from it.
 
 The 74 entries with no saint.gr candidate have been checked: 50 are already in hagioi (under another date or spelling, or a feast of a saint or of the Theotokos) and are linked in `docs/monasticrepublic-map.json`, 23 are recorded as not there, and one is left open (the new martyr Demetrius, d. 1749, May 28: possibly `demetrios-of-tripoli`, whose date and year differ). The 23 are mostly events, synaxes, councils and miracles. Leads among them for possible new saints: Drosis and the five virgins (March 22) and Or of Nitria (August 7), both skipped on saint.gr too, and the martyrs of Tiberiopolis (November 29).
 
 The other entries are unchecked. saint.gr defines the scope below; whether this site widens it is not decided.
+
+## Source list: ecclesiagreece.gr
+
+The Church of Greece's synaxarion is listed in `docs/ecclesia-backlog.csv` (see `docs/ecclesia-backlog.md`). Nothing has been added from it. Of a random sample of 30 rows that hagioi's names did not match, only 3 were in neither hagioi nor saint.gr's list, so it seems to add little. The script now also matches rows against saint.gr (259 rows are left as `new`). Open: which rows to work through, and whether to record hand-checked rows (saint.gr has `saint-gr-map.json`; this site has no ids, so a key would have to be the date and name).
 
 ## Decisions
 
