@@ -100,6 +100,8 @@ with \`synaxarion_id\` for the id. Differences:
 - Movable feasts are the entries whose own page gives no feast day. The page doesn't say what
   the date depends on: within 70 days of Pascha ${year} it is read as \`Pascha+N\`, otherwise as
   \`movable: <weekday> (<date> in ${year})\`. Check the rule before using either.
+- The 2026 crawl found no movable feast outside that season, and Sunday feasts tied to a fixed date
+  (e.g. the Sunday of the Forefathers) may be missing from the list.
 - There is no February 29 page for ${year}, so saints of that day are only listed if the site
   shows them under another date.
 
