@@ -2,12 +2,28 @@
 
 Goal: every saint commemorated in [saint.gr](https://www.saint.gr/)'s calendar is on the map. The candidate list is `docs/saint-gr-backlog.csv` (see `docs/saint-gr-backlog.md` for how it's built); entries already covered are linked in `docs/saint-gr-map.json`.
 
+## Where it stands
+
+The saint.gr work is done: of its 4431 rows, 3205 are linked to a hagioi saint and 1226 are checked and not added (`docs/saint-gr-backlog.md`). The map has 2913 saints. The phases below are the record of how it got there; their counts and "left open" notes describe the time they were written.
+
+Still open:
+
+- **Icon images.** None are committed, so every saint shows the placeholder. Licensing is unvetted (see `AGENTS.md`).
+- **Bios never audited.** The original entries linked to saint.gr had their dates checked by the matching, not their bios (see "Audit of the original entries").
+- **Single-source details** probably remain in some newer bios.
+- **Rows not added** for lack of a place or a second source (`null` in `docs/saint-gr-map.json`), including many Theotokos icons. Each can be added if a source turns up.
+- **Saints with no place at all** are skipped; they need a researched location or a way to list saints without a marker.
+- **Conditional movable feasts** aren't supported (e.g. St. Mark: April 25, or Bright Tuesday if that is before Pascha).
+- **Dates without a second source**, e.g. the Georgian disciples' own days (pass 5).
+- **Load time** hasn't been measured at the current size (see "Load measurement").
+- **Marker descriptions** are decided in direction, not planned (see below).
+
 ## Decisions
 
 1. **Scope:** "all saints" means all entries in saint.gr's calendar, nothing wider for now.
 2. **Icons:** a feast of an icon is grouped with the saint it depicts, as an extra location (coordinates + label) on that saint. Icons of the Theotokos go on the `theotokos` entry. Rule in `AGENTS.md`.
 3. **Relic translations:** same as icons — an extra location on the existing saint.
-4. **Saints with no known place:** a saint known only by region (e.g. "martyred in Persia") gets a `region` location: a marker at the region's centre, drawn as approximate (lighter, dashed outline), which viewers can hide like the other kinds and which "Near me" ignores. Saints with no place at all are still skipped (see "Deferred"). Trade-off: `kind` now mixes what a place is with how precise it is; a separate flag would be cleaner but would need its own setting.
+4. **Saints with no known place:** a saint known only by region (e.g. "martyred in Persia") gets a `region` location: a marker at the region's centre, drawn as approximate (lighter, dashed outline), which viewers can hide like the other kinds and which "Near me" ignores. Saints with no place at all are still skipped (see "Where it stands"). Trade-off: `kind` now mixes what a place is with how precise it is; a separate flag would be cleaner but would need its own setting.
 
 ## Phase 1: groundwork (done)
 
@@ -33,13 +49,6 @@ Takeaways (with the caveats below):
 - Greek is slower partly because `loadSaints()` fetches `saints.el.json` only after `saints.json` has arrived; fetching both in parallel is a cheap win.
 - Bios are most of the bytes but only needed when a saint is opened, so splitting them out (or per-saint files) is the bigger lever if size becomes a problem. That's a design change worth discussing, not doing by default.
 - **Not measured here:** the cost of real Google Maps markers. Measured later, see "Real-map check at scale" in Phase 2: it was the bigger cost.
-
-## Deferred / to come back to
-
-- **Saints with no place at all.** Still skipped; they need either a researched location or a way to list saints without a marker. (Saints known only by region are now added with a `region` location; see Decisions.)
-- **Conditional movable rules.** A few feasts depend on where Pascha falls (St. Mark: April 25, or Bright Tuesday if that is before Pascha; the Pantanassa of Mystras; the Sunday after Nativity). Not supported yet; see Phase 3, step 3.
-- **4 "same date+name" rows** left after the step 4 triage (Sisoes, Athenogenes, Adrian, Joseph of Velon): saint.gr gives no life to compare with, so it isn't clear whether they are the hagioi saint of that day.
-- **Icon images licensing.** Still unvetted (see `AGENTS.md`); grows with every saint added.
 
 ## Open questions from the icon/relics rule
 
@@ -116,7 +125,7 @@ Done so far:
   - 154 are other saints who share a first name and a day with a hagioi saint (plus two Athanasii on January 18, Athanasios the Great's new date) (e.g. Anthony of Novgorod vs. Anthony the Great, the Kiev Caves fathers vs. their namesakes); recorded as `null`. Where the hagioi saint was already linked to another saint.gr entry that day, the row was taken as someone else; where that was doubtful the pages were read (Irene with Leonidas, Cornelius of Paleostrov, Isaiah and Pelagia are other saints).
   - Linked: John of Zedazeni (4012: John and his disciples, the Thirteen Syrian Fathers), Luke of Mytilene (75), Theodore of Mytilene (2384, Theodore Byzantios, hanged in Mytilene in 1795; OCA), Nicholas of Sofia (1624, "Great Martyr" on May 17 in OCA too), Ignatios of Mount Athos (1426) and Romanus of Caesarea (3036, the deacon of hagioi's bio).
   - Fixed: Ignatios was linked to 4385, an iconoclast-era martyr from Kios (now `null`). The bios of Luke and Theodore of Mytilene were wrong (a "shoemaker of Mytilene", "falsely accused") and are rewritten from saint.gr's life and a second source (OCA, johnsanidopoulos.com).
-  - 4 left open (see Deferred).
+  - 4 left open (settled later, in Phase 4).
 - **Date fixes** (from step 3's list):
   - `athanasios-the-great`: main feast January 18 (saint.gr, OCA), May 2 (translation of his relics, OCA) as a secondary date. saint.gr moves the May 2 feast when it falls before Pascha; not supported, so it stays on May 2. `cyril-of-alexandria` gets January 18 (commemorated with Athanasios; OCA) as a secondary date.
   - The five hierarch martyrs of Asia Minor: their main feast is now the Sunday before the Exaltation, the only day the Church of Greece keeps them (Holy Synod 1993). Their previous fixed dates (unsourced, and two contradicted by Greek Wikipedia) are dropped. (Euthymios of Zela was changed again in the second part below: saint.gr also keeps him on May 29, his martyrdom.)
@@ -468,7 +477,7 @@ The next 252 rows (saint.gr lives of a line or two).
 - **Result:** 110 rows linked, 142 checked and not added. 86 new entries. One earlier duplicate was also merged (Peter of Galatia is Peter the Hesychast), so the total is 2,852. Rows not added mostly name no place in saint.gr, or have no second source.
 - **Checks before merging:** every new bio was compared with saint.gr and nine were trimmed; two entries were dropped (no agreed place); a random sample of 20 then showed no further problem.
 - **Duplicates:** the checks by name pattern missed two (Paphnutius of Jerusalem, caught before commit; Peter of Galatia, from an earlier chunk). A sweep of everything added in chunks 1-4 by shared name, date and place found them; it cannot find a duplicate filed under a quite different name.
-- **To check:** `acacius-of-melitene` (April 18, 5th century) has March 31 as a second date, which may belong to Acacius the Confessor (251), a different person.
+- **Acacius of Melitene** (settled later): March 31 belongs to Acacius the Confessor, bishop under Decius (OCA, the Great Synaxaristes, Wikipedia), not to the 5th-century bishop of April 18, although saint.gr's March 31 page tells the latter's life. The Confessor now has his own entry, linked to saint.gr 154, and the date is off `acacius-of-melitene`.
 
 ### Full pass over "same name, other date", chunk 5 of 5
 
