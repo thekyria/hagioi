@@ -80,7 +80,7 @@ const decode = (s) => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => (e[0]
     ? String.fromCodePoint(/^#x/i.test(e) ? parseInt(e.slice(2), 16) : Number(e.slice(1)))
     : ENTITIES[e] ?? m));
 
-const text = (html) => decode(html.replace(/<br[^>]*>|<\/(p|div|h\d)>/gi, "\n").replace(/<[^>]*>?/g, ""))
+const text = (html) => decode(html.replace(/<br[^>]*>|<\/(p|div|h\d)>/gi, "\n").replace(/<[^>]+>/g, "").replace(/</g, ""))
     .replace(/[^\S\n]+/g, " ");
 
 // Article ids linked from a month page.
