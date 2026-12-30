@@ -18,6 +18,10 @@ Still open:
 - **Load time** hasn't been measured at the current size (see "Load measurement").
 - **Marker descriptions** are decided in direction, not planned (see below).
 
+## Second source list: monasticrepublic.com
+
+`docs/monasticrepublic-backlog.csv` lists the commemorations on monasticrepublic.com's synaxarion (see `docs/monasticrepublic-backlog.md`). Only the list exists so far: no entries have been checked by hand or added from it. saint.gr defines the scope below; whether this site widens it is not decided.
+
 ## Decisions
 
 1. **Scope:** "all saints" means all entries in saint.gr's calendar, nothing wider for now.
