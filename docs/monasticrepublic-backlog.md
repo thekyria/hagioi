@@ -29,11 +29,11 @@ Hand-checked links, in the same form as `saint-gr-map.json`:
 
 | Status | Entries |
 |---|---|
-| mapped | 0 |
-| new (checked) | 0 |
-| new | 116 |
-| same name, other date | 74 |
-| same date+name | 885 |
+| mapped | 50 |
+| new (checked) | 23 |
+| new | 75 |
+| same name, other date | 47 |
+| same date+name | 880 |
 | **total** | **1075** |
 
 | Category | Entries |
@@ -46,4 +46,4 @@ Hand-checked links, in the same form as `saint-gr-map.json`:
 | Commemoration (other) | 9 |
 | Liturgical day | 1 |
 
-41 `new` entries have no saint.gr candidate either.
+0 `new` entries have no saint.gr candidate either.
