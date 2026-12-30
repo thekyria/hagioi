@@ -20,13 +20,24 @@ with `synaxarion_id` for the id. Differences:
 - There is no February 29 page for 2026, so saints of that day are only listed if the site
   shows them under another date.
 
+## Triage
+
+The first crawl's `new` entries were triaged on 2026-12-30: by name against hagioi and against
+same-day saint.gr entries (reusing `saint-gr-map.json`). No second source was consulted.
+The `new` ones left are undecided, nearly all icons of the Theotokos. The `same name, other date`
+and `same date+name` entries have not been triaged.
+
+`synaxarion-candidates.csv` is a one-off list from that triage: saints found neither in hagioi nor
+on the same day on saint.gr. Expect some to be a known saint under another spelling or date, so
+check with `npm run find-saint` before adding one.
+
 ## Counts
 
 | Status | Entries |
 |---|---|
-| mapped | 0 |
-| new (checked) | 0 |
-| new | 800 |
+| mapped | 143 |
+| new (checked) | 557 |
+| new | 100 |
 | same name, other date | 1005 |
 | same date+name | 2567 |
 | **total** | **4372** |
