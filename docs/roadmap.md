@@ -4,7 +4,7 @@ Goal: every saint commemorated in [saint.gr](https://www.saint.gr/)'s calendar i
 
 ## Where it stands
 
-The saint.gr work is done: of its 4431 rows, 3205 are linked to a hagioi saint and 1226 are checked and not added (`docs/saint-gr-backlog.md`). The map has 2913 saints. The phases below are the record of how it got there; their counts and "left open" notes describe the time they were written.
+The saint.gr work is done: of its 4431 rows, 3224 are linked to a hagioi saint and 1207 are checked and not added (`docs/saint-gr-backlog.md`). The map has 2931 saints. The phases below are the record of how it got there; their counts and "left open" notes describe the time they were written.
 
 Still open:
 
@@ -18,9 +18,17 @@ Still open:
 - **Load time** hasn't been measured at the current size (see "Load measurement").
 - **Marker descriptions** are decided in direction, not planned (see below).
 
-## Second source: ecclesiagreece.gr
+## Source list: monasticrepublic.com
 
-The Church of Greece's synaxarion is listed in `docs/ecclesia-backlog.csv` (see `docs/ecclesia-backlog.md`). Nothing has been added from it. Of a random sample of 30 rows that hagioi's names did not match, only 3 were in neither hagioi nor saint.gr's list, so it seems to add little. The script now also matches rows against saint.gr (262 rows are left as `new`). Open: which rows to work through, and whether to record hand-checked rows (saint.gr has `saint-gr-map.json`; this site has no ids, so a key would have to be the date and name).
+`docs/monasticrepublic-backlog.csv` lists the commemorations on monasticrepublic.com's synaxarion (see `docs/monasticrepublic-backlog.md`). No saints have been added from it.
+
+The 74 entries with no saint.gr candidate have been checked: 50 are already in hagioi (under another date or spelling, or a feast of a saint or of the Theotokos) and are linked in `docs/monasticrepublic-map.json`, 23 are recorded as not there, and one is left open (the new martyr Demetrius, d. 1749, May 28: possibly `demetrios-of-tripoli`, whose date and year differ). The 23 are mostly events, synaxes, councils and miracles. Leads among them for possible new saints: Drosis and the five virgins (March 22) and Or of Nitria (August 7), both skipped on saint.gr too, and the martyrs of Tiberiopolis (November 29).
+
+The other entries are unchecked. saint.gr defines the scope below; whether this site widens it is not decided.
+
+## Source list: ecclesiagreece.gr
+
+The Church of Greece's synaxarion is listed in `docs/ecclesia-backlog.csv` (see `docs/ecclesia-backlog.md`). Nothing has been added from it. Of a random sample of 30 rows that hagioi's names did not match, only 3 were in neither hagioi nor saint.gr's list, so it seems to add little. The script now also matches rows against saint.gr (259 rows are left as `new`). Open: which rows to work through, and whether to record hand-checked rows (saint.gr has `saint-gr-map.json`; this site has no ids, so a key would have to be the date and name).
 
 ## Decisions
 
@@ -519,6 +527,15 @@ Chunk 1's nine open rows, the Belt (866), the Pantanassa of Mystras (4363) and t
 - **One exception to the region rule:** Molyvoton is a named village that can't be located, so Philothea has a Pamphylia region marker (decided by the maintainer). Some identify Philothea with Philothea of Arges.
 - **Not added (4):** Emperor Paul I (no canonisation found), Nestor and Tribimius (saint.gr says this is probably `nestor-of-magydos`), the August 4 translation of St. Eudokia's relics (saint.gr's text mixes two women) and the Kalyviani synaxis.
 - **Result:** 2,912 entries.
+
+### Retry of 70 rows that named an unconfirmed place
+
+The rows not added because no second source confirmed their place, and whose saint.gr life is at least 400 characters, were searched again (OCA day pages, Wikipedia day pages, a few web searches).
+
+- **Added (18):** 19 rows, as Chrysogonus of Rome has two (November 24 and December 22).
+- **Weaker evidence:** for some (e.g. Basil of Trebizond, George Macheromenos, Mark the Wanderer, Nicholas of Thessalonica) the second source is a Wikipedia day-page line that appears to draw on the same Greek synaxaria as saint.gr.
+- **Still not added:** the rest, mostly because saint.gr itself names no place or hedges, the sources disagree, or no second source was found (e.g. the Gortyna bishops, the martyrs of Gergeri, Gregory of Strongyle).
+- **Result:** 2,931 entries.
 
 ## Audit of the original entries
 

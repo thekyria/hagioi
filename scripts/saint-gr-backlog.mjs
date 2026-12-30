@@ -9,6 +9,8 @@
 // crawl resumes where it stopped. Delete that folder for a fresh crawl, e.g. in a
 // new year: saint.gr's day pages show the current year's movable feasts.
 //
+// monasticrepublic-backlog.mjs imports the comparison with hagioi from this file.
+//
 // The crawl is deliberately slow (2 requests in flight, 1 s pause after each):
 // about 365 day pages plus ~1,250 saint pages, roughly an hour in total.
 
@@ -87,7 +89,7 @@ async function crawl(label, jobs) {
 }
 
 // Same algorithm as getOrthodoxPascha() in public/script.js.
-function getOrthodoxPascha(year) {
+export function getOrthodoxPascha(year) {
     const a = year % 4;
     const b = year % 7;
     const c = year % 19;
@@ -117,7 +119,7 @@ function mayBeMovable(year, [m, d]) {
 const NAMED_ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ",
     times: "×", thinsp: " ", bull: "•", laquo: "«", raquo: "»" };
 
-function decodeEntities(s) {
+export function decodeEntities(s) {
     return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
         if (e[0] === "#") return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : Number(e.slice(1)));
         return NAMED_ENTITIES[e] ?? m;
@@ -130,7 +132,7 @@ const RE_THEOTOKOS = new RegExp(`${B}(παναγια|θεοτοκου|θεοτο
 const RE_OTHER = new RegExp(`${B}(εγκαινια|θαυμα${E}|θαυματοσ|ανευρεσ|ευρεσισ|καταθεσ|προσκυνησισ|μεταθεσ)`, "u");
 
 // Rough keyword guess at what kind of commemoration this is.
-function category(name) {
+export function category(name) {
     const n = norm(name);
     const first = words(n)[0] ?? "";
     if (RE_LITURGICAL.test(n.trim())) return "Liturgical day";
@@ -200,7 +202,7 @@ function feastRule(id) {
 
 // ---------------------------------------------------------------- comparing
 
-function loadHagioi() {
+export function loadHagioi(mapPath = MAP_PATH) {
     const saints = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.json"), "utf8"));
     const el = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.el.json"), "utf8"));
     const byDate = new Map(); // "m-d" -> [[id, Set(tokens), [sound keys]]]
@@ -231,16 +233,16 @@ function loadHagioi() {
         for (const t of toks) push(byToken, t, s.id);
         allTokens.set(s.id, toks);
     }
-    const mapped = existsSync(MAP_PATH) ? JSON.parse(readFileSync(MAP_PATH, "utf8")) : {};
+    const mapped = existsSync(mapPath) ? JSON.parse(readFileSync(mapPath, "utf8")) : {};
     return { byDate, byOffset, byToken, allTokens, mapped };
 }
 
-function compare(entries, hagioi) {
+export function compare(entries, hagioi, ruleOf = feastRule) {
     const rows = [];
     for (const [id, { name, dates }] of entries) {
         const ws = nameWords(name);
         const toks = ws.map(stem);
-        const [offset, other] = feastRule(id);
+        const [offset, other] = ruleOf(id);
         let status = "new";
         let match = [];
         if (id in hagioi.mapped && hagioi.mapped[id] === null) {
@@ -403,26 +405,30 @@ ${movable} entries are movable feasts.
 
 // ---------------------------------------------------------------- main
 
-mkdirSync(DAYS_DIR, { recursive: true });
-mkdirSync(SAINTS_DIR, { recursive: true });
+async function main() {
+    mkdirSync(DAYS_DIR, { recursive: true });
+    mkdirSync(SAINTS_DIR, { recursive: true });
 
-const dayJobs = [];
-for (let m = 1; m <= 12; m++) {
-    for (let d = 1; d <= new Date(Date.UTC(2000, m, 0)).getUTCDate(); d++) { // 2000: leap year, so Feb 29 is tried
-        dayJobs.push([`${SITE}/${pad(m)}/${pad(d)}/index.aspx`, dayFile(m, d)]);
+    const dayJobs = [];
+    for (let m = 1; m <= 12; m++) {
+        for (let d = 1; d <= new Date(Date.UTC(2000, m, 0)).getUTCDate(); d++) { // 2000: leap year, so Feb 29 is tried
+            dayJobs.push([`${SITE}/${pad(m)}/${pad(d)}/index.aspx`, dayFile(m, d)]);
+        }
     }
+    await crawl("Day pages", dayJobs);
+
+    const { entries, year, crawled } = parseDayPages();
+    const saintJobs = [...entries]
+        .filter(([, e]) => e.dates.some((date) => mayBeMovable(year, date)))
+        .map(([id]) => [`${SITE}/${id}/saint.aspx`, saintFile(id)]);
+    await crawl("Saint pages (possible movable feasts)", saintJobs);
+
+    const rows = compare(entries, loadHagioi());
+    mkdirSync(OUT_DIR, { recursive: true });
+    writeCsv(path.join(OUT_DIR, "saint-gr-backlog.csv"), rows);
+    writeMarkdown(path.join(OUT_DIR, "saint-gr-backlog.md"), rows, year, crawled);
+    const summary = STATUSES.map((s) => `${s}: ${rows.filter((r) => r.status === s).length}`).join(", ");
+    console.log(`${rows.length} entries for ${year} (${summary}) written to ${path.relative(ROOT, OUT_DIR) || "."}/`);
 }
-await crawl("Day pages", dayJobs);
 
-const { entries, year, crawled } = parseDayPages();
-const saintJobs = [...entries]
-    .filter(([, e]) => e.dates.some((date) => mayBeMovable(year, date)))
-    .map(([id]) => [`${SITE}/${id}/saint.aspx`, saintFile(id)]);
-await crawl("Saint pages (possible movable feasts)", saintJobs);
-
-const rows = compare(entries, loadHagioi());
-mkdirSync(OUT_DIR, { recursive: true });
-writeCsv(path.join(OUT_DIR, "saint-gr-backlog.csv"), rows);
-writeMarkdown(path.join(OUT_DIR, "saint-gr-backlog.md"), rows, year, crawled);
-const summary = STATUSES.map((s) => `${s}: ${rows.filter((r) => r.status === s).length}`).join(", ");
-console.log(`${rows.length} entries for ${year} (${summary}) written to ${path.relative(ROOT, OUT_DIR) || "."}/`);
+if (process.argv[1] === fileURLToPath(import.meta.url)) await main();

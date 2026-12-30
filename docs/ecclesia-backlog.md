@@ -39,10 +39,10 @@ only a feast of the Lord have no rows.
 
 | Status | Rows |
 |---|---|
-| same date+name | 1988 |
-| saint.gr: not added | 849 |
-| same name, other date | 410 |
-| saint.gr: linked | 302 |
-| new | 262 |
+| same date+name | 2004 |
+| saint.gr: not added | 832 |
+| same name, other date | 413 |
+| saint.gr: linked | 303 |
+| new | 259 |
 | theotokos (check by hand) | 21 |
 | **total** | **3832** |
