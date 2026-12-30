@@ -476,12 +476,6 @@
         "lat": 38.3554,
         "lng": 38.3335
       }
-    ],
-    "otherFeasts": [
-      {
-        "label": "Also commemorated",
-        "feastDay": "March 31"
-      }
     ]
   },
   {
@@ -547,6 +541,21 @@
         "label": "Martyrdom — Byzantium (Constantinople)",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "acacius-the-confessor-of-melitene",
+    "name": "St. Acacius the Confessor of Melitene",
+    "feastDay": "March 31",
+    "title": "Bishop and Confessor",
+    "icon": "acacius-the-confessor-of-melitene.jpg",
+    "bio": "Bishop of Melitene in the third century. In the persecution under Decius he was arrested and tortured for confessing Christ, then released, and died in peace.",
+    "locations": [
+      {
+        "label": "Episcopal see — Melitene (Malatya)",
+        "lat": 38.3554,
+        "lng": 38.3335
       }
     ]
   },
