@@ -35,8 +35,8 @@ check with `npm run find-saint` before adding one.
 
 | Status | Entries |
 |---|---|
-| mapped | 143 |
-| new (checked) | 557 |
+| mapped | 162 |
+| new (checked) | 538 |
 | new | 100 |
 | same name, other date | 1005 |
 | same date+name | 2567 |

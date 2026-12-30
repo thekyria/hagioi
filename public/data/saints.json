@@ -9340,6 +9340,21 @@
     ]
   },
   {
+    "id": "censurius-of-auxerre",
+    "name": "St. Censurius of Auxerre",
+    "feastDay": "June 10",
+    "title": "Bishop",
+    "icon": "censurius-of-auxerre.jpg",
+    "bio": "Bishop of Auxerre in the fifth century, after St. Germanus, in whose church he was buried.",
+    "locations": [
+      {
+        "label": "Episcopal see — Auxerre",
+        "lat": 47.7982,
+        "lng": 3.5731
+      }
+    ]
+  },
+  {
     "id": "ceolfrith-of-wearmouth-jarrow",
     "name": "St. Ceolfrith of Wearmouth-Jarrow",
     "feastDay": "September 25",
@@ -9978,6 +9993,21 @@
         "label": "Monastery and repose — Saint-Cloud, near Paris",
         "lat": 48.8439,
         "lng": 2.2194
+      }
+    ]
+  },
+  {
+    "id": "clodulf-of-metz",
+    "name": "St. Clodulf of Metz",
+    "feastDay": "June 8",
+    "title": "Bishop",
+    "icon": "clodulf-of-metz.jpg",
+    "bio": "Son of St. Arnulf of Metz, he became bishop of the same city in the seventh century and led it for many years until his death in peace.",
+    "locations": [
+      {
+        "label": "Episcopal see — Metz",
+        "lat": 49.1203,
+        "lng": 6.1761
       }
     ]
   },
@@ -13721,6 +13751,21 @@
     ]
   },
   {
+    "id": "ecclesius-of-ravenna",
+    "name": "St. Ecclesius of Ravenna",
+    "feastDay": "July 27",
+    "title": "Bishop",
+    "icon": "ecclesius-of-ravenna.jpg",
+    "bio": "Bishop of Ravenna from about 521 to 532. He stood by Pope John I in the days of King Theodoric and began the church of San Vitale, where he appears in the mosaics.",
+    "locations": [
+      {
+        "label": "Episcopal see — Ravenna",
+        "lat": 44.4184,
+        "lng": 12.2035
+      }
+    ]
+  },
+  {
     "id": "edith-of-wilton",
     "name": "St. Edith of Wilton",
     "feastDay": "September 16",
@@ -14373,6 +14418,21 @@
         "lat": 31.5,
         "lng": 34.9,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "eoban-of-utrecht",
+    "name": "St. Eoban of Utrecht",
+    "feastDay": "June 5",
+    "title": "Hieromartyr, Bishop",
+    "icon": "eoban-of-utrecht.jpg",
+    "bio": "A companion of St. Boniface in the mission to the Germans and Frisians. He was made a bishop and was martyred with Boniface in Frisia in the middle of the eighth century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Dokkum, Frisia",
+        "lat": 53.3253,
+        "lng": 6.0022
       }
     ]
   },
@@ -16945,6 +17005,21 @@
     ]
   },
   {
+    "id": "ferreolus-and-ferrutio",
+    "name": "Sts. Ferreolus and Ferrutio",
+    "feastDay": "June 16",
+    "title": "Hieromartyrs",
+    "icon": "ferreolus-and-ferrutio.jpg",
+    "bio": "According to tradition, a priest and a deacon sent by St. Irenaeus of Lyons to preach at Besançon, where they were martyred around 212.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Besançon",
+        "lat": 47.2378,
+        "lng": 6.0241
+      }
+    ]
+  },
+  {
     "id": "fiacre-of-breuil",
     "name": "St. Fiacre of Breuil",
     "feastDay": "August 30",
@@ -19132,6 +19207,21 @@
     ]
   },
   {
+    "id": "gildard-of-rouen",
+    "name": "St. Gildard of Rouen",
+    "feastDay": "June 8",
+    "title": "Bishop",
+    "icon": "gildard-of-rouen.jpg",
+    "bio": "Bishop of Rouen around the turn of the sixth century. Tradition makes him the brother of St. Medard of Noyon, who is commemorated on the same day.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rouen",
+        "lat": 49.4431,
+        "lng": 1.0993
+      }
+    ]
+  },
+  {
     "id": "gildas-the-wise",
     "name": "St. Gildas the Wise",
     "feastDay": "January 29",
@@ -20343,6 +20433,21 @@
         "label": "Dedication of Samuel — Shiloh",
         "lat": 32.0556,
         "lng": 35.2897
+      }
+    ]
+  },
+  {
+    "id": "hedda-of-winchester",
+    "name": "St. Hedda of Winchester",
+    "feastDay": "July 7",
+    "title": "Bishop",
+    "icon": "hedda-of-winchester.jpg",
+    "bio": "Bishop of the West Saxons in the late seventh century, venerated for his wisdom. He died in peace around 705.",
+    "locations": [
+      {
+        "label": "Episcopal see — Winchester",
+        "lat": 51.0606,
+        "lng": -1.3131
       }
     ]
   },
@@ -23152,6 +23257,21 @@
         "label": "Monastery — Killeedy, County Limerick",
         "lat": 52.3567,
         "lng": -9.0767
+      }
+    ]
+  },
+  {
+    "id": "ithamar-of-rochester",
+    "name": "St. Ithamar of Rochester",
+    "feastDay": "June 10",
+    "title": "Bishop",
+    "icon": "ithamar-of-rochester.jpg",
+    "bio": "The first Anglo-Saxon to become a bishop, he led the church of Rochester in the middle of the seventh century and was venerated there after his death.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rochester",
+        "lat": 51.389,
+        "lng": 0.5033
       }
     ]
   },
@@ -26900,6 +27020,21 @@
         "label": "Hermitage and tomb — Evrychou, Cyprus",
         "lat": 35.0412,
         "lng": 32.9022
+      }
+    ]
+  },
+  {
+    "id": "kyrion-ii-of-georgia",
+    "name": "St. Kyrion II of Georgia",
+    "feastDay": "June 27",
+    "title": "Hieromartyr, Catholicos-Patriarch",
+    "icon": "kyrion-ii-of-georgia.jpg",
+    "bio": "A scholar and bishop who became the first Catholicos-Patriarch of Georgia after its Church regained its independence in 1917. He was found murdered at the Martqopi monastery in June 1918.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Martqopi, near Tbilisi",
+        "lat": 41.83,
+        "lng": 45.07
       }
     ]
   },
@@ -34409,6 +34544,21 @@
         "label": "Life and repose — Bizye (Vize), Thrace",
         "lat": 41.5667,
         "lng": 27.7667
+      }
+    ]
+  },
+  {
+    "id": "maternus-of-milan",
+    "name": "St. Maternus of Milan",
+    "feastDay": "July 18",
+    "title": "Bishop",
+    "icon": "maternus-of-milan.jpg",
+    "bio": "Bishop of Milan in the early fourth century, about the time when the persecutions ended.",
+    "locations": [
+      {
+        "label": "Episcopal see — Milan",
+        "lat": 45.4642,
+        "lng": 9.19
       }
     ]
   },
@@ -42093,6 +42243,21 @@
     ]
   },
   {
+    "id": "philastrius-of-brescia",
+    "name": "St. Philastrius of Brescia",
+    "feastDay": "July 18",
+    "title": "Bishop",
+    "icon": "philastrius-of-brescia.jpg",
+    "bio": "Bishop of Brescia in the late fourth century, who defended the faith against the Arians.",
+    "locations": [
+      {
+        "label": "Episcopal see — Brescia",
+        "lat": 45.5416,
+        "lng": 10.2118
+      }
+    ]
+  },
+  {
     "id": "philemon-and-domninus-of-thessalonica",
     "name": "Sts. Philemon and Domninus",
     "feastDay": "March 21",
@@ -43416,6 +43581,21 @@
     ]
   },
   {
+    "id": "praxedes-of-rome",
+    "name": "St. Praxedes of Rome",
+    "feastDay": "July 21",
+    "title": "Virgin",
+    "icon": "praxedes-of-rome.jpg",
+    "bio": "A Roman virgin of the second century, sister of St. Pudentiana. Tradition tells that the sisters cared for the poor and buried the martyrs. The church of Santa Prassede in Rome is dedicated to her.",
+    "locations": [
+      {
+        "label": "Home — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "priscus-of-besancon",
     "name": "St. Priscus of Besançon and Companions",
     "feastDay": "May 26",
@@ -43839,6 +44019,21 @@
         "label": "House church (Santa Pudenziana) — Rome",
         "lat": 41.8984,
         "lng": 12.4963
+      }
+    ]
+  },
+  {
+    "id": "pudentiana-of-rome",
+    "name": "St. Pudentiana of Rome",
+    "feastDay": "May 19",
+    "title": "Virgin",
+    "icon": "pudentiana-of-rome.jpg",
+    "bio": "A Roman virgin of the second century, sister of St. Praxedes. Tradition tells that she gave her wealth to the poor. The church of Santa Pudenziana in Rome bears her name.",
+    "locations": [
+      {
+        "label": "Home — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
       }
     ]
   },
@@ -46240,6 +46435,26 @@
     ]
   },
   {
+    "id": "silverius-of-rome",
+    "name": "St. Silverius of Rome",
+    "feastDay": "June 20",
+    "title": "Pope of Rome, Hieromartyr",
+    "icon": "silverius-of-rome.jpg",
+    "bio": "Became bishop of Rome in 536. He would not restore the deposed Patriarch Anthimus as the Empress Theodora wished, was accused of siding with the Goths and was exiled. He died of hardship and hunger on an island.",
+    "locations": [
+      {
+        "label": "See of Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      {
+        "label": "Place of exile and death — Palmarola",
+        "lat": 40.9372,
+        "lng": 12.8581
+      }
+    ]
+  },
+  {
     "id": "simeon-kinsman-of-the-lord",
     "name": "St. Simeon of Jerusalem, Kinsman of the Lord",
     "feastDay": "April 27",
@@ -46323,6 +46538,21 @@
         "label": "Monastery — Hilandar, Mount Athos",
         "lat": 40.2667,
         "lng": 24.2167
+      }
+    ]
+  },
+  {
+    "id": "similian-of-nantes",
+    "name": "St. Similian of Nantes",
+    "feastDay": "June 16",
+    "title": "Bishop and Confessor",
+    "icon": "similian-of-nantes.jpg",
+    "bio": "An early bishop of Nantes, in the fourth century, whose holiness is attested by St. Gregory of Tours.",
+    "locations": [
+      {
+        "label": "Episcopal see — Nantes",
+        "lat": 47.2186,
+        "lng": -1.5541
       }
     ]
   },
@@ -50196,6 +50426,26 @@
         "label": "Homeland — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "theoleptus-of-philadelphia",
+    "name": "St. Theoleptus of Philadelphia",
+    "feastDay": "June 25",
+    "title": "Metropolitan",
+    "icon": "theoleptus-of-philadelphia.jpg",
+    "bio": "Born at Nicaea around 1250, he became a monk and later metropolitan of Philadelphia in Asia Minor. A teacher of inner prayer, he was a spiritual guide of St. Gregory Palamas.",
+    "locations": [
+      {
+        "label": "Birthplace — Nicaea",
+        "lat": 40.4292,
+        "lng": 29.7211
+      },
+      {
+        "label": "Episcopal see — Philadelphia (Alaşehir), Asia Minor",
+        "lat": 38.3507,
+        "lng": 28.5166
       }
     ]
   },
