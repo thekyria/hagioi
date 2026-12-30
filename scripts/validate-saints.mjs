@@ -8,8 +8,13 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const SAINTS_PATH = path.join(REPO_ROOT, 'public', 'data', 'saints.json');
 const ICONS_DIR = path.join(REPO_ROOT, 'public', 'assets', 'icons');
 const SCRIPT_PATH = path.join(REPO_ROOT, 'public', 'script.js');
-const SOURCE_MAP_PATHS = ['saint-gr-map.json', 'synaxarion-map.json']
-  .map((name) => path.join(REPO_ROOT, 'docs', name));
+// Hand-checked links from a source's entries to hagioi saints, and the shape of
+// that source's ids.
+const SOURCE_MAPS = [
+  { file: 'saint-gr-map.json', key: /^\d+$/, keyHint: 'a numeric saint.gr id' },
+  { file: 'monasticrepublic-map.json', key: /^[a-z]+\/[a-z0-9-]+$/, keyHint: 'a "<month>/<slug>" path' },
+  { file: 'synaxarion-map.json', key: /^\d+$/, keyHint: 'a numeric synaxarion.gr id' },
+];
 
 const REQUIRED_FIELDS = ['id', 'name', 'feastDay', 'title', 'icon', 'bio', 'locations'];
 // Fixed feasts are "<Month> <day>"; movable feasts have a free-text feastDay
@@ -399,32 +404,35 @@ for (const fileName of translationFiles) {
   }
 }
 
-// docs/saint-gr-map.json and docs/synaxarion-map.json link a source's entries to
-// the hagioi saints that cover them: { "<source id>": "<saint id>" |
-// ["<saint id>", ...] | null }, where null means checked by hand and not in hagioi.
-for (const mapPath of SOURCE_MAP_PATHS) {
-  if (!existsSync(mapPath)) continue;
-  const fileName = path.basename(mapPath);
+// The source maps link a source's entries to the hagioi saints that cover them:
+// { "<source id>": "<saint id>" | ["<saint id>", ...] | null }, where null means
+// checked by hand and not in hagioi.
+for (const { file, key, keyHint } of SOURCE_MAPS) {
+  const mapPath = path.join(REPO_ROOT, 'docs', file);
+  if (!existsSync(mapPath)) {
+    continue;
+  }
   let sourceMap;
   try {
     sourceMap = JSON.parse(readFileSync(mapPath, 'utf8'));
   } catch (error) {
-    errors.push(`${fileName}: failed to read or parse: ${error.message}`);
+    errors.push(`${file}: failed to read or parse: ${error.message}`);
+    continue;
   }
-  if (sourceMap && (typeof sourceMap !== 'object' || Array.isArray(sourceMap))) {
-    errors.push(`${fileName}: expected a top-level JSON object keyed by the source's id`);
-  } else if (sourceMap) {
-    for (const [sourceId, value] of Object.entries(sourceMap)) {
-      const ids = Array.isArray(value) ? value : [value];
-      if (!/^\d+$/.test(sourceId)) {
-        errors.push(`${fileName}: key "${sourceId}" must be a numeric id`);
-      }
-      if (value === null) {
-        continue;
-      }
-      if (!ids.length || !ids.every((id) => saintsById.has(id))) {
-        errors.push(`${fileName}: "${sourceId}" must map to existing saint id(s), got ${JSON.stringify(value)}`);
-      }
+  if (!sourceMap || typeof sourceMap !== 'object' || Array.isArray(sourceMap)) {
+    errors.push(`${file}: expected a top-level JSON object`);
+    continue;
+  }
+  for (const [sourceId, value] of Object.entries(sourceMap)) {
+    const ids = Array.isArray(value) ? value : [value];
+    if (!key.test(sourceId)) {
+      errors.push(`${file}: key "${sourceId}" must be ${keyHint}`);
+    }
+    if (value === null) {
+      continue;
+    }
+    if (!ids.length || !ids.every((id) => saintsById.has(id))) {
+      errors.push(`${file}: "${sourceId}" must map to existing saint id(s), got ${JSON.stringify(value)}`);
     }
   }
 }

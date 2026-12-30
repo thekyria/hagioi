@@ -9,6 +9,8 @@
 // crawl resumes where it stopped. Delete that folder for a fresh crawl, e.g. in a
 // new year: saint.gr's day pages show the current year's movable feasts.
 //
+// monasticrepublic-backlog.mjs imports the name matching from this file.
+//
 // The crawl is deliberately slow (2 requests in flight, 1 s pause after each):
 // about 365 day pages plus ~1,250 saint pages, roughly an hour in total.
 
@@ -86,7 +88,7 @@ async function crawl(label, jobs) {
 }
 
 // Same algorithm as getOrthodoxPascha() in public/script.js.
-function getOrthodoxPascha(year) {
+export function getOrthodoxPascha(year) {
     const a = year % 4;
     const b = year % 7;
     const c = year % 19;
@@ -116,7 +118,7 @@ function mayBeMovable(year, [m, d]) {
 const NAMED_ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ",
     times: "×", thinsp: " ", bull: "•", laquo: "«", raquo: "»" };
 
-function decodeEntities(s) {
+export function decodeEntities(s) {
     return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
         if (e[0] === "#") return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : Number(e.slice(1)));
         return NAMED_ENTITIES[e] ?? m;
@@ -168,17 +170,17 @@ function mergeNumbers(ws) {
 }
 
 // Significant name words, unstemmed; the first one is usually the saint's own name.
-const nameWords = (name) => mergeNumbers(words(norm(name)))
+export const nameWords = (name) => mergeNumbers(words(norm(name)))
     .filter((w) => !PREFIX.has(w) && (w.length > 2 || isNumber(w)));
 
 // Crude stemming: drop the declension ending (Γρηγόριος/Γρηγορίου -> γρηγορ).
-const stem = (w) => (isNumber(w) ? w : w.slice(0, Math.max(3, Math.min(6, w.length - 2))));
+export const stem = (w) => (isNumber(w) ? w : w.slice(0, Math.max(3, Math.min(6, w.length - 2))));
 
 const tokens = (name) => nameWords(name).map(stem);
 
 // The words that name the saint: the first, plus the next one after a number
 // ("Τριάντα Οκτώ Πατέρες" -> 38, πατερεσ).
-const primary = (ws) => (isNumber(ws[0] ?? "") ? ws.slice(0, 2) : ws.slice(0, 1));
+export const primary = (ws) => (isNumber(ws[0] ?? "") ? ws.slice(0, 2) : ws.slice(0, 1));
 
 // A rough sound key for spelling variants of the same name: saint.gr writes some names in
 // Latin letters (Cuthbert / Κουθβέρτος) and spells others differently from hagioi
@@ -217,7 +219,7 @@ function oneApart(a, b, anyLetter) {
 }
 
 // Same name by sound: equal keys (3+ letters), or one letter apart (4+ letters).
-function soundsAlike(w, h) {
+export function soundsAlike(w, h) {
     if (isNumber(w) || isNumber(h)) return w === h;
     const latin = /[a-z]/.test(w) || /[a-z]/.test(h);
     return sounds(w).some((a) => sounds(h).some((b) => a.length >= 3
@@ -230,7 +232,7 @@ const RE_THEOTOKOS = new RegExp(`${B}(παναγια|θεοτοκου|θεοτο
 const RE_OTHER = new RegExp(`${B}(εγκαινια|θαυμα${E}|θαυματοσ|ανευρεσ|ευρεσισ|καταθεσ|προσκυνησισ|μεταθεσ)`, "u");
 
 // Rough keyword guess at what kind of commemoration this is.
-function category(name) {
+export function category(name) {
     const n = norm(name);
     const first = words(n)[0] ?? "";
     if (RE_LITURGICAL.test(n.trim())) return "Liturgical day";
@@ -300,7 +302,7 @@ function feastRule(id) {
 
 // ---------------------------------------------------------------- comparing
 
-function loadHagioi(mapPath = MAP_PATH) {
+export function loadHagioi(mapPath = MAP_PATH) {
     const saints = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.json"), "utf8"));
     const el = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.el.json"), "utf8"));
     const byDate = new Map(); // "m-d" -> [[id, Set(tokens), [sound keys]]]
@@ -335,12 +337,12 @@ function loadHagioi(mapPath = MAP_PATH) {
     return { byDate, byOffset, byToken, allTokens, mapped };
 }
 
-function compare(entries, hagioi, rule = feastRule) {
+export function compare(entries, hagioi, ruleOf = feastRule) {
     const rows = [];
     for (const [id, { name, dates }] of entries) {
         const ws = nameWords(name);
         const toks = ws.map(stem);
-        const [offset, other] = rule(id);
+        const [offset, other] = ruleOf(id);
         let status = "new";
         let match = [];
         if (id in hagioi.mapped && hagioi.mapped[id] === null) {
@@ -504,8 +506,7 @@ ${movable} entries are movable feasts.
 // ---------------------------------------------------------------- main
 
 // Shared with scripts/synaxarion-backlog.mjs, which imports this file.
-export { MONTHS_EN, STATUSES, category, compare, countBy, crawl, csvField, decodeEntities,
-    feastLabel, getOrthodoxPascha, loadHagioi, mayBeMovable, norm, pad };
+export { MONTHS_EN, STATUSES, countBy, crawl, csvField, feastLabel, mayBeMovable, norm, pad };
 
 async function main() {
     mkdirSync(DAYS_DIR, { recursive: true });
