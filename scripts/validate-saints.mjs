@@ -13,6 +13,7 @@ const SCRIPT_PATH = path.join(REPO_ROOT, 'public', 'script.js');
 const SOURCE_MAPS = [
   { file: 'saint-gr-map.json', key: /^\d+$/, keyHint: 'a numeric saint.gr id' },
   { file: 'monasticrepublic-map.json', key: /^[a-z]+\/[a-z0-9-]+$/, keyHint: 'a "<month>/<slug>" path' },
+  { file: 'synaxarion-map.json', key: /^\d+$/, keyHint: 'a numeric synaxarion.gr id' },
 ];
 
 const REQUIRED_FIELDS = ['id', 'name', 'feastDay', 'title', 'icon', 'bio', 'locations'];

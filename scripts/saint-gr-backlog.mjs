@@ -505,6 +505,9 @@ ${movable} entries are movable feasts.
 
 // ---------------------------------------------------------------- main
 
+// Shared with scripts/synaxarion-backlog.mjs, which imports this file.
+export { MONTHS_EN, STATUSES, countBy, crawl, csvField, feastLabel, mayBeMovable, norm, pad };
+
 async function main() {
     mkdirSync(DAYS_DIR, { recursive: true });
     mkdirSync(SAINTS_DIR, { recursive: true });
@@ -531,4 +534,4 @@ async function main() {
     console.log(`${rows.length} entries for ${year} (${summary}) written to ${path.relative(ROOT, OUT_DIR) || "."}/`);
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) await main();
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();
