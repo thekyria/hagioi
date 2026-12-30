@@ -145,7 +145,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1680,Ὁ Ἅγιος Ἀδριανὸς Ἡγούμενος Καντουαρίας,Jan 9,,Saint,same date+name,adrian-of-canterbury,https://www.synaxarion.gr/gr/sid/1680/sxsaintinfo.aspx
 1681,Ὁ Ἅγιος Brithwald,Jan 9,,Saint,mapped,brihtwald-of-canterbury,https://www.synaxarion.gr/gr/sid/1681/sxsaintinfo.aspx
 1682,Μνήμη Μεγάλου Σεισμοῦ,Jan 9,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/1682/sxsaintinfo.aspx
-1683,Ἡ Ἁγία Παρθένα ἡ Ἐδεσσαία,Jan 9,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/1683/sxsaintinfo.aspx
+1683,Ἡ Ἁγία Παρθένα ἡ Ἐδεσσαία,Jan 9,,Saint,mapped,neollina-domnina-and-parthena-of-edessa,https://www.synaxarion.gr/gr/sid/1683/sxsaintinfo.aspx
 1684,Ὁ Ἅγιος Φίλιππος ὁ Ἱερομάρτυρας,Jan 9,,Saint,same date+name,philip-of-moscow,https://www.synaxarion.gr/gr/sid/1684/sxsaintinfo.aspx
 1685,Ὁ Ὅσιος Ἰωνᾶς ὁ Γέροντας,Jan 9,,Saint,same date+name,jonah-of-kiev,https://www.synaxarion.gr/gr/sid/1685/sxsaintinfo.aspx
 1686,Ὁ Ἅγιος Γρηγόριος Ἐπίσκοπος Νύσσης,Jan 10,,Saint,same date+name,gregory-of-nyssa,https://www.synaxarion.gr/gr/sid/1686/sxsaintinfo.aspx
@@ -991,7 +991,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2995,Ὁ Ἅγιος Βήρυλλος Ἐπίσκοπος Κατάνης,Mar 21,,Saint,same date+name,beryllus-of-catania,https://www.synaxarion.gr/gr/sid/2995/sxsaintinfo.aspx
 2996,Οἱ Ἅγιοι Δομνίνος καὶ Φιλήμων οἱ Μάρτυρες,Mar 21,,Saint,same date+name,philemon-and-domninus-of-thessalonica,https://www.synaxarion.gr/gr/sid/2996/sxsaintinfo.aspx
 2997,Ἡ Ἁγία Μαρία ἡ Μάρτυς ἡ ἐν Πέργῃ,Mar 21,,Saint,same date+name,maria-of-perge,https://www.synaxarion.gr/gr/sid/2997/sxsaintinfo.aspx
-2998,Ὁ Ὅσιος Σεραπίων ὁ Σιδώνιος,Mar 21,,Saint,same date+name,serapion-of-thmuis,https://www.synaxarion.gr/gr/sid/2998/sxsaintinfo.aspx
+2998,Ὁ Ὅσιος Σεραπίων ὁ Σιδώνιος,Mar 21,,Saint,same date+name,serapion-of-thmuis serapion-the-sindonite,https://www.synaxarion.gr/gr/sid/2998/sxsaintinfo.aspx
 2999,Ὁ Ἅγιος Μιχαὴλ ὁ Νεομάρτυρας,Mar 21,,Saint,same date+name,michael-mauroudis,https://www.synaxarion.gr/gr/sid/2999/sxsaintinfo.aspx
 3000,Ὁ Ἅγιος Θεόδωρος ὁ Ἱερομάρτυρας Ἐπίσκοπος Ποζδέγιεβ,Mar 21,,Saint,"same name, other date",theodore-of-cyrene theodore-of-edessa theodore-of-pavia,https://www.synaxarion.gr/gr/sid/3000/sxsaintinfo.aspx
 3001,Ὁ Ὅσιος Σεραφείμ ἐκ Βυρίτσας Ρωσίας,Mar 21,,Saint,same date+name,seraphim-of-vyritsa,https://www.synaxarion.gr/gr/sid/3001/sxsaintinfo.aspx
@@ -1072,7 +1072,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 2484,Ὁ Ὅσιος Διονύσιος ὁ Ἐλεήμων,Mar 28,,Saint,same date+name,dionysius-the-merciful-of-larissa,https://www.synaxarion.gr/gr/sid/2484/sxsaintinfo.aspx
 2485,Ὁ Ὅσιος Ἰωάννης ἐκ Γεωργίας,Mar 28,,Saint,same date+name,john-of-manglisi,https://www.synaxarion.gr/gr/sid/2485/sxsaintinfo.aspx
 2486,Ὁ Ἅγιος Μάρκος Ἐπίσκοπος Ἀρεθουσίων,Mar 29,,Saint,same date+name,mark-of-arethusa mark-jonah-and-bassa-of-the-pskov-caves,https://www.synaxarion.gr/gr/sid/2486/sxsaintinfo.aspx
-2487,Ὁ Ἅγιος Κύριλλος ὁ Ἱερομάρτυρας καὶ οἱ σὺν αὐτῷ ἄνδρες καὶ γυναῖκες Μάρτυρες ἐν Ἀσκαλώνι καὶ Γάζῃ,Mar 29,,Saint,"same name, other date",cyril-and-maria-of-radonezh cyril-and-methodius cyril-ii-of-rostov,https://www.synaxarion.gr/gr/sid/2487/sxsaintinfo.aspx
+2487,Ὁ Ἅγιος Κύριλλος ὁ Ἱερομάρτυρας καὶ οἱ σὺν αὐτῷ ἄνδρες καὶ γυναῖκες Μάρτυρες ἐν Ἀσκαλώνι καὶ Γάζῃ,Mar 29,,Saint,"same name, other date",angelarius-of-ohrid cyril-and-maria-of-radonezh cyril-and-methodius,https://www.synaxarion.gr/gr/sid/2487/sxsaintinfo.aspx
 2488,"Οἱ Ἅγιοι Ἰωνᾶς, Βαραχήσιος, Ἄβιβος, Ζανιθᾶς, Ἠλίας, Λάζαρος, Μάρης, Μαρουθᾶς, Ναρσῆς, Σάββας καὶ Σιμιάθος οἱ Μάρτυρες",Mar 29,,Saint,same date+name,jonas-barachisius-and-companions mark-jonah-and-bassa-of-the-pskov-caves,https://www.synaxarion.gr/gr/sid/2488/sxsaintinfo.aspx
 2489,Ὁ Ἅγιος Εὐστάθιος ὁ Ὁμολογητής Ἐπίσκοπος Κίου Βιθυνίας,Mar 29,,Saint,same date+name,eustace-of-luxeuil eustathius-of-kios,https://www.synaxarion.gr/gr/sid/2489/sxsaintinfo.aspx
 2490,Ὁ Ἅγιος Διάδοχος Ἐπίσκοπος Φωτικῆς τῆς Παλαιᾶς Ἠπείρου,Mar 29,,Saint,same date+name,diadochus-of-photiki,https://www.synaxarion.gr/gr/sid/2490/sxsaintinfo.aspx
@@ -1570,7 +1570,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3104,"Οἱ Ἅγιοι Μάξιμος, Βάσσος καὶ Φάβιος οἱ Μάρτυρες",May 11,,Saint,"same name, other date",fausta-evilasius-and-maximus gennadius-and-maximus-of-constantinople maksim-brankovic,https://www.synaxarion.gr/gr/sid/3104/sxsaintinfo.aspx
 3105,Ὁ Ἅγιος Ἁρμόδιος ὁ Μάρτυρας,May 11,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/3105/sxsaintinfo.aspx
 3106,Ὁ Ἅγιος Διόσκορος ὁ Νέος,May 11,,Saint,same date+name,dioscorus-the-new-of-smyrna,https://www.synaxarion.gr/gr/sid/3106/sxsaintinfo.aspx
-3107,Οἱ Ἅγιοι Κύριλλος καὶ Μεθόδιος οἱ Ἰσαπόστολοι καὶ Φωτιστὲς τῶν Σλάβων,May 11,,Saint,same date+name,cyril-and-methodius,https://www.synaxarion.gr/gr/sid/3107/sxsaintinfo.aspx
+3107,Οἱ Ἅγιοι Κύριλλος καὶ Μεθόδιος οἱ Ἰσαπόστολοι καὶ Φωτιστὲς τῶν Σλάβων,May 11,,Saint,same date+name,angelarius-of-ohrid cyril-and-methodius,https://www.synaxarion.gr/gr/sid/3107/sxsaintinfo.aspx
 3108,"Οἱ Ἅγιοι Κλήμης, Σάββας, Ἀγγελάριος, Γοράσδος καὶ Ναοὺμ οἱ Θαυματουργοὶ Ἰσαπόστολοι",May 11,,Saint,"same name, other date",apelles-lucius-and-clement clement-of-ancyra clement-of-ohrid,https://www.synaxarion.gr/gr/sid/3108/sxsaintinfo.aspx
 3109,Οἱ Ἁγίες Ὀλυμπία καὶ Εὐφροσύνη οἱ Ὁσιομάρτυρες,May 11,,Saint,same date+name,olympia-and-euphrosyne-of-mytilene,https://www.synaxarion.gr/gr/sid/3109/sxsaintinfo.aspx
 3110,Ὁ Ὅσιος Σωφρόνιος ὁ Ἔγκλειστος,May 11,,Saint,same date+name,sophronius-the-recluse-of-kiev,https://www.synaxarion.gr/gr/sid/3110/sxsaintinfo.aspx
@@ -1620,8 +1620,8 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3154,Ὁ Ὅσιος Θεόκτιστος,May 13,,Saint,same date+name,theoctistus-of-tekoa,https://www.synaxarion.gr/gr/sid/3154/sxsaintinfo.aspx
 3155,Οἱ Ἅγιοι Ἰβηρίτες Ὁσιομάρτυρες,May 13,,Saint,same date+name,monk-martyrs-of-iviron,https://www.synaxarion.gr/gr/sid/3155/sxsaintinfo.aspx
 3156,Ἡ Ἁγία Γλυκερία ἐκ Ρωσίας,May 13,,Saint,same date+name,glyceria-of-heraclea glyceria-of-novgorod,https://www.synaxarion.gr/gr/sid/3156/sxsaintinfo.aspx
-3157,Ὁ Ὅσιος Μακάριος τῆς Γλουσίτσα,May 13,,Saint,"same name, other date",basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene eugene-and-macarius-the-confessors,https://www.synaxarion.gr/gr/sid/3157/sxsaintinfo.aspx
-3158,Μετακομιδή Τιμίων Λειψάνων Ἁγίου Μακαρίου τοῦ Ἱερομάρτυρος,May 13,,Relics / translation,"same name, other date",basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene eugene-and-macarius-the-confessors,https://www.synaxarion.gr/gr/sid/3158/sxsaintinfo.aspx
+3157,Ὁ Ὅσιος Μακάριος τῆς Γλουσίτσα,May 13,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene,https://www.synaxarion.gr/gr/sid/3157/sxsaintinfo.aspx
+3158,Μετακομιδή Τιμίων Λειψάνων Ἁγίου Μακαρίου τοῦ Ἱερομάρτυρος,May 13,,Relics / translation,"same name, other date",alexander-cronion-and-companions-of-alexandria basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene,https://www.synaxarion.gr/gr/sid/3158/sxsaintinfo.aspx
 3159,Ὁ Ἅγιος Ἰσίδωρος ὁ Μάρτυρας ἐν Χίῳ,May 14,,Saint,same date+name,isidore-of-chios isidore-of-rostov,https://www.synaxarion.gr/gr/sid/3159/sxsaintinfo.aspx
 3160,"Οἱ Ἅγιοι Ἀλέξανδρος, Βάρβαρος καὶ Ἀκόλουθος οἱ Μάρτυρες",May 14,,Saint,same date+name,alexander-of-drizipara alexander-barbarus-and-acolythus,https://www.synaxarion.gr/gr/sid/3160/sxsaintinfo.aspx
 3161,Ὁ Ἅγιος Καρτέγιος Ἐπίσκοπος Λίσμορ,May 14,,Saint,same date+name,carthage-of-lismore,https://www.synaxarion.gr/gr/sid/3161/sxsaintinfo.aspx
@@ -1709,7 +1709,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3242,Ὁ Ἅγιος Ποταμὼν ὁ Ἱερομάρτυρας Ἐπίσκοπος Ἡρακλείας,May 18,,Saint,same date+name,potamon-of-heraclea,https://www.synaxarion.gr/gr/sid/3242/sxsaintinfo.aspx
 3243,Ἡ Ἁγία Γαλακτία ἡ Μάρτυς,May 18,,Saint,"same name, other date",galaktion-and-episteme galaktion-of-vologda,https://www.synaxarion.gr/gr/sid/3243/sxsaintinfo.aspx
 3244,Ἡ Ἁγία Εὐφρασία ἡ Μάρτυς,May 18,,Saint,same date+name,seven-virgin-martyrs-of-ancyra,https://www.synaxarion.gr/gr/sid/3244/sxsaintinfo.aspx
-3245,Ὁ Ἅγιος Ἰουλιανὸς ὁ Μάρτυρας,May 18,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/3245/sxsaintinfo.aspx
+3245,Ὁ Ἅγιος Ἰουλιανὸς ὁ Μάρτυρας,May 18,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/3245/sxsaintinfo.aspx
 3246,Οἱ Ἅγιοι κληρικοὶ καὶ λαϊκοί Μάρτυρες οἱ ἀναιρεθέντες ὑπὸ τὸν αὐτοκράτορα Οὐάλη,May 18,,Saint,same date+name,eighty-clergy-martyred-off-dakibyza,https://www.synaxarion.gr/gr/sid/3246/sxsaintinfo.aspx
 3247,Ὁ Ἅγιος Θεόδωρος ὁ Ἱερομάρτυρας Ἐπίσκοπος Ρώμης,May 18,,Saint,same date+name,theodore-i-of-rome,https://www.synaxarion.gr/gr/sid/3247/sxsaintinfo.aspx
 3248,Οἱ Ἅγιοι Δαβὶδ καὶ Ταριχάνι οἱ Μάρτυρες,May 18,,Saint,"same name, other date",david-and-constantine-of-argveti davit-garejeli david-v-of-georgia,https://www.synaxarion.gr/gr/sid/3248/sxsaintinfo.aspx
@@ -1728,7 +1728,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3261,Ἡ Ἁγία Θεοτίμη ἡ Μάρτυς,May 19,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/3261/sxsaintinfo.aspx
 3262,Ἡ Ἁγία Κυριακὴ ἡ Μάρτυς,May 19,,Saint,same date+name,cyriaca-and-companions-of-nicomedia,https://www.synaxarion.gr/gr/sid/3262/sxsaintinfo.aspx
 3263,Ἀνακομιδή Τιμίων Λειψάνων Ἁγίων Ἰουλίου Πρεσβυτέρου καὶ Ἰουλιανοῦ Διακόνου,May 19,,Relics / translation,same date+name,julius-of-orta,https://www.synaxarion.gr/gr/sid/3263/sxsaintinfo.aspx
-3264,Ὁ Ἅγιος Κύριλλος Ἐπίσκοπος Τρεβήρων,May 19,,Saint,"same name, other date",cyril-ii-of-rostov cyril-and-maria-of-radonezh cyril-and-methodius,https://www.synaxarion.gr/gr/sid/3264/sxsaintinfo.aspx
+3264,Ὁ Ἅγιος Κύριλλος Ἐπίσκοπος Τρεβήρων,May 19,,Saint,"same name, other date",cyril-ii-of-rostov angelarius-of-ohrid cyril-and-maria-of-radonezh,https://www.synaxarion.gr/gr/sid/3264/sxsaintinfo.aspx
 3265,Ὁ Ἅγιος Ἀδοῦλφος,May 19,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/3265/sxsaintinfo.aspx
 3266,Ὁ Ἅγιος Δουνστάνος Ἀρχιεπίσκοπος Καντουαρίας,May 19,,Saint,same date+name,dunstan-of-canterbury,https://www.synaxarion.gr/gr/sid/3266/sxsaintinfo.aspx
 3267,"Οἱ Ἅγιοι Βαρνάβας, Γεννάδιος, Γεράσιμος, Γερμανός, Θεόγνωστος, Θεόκτιστος, Ἱερεμίας, Ἰωάννης, Ἰωσήφ, Κόνων, Κύριλλος, Μάξιμος καὶ Μάρκος οἱ Ὁσιομάρτυρες",May 19,,Saint,"same name, other date",apostle-barnabas barnabas-and-hilarion-of-peristerona barnabas-and-sophronius-of-sumela,https://www.synaxarion.gr/gr/sid/3267/sxsaintinfo.aspx
@@ -1770,7 +1770,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3303,Ὁ Ἅγιος Κύριλλος Β’ Ἐπίσκοπος Ροστώβ,May 21,,Saint,same date+name,cyril-ii-of-rostov,https://www.synaxarion.gr/gr/sid/3303/sxsaintinfo.aspx
 3304,Ἡ Ἁγία Ἑλένη ἡ πριγκίπισσα,May 21,,Saint,same date+name,cassian-the-greek-of-uglich helen-of-decani helen-equal-to-the-apostles,https://www.synaxarion.gr/gr/sid/3304/sxsaintinfo.aspx
 3305,Ὁ Ὅσιος Κασσιανὸς ὁ Θαυματουργός ὁ Ἕλληνας,May 21,,Saint,same date+name,cassian-the-greek-of-uglich,https://www.synaxarion.gr/gr/sid/3305/sxsaintinfo.aspx
-3306,Ὁ Ἅγιος Βασίλειος Ἐπίσκοπος Ριαζὰν καὶ Μουρώμ,May 21,,Saint,"same name, other date",basil-of-ryazan basil-and-gregory-the-wonderworkers basil-i-of-thessaloniki,https://www.synaxarion.gr/gr/sid/3306/sxsaintinfo.aspx
+3306,Ὁ Ἅγιος Βασίλειος Ἐπίσκοπος Ριαζὰν καὶ Μουρώμ,May 21,,Saint,"same name, other date",basil-of-ryazan basil-of-trebizond basil-and-gregory-the-wonderworkers,https://www.synaxarion.gr/gr/sid/3306/sxsaintinfo.aspx
 3307,Ὁ Ἅγιος Ἀγαπητὸς ὁ Ὁσιομάρτυρας,May 21,,Saint,same date+name,agapetus-of-markushev,https://www.synaxarion.gr/gr/sid/3307/sxsaintinfo.aspx
 3308,Ὁ Ἅγιος Παχώμιος ὁ Ὁσιομάρτυρας ὁ Νέος,May 21,,Saint,same date+name,pachomios-the-new,https://www.synaxarion.gr/gr/sid/3308/sxsaintinfo.aspx
 3309,Ὁ Ἅγιος Κωνσταντίνος ὁ Νεομάρτυρας καὶ οἱ σὺν αὐτῷ μαρτυρήσαντες,May 21,,Saint,same date+name,constantine-brancoveanu-and-sons constantine-fool-of-torzhok constantine-equal-to-the-apostles constantine-michael-and-theodore-of-murom,https://www.synaxarion.gr/gr/sid/3309/sxsaintinfo.aspx
@@ -1820,8 +1820,8 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3353,Ὁ Ἅγιος Σίμων ὁ Ἐπίσκοπος Σουζδαλίας,May 23,,Saint,same date+name,simon-of-vladimir,https://www.synaxarion.gr/gr/sid/3353/sxsaintinfo.aspx
 3354,Ἡ Ὁσία Εὐφροσύνη,May 23,,Saint,same date+name,euphrosyne-of-polotsk,https://www.synaxarion.gr/gr/sid/3354/sxsaintinfo.aspx
 3355,Ὁ Ὅσιος Ἀβράμιος,May 23,,Saint,"same name, other date",abraham-of-kidunaja abramius-of-arbela abramius-of-ephesus,https://www.synaxarion.gr/gr/sid/3355/sxsaintinfo.aspx
-3356,Ὁ Ἅγιος Ἀντώνιος Ἐπίσκοπος Ροστώβ,May 23,,Saint,"same name, other date",anthony-of-vologda alexander-and-antonina anthony-medvedev-of-radonezh,https://www.synaxarion.gr/gr/sid/3356/sxsaintinfo.aspx
-3357,Ὁ Ἅγιος Κύριλλος Ἐπίσκοπος Ροστώβ,May 23,,Saint,"same name, other date",cyril-ii-of-rostov cyril-and-maria-of-radonezh cyril-and-methodius,https://www.synaxarion.gr/gr/sid/3357/sxsaintinfo.aspx
+3356,Ὁ Ἅγιος Ἀντώνιος Ἐπίσκοπος Ροστώβ,May 23,,Saint,"same name, other date",anthony-of-vologda anthony-of-sardis alexander-and-antonina,https://www.synaxarion.gr/gr/sid/3356/sxsaintinfo.aspx
+3357,Ὁ Ἅγιος Κύριλλος Ἐπίσκοπος Ροστώβ,May 23,,Saint,"same name, other date",cyril-ii-of-rostov angelarius-of-ohrid cyril-and-maria-of-radonezh,https://www.synaxarion.gr/gr/sid/3357/sxsaintinfo.aspx
 3358,Ὁ Ὅσιος Παΐσιος τοῦ Γκαλίτς,May 23,,Saint,same date+name,paisius-of-galich,https://www.synaxarion.gr/gr/sid/3358/sxsaintinfo.aspx
 3359,Ὁ Ἅγιος Ἀθανάσιος ὁ διά Χριστόν Σαλός,May 23,,Saint,"same name, other date",andronikos-and-athanasia aristocles-demetrian-and-athanasius athanasia-of-aegina,https://www.synaxarion.gr/gr/sid/3359/sxsaintinfo.aspx
 3360,Οἱ Ὅσιοι Ἀδριανὸς καὶ Βογολέπιος,May 23,,Saint,"same name, other date",adrian-and-eubulus-of-caesarea adrian-and-natalia adrian-of-canterbury,https://www.synaxarion.gr/gr/sid/3360/sxsaintinfo.aspx
@@ -1874,7 +1874,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3407,Ὁ Ἅγιος Ἰούλιος ὁ Μάρτυρας ὁ Στρατηλάτης,May 27,,Saint,same date+name,julius-the-veteran,https://www.synaxarion.gr/gr/sid/3407/sxsaintinfo.aspx
 3408,Ὁ Ἅγιος Εὐσεβιώτης ὁ Μάρτυρας,May 27,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides eight-martyrs-of-nicomedia eusebius-and-charalampus-of-nicomedia,https://www.synaxarion.gr/gr/sid/3408/sxsaintinfo.aspx
 3409,Ὁ Ἅγιος Ἀλύπιος ὁ Μάρτυρας,May 27,,Saint,"same name, other date",alypius-the-iconographer alypius-the-stylite,https://www.synaxarion.gr/gr/sid/3409/sxsaintinfo.aspx
-3410,Ἡ Ἁγία Ἰουλιανὴ ἡ Μάρτυς,May 27,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/3410/sxsaintinfo.aspx
+3410,Ἡ Ἁγία Ἰουλιανὴ ἡ Μάρτυς,May 27,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/3410/sxsaintinfo.aspx
 3411,Ὁ Ὅσιος Εὐτρόπιος,May 27,,Saint,"same name, other date",basiliskos-of-comana-companion eutropia-of-alexandria,https://www.synaxarion.gr/gr/sid/3411/sxsaintinfo.aspx
 3412,Ἡ Ὁσία Μελάνη ἡ ἐξ Οὐαλλίας,May 27,,Saint,"same name, other date",melania-the-younger,https://www.synaxarion.gr/gr/sid/3412/sxsaintinfo.aspx
 3413,Ὁ Ἅγιος Ρανοῦλφος ὁ Μάρτυρας,May 27,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/3413/sxsaintinfo.aspx
@@ -1910,7 +1910,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3443,"Σύναξις Ὑπεραγίας Θεοτόκου τῆς Κυρίας τῆς Εἰρήνης, ἐν Ρωσία",May 28,,Theotokos / icon,new (checked),,https://www.synaxarion.gr/gr/sid/3443/sxsaintinfo.aspx
 3444,"Σύναξις Ὑπεραγίας Θεοτόκου τοῦ «νοητοῦ τείχους», ἐν Ρωσία",May 28,,Theotokos / icon,new (checked),,https://www.synaxarion.gr/gr/sid/3444/sxsaintinfo.aspx
 3445,Ἡ Ἁγία Θεοδοσία ἡ Παρθενομάρτυς,May 29,,Saint,same date+name,theodosia-of-constantinople theodosia-of-tyre,https://www.synaxarion.gr/gr/sid/3445/sxsaintinfo.aspx
-3446,Ὁ Ἅγιος Κύριλλος ἐκ Καισαρείας,May 29,,Saint,"same name, other date",cyril-and-maria-of-radonezh cyril-and-methodius cyril-ii-of-rostov,https://www.synaxarion.gr/gr/sid/3446/sxsaintinfo.aspx
+3446,Ὁ Ἅγιος Κύριλλος ἐκ Καισαρείας,May 29,,Saint,"same name, other date",angelarius-of-ohrid cyril-and-maria-of-radonezh cyril-and-methodius,https://www.synaxarion.gr/gr/sid/3446/sxsaintinfo.aspx
 3447,Ὁ Ἅγιος Ὀλβιανὸς ὁ Ἱερομάρτυρας καὶ οἱ μαθητὲς αὐτοῦ,May 29,,Saint,same date+name,olbian-of-anaea-and-disciples,https://www.synaxarion.gr/gr/sid/3447/sxsaintinfo.aspx
 3448,Οἱ Ἅγιοι Ἄνδρας καὶ ἡ Σύζυγος αὐτοῦ οἱ Μάρτυρες,May 29,,Saint,same date+name,andrew-argentis,https://www.synaxarion.gr/gr/sid/3448/sxsaintinfo.aspx
 3449,Ὁ Ἅγιος Ρεστιτοῦτος ὁ Μάρτυρας,May 29,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/3449/sxsaintinfo.aspx
@@ -1990,7 +1990,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3529,Ὁ Ἅγιος Εὐγένιος Ἐπίσκοπος Ρώμης,Jun 2,,Saint,same date+name,eugene-i-of-rome,https://www.synaxarion.gr/gr/sid/3529/sxsaintinfo.aspx
 3530,Ὁ Ὅσιος Ἀδάλγιος τῆς Νοβάρα,Jun 2,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/3530/sxsaintinfo.aspx
 3531,Ὁ Ὅσιος Βοδφανὸς ἐξ Οὐαλίας,Jun 2,,Saint,same date+name,bodfan-of-wales,https://www.synaxarion.gr/gr/sid/3531/sxsaintinfo.aspx
-3532,Ὁ Ὅσιος Μαρίνος τοῦ Βαάνου,Jun 2,,Saint,"same name, other date",marina-the-monk marinus-of-rome marinus-the-elder,https://www.synaxarion.gr/gr/sid/3532/sxsaintinfo.aspx
+3532,Ὁ Ὅσιος Μαρίνος τοῦ Βαάνου,Jun 2,,Saint,same date+name,marinus-of-bizye,https://www.synaxarion.gr/gr/sid/3532/sxsaintinfo.aspx
 3533,Ὁ Ἅγιος Ἀνδρέας πρίγκιπας τῆς Σουζδαλίας,Jun 2,,Saint,same date+name,andrew-of-suzdal,https://www.synaxarion.gr/gr/sid/3533/sxsaintinfo.aspx
 3534,Ὁ Ἅγιος Ἰωάννης ὁ Μεγαλομάρτυρας ὁ Νέος ὁ Τραπεζούντιος,Jun 2,,Saint,same date+name,john-the-new-of-suceava,https://www.synaxarion.gr/gr/sid/3534/sxsaintinfo.aspx
 3535,Ὁ Ἅγιος Δημήτριος ὁ Νεομάρτυρας ὁ ἐκ Φιλαδελφείας,Jun 2,,Saint,same date+name,demetrius-of-philadelphia,https://www.synaxarion.gr/gr/sid/3535/sxsaintinfo.aspx
@@ -2141,7 +2141,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3692,Οἱ Ἅγιοι Φηλικιανὸς καὶ Πρίμος οἱ Μάρτυρες οἱ αὐτάδελφοι,Jun 9,,Saint,"same name, other date",felicissimus-heraclius-and-paulinus felicitas-herenia-and-companions-of-africa perpetua-and-felicity,https://www.synaxarion.gr/gr/sid/3692/sxsaintinfo.aspx
 3693,"Οἱ Ἁγίες Μάρθα, Μαρία, Μαριάμνη, Θέκλα καὶ Ἐνναθὰ οἱ Ὁσιομάρτυρες",Jun 9,,Saint,same date+name,thecla-mariamne-and-companions-of-persia,https://www.synaxarion.gr/gr/sid/3693/sxsaintinfo.aspx
 3694,Οἱ Ἁγίες Τρεῖς Παρθενομάρτυρες ἐκ Χίου,Jun 9,,Saint,same date+name,three-virgin-martyrs-of-chios,https://www.synaxarion.gr/gr/sid/3694/sxsaintinfo.aspx
-3695,Ὁ Ὅσιος Ἰουλιανὸς ὁ ἐν Συρίᾳ ἀσκήσας,Jun 9,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/3695/sxsaintinfo.aspx
+3695,Ὁ Ὅσιος Ἰουλιανὸς ὁ ἐν Συρίᾳ ἀσκήσας,Jun 9,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/3695/sxsaintinfo.aspx
 3696,Ὁ Ὅσιος Μαξιμιανὸς ὁ ἐκ Συρακουσῶν,Jun 9,,Saint,"same name, other date",maximian-of-constantinople maximianus-of-ravenna maximilian-of-theveste,https://www.synaxarion.gr/gr/sid/3696/sxsaintinfo.aspx
 3697,Ὁ Ὅσιος Κύρος,Jun 9,,Saint,"same name, other date",cyrus-and-john-unmercenaries cyrus-of-constantinople marana-and-cyra-of-beroea,https://www.synaxarion.gr/gr/sid/3697/sxsaintinfo.aspx
 3698,Ὁ Ὅσιος Κολούμπα ὁ Ἱεραπόστολος ἐξ Ἰρλανδίας,Jun 9,,Saint,same date+name,columba-of-iona,https://www.synaxarion.gr/gr/sid/3698/sxsaintinfo.aspx
@@ -2185,7 +2185,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3736,Ὁ Ὅσιος Μισαὴλ ἐκ Ρωσίας,Jun 10,,Saint,"same name, other date",misael-of-abalak three-holy-youths,https://www.synaxarion.gr/gr/sid/3736/sxsaintinfo.aspx
 3737,Ὁ Ὅσιος Ἀρέθας ἐκ Ρωσίας,Jun 10,,Saint,"same name, other date",arethas-of-najran arethas-the-recluse-of-the-kiev-caves,https://www.synaxarion.gr/gr/sid/3737/sxsaintinfo.aspx
 3738,Ἡ Ἁγία Ἀγάπη ἡ διά Χριστόν Σαλή,Jun 10,,Saint,"same name, other date",agafia-of-rome agape-irene-and-chionia sophia-and-her-daughters,https://www.synaxarion.gr/gr/sid/3738/sxsaintinfo.aspx
-3739,Ὁ Ὅσιος Μακάριος ὁ Ἱεραπόστολος ἐκ Ρωσίας,Jun 10,,Saint,"same name, other date",macarius-glukharev-of-the-altai basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene,https://www.synaxarion.gr/gr/sid/3739/sxsaintinfo.aspx
+3739,Ὁ Ὅσιος Μακάριος ὁ Ἱεραπόστολος ἐκ Ρωσίας,Jun 10,,Saint,"same name, other date",macarius-glukharev-of-the-altai alexander-cronion-and-companions-of-alexandria basil-the-blessed,https://www.synaxarion.gr/gr/sid/3739/sxsaintinfo.aspx
 3740,Ὁ Ἅγιος Μακάριος ὁ Ἀπόστολος τῶν Ἀλταΐων Μητροπολίτης Μόσχας,Jun 10,,Saint,"same name, other date",macarius-nevsky macarius-glukharev-of-the-altai macarius-of-kiev,https://www.synaxarion.gr/gr/sid/3740/sxsaintinfo.aspx
 3741,Ὁ Ἅγιος Θεόγνωστος ὁ Ἱερομάρτυρας καὶ Ἐρημίτης ἐκ Ρωσίας,Jun 10,,Saint,"same name, other date",theognostus-of-moscow,https://www.synaxarion.gr/gr/sid/3741/sxsaintinfo.aspx
 3742,Οἱ Ἅγιοι Νικόλαος καὶ Βασίλειος οἱ Ἱερομάρτυρες,Jun 10,,Saint,"same name, other date",angelis-argyros-and-companions nicholas-kedrov nicholas-of-mytilene-neomartyr,https://www.synaxarion.gr/gr/sid/3742/sxsaintinfo.aspx
@@ -2376,9 +2376,9 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 3923,Ὁ Ἅγιος Εὐσέβιος ὁ Ἱερομάρτυρας Ἐπίσκοπος Σαμοσάτων,Jun 22,,Saint,same date+name,eusebius-of-samosata,https://www.synaxarion.gr/gr/sid/3923/sxsaintinfo.aspx
 3924,Οἱ Ἅγιοι Ζήνων καὶ Ζηνᾶς οἱ Μάρτυρες,Jun 22,,Saint,same date+name,zeno-and-zenas,https://www.synaxarion.gr/gr/sid/3924/sxsaintinfo.aspx
 3925,Οἱ Ἅγιοι Γαλακτίων καὶ Πομπιανὸς οἱ Μάρτυρες,Jun 22,,Saint,"same name, other date",galaktion-and-episteme galaktion-of-vologda,https://www.synaxarion.gr/gr/sid/3925/sxsaintinfo.aspx
-3926,Οἱ Ἅγιοι Ἰουλιανὴ καὶ Σατορνίνος οἱ Μάρτυρες,Jun 22,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/3926/sxsaintinfo.aspx
+3926,Οἱ Ἅγιοι Ἰουλιανὴ καὶ Σατορνίνος οἱ Μάρτυρες,Jun 22,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/3926/sxsaintinfo.aspx
 3927,Οἱ Ἅγιοι ἐν Σεβαστείᾳ Μάρτυρες,Jun 22,,Saint,"same name, other date",blaise-of-sebaste holy-senators-of-sebaste irenarchus-and-seven-women-of-sebaste,https://www.synaxarion.gr/gr/sid/3927/sxsaintinfo.aspx
-3928,Ὁ Ἅγιος Βασίλειος Ἐπίσκοπος Πατελαρίας,Jun 22,,Saint,"same name, other date",basil-and-gregory-the-wonderworkers basil-i-of-thessaloniki basil-of-amasea,https://www.synaxarion.gr/gr/sid/3928/sxsaintinfo.aspx
+3928,Ὁ Ἅγιος Βασίλειος Ἐπίσκοπος Πατελαρίας,Jun 22,,Saint,"same name, other date",basil-of-trebizond basil-and-gregory-the-wonderworkers basil-i-of-thessaloniki,https://www.synaxarion.gr/gr/sid/3928/sxsaintinfo.aspx
 3929,Ἡ Ἁγία Εὔα ἡ Ὁσιοπαρθενομάρτυρας ἡ Νέα καὶ οἱ σὺν αὐτῇ μαρτυρήσαντες,Jun 22,,Saint,mapped,ebba-the-younger-of-coldingham,https://www.synaxarion.gr/gr/sid/3929/sxsaintinfo.aspx
 3930,Ὁ Ἅγιος Γρηγόριος ὁ Διδάσκαλος Μητροπολίτης Οὐγγροβλαχίας,Jun 22,,Saint,same date+name,gregory-the-teacher-of-wallachia,https://www.synaxarion.gr/gr/sid/3930/sxsaintinfo.aspx
 3931,Ἡ Ἁγία Ἀγριππίνα ἡ Μάρτυς,Jun 23,,Saint,same date+name,agrippina-of-rome,https://www.synaxarion.gr/gr/sid/3931/sxsaintinfo.aspx
@@ -2541,7 +2541,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4145,Ὁ Ἅγιος Ἡλιόδωρος ὁ Ἐπίσκοπος Ἀλτίνου,Jul 3,,Saint,same date+name,heliodorus-of-altinum,https://www.synaxarion.gr/gr/sid/4145/sxsaintinfo.aspx
 4146,Ὁ Ἅγιος Ἀνατόλιος ὁ Πατριάρχης Κωνσταντινουπόλεως,Jul 3,,Saint,same date+name,anatolius-of-constantinople,https://www.synaxarion.gr/gr/sid/4146/sxsaintinfo.aspx
 4147,Ὁ Ἅγιος Λέων ὁ Ὁμολογητής ὁ Ἐπίσκοπος Ρώμης,Jul 3,,Saint,"same name, other date",fanentes-of-kefalonia leo-and-paregorius-of-patara leo-i-the-emperor,https://www.synaxarion.gr/gr/sid/4147/sxsaintinfo.aspx
-4148,Ὁ Ἅγιος Κύριλλος ὁ Ἐπίσκοπος Ρηγίου,Jul 3,,Saint,"same name, other date",cyril-ii-of-rostov cyril-and-maria-of-radonezh cyril-and-methodius,https://www.synaxarion.gr/gr/sid/4148/sxsaintinfo.aspx
+4148,Ὁ Ἅγιος Κύριλλος ὁ Ἐπίσκοπος Ρηγίου,Jul 3,,Saint,"same name, other date",cyril-ii-of-rostov angelarius-of-ohrid cyril-and-maria-of-radonezh,https://www.synaxarion.gr/gr/sid/4148/sxsaintinfo.aspx
 4149,"Οἱ Ὅσιοι Ἀνατόλιος καί Ἀνατόλιος οἱ Ἔγκλειστοι, οἱ ἐν τῷ Κιέβῳ ἀσκήσας",Jul 3,,Saint,same date+name,anatolius-of-constantinople,https://www.synaxarion.gr/gr/sid/4149/sxsaintinfo.aspx
 4150,Οἱ Ἅγιοι Βασίλειος καί Κωνσταντῖνος οἱ Πρίγκηπες τοῦ Γιαροσλάβλ,Jul 3,,Saint,same date+name,basil-of-ryazan basil-of-yaroslavl,https://www.synaxarion.gr/gr/sid/4150/sxsaintinfo.aspx
 4151,Ὁ Ἅγιος Βασίλειος ὁ Ἐπίσκοπος Ρυαζάν τῆς Ρωσσίας,Jul 3,,Saint,same date+name,basil-of-ryazan basil-of-yaroslavl,https://www.synaxarion.gr/gr/sid/4151/sxsaintinfo.aspx
@@ -2735,7 +2735,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 114,Ὁ Ὅσιος Στέφανος ὁ Σαββαΐτης,Jul 13,,Saint,same date+name,stephen-the-sabaite,https://www.synaxarion.gr/gr/sid/114/sxsaintinfo.aspx
 4327,Ὁ Ἅγιος Μαρτύριος ὁ Ἐπίσκοπος Γορτύνης,Jul 13,,Saint,"same name, other date",martyrius-of-gortyna elisabeth-feodorovna-companion-barbara eustathius-of-ancyra,https://www.synaxarion.gr/gr/sid/4327/sxsaintinfo.aspx
 4328,Ὁ Ἅγιος Ἀνάκλητος ὁ Ἐπίσκοπος Ρώμης,Jul 13,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/4328/sxsaintinfo.aspx
-4329,Ὁ Ἅγιος Ἰουλιανός ὁ Ἐπίσκοπος Κενομάνου,Jul 13,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/4329/sxsaintinfo.aspx
+4329,Ὁ Ἅγιος Ἰουλιανός ὁ Ἐπίσκοπος Κενομάνου,Jul 13,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/4329/sxsaintinfo.aspx
 4330,Ἡ Ἁγία Σιρία ἡ Μάρτυς ἡ ἐκ Κουρδιστάν,Jul 13,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/4330/sxsaintinfo.aspx
 4331,Ἡ Ὁσία Σάρρα,Jul 13,,Saint,same date+name,sarah-of-egypt,https://www.synaxarion.gr/gr/sid/4331/sxsaintinfo.aspx
 4332,Οἱ Ἅγιοι Οἱ Ἅγιοι Ἠλιόφωτοι οἱ Ὁσιομάρτυρες οἱ ἐν Κύπρῳ,Jul 13,,Saint,same date+name,heliophotoi-of-cyprus,https://www.synaxarion.gr/gr/sid/4332/sxsaintinfo.aspx
@@ -2800,7 +2800,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4384,Ὁ Ἅγιος Εὐφράσιος ὁ Ἐπίσκοπος Ἰωνοπόλεως,Jul 17,,Saint,same date+name,euphrasius-of-ionopolis,https://www.synaxarion.gr/gr/sid/4384/sxsaintinfo.aspx
 4385,Ὁ Ἅγιος Θεοδόσιος ὁ Ἐπίσκοπος Ὡξέρρης,Jul 17,,Saint,"same name, other date",fathers-of-the-monastery-of-st-theodosius theodosia-mother-of-procopius pelagia-and-theodosia-of-caesarea,https://www.synaxarion.gr/gr/sid/4385/sxsaintinfo.aspx
 4386,Ὁ Ἅγιος Φῆλιξ ὁ Ἐπίσκοπος Παβίας,Jul 17,,Saint,"same name, other date",eusebius-and-felix-of-terracina felix-and-regula felix-of-dunwich,https://www.synaxarion.gr/gr/sid/4386/sxsaintinfo.aspx
-4387,Οἱ Ἅγιοι Κύριλλος καί Μεθόδιος οἱ Ἰσαπόστολοι καί Θαυματουργοί,Jul 17,,Saint,"same name, other date",cyril-and-methodius cyril-and-maria-of-radonezh cyril-ii-of-rostov,https://www.synaxarion.gr/gr/sid/4387/sxsaintinfo.aspx
+4387,Οἱ Ἅγιοι Κύριλλος καί Μεθόδιος οἱ Ἰσαπόστολοι καί Θαυματουργοί,Jul 17,,Saint,"same name, other date",angelarius-of-ohrid cyril-and-methodius cyril-and-maria-of-radonezh,https://www.synaxarion.gr/gr/sid/4387/sxsaintinfo.aspx
 4388,"Οἱ Ἅγιοι Σάββας, Κλήμης, Ἀγγελάριος, Γόρασδος καί Ναούμ οἱ Ἰσαπόστολοι καί Θαυματουργοί",Jul 17,,Saint,"same name, other date",barsanuphius-sabbas-and-companions-of-tver ilie-iorest-and-sava-brancovici sabbas-martyr-with-procopius,https://www.synaxarion.gr/gr/sid/4388/sxsaintinfo.aspx
 4389,Ἡ Ἁγία Θεοδότη ἡ Μάρτυς,Jul 17,,Saint,"same name, other date",socrates-and-theodote-of-ancyra theodota-of-nicaea theodote-and-her-three-children,https://www.synaxarion.gr/gr/sid/4389/sxsaintinfo.aspx
 4390,Ὁ Ἅγιος Κένελμος ὁ Μάρτυρας ὁ πρίγκηπας τῆς Οὐαλίας,Jul 17,,Saint,same date+name,kenelm-of-mercia,https://www.synaxarion.gr/gr/sid/4390/sxsaintinfo.aspx
@@ -2890,7 +2890,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4472,Ὁ Ὅσιος Ὀνούφριος ὁ Σιωπηλός ὁ ἐν τῇ Λαύρα τοῦ Κιέβου ἀσκήσας,Jul 21,,Saint,same date+name,onuphrius-the-silent-of-the-kiev-caves,https://www.synaxarion.gr/gr/sid/4472/sxsaintinfo.aspx
 184,Ἡ Ἁγία Μαρία ἡ Μαγδαληνή ἡ Ἰσαπόστολος,Jul 22,,Saint,same date+name,mary-magdalene,https://www.synaxarion.gr/gr/sid/184/sxsaintinfo.aspx
 185,Ἡ Ἁγία Μαρκέλλα ἡ Παρθενομάρτυς ἡ Χιλιοπολίτιδα,Jul 22,,Saint,same date+name,markella-of-chios,https://www.synaxarion.gr/gr/sid/185/sxsaintinfo.aspx
-4473,Ὁ Ἅγιος Κύριλλος ὁ Ἱερομάρτυρας ὁ Πατριάρχης Ἀντιοχείας,Jul 22,,Saint,"same name, other date",cyril-vi-of-constantinople cyril-and-maria-of-radonezh cyril-and-methodius,https://www.synaxarion.gr/gr/sid/4473/sxsaintinfo.aspx
+4473,Ὁ Ἅγιος Κύριλλος ὁ Ἱερομάρτυρας ὁ Πατριάρχης Ἀντιοχείας,Jul 22,,Saint,"same name, other date",cyril-vi-of-constantinople angelarius-of-ohrid cyril-and-maria-of-radonezh,https://www.synaxarion.gr/gr/sid/4473/sxsaintinfo.aspx
 4474,Ὁ Ἅγιος Σαλβιανός ὁ Ἀπολογητής,Jul 22,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/4474/sxsaintinfo.aspx
 4475,Ὁ Ὅσιος Βανδρῖλος ὁ Φοντε νέλ,Jul 22,,Saint,mapped,wandrille-of-fontenelle,https://www.synaxarion.gr/gr/sid/4475/sxsaintinfo.aspx
 4476,Ὁ Ἅγιος Κυπριανός ὁ διά Χριστόν Σαλός,Jul 22,,Saint,"same name, other date",cyprian-and-justina cyprian-of-antioch-the-venerable cyprian-of-carthage,https://www.synaxarion.gr/gr/sid/4476/sxsaintinfo.aspx
@@ -2985,7 +2985,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 4559,Ἡ Ὁσία Εἰρήνη ἐκ Καππαδοκίας κειμένη ἐν τῇ μονῇ Χρυσοβαλάντου,Jul 28,,Saint,same date+name,irene-chrysovalantou,https://www.synaxarion.gr/gr/sid/4559/sxsaintinfo.aspx
 4560,Ὁ Ὅσιος Παῦλος ὁ Ξηροποταμηνός,Jul 28,,Saint,same date+name,paul-of-xeropotamou,https://www.synaxarion.gr/gr/sid/4560/sxsaintinfo.aspx
 4561,Ὁ Ὅσιος Ἀρκάδιος ὁ Ἔγκλειστος,Jul 28,,Saint,"same name, other date",arcadius-of-vyazniki arkadios-and-nestor-of-trimythous arkadios-of-arsinoe,https://www.synaxarion.gr/gr/sid/4561/sxsaintinfo.aspx
-4562,Ὁ Ὅσιος Μακάριος τῆς Κρασνογκόρα ὁ ἐκ Ρωσίας,Jul 28,,Saint,"same name, other date",basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene eugene-and-macarius-the-confessors,https://www.synaxarion.gr/gr/sid/4562/sxsaintinfo.aspx
+4562,Ὁ Ὅσιος Μακάριος τῆς Κρασνογκόρα ὁ ἐκ Ρωσίας,Jul 28,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene,https://www.synaxarion.gr/gr/sid/4562/sxsaintinfo.aspx
 4563,Ὁ Ἅγιος Πιτιρίμ ὁ Θαυματουργός ὁ Ἐπίσκοπος Ταμπώφ,Jul 28,,Saint,same date+name,pitirim-of-tambov,https://www.synaxarion.gr/gr/sid/4563/sxsaintinfo.aspx
 4564,Ὁ Ἅγιος Χριστόδουλος ὁ Νεομάρτυρας ὁ ἐκ Κασσάνδρας ὁ ἐν Θεσσαλονίκῃ μαρτυρήσας,Jul 28,,Saint,"same name, other date",christodoulos-of-kassandra christodoulos-of-patmos christodoulus-the-ethiopian,https://www.synaxarion.gr/gr/sid/4564/sxsaintinfo.aspx
 4565,Ὁ Ὅσιος Δανιήλ τοῦ Περεγιασλάβλ,Jul 28,,Saint,same date+name,daniel-of-pereslavl,https://www.synaxarion.gr/gr/sid/4565/sxsaintinfo.aspx
@@ -3165,7 +3165,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 382,Ὁ Ἅγιος Ἀλκιβιάδης ὁ Μάρτυρας,Aug 16,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/382/sxsaintinfo.aspx
 383,Οἱ Ἅγιοι 33 Μάρτυρες ἀπὸ τὴν Παλαιστίνη,Aug 16,,Saint,same date+name,thirty-three-martyrs-of-palestine,https://www.synaxarion.gr/gr/sid/383/sxsaintinfo.aspx
 384,Μνήμη εἰσόδου τῆς ἀχειροτεύκτου μορφῆς τοῦ Κυρίου καὶ Θεοῦ καὶ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ,Aug 16,,Feast of the Lord,new (checked),,https://www.synaxarion.gr/gr/sid/384/sxsaintinfo.aspx
-385,Ὁ Ἅγιος Μακάριος ὁ Ἀρχιεπίσκοπος,Aug 16,,Saint,"same name, other date",basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene eugene-and-macarius-the-confessors,https://www.synaxarion.gr/gr/sid/385/sxsaintinfo.aspx
+385,Ὁ Ἅγιος Μακάριος ὁ Ἀρχιεπίσκοπος,Aug 16,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria basil-the-blessed eudoxius-romulus-zeno-and-macarius-of-melitene,https://www.synaxarion.gr/gr/sid/385/sxsaintinfo.aspx
 386,Ὁ Ὅσιος Νεῖλος ὁ Ἐρικούσιος,Aug 16,,Saint,same date+name,nilus-of-ereikoussa,https://www.synaxarion.gr/gr/sid/386/sxsaintinfo.aspx
 387,Ὁ Ἅγιος Νικόδημος ὁ Ὁσιομάρτυρας ὁ Μοναχός,Aug 16,,Saint,same date+name,nicodemus-of-meteora,https://www.synaxarion.gr/gr/sid/387/sxsaintinfo.aspx
 388,Ὁ Ὅσιος Γεράσιμος ὁ νέος ἀσκητής ὁ ἐν Κεφαλληνίᾳ,Aug 16,,Saint,same date+name,gerasimos-of-kephalonia,https://www.synaxarion.gr/gr/sid/388/sxsaintinfo.aspx
@@ -3187,7 +3187,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 404,Οἱ Ἅγιοι Φλῶρος καὶ Λαῦρος οἱ Μάρτυρες,Aug 18,,Saint,same date+name,florus-and-laurus,https://www.synaxarion.gr/gr/sid/404/sxsaintinfo.aspx
 405,Τὸ Ἅγιο Πλῆθος τῶν Πενήτων (Φτωχῶν),Aug 18,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/405/sxsaintinfo.aspx
 406,"Οἱ Ἅγιοι Ἔρμος (ἢ Ἑρμῆς), Σεραπίων καὶ Πολύαινος οἱ Μάρτυρες",Aug 18,,Saint,same date+name,hermes-serapion-and-polyaenus,https://www.synaxarion.gr/gr/sid/406/sxsaintinfo.aspx
-407,Ἡ Ἁγία Ἰουλιανὴ ἡ Μάρτυς πλησίον τοῦ Στροβίλου,Aug 18,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/407/sxsaintinfo.aspx
+407,Ἡ Ἁγία Ἰουλιανὴ ἡ Μάρτυς πλησίον τοῦ Στροβίλου,Aug 18,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/407/sxsaintinfo.aspx
 408,Ὁ Ἅγιος Λέων ὁ Μάρτυρας,Aug 18,,Saint,same date+name,leo-of-myra,https://www.synaxarion.gr/gr/sid/408/sxsaintinfo.aspx
 409,Οἱ Ἅγιοι Τέσσερις Ὅσιοι Ἀσκητὲς,Aug 18,,Saint,"same name, other date",eudoxius-romulus-zeno-and-macarius-of-melitene four-martyrs-of-perge four-martyrs-of-tyre,https://www.synaxarion.gr/gr/sid/409/sxsaintinfo.aspx
 410,Οἱ Ἅγιοι Γεώργιος καὶ Ἰωάννης Πατριάρχες Κωνσταντινουπόλεως,Aug 18,,Saint,same date+name,john-v-and-george-of-constantinople,https://www.synaxarion.gr/gr/sid/410/sxsaintinfo.aspx
@@ -3225,7 +3225,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 442,Ὁ Ἅγιος Ποθεινός ὁ Ἱερομάρτυρας Ἐπίσκοπος Λουγδούνου,Aug 23,,Saint,"same name, other date",pothinus-blandina-and-martyrs-of-lyon,https://www.synaxarion.gr/gr/sid/442/sxsaintinfo.aspx
 443,Ὁ Ὅσιος Καλλίνικος,Aug 23,,Saint,same date+name,callinicus-i-of-constantinople,https://www.synaxarion.gr/gr/sid/443/sxsaintinfo.aspx
 444,Οἱ Ἅγιοι 38 Μάρτυρες ποὺ μαρτύρησαν στὴ Θρᾴκη,Aug 23,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/444/sxsaintinfo.aspx
-445,Ὁ Ἅγιος Ἀντώνιος Ἐπίσκοπος Σάρδης,Aug 23,,Saint,"same name, other date",anthony-of-vologda alexander-and-antonina anthony-medvedev-of-radonezh,https://www.synaxarion.gr/gr/sid/445/sxsaintinfo.aspx
+445,Ὁ Ἅγιος Ἀντώνιος Ἐπίσκοπος Σάρδης,Aug 23,,Saint,same date+name,anthony-of-sardis,https://www.synaxarion.gr/gr/sid/445/sxsaintinfo.aspx
 446,Ὁ Ὅσιος Νικόλαος ὁ Σικελιώτης,Aug 23,,Saint,same date+name,nicholas-the-sicilian,https://www.synaxarion.gr/gr/sid/446/sxsaintinfo.aspx
 447,Ὁ Ὅσιος Χαράλαμπος ὁ Νεοφανὴς,Aug 23,,Saint,same date+name,charalambos-of-kalyviani,https://www.synaxarion.gr/gr/sid/447/sxsaintinfo.aspx
 448,Ὁ Ἅγιος Κοσμᾶς ὁ Αἰτωλὸς,Aug 24,,Saint,same date+name,cosmas-of-aetolia,https://www.synaxarion.gr/gr/sid/448/sxsaintinfo.aspx
@@ -3309,7 +3309,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 524,Ὁ Ἅγιος Μάμας,Sep 2,,Saint,same date+name,mamas-of-caesarea,https://www.synaxarion.gr/gr/sid/524/sxsaintinfo.aspx
 525,Ὁ Ἅγιος Ἰωάννης ὁ Νηστευτὴς,Sep 2,,Saint,same date+name,john-the-faster,https://www.synaxarion.gr/gr/sid/525/sxsaintinfo.aspx
 526,Ὁ Ἅγιος Διομήδης ὁ Μάρτυρας,Sep 2,,Saint,"same name, other date",diodorus-diomedes-and-didymus-of-laodicea diomedes-the-physician diomedes-the-younger-of-cyprus,https://www.synaxarion.gr/gr/sid/526/sxsaintinfo.aspx
-527,Ὁ Ἅγιος Ἰουλιανὸς ὁ Μάρτυρας,Sep 2,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/527/sxsaintinfo.aspx
+527,Ὁ Ἅγιος Ἰουλιανὸς ὁ Μάρτυρας,Sep 2,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/527/sxsaintinfo.aspx
 528,Ὁ Ἅγιος Φίλιππος (ἢ Θεόδοτος ἢ Θεόδωρος) ὁ Μάρτυρας,Sep 2,,Saint,"same name, other date",mariamne-sister-of-philip apostle-philip philip-i-of-moscow,https://www.synaxarion.gr/gr/sid/528/sxsaintinfo.aspx
 529,Ὁ Ἅγιος Εὐτυχιανὸς ὁ Μάρτυρας,Sep 2,,Saint,"same name, other date",bassus-eusebius-eutychius-and-basilides eutychius-and-florentius-of-valcastoria eutychius-of-constantinople,https://www.synaxarion.gr/gr/sid/529/sxsaintinfo.aspx
 530,Ὁ Ἅγιος Ἡσύχιος ὁ Μάρτυρας,Sep 2,,Saint,"same name, other date",hesychius-of-jerusalem hesychius-the-senator-of-antioch hesychius-the-sinaite,https://www.synaxarion.gr/gr/sid/530/sxsaintinfo.aspx
@@ -3402,7 +3402,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 617,Ἡ Ἁγία Θεοδώρα ἡ Ὁσιομάρτυς ἡ ἐν Βάστᾳ,Sep 11,,Saint,same date+name,theodora-of-alexandria theodora-of-vasta,https://www.synaxarion.gr/gr/sid/617/sxsaintinfo.aspx
 618,Ἀνακομιδή Τιμίων Λειψάνων Ὁσίων Πατέρων Σεργίου καὶ Γερμανοῦ,Sep 11,,Relics / translation,"same name, other date",agatharchos-of-lefkada fathers-slain-at-sinai-and-raithu fathers-slain-at-st-sabbas,https://www.synaxarion.gr/gr/sid/618/sxsaintinfo.aspx
 619,Ὁ Ἅγιος Αὐτόνομος ὁ Ἱερομάρτυρας,Sep 12,,Saint,same date+name,autonomus-of-italy,https://www.synaxarion.gr/gr/sid/619/sxsaintinfo.aspx
-620,Ὁ Ἅγιος Κουρνοῦτος ὁ Ἱερομάρτυρας Ἐπίσκοπος Ἰκονίου,Sep 12,,Saint,same date+name,kournoutas-of-achera,https://www.synaxarion.gr/gr/sid/620/sxsaintinfo.aspx
+620,Ὁ Ἅγιος Κουρνοῦτος ὁ Ἱερομάρτυρας Ἐπίσκοπος Ἰκονίου,Sep 12,,Saint,same date+name,coronatus-of-iconium kournoutas-of-achera,https://www.synaxarion.gr/gr/sid/620/sxsaintinfo.aspx
 621,Ὁ Ἅγιος Θεόδωρος ὁ Ἱερομάρτυρας Ἐπίσκοπος Ἀλεξανδρείας,Sep 12,,Saint,same date+name,theodore-martyr-of-alexandria,https://www.synaxarion.gr/gr/sid/621/sxsaintinfo.aspx
 622,Ὁ Ἅγιος Ἰουλιανὸς ὁ Πρεσβύτερος,Sep 12,,Saint,same date+name,julian-of-galatia,https://www.synaxarion.gr/gr/sid/622/sxsaintinfo.aspx
 623,"Οἱ Ἅγιοι Μακεδόνιος, Θεόδουλος καὶ Τατιανὸς οἱ Μάρτυρες",Sep 12,,Saint,same date+name,macedonius-theodulus-and-tatian,https://www.synaxarion.gr/gr/sid/623/sxsaintinfo.aspx
@@ -3539,7 +3539,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 752,Ὁ Προφήτης Βαροὺχ ὁ Δίκαιος,Sep 28,,Saint,same date+name,prophet-baruch,https://www.synaxarion.gr/gr/sid/752/sxsaintinfo.aspx
 753,"Οἱ Ἅγιοι Μᾶρκος ὁ ποιμένας, Ἀλέξανδρος, Ἀλφειὸς καὶ Ζώσιμος τὰ ἀδέλφια, Νίκων, Νέων, Ἠλιόδωρος καὶ λοιπὲς Παρθένες καὶ Παιδιὰ οἱ Μάρτυρες",Sep 28,,Saint,same date+name,mark-the-shepherd-and-companions,https://www.synaxarion.gr/gr/sid/753/sxsaintinfo.aspx
 754,Οἱ Ἅγιοι Καλλίνικος καὶ Εὐστάθιος ὁ Ρωμαῖος οἱ Μάρτυρες,Sep 28,,Saint,same date+name,eustathius-and-callinicus,https://www.synaxarion.gr/gr/sid/754/sxsaintinfo.aspx
-755,Ὁ Ἅγιος Ἀλέξανδρος καὶ οἱ σὺν αὐτῷ 30 Μάρτυρες,Sep 28,,Saint,"same name, other date",faustus-abibus-and-companions-of-alexandria achillas-of-alexandria alexander-petrovsky-of-kharkov,https://www.synaxarion.gr/gr/sid/755/sxsaintinfo.aspx
+755,Ὁ Ἅγιος Ἀλέξανδρος καὶ οἱ σὺν αὐτῷ 30 Μάρτυρες,Sep 28,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria faustus-abibus-and-companions-of-alexandria achillas-of-alexandria,https://www.synaxarion.gr/gr/sid/755/sxsaintinfo.aspx
 756,Ὁ Ὅσιος Αὐξέντιος ὁ Μοναχός,Sep 28,,Saint,same date+name,auxentius-the-alaman,https://www.synaxarion.gr/gr/sid/756/sxsaintinfo.aspx
 758,Εὕρεσις Τιμίων Λειψάνων Ὁσίου Νεοφύτου τοῦ ἐν Κύπρῳ Ἐγκλείστου,Sep 28,,Relics / translation,same date+name,neophytos-the-recluse,https://www.synaxarion.gr/gr/sid/758/sxsaintinfo.aspx
 759,Ὁ Ὅσιος Κυριακὸς ὁ Ἀναχωρητὴς,Sep 29,,Saint,same date+name,cyriacus-the-anchorite,https://www.synaxarion.gr/gr/sid/759/sxsaintinfo.aspx
@@ -3717,7 +3717,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 930,"Ὁ Ὅσιος Γεράσιμος ὁ νέος ἀσκητής, ὁ Πελοποννήσιος (Μνήμη ἀνακομιδῆς ἱερῶν λειψάνων του)",Oct 20,,Relics / translation,same date+name,gerasimos-of-kephalonia,https://www.synaxarion.gr/gr/sid/930/sxsaintinfo.aspx
 931,"Οἱ Ἅγιοι Ζεβίνας, Γερμανός, Νικηφόρος καὶ Ἀντώνιος (ἢ Ἀντωνίνος) οἱ Μάρτυρες",Oct 20,,Saint,same date+name,zebinas-germanus-nicephorus-antoninus-and-manatho,https://www.synaxarion.gr/gr/sid/931/sxsaintinfo.aspx
 932,Ἡ Ἁγία Μαναθῶ ἡ Παρθένος,Oct 20,,Saint,same date+name,zebinas-germanus-nicephorus-antoninus-and-manatho,https://www.synaxarion.gr/gr/sid/932/sxsaintinfo.aspx
-933,Ὁ Ἅγιος Βασίλειος Ἐπίσκοπος Τραπεζούντας,Oct 20,,Saint,"same name, other date",basil-and-gregory-the-wonderworkers basil-i-of-thessaloniki basil-of-amasea,https://www.synaxarion.gr/gr/sid/933/sxsaintinfo.aspx
+933,Ὁ Ἅγιος Βασίλειος Ἐπίσκοπος Τραπεζούντας,Oct 20,,Saint,same date+name,basil-of-trebizond,https://www.synaxarion.gr/gr/sid/933/sxsaintinfo.aspx
 934,Ὁ Ὅσιος Ἱλαρίων ὁ Μέγας,Oct 21,,Saint,same date+name,barnabas-and-hilarion-of-peristerona hilarion-of-gdov hilarion-of-kiev hilarion-of-moglena hilarion-the-great hilarion-the-schemamonk-of-the-kiev-caves,https://www.synaxarion.gr/gr/sid/934/sxsaintinfo.aspx
 935,"Οἱ Ἅγιοι Γάϊος, Δάσιος καὶ Ζωτικὸς οἱ Μάρτυρες",Oct 21,,Saint,same date+name,gaius-dasius-and-zoticus,https://www.synaxarion.gr/gr/sid/935/sxsaintinfo.aspx
 936,Ὁ Ὅσιος Φιλόθεος ὁ Ἀσκητὴς ἐν Ἄθῳ,Oct 21,,Saint,same date+name,philotheus-of-neapolis-and-athos,https://www.synaxarion.gr/gr/sid/936/sxsaintinfo.aspx
@@ -3810,7 +3810,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1022,Ὁ Ἅγιος Διομήδης,Oct 28,,Saint,same date+name,diomedes-the-younger-of-cyprus,https://www.synaxarion.gr/gr/sid/1022/sxsaintinfo.aspx
 1023,"Ἡ Ἁγία Ἀναστασία ἡ Ρωμαία, ἡ Ὁσιομάρτυς",Oct 29,,Saint,same date+name,anastasia-the-roman,https://www.synaxarion.gr/gr/sid/1023/sxsaintinfo.aspx
 1024,Ὁ Ὅσιος Ἀβράμιος καὶ Μαρία ἡ ἀνεψιά του,Oct 29,,Saint,same date+name,abraham-of-kidunaja abraham-of-rostov,https://www.synaxarion.gr/gr/sid/1024/sxsaintinfo.aspx
-1025,"Οἱ Ἅγιοι Κύριλλος, Μίνης καὶ Μιναῖος οἱ Μάρτυρες",Oct 29,,Saint,"same name, other date",cyril-and-maria-of-radonezh cyril-and-methodius cyril-ii-of-rostov,https://www.synaxarion.gr/gr/sid/1025/sxsaintinfo.aspx
+1025,"Οἱ Ἅγιοι Κύριλλος, Μίνης καὶ Μιναῖος οἱ Μάρτυρες",Oct 29,,Saint,"same name, other date",angelarius-of-ohrid cyril-and-maria-of-radonezh cyril-and-methodius,https://www.synaxarion.gr/gr/sid/1025/sxsaintinfo.aspx
 1026,Ὁ Ἅγιος Σάββας ὁ Στρατηλάτης,Oct 29,,Saint,"same name, other date",sabbas-stratelates barsanuphius-sabbas-and-companions-of-tver ilie-iorest-and-sava-brancovici,https://www.synaxarion.gr/gr/sid/1026/sxsaintinfo.aspx
 1027,Ἡ Ὁσία Ἄννα,Oct 29,,Saint,same date+name,anna-called-euphemianus,https://www.synaxarion.gr/gr/sid/1027/sxsaintinfo.aspx
 1028,Ἡ Ἁγία Μελιτίνη ἡ Μάρτυς,Oct 29,,Saint,"same name, other date",melitine-of-marcianopolis,https://www.synaxarion.gr/gr/sid/1028/sxsaintinfo.aspx
@@ -4097,7 +4097,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1304,Ὁ Ἅγιος Ῥωμανὸς Ἐπίσκοπος Μακεδονίας,Nov 28,,Saint,"same name, other date",romanus-of-parium roman-of-ryazan roman-of-uglich,https://www.synaxarion.gr/gr/sid/1304/sxsaintinfo.aspx
 1305,Ὁ Ἅγιος Παράμονος ὁ Μάρτυρας καὶ οἱ 370 σὺν αὐτῷ Μάρτυρες,Nov 29,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/1305/sxsaintinfo.aspx
 1306,Ὁ Ἅγιος Φιλούμενος,Nov 29,,Saint,same date+name,philoumenos-of-ancyra philoumenos-of-jacobs-well,https://www.synaxarion.gr/gr/sid/1306/sxsaintinfo.aspx
-1307,Ὁ Ὅσιος Νικόλαος Ἀρχιεπίσκοπος Θεσσαλονίκης,Nov 29,,Saint,"same name, other date",angelis-argyros-and-companions nicholas-kedrov nicholas-of-mytilene-neomartyr,https://www.synaxarion.gr/gr/sid/1307/sxsaintinfo.aspx
+1307,Ὁ Ὅσιος Νικόλαος Ἀρχιεπίσκοπος Θεσσαλονίκης,Nov 29,,Saint,same date+name,nicholas-of-thessalonica,https://www.synaxarion.gr/gr/sid/1307/sxsaintinfo.aspx
 1308,Ὁ Ἅγιος Ἰωάννης ὁ Ἱερομάρτυρας ὁ ἐν Περσίδι,Nov 29,,Saint,same date+name,john-the-hieromartyr-in-persia,https://www.synaxarion.gr/gr/sid/1308/sxsaintinfo.aspx
 1309,Οἱ Ἅγιοι 6 Μάρτυρες,Nov 29,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/1309/sxsaintinfo.aspx
 1310,Ὁ Ἅγιος Οὐρβανὸς Ἐπίσκοπος Μακεδονίας,Nov 29,,Saint,"same name, other date",eustochius-and-companions-of-ancyra urban-theodore-medimnus-and-companions,https://www.synaxarion.gr/gr/sid/1310/sxsaintinfo.aspx
@@ -4106,7 +4106,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1313,Ὁ Ὅσιος Πιτυροῦν,Nov 29,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/1313/sxsaintinfo.aspx
 1314,Ὁ Ἅγιος Οὐαλερινὸς (ἢ Οὐαλεριανός) ὁ Μάρτυρας,Nov 29,,Saint,"same name, other date",valerian-of-auxerre,https://www.synaxarion.gr/gr/sid/1314/sxsaintinfo.aspx
 1315,Ὁ Ἅγιος Φαιδρὸς ὁ Μάρτυρας,Nov 29,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/1315/sxsaintinfo.aspx
-1316,Ὁ Ὅσιος Μᾶρκος,Nov 29,,Saint,"same name, other date",mark-of-apollonias marcius-and-marcia apostle-mark,https://www.synaxarion.gr/gr/sid/1316/sxsaintinfo.aspx
+1316,Ὁ Ὅσιος Μᾶρκος,Nov 29,,Saint,same date+name,mark-the-wanderer-of-egypt,https://www.synaxarion.gr/gr/sid/1316/sxsaintinfo.aspx
 1317,Ὁ Ὅσιος Νεκτάριος ὁ Ἐπίσκοπος ὁ ἐν τῷ Σπηλαίῳ (Ρῶσος),Nov 29,,Saint,same date+name,nectarius-the-obedient-of-the-kiev-caves,https://www.synaxarion.gr/gr/sid/1317/sxsaintinfo.aspx
 1318,Ὁ Ἅγιος Φιλούμενος ὁ νέος Ἱερομάρτυρας,Nov 29,,Saint,same date+name,philoumenos-of-ancyra philoumenos-of-jacobs-well,https://www.synaxarion.gr/gr/sid/1318/sxsaintinfo.aspx
 1319,Ὁ Ἅγιος Brendan (Ἰρλανδός),Nov 29,,Saint,same date+name,brendan-of-birr,https://www.synaxarion.gr/gr/sid/1319/sxsaintinfo.aspx
@@ -4144,7 +4144,7 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1350,Ἡ Ἁγία Βαρβάρα ἡ Μεγαλομάρτυς,Dec 4,,Saint,same date+name,barbara-the-great-martyr,https://www.synaxarion.gr/gr/sid/1350/sxsaintinfo.aspx
 1351,Ὁ Ὅσιος Ἰωάννης ὁ Δαμασκηνός,Dec 4,,Saint,same date+name,john-of-damascus john-of-polybotus,https://www.synaxarion.gr/gr/sid/1351/sxsaintinfo.aspx
 1352,Ὁ Ὅσιος Ἰωάννης ὁ Θαυματουργός Ἐπίσκοπος Πολυβότου,Dec 4,,Saint,same date+name,john-of-damascus john-of-polybotus,https://www.synaxarion.gr/gr/sid/1352/sxsaintinfo.aspx
-1353,Ἡ Ἁγία Ἰουλιανὴ ἡ Μάρτυς,Dec 4,,Saint,"same name, other date",julian-and-basilissa julian-and-caesarius-of-terracina julian-and-eubulus-of-cyprus,https://www.synaxarion.gr/gr/sid/1353/sxsaintinfo.aspx
+1353,Ἡ Ἁγία Ἰουλιανὴ ἡ Μάρτυς,Dec 4,,Saint,"same name, other date",alexander-cronion-and-companions-of-alexandria julian-and-basilissa julian-and-caesarius-of-terracina,https://www.synaxarion.gr/gr/sid/1353/sxsaintinfo.aspx
 1354,Οἱ Ἅγιοι Χριστόδουλος καὶ Χριστοδούλη οἱ Μάρτυρες,Dec 4,,Saint,"same name, other date",christodoulos-of-kassandra christodoulos-of-patmos christodoulus-the-ethiopian,https://www.synaxarion.gr/gr/sid/1354/sxsaintinfo.aspx
 1355,Μνήμη τῶν Δώδεκα Προφητῶν,Dec 4,,Saint,"same name, other date",euthymius-and-the-twelve-monks-of-vatopedi twelve-senatorial-women-of-caesarea,https://www.synaxarion.gr/gr/sid/1355/sxsaintinfo.aspx
 1356,Ὁ Ἅγιος Σεραφεὶμ ὁ Νέος Ἱερομάρτυρας,Dec 4,,Saint,same date+name,seraphim-of-phanar,https://www.synaxarion.gr/gr/sid/1356/sxsaintinfo.aspx
@@ -4370,4 +4370,4 @@ synaxarion_id,name_el,feast,pascha_offset,category,status,hagioi_candidates,url
 1579,Ὁ Ἅγιος Βούσιρις ὁ Μάρτυρας,Dec 31,,Saint,"same name, other date",eusebius-nestabus-zeno-nestor-and-busiris,https://www.synaxarion.gr/gr/sid/1579/sxsaintinfo.aspx
 1580,Ἡ Ἁγία Νέμη ἡ Μάρτυς,Dec 31,,Saint,new (checked),,https://www.synaxarion.gr/gr/sid/1580/sxsaintinfo.aspx
 1581,Ὁ Ἅγιος Γαυδέντιος,Dec 31,,Saint,"same name, other date",gaudentius-of-novara,https://www.synaxarion.gr/gr/sid/1581/sxsaintinfo.aspx
-1582,Ὁ Ἅγιος Γεώργιος ὁ Θαυματουργός ὁ λεγόμενος μαχαιρωμένος,Dec 31,,Saint,"same name, other date",adrian-polyeuctus-plato-and-george-of-megara ambrose-khelaia angelis-argyros-and-companions,https://www.synaxarion.gr/gr/sid/1582/sxsaintinfo.aspx
+1582,Ὁ Ἅγιος Γεώργιος ὁ Θαυματουργός ὁ λεγόμενος μαχαιρωμένος,Dec 31,,Saint,same date+name,george-the-wounded-of-cyprus,https://www.synaxarion.gr/gr/sid/1582/sxsaintinfo.aspx

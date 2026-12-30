@@ -35,11 +35,11 @@ check with `npm run find-saint` before adding one.
 
 | Status | Entries |
 |---|---|
-| mapped | 162 |
-| new (checked) | 538 |
+| mapped | 163 |
+| new (checked) | 537 |
 | new | 100 |
-| same name, other date | 1005 |
-| same date+name | 2567 |
+| same name, other date | 999 |
+| same date+name | 2573 |
 | **total** | **4372** |
 
 | Category | Entries |
