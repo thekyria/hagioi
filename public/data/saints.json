@@ -621,6 +621,22 @@
     ]
   },
   {
+    "id": "achaemenides-of-persia",
+    "name": "St. Achaemenides the Confessor of Persia",
+    "feastDay": "November 3",
+    "title": "Confessor",
+    "icon": "achaemenides-of-persia.jpg",
+    "bio": "A Persian Christian who confessed his faith under persecution.",
+    "locations": [
+      {
+        "label": "Confession — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "achillas-of-egypt",
     "name": "St. Achillas of Egypt",
     "feastDay": "January 17",
@@ -2239,6 +2255,21 @@
     ]
   },
   {
+    "id": "alexander-cronion-and-companions-of-alexandria",
+    "name": "Sts. Alexander, Cronion, Julian, Macarius and Companions",
+    "feastDay": "October 30",
+    "title": "Martyrs",
+    "icon": "alexander-cronion-and-companions-of-alexandria.jpg",
+    "bio": "Seventeen Christians put to death at Alexandria in 250, in the persecution of Decius, some by burning and some by the sword.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
+      }
+    ]
+  },
+  {
     "id": "alexander-dionysius-and-companions-of-thessaloniki",
     "name": "Sts. Alexander, Dionysius and Companions of Thessaloniki",
     "feastDay": "April 1",
@@ -3794,6 +3825,22 @@
     ]
   },
   {
+    "id": "angelarius-of-ohrid",
+    "name": "St. Angelarius, Disciple of Sts. Cyril and Methodius",
+    "feastDay": "May 11",
+    "title": "Venerable",
+    "icon": "angelarius-of-ohrid.jpg",
+    "bio": "A ninth-century disciple and fellow worker of Sts. Cyril and Methodius. After persecution by the German clergy in Moravia he came to Bulgaria, where he died.",
+    "locations": [
+      {
+        "label": "Place of death — Bulgaria",
+        "lat": 43,
+        "lng": 25.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "angelina-of-serbia",
     "name": "St. Angelina of Serbia",
     "feastDay": "December 10",
@@ -4493,6 +4540,21 @@
         "label": "Episcopal see — Novgorod",
         "lat": 58.5215,
         "lng": 31.2755
+      }
+    ]
+  },
+  {
+    "id": "anthony-of-sardis",
+    "name": "St. Anthony, Bishop of Sardis",
+    "feastDay": "August 23",
+    "title": "Hierarch",
+    "icon": "anthony-of-sardis.jpg",
+    "bio": "A tenth-century bishop of Sardis in Asia Minor.",
+    "locations": [
+      {
+        "label": "Episcopal see — Sardis",
+        "lat": 38.4883,
+        "lng": 28.0408
       }
     ]
   },
@@ -7586,6 +7648,21 @@
         "label": "Ascetic life and repose — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "basil-of-trebizond",
+    "name": "St. Basil, Bishop of Trebizond",
+    "feastDay": "October 20",
+    "title": "Hierarch",
+    "icon": "basil-of-trebizond.jpg",
+    "bio": "A bishop of Trebizond in the time of the emperors Leo the Wise and Constantine Porphyrogenitus, honoured locally for the holiness of his life.",
+    "locations": [
+      {
+        "label": "Episcopal see — Trebizond",
+        "lat": 41.0015,
+        "lng": 39.7178
       }
     ]
   },
@@ -17050,6 +17127,21 @@
     ]
   },
   {
+    "id": "fifteen-martyrs-of-tiberiopolis",
+    "name": "Fifteen Hieromartyrs of Tiberiopolis",
+    "feastDay": "November 28",
+    "title": "Hieromartyrs",
+    "icon": "fifteen-martyrs-of-tiberiopolis.jpg",
+    "bio": "Bishops Timothy and Theodore with priests, deacons and monks, put to death at Tiberiopolis under Julian the Apostate.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Tiberiopolis (Strumica)",
+        "lat": 41.4375,
+        "lng": 22.6433
+      }
+    ]
+  },
+  {
     "id": "fifteen-thousand-martyrs-of-pisidia",
     "name": "The Fifteen Thousand Martyrs of Pisidia",
     "feastDay": "July 16",
@@ -18232,6 +18324,22 @@
         "label": "Monastic life — Mount Olympus of Bithynia (Uludağ)",
         "lat": 40.07,
         "lng": 29.22
+      }
+    ]
+  },
+  {
+    "id": "george-the-wounded-of-cyprus",
+    "name": "St. George Macheromenos of Cyprus",
+    "feastDay": "December 31",
+    "title": "Wonderworker",
+    "icon": "george-the-wounded-of-cyprus.jpg",
+    "bio": "A local saint of Cyprus called Macheromenos, 'the stabbed', and honoured as a wonderworker. He is not found in the synaxaria.",
+    "locations": [
+      {
+        "label": "Veneration — Cyprus",
+        "lat": 35.1264,
+        "lng": 33.4299,
+        "kind": "region"
       }
     ]
   },
@@ -21110,6 +21218,21 @@
     ]
   },
   {
+    "id": "coronatus-of-iconium",
+    "name": "Hieromartyr Coronatus of Iconium",
+    "feastDay": "September 12",
+    "title": "Hieromartyr",
+    "icon": "coronatus-of-iconium.jpg",
+    "bio": "A bishop of Iconium in the third century who suffered under the governor Perinius: he was tortured and beheaded.",
+    "locations": [
+      {
+        "label": "Episcopal see and martyrdom — Iconium",
+        "lat": 37.8746,
+        "lng": 32.4932
+      }
+    ]
+  },
+  {
     "id": "demetrian-of-antioch",
     "name": "Hieromartyr Demetrian, Bishop of Antioch",
     "feastDay": "November 10",
@@ -21861,6 +21984,21 @@
         "label": "Archbishop — Canterbury",
         "lat": 51.281,
         "lng": 1.079
+      }
+    ]
+  },
+  {
+    "id": "horaiozele-of-byzantium",
+    "name": "St. Horaiozele of Byzantium",
+    "feastDay": "July 26",
+    "title": "Martyr",
+    "icon": "horaiozele-of-byzantium.jpg",
+    "bio": "A woman of Byzantium converted by the preaching of the Apostle Andrew, who went on to teach the faith to other women. She was martyred under the emperor Domitian.",
+    "locations": [
+      {
+        "label": "Homeland — Byzantium",
+        "lat": 41.0082,
+        "lng": 28.9784
       }
     ]
   },
@@ -30251,6 +30389,27 @@
     ]
   },
   {
+    "id": "chrysogonus-of-rome",
+    "name": "Martyr Chrysogonus of Rome",
+    "feastDay": "December 22",
+    "title": "Martyr",
+    "icon": "chrysogonus-of-rome.jpg",
+    "bio": "A learned Christian of Rome and teacher of St. Anastasia. Imprisoned under Diocletian, he strengthened other believers, and was beheaded; his body was cast into the sea.",
+    "locations": [
+      {
+        "label": "Imprisonment — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ],
+    "otherFeasts": [
+      {
+        "label": "Also commemorated",
+        "feastDay": "November 24"
+      }
+    ]
+  },
+  {
     "id": "conon-of-rome",
     "name": "Martyr Conon of Rome",
     "feastDay": "June 5",
@@ -37126,6 +37285,25 @@
     ]
   },
   {
+    "id": "neollina-domnina-and-parthena-of-edessa",
+    "name": "Sts. Neollina, Domnina and Parthena of Edessa",
+    "feastDay": "First Sunday after Theophany",
+    "title": "Virgin Martyrs",
+    "icon": "neollina-domnina-and-parthena-of-edessa.jpg",
+    "bio": "Three virgin martyrs honoured together in Edessa. Little is known of Neollina and Domnina; Parthena, a young woman of the city, refused to renounce Christ when the Turks took Edessa in 1375 and was put to death.",
+    "locations": [
+      {
+        "label": "Homeland and martyrdom — Edessa, Macedonia",
+        "lat": 40.802,
+        "lng": 22.0475
+      }
+    ],
+    "nextWeekday": {
+      "weekday": "Sunday",
+      "onOrAfter": "January 7"
+    }
+  },
+  {
     "id": "neophytos-the-recluse",
     "name": "St. Neophytos the Recluse",
     "feastDay": "January 24",
@@ -38317,6 +38495,21 @@
         "label": "Studion Monastery — Constantinople",
         "lat": 41,
         "lng": 28.9286
+      }
+    ]
+  },
+  {
+    "id": "nicholas-of-thessalonica",
+    "name": "St. Nicholas, Archbishop of Thessalonica",
+    "feastDay": "November 29",
+    "title": "Hierarch",
+    "icon": "nicholas-of-thessalonica.jpg",
+    "bio": "An archbishop of Thessalonica who died in peace. Nothing more is known with certainty; episcopal lists place him in the second century.",
+    "locations": [
+      {
+        "label": "Episcopal see — Thessalonica",
+        "lat": 40.6401,
+        "lng": 22.9444
       }
     ]
   },
@@ -42163,6 +42356,22 @@
     ]
   },
   {
+    "id": "pherbutha-of-persia-and-companions",
+    "name": "St. Pherbutha of Persia and Companions",
+    "feastDay": "April 4",
+    "title": "Martyrs",
+    "icon": "pherbutha-of-persia-and-companions.jpg",
+    "bio": "Pherbutha, her sister and a third woman of their household were accused under King Shapur II of having made the Persian queen ill by sorcery. Though nothing was proved, they were put to death as Christians.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Persia",
+        "lat": 32.4279,
+        "lng": 53.688,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "philaret-voznesensky-of-new-york",
     "name": "St. Philaret (Voznesensky) of New York",
     "feastDay": "November 8",
@@ -42331,6 +42540,21 @@
       {
         "label": "Commemoration of Philemon, Archippus and Onesimus",
         "feastDay": "July 6"
+      }
+    ]
+  },
+  {
+    "id": "philetaerus-of-nicomedia",
+    "name": "St. Philetaerus of Nicomedia",
+    "feastDay": "December 30",
+    "title": "Martyr",
+    "icon": "philetaerus-of-nicomedia.jpg",
+    "bio": "A Christian of Nicomedia known for his striking good looks. Brought before the emperor Diocletian, he would not give up Christ and was tortured.",
+    "locations": [
+      {
+        "label": "Homeland and confession — Nicomedia",
+        "lat": 40.7654,
+        "lng": 29.9408
       }
     ]
   },
@@ -52666,6 +52890,42 @@
     ]
   },
   {
+    "id": "marinus-of-bizye",
+    "name": "Venerable Marinus of Bizye",
+    "feastDay": "June 2",
+    "title": "Venerable",
+    "icon": "marinus-of-bizye.jpg",
+    "bio": "A monk born in Constantinople and associated with Bizye in Thrace, where he lived the ascetic life.",
+    "locations": [
+      {
+        "label": "Birthplace — Constantinople",
+        "lat": 41.0082,
+        "lng": 28.9784
+      },
+      {
+        "label": "Life — Bizye (Vize), Thrace",
+        "lat": 41.5667,
+        "lng": 27.7667
+      }
+    ]
+  },
+  {
+    "id": "mark-the-wanderer-of-egypt",
+    "name": "Venerable Mark the Wanderer",
+    "feastDay": "November 29",
+    "title": "Venerable",
+    "icon": "mark-the-wanderer-of-egypt.jpg",
+    "bio": "He left his family to become a monk, wandered through deserts, towns and villages, and was found dead in a church in Egypt, still wearing the heavy irons of his ascetic discipline.",
+    "locations": [
+      {
+        "label": "Place of death — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "venerable-martyrs-of-daou-penteli",
     "name": "Venerable Martyrs of the Daou Penteli Monastery",
     "feastDay": "Bright Tuesday",
@@ -52682,6 +52942,22 @@
     "paschaOffset": 2
   },
   {
+    "id": "serapion-the-sindonite",
+    "name": "Venerable Serapion the Sindonite",
+    "feastDay": "March 21",
+    "title": "Venerable",
+    "icon": "serapion-the-sindonite.jpg",
+    "bio": "A monk of Egypt called the Sindonite, after the plain linen garment he wore. He lived in great poverty.",
+    "locations": [
+      {
+        "label": "Ascetic life — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "sinaites-of-ravanica",
     "name": "Venerable Sinaites of Serbia at Ravanica",
     "feastDay": "May 19",
@@ -52693,6 +52969,22 @@
         "label": "Monastic life — Ravanica Monastery, Serbia",
         "lat": 43.9589,
         "lng": 21.5236
+      }
+    ]
+  },
+  {
+    "id": "vendemianus-of-bithynia",
+    "name": "Venerable Vendemianus of Bithynia",
+    "feastDay": "February 1",
+    "title": "Venerable",
+    "icon": "vendemianus-of-bithynia.jpg",
+    "bio": "A hermit of Bithynia who died around 512.",
+    "locations": [
+      {
+        "label": "Hermitage — Bithynia",
+        "lat": 40.4,
+        "lng": 30,
+        "kind": "region"
       }
     ]
   },

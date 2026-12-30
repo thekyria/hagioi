@@ -4,7 +4,7 @@ Goal: every saint commemorated in [saint.gr](https://www.saint.gr/)'s calendar i
 
 ## Where it stands
 
-The saint.gr work is done: of its 4431 rows, 3205 are linked to a hagioi saint and 1226 are checked and not added (`docs/saint-gr-backlog.md`). The map has 2913 saints. The phases below are the record of how it got there; their counts and "left open" notes describe the time they were written.
+The saint.gr work is done: of its 4431 rows, 3224 are linked to a hagioi saint and 1207 are checked and not added (`docs/saint-gr-backlog.md`). The map has 2931 saints. The phases below are the record of how it got there; their counts and "left open" notes describe the time they were written.
 
 Still open:
 
@@ -523,6 +523,15 @@ Chunk 1's nine open rows, the Belt (866), the Pantanassa of Mystras (4363) and t
 - **One exception to the region rule:** Molyvoton is a named village that can't be located, so Philothea has a Pamphylia region marker (decided by the maintainer). Some identify Philothea with Philothea of Arges.
 - **Not added (4):** Emperor Paul I (no canonisation found), Nestor and Tribimius (saint.gr says this is probably `nestor-of-magydos`), the August 4 translation of St. Eudokia's relics (saint.gr's text mixes two women) and the Kalyviani synaxis.
 - **Result:** 2,912 entries.
+
+### Retry of 70 rows that named an unconfirmed place
+
+The rows not added because no second source confirmed their place, and whose saint.gr life is at least 400 characters, were searched again (OCA day pages, Wikipedia day pages, a few web searches).
+
+- **Added (18):** 19 rows, as Chrysogonus of Rome has two (November 24 and December 22).
+- **Weaker evidence:** for some (e.g. Basil of Trebizond, George Macheromenos, Mark the Wanderer, Nicholas of Thessalonica) the second source is a Wikipedia day-page line that appears to draw on the same Greek synaxaria as saint.gr.
+- **Still not added:** the rest, mostly because saint.gr itself names no place or hedges, the sources disagree, or no second source was found (e.g. the Gortyna bishops, the martyrs of Gergeri, Gregory of Strongyle).
+- **Result:** 2,931 entries.
 
 ## Audit of the original entries
 
