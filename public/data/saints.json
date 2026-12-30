@@ -449,6 +449,21 @@
     ]
   },
   {
+    "id": "abundius-of-cordoba",
+    "name": "St. Abundius of Córdoba",
+    "feastDay": "July 11",
+    "title": "Hieromartyr",
+    "icon": "abundius-of-cordoba.jpg",
+    "bio": "A priest of Córdoba who was killed under Arab rule in 854.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Córdoba",
+        "lat": 37.8789,
+        "lng": -4.7794
+      }
+    ]
+  },
+  {
     "id": "acacius-of-amida",
     "name": "St. Acacius of Amida",
     "feastDay": "April 9",
@@ -730,6 +745,21 @@
     ]
   },
   {
+    "id": "actinea-and-graecina",
+    "name": "Sts. Actinea and Graecina",
+    "feastDay": "June 16",
+    "title": "Virgin Martyrs",
+    "icon": "actinea-and-graecina.jpg",
+    "bio": "Two women martyred at Volterra in the persecution of Diocletian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Volterra",
+        "lat": 43.4017,
+        "lng": 10.8606
+      }
+    ]
+  },
+  {
     "id": "adalbert-of-egmond",
     "name": "St. Adalbert of Egmond",
     "feastDay": "June 25",
@@ -762,6 +792,36 @@
         "lat": 52.535,
         "lng": 17.5826,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "adelphius-of-onouphis",
+    "name": "St. Adelphius of Onouphis",
+    "feastDay": "May 21",
+    "title": "Bishop",
+    "icon": "adelphius-of-onouphis.jpg",
+    "bio": "A bishop of Onouphis in Egypt who died in peace.",
+    "locations": [
+      {
+        "label": "Episcopal see — near Onouphis, Nile Delta",
+        "lat": 30.95,
+        "lng": 30.95
+      }
+    ]
+  },
+  {
+    "id": "adolphus-of-arras",
+    "name": "St. Adolphus of Arras",
+    "feastDay": "May 19",
+    "title": "Bishop",
+    "icon": "adolphus-of-arras.jpg",
+    "bio": "A monk of the abbey of St. Vaast at Arras who later became bishop there and died in 728.",
+    "locations": [
+      {
+        "label": "Episcopal see — Arras",
+        "lat": 50.291,
+        "lng": 2.7775
       }
     ]
   },
@@ -915,6 +975,21 @@
         "label": "Place of martyrdom — Nicomedia",
         "lat": 40.7654,
         "lng": 29.9408
+      }
+    ]
+  },
+  {
+    "id": "adrion-victor-and-basilla",
+    "name": "Sts. Adrion, Victor and Basilla",
+    "feastDay": "May 17",
+    "title": "Martyrs",
+    "icon": "adrion-victor-and-basilla.jpg",
+    "bio": "Three Christians martyred at Alexandria.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
       }
     ]
   },
@@ -2801,6 +2876,21 @@
     ]
   },
   {
+    "id": "ampelius-of-milan",
+    "name": "St. Ampelius of Milan",
+    "feastDay": "July 7",
+    "title": "Bishop",
+    "icon": "ampelius-of-milan.jpg",
+    "bio": "A bishop of Milan in the time of the Lombards, who died about 672.",
+    "locations": [
+      {
+        "label": "Episcopal see — Milan",
+        "lat": 45.4642,
+        "lng": 9.19
+      }
+    ]
+  },
+  {
     "id": "amphianus-and-aedesius",
     "name": "Sts. Amphianus and Aedesius",
     "feastDay": "April 2",
@@ -2883,6 +2973,21 @@
         "label": "Iconium",
         "lat": 37.8667,
         "lng": 32.4833
+      }
+    ]
+  },
+  {
+    "id": "anacletus-of-rome",
+    "name": "St. Anacletus of Rome",
+    "feastDay": "July 13",
+    "title": "Pope of Rome",
+    "icon": "anacletus-of-rome.jpg",
+    "bio": "An early bishop of Rome of the late 1st century, also called Cletus, who is honoured as a martyr.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
       }
     ]
   },
@@ -4636,6 +4741,21 @@
     ]
   },
   {
+    "id": "antidius-of-besancon",
+    "name": "St. Antidius of Besançon",
+    "feastDay": "June 17",
+    "title": "Hieromartyr",
+    "icon": "antidius-of-besancon.jpg",
+    "bio": "A bishop of Besançon who was put to death by the Vandals about 265.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Besançon",
+        "lat": 47.2378,
+        "lng": 6.0241
+      }
+    ]
+  },
+  {
     "id": "antim-ivireanul",
     "name": "St. Antim Ivireanul",
     "feastDay": "September 27",
@@ -5119,6 +5239,21 @@
     ]
   },
   {
+    "id": "aquilinus-of-milan",
+    "name": "St. Aquilinus of Milan",
+    "feastDay": "January 29",
+    "title": "Hieromartyr",
+    "icon": "aquilinus-of-milan.jpg",
+    "bio": "A priest of Milan who was martyred by the Arians.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Milan",
+        "lat": 45.4642,
+        "lng": 9.19
+      }
+    ]
+  },
+  {
     "id": "arcadius-of-vyazniki",
     "name": "St. Arcadius of Vyazniki",
     "feastDay": "January 26",
@@ -5130,6 +5265,21 @@
         "label": "Monastic life — Vyazniki",
         "lat": 56.2469,
         "lng": 42.1586
+      }
+    ]
+  },
+  {
+    "id": "archelais-thecla-and-susanna",
+    "name": "Sts. Archelais, Thecla and Susanna",
+    "feastDay": "June 6",
+    "title": "Virgin Martyrs",
+    "icon": "archelais-thecla-and-susanna.jpg",
+    "bio": "Three virgins who were beheaded at Salerno in the persecution of Diocletian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Salerno",
+        "lat": 40.6806,
+        "lng": 14.7594
       }
     ]
   },
@@ -6490,6 +6640,21 @@
     ]
   },
   {
+    "id": "ausonius-of-angouleme",
+    "name": "St. Ausonius of Angoulême",
+    "feastDay": "May 22",
+    "title": "Bishop",
+    "icon": "ausonius-of-angouleme.jpg",
+    "bio": "The first bishop of Angoulême, who lived in the 1st or 3rd century.",
+    "locations": [
+      {
+        "label": "Episcopal see — Angoulême",
+        "lat": 45.6484,
+        "lng": 0.1562
+      }
+    ]
+  },
+  {
     "id": "austregisilus-of-bourges",
     "name": "St. Austregisilus of Bourges",
     "feastDay": "May 20",
@@ -6643,6 +6808,21 @@
     ]
   },
   {
+    "id": "aventinus-of-larboust",
+    "name": "St. Aventinus of Larboust",
+    "feastDay": "June 7",
+    "title": "Venerable Martyr",
+    "icon": "aventinus-of-larboust.jpg",
+    "bio": "Born at Bagnères in the Pyrenees, he became a hermit in the valley of Larboust and was killed by the Saracens in 732.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Larboust valley, Pyrenees",
+        "lat": 42.795,
+        "lng": 0.536
+      }
+    ]
+  },
+  {
     "id": "avitus-of-vienne",
     "name": "St. Avitus of Vienne",
     "feastDay": "February 5",
@@ -6785,6 +6965,21 @@
         "lat": 32.4279,
         "lng": 53.688,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "baithene-of-iona",
+    "name": "St. Baithene of Iona",
+    "feastDay": "June 9",
+    "title": "Venerable, Abbot",
+    "icon": "baithene-of-iona.jpg",
+    "bio": "A disciple of St. Columba who succeeded him as abbot of Iona and died about 600.",
+    "locations": [
+      {
+        "label": "Monastery — Iona",
+        "lat": 56.3348,
+        "lng": -6.3929
       }
     ]
   },
@@ -7924,6 +8119,21 @@
     ]
   },
   {
+    "id": "baudilus-of-nimes",
+    "name": "St. Baudilus of Nîmes",
+    "feastDay": "May 20",
+    "title": "Martyr",
+    "icon": "baudilus-of-nimes.jpg",
+    "bio": "A martyr whose veneration is closely tied to the city of Nîmes.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nîmes",
+        "lat": 43.8367,
+        "lng": 4.3601
+      }
+    ]
+  },
+  {
     "id": "bavo-of-ghent",
     "name": "St. Bavo of Ghent",
     "feastDay": "October 1",
@@ -8463,6 +8673,21 @@
     ]
   },
   {
+    "id": "blitharius-of-sezanne",
+    "name": "St. Blitharius of Sézanne",
+    "feastDay": "June 11",
+    "title": "Venerable, Hermit",
+    "icon": "blitharius-of-sezanne.jpg",
+    "bio": "Born in Scotland in the 7th century, he went to France and lived at Sézanne.",
+    "locations": [
+      {
+        "label": "Life — Sézanne",
+        "lat": 48.7214,
+        "lng": 3.7222
+      }
+    ]
+  },
+  {
     "id": "bodfan-of-wales",
     "name": "St. Bodfan",
     "feastDay": "June 2",
@@ -8475,6 +8700,21 @@
         "lat": 52.4,
         "lng": -3.7,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "boethian-of-pierrepont",
+    "name": "St. Boethian of Pierrepont",
+    "feastDay": "May 22",
+    "title": "Hieromartyr",
+    "icon": "boethian-of-pierrepont.jpg",
+    "bio": "An Irish monk of the 7th century who settled at Pierrepont in France and was martyred there by pagans.",
+    "locations": [
+      {
+        "label": "Monastery — Pierrepont, near Laon",
+        "lat": 49.6489,
+        "lng": 3.8903
       }
     ]
   },
@@ -8723,6 +8963,21 @@
     ]
   },
   {
+    "id": "brictius-of-martola",
+    "name": "St. Brictius of Martola",
+    "feastDay": "July 9",
+    "title": "Bishop",
+    "icon": "brictius-of-martola.jpg",
+    "bio": "A bishop of Martola near Spoleto who suffered for the faith in the early 4th century and died in peace.",
+    "locations": [
+      {
+        "label": "Episcopal see — near Spoleto",
+        "lat": 42.7344,
+        "lng": 12.7385
+      }
+    ]
+  },
+  {
     "id": "brieuc-of-brittany",
     "name": "St. Brieuc",
     "feastDay": "May 1",
@@ -8764,6 +9019,21 @@
         "label": "Archbishopric — Canterbury",
         "lat": 51.2798,
         "lng": 1.0828
+      }
+    ]
+  },
+  {
+    "id": "bron-of-cassel-irra",
+    "name": "St. Bron",
+    "feastDay": "June 8",
+    "title": "Bishop",
+    "icon": "bron-of-cassel-irra.jpg",
+    "bio": "A disciple of St. Patrick and bishop of Cassel-Irra near Sligo, who died about 511.",
+    "locations": [
+      {
+        "label": "Episcopal see — near Sligo",
+        "lat": 54.2697,
+        "lng": -8.4694
       }
     ]
   },
@@ -9115,6 +9385,21 @@
     ]
   },
   {
+    "id": "caraunus-of-chartres",
+    "name": "St. Caraunus of Chartres",
+    "feastDay": "May 28",
+    "title": "Hieromartyr",
+    "icon": "caraunus-of-chartres.jpg",
+    "bio": "A deacon who preached in Gaul in the 5th century and was killed near Chartres.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — near Chartres",
+        "lat": 48.4439,
+        "lng": 1.489
+      }
+    ]
+  },
+  {
     "id": "apostle-carpus",
     "name": "Apostle Carpus",
     "feastDay": "May 26",
@@ -9448,6 +9733,22 @@
         "label": "Repose — Langres",
         "lat": 47.8625,
         "lng": 5.3331
+      }
+    ]
+  },
+  {
+    "id": "cettin",
+    "name": "St. Cettin",
+    "feastDay": "June 16",
+    "title": "Bishop",
+    "icon": "cettin.jpg",
+    "bio": "A 5th-century disciple of St. Patrick who served as a bishop beside him.",
+    "locations": [
+      {
+        "label": "Life — Ireland",
+        "lat": 53.4129,
+        "lng": -8.2439,
+        "kind": "region"
       }
     ]
   },
@@ -10124,6 +10425,36 @@
     ]
   },
   {
+    "id": "colman-of-dromore",
+    "name": "St. Colman of Dromore",
+    "feastDay": "June 7",
+    "title": "Bishop",
+    "icon": "colman-of-dromore.jpg",
+    "bio": "A 6th-century Irish saint, the first bishop and patron of Dromore.",
+    "locations": [
+      {
+        "label": "Episcopal see — Dromore",
+        "lat": 54.4147,
+        "lng": -6.1508
+      }
+    ]
+  },
+  {
+    "id": "colman-of-lambay",
+    "name": "St. Colman of Lambay",
+    "feastDay": "June 16",
+    "title": "Venerable, Abbot",
+    "icon": "colman-of-lambay.jpg",
+    "bio": "A 6th-century disciple of St. Columba who founded a monastery on Lambay Island.",
+    "locations": [
+      {
+        "label": "Monastery — Lambay Island, near Dublin",
+        "lat": 53.49,
+        "lng": -6.015
+      }
+    ]
+  },
+  {
     "id": "colman-of-lindisfarne",
     "name": "St. Colman of Lindisfarne",
     "feastDay": "February 18",
@@ -10200,6 +10531,21 @@
         "label": "Monastery — Bangor, Northern Ireland",
         "lat": 54.6538,
         "lng": -5.6686
+      }
+    ]
+  },
+  {
+    "id": "conall-of-inniskeel",
+    "name": "St. Conall of Inniskeel",
+    "feastDay": "May 22",
+    "title": "Venerable, Abbot",
+    "icon": "conall-of-inniskeel.jpg",
+    "bio": "A 7th-century Irish ascetic who was abbot of the monastery of Inniskeel in Donegal.",
+    "locations": [
+      {
+        "label": "Monastery — Inniskeel, County Donegal",
+        "lat": 54.8475,
+        "lng": -8.4586
       }
     ]
   },
@@ -11005,6 +11351,21 @@
         "label": "Abbot — Iona, Scotland",
         "lat": 56.3286,
         "lng": -6.3925
+      }
+    ]
+  },
+  {
+    "id": "curig-of-llanbadarn",
+    "name": "St. Curig of Llanbadarn",
+    "feastDay": "June 16",
+    "title": "Bishop",
+    "icon": "curig-of-llanbadarn.jpg",
+    "bio": "A 6th-century bishop of Llanbadarn in Wales.",
+    "locations": [
+      {
+        "label": "Episcopal see — Llanbadarn Fawr",
+        "lat": 52.4106,
+        "lng": -4.0631
       }
     ]
   },
@@ -12058,6 +12419,21 @@
     ]
   },
   {
+    "id": "datus-of-ravenna",
+    "name": "St. Datus of Ravenna",
+    "feastDay": "July 3",
+    "title": "Bishop",
+    "icon": "datus-of-ravenna.jpg",
+    "bio": "A bishop of Ravenna who died in peace about 190.",
+    "locations": [
+      {
+        "label": "Episcopal see — Ravenna",
+        "lat": 44.4184,
+        "lng": 12.2035
+      }
+    ]
+  },
+  {
     "id": "david-and-constantine-of-argveti",
     "name": "Sts. David and Constantine of Argveti",
     "feastDay": "October 2",
@@ -12456,6 +12832,21 @@
     ]
   },
   {
+    "id": "deochar-of-herrieden",
+    "name": "St. Deochar of Herrieden",
+    "feastDay": "June 7",
+    "title": "Venerable, Abbot",
+    "icon": "deochar-of-herrieden.jpg",
+    "bio": "A hermit in Franconia who became the first abbot of Herrieden and died in 847.",
+    "locations": [
+      {
+        "label": "Monastery — Herrieden, Franconia",
+        "lat": 49.2329,
+        "lng": 10.5036
+      }
+    ]
+  },
+  {
     "id": "derfel-of-llandderfel",
     "name": "St. Derfel (Tervillius)",
     "feastDay": "April 6",
@@ -12625,6 +13016,22 @@
         "lat": 57.1766,
         "lng": 39.3936,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "dinara-of-georgia",
+    "name": "St. Dinara, Queen of Georgia",
+    "feastDay": "June 30",
+    "title": "Righteous",
+    "icon": "dinara-of-georgia.jpg",
+    "bio": "A Georgian queen of the 10th century.",
+    "locations": [
+      {
+        "label": "Life — Georgia",
+        "lat": 42.3154,
+        "lng": 43.3569,
+        "kind": "region"
       }
     ]
   },
@@ -13196,6 +13603,22 @@
     ]
   },
   {
+    "id": "dominica-of-campania",
+    "name": "St. Dominica of Campania",
+    "feastDay": "July 6",
+    "title": "Virgin Martyr",
+    "icon": "dominica-of-campania.jpg",
+    "bio": "A virgin martyred under the emperor Diocletian and venerated in Campania.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Campania",
+        "lat": 41,
+        "lng": 14.8,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "domitilla-of-rome",
     "name": "St. Domitilla of Rome",
     "feastDay": "May 12",
@@ -13614,6 +14037,21 @@
         "label": "Principality and burial — Pskov",
         "lat": 57.8221,
         "lng": 28.3297
+      }
+    ]
+  },
+  {
+    "id": "dracontius-of-nicaea",
+    "name": "St. Dracontius of Nicaea",
+    "feastDay": "May 12",
+    "title": "Bishop",
+    "icon": "dracontius-of-nicaea.jpg",
+    "bio": "A bishop of Nicaea who lived in one of the first three Christian centuries.",
+    "locations": [
+      {
+        "label": "Episcopal see — Nicaea",
+        "lat": 40.4292,
+        "lng": 29.7211
       }
     ]
   },
@@ -14368,6 +14806,53 @@
     ]
   },
   {
+    "id": "ellius-of-egypt",
+    "name": "St. Ellius of Egypt",
+    "feastDay": "July 14",
+    "title": "Venerable",
+    "icon": "ellius-of-egypt.jpg",
+    "bio": "A 4th-century ascetic of Egypt.",
+    "locations": [
+      {
+        "label": "Life — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "elpidius-of-aversa",
+    "name": "St. Elpidius of Aversa",
+    "feastDay": "May 24",
+    "title": "Bishop",
+    "icon": "elpidius-of-aversa.jpg",
+    "bio": "A 5th-century bishop in southern Italy, remembered as bishop of Aversa.",
+    "locations": [
+      {
+        "label": "Episcopal see — Aversa",
+        "lat": 40.9725,
+        "lng": 14.2075
+      }
+    ]
+  },
+  {
+    "id": "elpidius-of-gaul",
+    "name": "St. Elpidius of Gaul",
+    "feastDay": "June 18",
+    "title": "Martyr",
+    "icon": "elpidius-of-gaul.jpg",
+    "bio": "Martyred in Gaul in the 4th century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Gaul",
+        "lat": 46.6,
+        "lng": 2.4,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "emilian-of-cyzicus",
     "name": "St. Emilian of Cyzicus",
     "feastDay": "August 8",
@@ -14530,6 +15015,21 @@
         "label": "Episcopal see — Carthage",
         "lat": 36.8528,
         "lng": 10.3233
+      }
+    ]
+  },
+  {
+    "id": "eparchius-the-recluse",
+    "name": "St. Eparchius the Recluse",
+    "feastDay": "July 1",
+    "title": "Venerable, Hermit",
+    "icon": "eparchius-the-recluse.jpg",
+    "bio": "Born of a noble family of Périgord, he gave up his position to become a monk and died in 581.",
+    "locations": [
+      {
+        "label": "Life — Périgueux",
+        "lat": 45.1839,
+        "lng": 0.7212
       }
     ]
   },
@@ -15904,6 +16404,21 @@
     ]
   },
   {
+    "id": "eustadiola-of-bourges",
+    "name": "St. Eustadiola of Bourges",
+    "feastDay": "June 8",
+    "title": "Venerable, Abbess",
+    "icon": "eustadiola-of-bourges.jpg",
+    "bio": "Born at Bourges, as a widow she founded a monastery, became its abbess and died in 690.",
+    "locations": [
+      {
+        "label": "Life — Bourges",
+        "lat": 47.0812,
+        "lng": 2.3991
+      }
+    ]
+  },
+  {
     "id": "eustathios-placidas",
     "name": "St. Eustathios Placidas",
     "feastDay": "September 20",
@@ -16600,6 +17115,21 @@
     ]
   },
   {
+    "id": "evangelus-of-tomis",
+    "name": "St. Evangelus of Tomis",
+    "feastDay": "July 7",
+    "title": "Hieromartyr",
+    "icon": "evangelus-of-tomis.jpg",
+    "bio": "A bishop of Tomi on the Black Sea, martyred in the time of Diocletian.",
+    "locations": [
+      {
+        "label": "Episcopal see — Tomi (Constanța)",
+        "lat": 44.1765,
+        "lng": 28.652
+      }
+    ]
+  },
+  {
     "id": "evarestus-of-studion",
     "name": "St. Evarestus of the Studion",
     "feastDay": "December 26",
@@ -16893,6 +17423,22 @@
         "label": "Island monastery — Omey Island, Connemara",
         "lat": 53.5361,
         "lng": -10.1611
+      }
+    ]
+  },
+  {
+    "id": "felician-philippian-and-companions",
+    "name": "Sts. Felician, Philippian and Companions",
+    "feastDay": "January 30",
+    "title": "Martyrs",
+    "icon": "felician-philippian-and-companions.jpg",
+    "bio": "Christians who were martyred together in North Africa.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Africa",
+        "lat": 35.8,
+        "lng": 9.6,
+        "kind": "region"
       }
     ]
   },
@@ -18020,6 +18566,37 @@
     ]
   },
   {
+    "id": "gallicanus-of-embrun",
+    "name": "St. Gallicanus of Embrun",
+    "feastDay": "June 25",
+    "title": "Bishop",
+    "icon": "gallicanus-of-embrun.jpg",
+    "bio": "The fifth bishop of Embrun, who died about 541.",
+    "locations": [
+      {
+        "label": "Episcopal see — Embrun",
+        "lat": 44.5646,
+        "lng": 6.4956
+      }
+    ]
+  },
+  {
+    "id": "gallicanus-the-patrician",
+    "name": "St. Gallicanus the Patrician",
+    "feastDay": "June 25",
+    "title": "Martyr",
+    "icon": "gallicanus-the-patrician.jpg",
+    "bio": "A Roman of high rank who became a Christian and was martyred in Egypt in 362, under Julian the Apostate.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "gaudentius-of-novara",
     "name": "St. Gaudentius of Novara",
     "feastDay": "January 22",
@@ -18040,6 +18617,21 @@
     ]
   },
   {
+    "id": "gaudiosus-of-naples",
+    "name": "St. Gaudiosus of Naples",
+    "feastDay": "July 12",
+    "title": "Bishop",
+    "icon": "gaudiosus-of-naples.jpg",
+    "bio": "A bishop of Abitina in Africa who fled from the Vandal king Gaiseric to Naples about 439 and died there.",
+    "locations": [
+      {
+        "label": "Repose — Naples",
+        "lat": 40.8518,
+        "lng": 14.2681
+      }
+    ]
+  },
+  {
     "id": "gavrielia-papagiannis",
     "name": "St. Gavrielia (Papagiannis)",
     "feastDay": "March 28",
@@ -18056,6 +18648,21 @@
         "label": "Last years and repose — Leros",
         "lat": 37.1535,
         "lng": 26.8567
+      }
+    ]
+  },
+  {
+    "id": "gelasius-of-rimet",
+    "name": "St. Gelasius of Râmeț",
+    "feastDay": "June 30",
+    "title": "Venerable",
+    "icon": "gelasius-of-rimet.jpg",
+    "bio": "A saint of Râmeț Monastery in Transylvania who lived in the 14th century.",
+    "locations": [
+      {
+        "label": "Monastery — Râmeț Monastery",
+        "lat": 46.2803,
+        "lng": 23.4986
       }
     ]
   },
@@ -19275,6 +19882,21 @@
     ]
   },
   {
+    "id": "getulius-amantius-and-companions",
+    "name": "Sts. Getulius, Amantius and Companions",
+    "feastDay": "June 10",
+    "title": "Martyrs",
+    "icon": "getulius-amantius-and-companions.jpg",
+    "bio": "Getulius, the husband of St. Symphorosa, martyred at Tivoli about 120 under Hadrian with Amantius, Caerealis and Primitivus.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Tivoli",
+        "lat": 41.9634,
+        "lng": 12.7958
+      }
+    ]
+  },
+  {
     "id": "gheorghe-of-cernica",
     "name": "St. Gheorghe of Cernica",
     "feastDay": "December 3",
@@ -20384,6 +21006,37 @@
     ]
   },
   {
+    "id": "gudwal",
+    "name": "St. Gudwal",
+    "feastDay": "June 6",
+    "title": "Bishop",
+    "icon": "gudwal.jpg",
+    "bio": "A Welsh abbot and bishop of the 6th century who is said to have led a community of 188 monks.",
+    "locations": [
+      {
+        "label": "Life — Wales",
+        "lat": 52.4,
+        "lng": -3.7,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "gundulphus",
+    "name": "St. Gundulphus",
+    "feastDay": "June 17",
+    "title": "Bishop",
+    "icon": "gundulphus.jpg",
+    "bio": "A bishop of the 6th century who died at Bourges.",
+    "locations": [
+      {
+        "label": "Repose — Bourges",
+        "lat": 47.0812,
+        "lng": 2.3991
+      }
+    ]
+  },
+  {
     "id": "gurias-samonas-and-abibus",
     "name": "Sts. Gurias, Samonas and Abibus",
     "feastDay": "November 15",
@@ -20777,6 +21430,21 @@
     ]
   },
   {
+    "id": "heradius-paul-and-aquilinus",
+    "name": "Sts. Heradius, Paul and Aquilinus",
+    "feastDay": "May 17",
+    "title": "Martyrs",
+    "icon": "heradius-paul-and-aquilinus.jpg",
+    "bio": "Martyred near Lake Geneva in the persecution of Diocletian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nyon, Lake Geneva",
+        "lat": 46.3833,
+        "lng": 6.2396
+      }
+    ]
+  },
+  {
     "id": "herbert-of-derwentwater",
     "name": "St. Herbert of Derwentwater",
     "feastDay": "March 20",
@@ -21067,6 +21735,22 @@
       {
         "label": "Second commemoration",
         "feastDay": "March 28"
+      }
+    ]
+  },
+  {
+    "id": "herveus-of-brittany",
+    "name": "St. Herveus of Brittany",
+    "feastDay": "June 17",
+    "title": "Venerable, Abbot",
+    "icon": "herveus-of-brittany.jpg",
+    "bio": "Blind from childhood, he lived as an ascetic in 6th-century Brittany and died about 575.",
+    "locations": [
+      {
+        "label": "Life — Brittany",
+        "lat": 48.1,
+        "lng": -2.8,
+        "kind": "region"
       }
     ]
   },
@@ -21865,6 +22549,27 @@
     ]
   },
   {
+    "id": "himerius-of-amelia",
+    "name": "St. Himerius of Amelia",
+    "feastDay": "June 17",
+    "title": "Bishop",
+    "icon": "himerius-of-amelia.jpg",
+    "bio": "A bishop of Amelia in Umbria who died about 560; he is also honoured at Cremona.",
+    "locations": [
+      {
+        "label": "Episcopal see — Amelia, Umbria",
+        "lat": 42.5535,
+        "lng": 12.4168
+      },
+      {
+        "label": "Relics — Cremona",
+        "lat": 45.1332,
+        "lng": 10.0227,
+        "kind": "relics"
+      }
+    ]
+  },
+  {
     "id": "hippolytus-of-rome",
     "name": "St. Hippolytus of Rome",
     "feastDay": "January 30",
@@ -22599,6 +23304,21 @@
         "label": "Metropolis — Alba Iulia, Transylvania",
         "lat": 46.0667,
         "lng": 23.5833
+      }
+    ]
+  },
+  {
+    "id": "illathan-of-rathlihen",
+    "name": "St. Illathan of Rathlihen",
+    "feastDay": "June 10",
+    "title": "Bishop",
+    "icon": "illathan-of-rathlihen.jpg",
+    "bio": "A 6th-century bishop of Rathlihen in Offaly.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rathlihen, County Offaly (approximate)",
+        "lat": 53.21,
+        "lng": -7.72
       }
     ]
   },
@@ -27218,6 +27938,21 @@
     ]
   },
   {
+    "id": "landelin-of-lobbes",
+    "name": "St. Landelin of Lobbes",
+    "feastDay": "June 15",
+    "title": "Venerable, Abbot",
+    "icon": "landelin-of-lobbes.jpg",
+    "bio": "A robber who repented, became a monk, founded the monastery of Lobbes and died about 686.",
+    "locations": [
+      {
+        "label": "Monastery — Lobbes",
+        "lat": 50.3444,
+        "lng": 4.2647
+      }
+    ]
+  },
+  {
     "id": "laserian-of-leighlin",
     "name": "St. Laserian of Leighlin",
     "feastDay": "April 18",
@@ -27945,6 +28680,22 @@
     ]
   },
   {
+    "id": "levan-of-cornwall",
+    "name": "St. Levan of Cornwall",
+    "feastDay": "June 8",
+    "title": "Venerable",
+    "icon": "levan-of-cornwall.jpg",
+    "bio": "A 6th-century saint who came to Cornwall as a missionary.",
+    "locations": [
+      {
+        "label": "Life — Cornwall",
+        "lat": 50.4,
+        "lng": -4.9,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "liberius-pope-of-rome",
     "name": "St. Liberius the Confessor, Pope of Rome",
     "feastDay": "August 27",
@@ -27956,6 +28707,21 @@
         "label": "See of Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ]
+  },
+  {
+    "id": "libya-leonis-and-eutropia",
+    "name": "Sts. Libya, Leonis and Eutropia",
+    "feastDay": "June 15",
+    "title": "Virgin Martyrs",
+    "icon": "libya-leonis-and-eutropia.jpg",
+    "bio": "Two sisters and a twelve-year-old girl martyred at Palmyra in 304.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Palmyra",
+        "lat": 34.5503,
+        "lng": 38.2691
       }
     ]
   },
@@ -35268,6 +36034,22 @@
     ]
   },
   {
+    "id": "medran-and-odran",
+    "name": "Sts. Medran and Odran",
+    "feastDay": "July 7",
+    "title": "Venerable",
+    "icon": "medran-and-odran.jpg",
+    "bio": "Two brothers of 6th-century Ireland who were disciples of St. Kieran.",
+    "locations": [
+      {
+        "label": "Life — Ireland",
+        "lat": 53.4129,
+        "lng": -8.2439,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "meinrad-of-einsiedeln",
     "name": "St. Meinrad of Einsiedeln",
     "feastDay": "January 21",
@@ -35344,6 +36126,21 @@
         "label": "Monastery — Mount of Olives, Jerusalem",
         "lat": 31.7784,
         "lng": 35.2437
+      }
+    ]
+  },
+  {
+    "id": "melanius-of-viviers",
+    "name": "St. Melanius of Viviers",
+    "feastDay": "June 15",
+    "title": "Bishop",
+    "icon": "melanius-of-viviers.jpg",
+    "bio": "A bishop of Viviers who died about 549.",
+    "locations": [
+      {
+        "label": "Episcopal see — Viviers",
+        "lat": 44.482,
+        "lng": 4.689
       }
     ]
   },
@@ -35784,6 +36581,21 @@
       {
         "label": "Also commemorated",
         "feastDay": "November 4"
+      }
+    ]
+  },
+  {
+    "id": "meriadoc-of-vannes",
+    "name": "St. Meriadoc of Vannes",
+    "feastDay": "June 7",
+    "title": "Bishop",
+    "icon": "meriadoc-of-vannes.jpg",
+    "bio": "Born in Wales, he lived as a hermit and was later made bishop of Vannes in Brittany.",
+    "locations": [
+      {
+        "label": "Episcopal see — Vannes, Brittany",
+        "lat": 47.6587,
+        "lng": -2.7599
       }
     ]
   },
@@ -36345,6 +37157,22 @@
     ]
   },
   {
+    "id": "mirdat-of-georgia",
+    "name": "St. Mirdat of Georgia",
+    "feastDay": "July 8",
+    "title": "Martyr",
+    "icon": "mirdat-of-georgia.jpg",
+    "bio": "A member of the royal house of Kartli who was martyred in 410.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Georgia",
+        "lat": 42.3154,
+        "lng": 43.3569,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "mirian-of-georgia",
     "name": "St. Mirian III of Georgia",
     "feastDay": "October 1",
@@ -36513,6 +37341,21 @@
         "label": "Restoration of the Holy Sepulchre — Jerusalem",
         "lat": 31.7784,
         "lng": 35.2296
+      }
+    ]
+  },
+  {
+    "id": "modwenna-of-whitby",
+    "name": "St. Modwenna of Whitby",
+    "feastDay": "June 7",
+    "title": "Venerable",
+    "icon": "modwenna-of-whitby.jpg",
+    "bio": "A nun of Whitby in the tradition of St. Hilda, who died at the end of the 7th century.",
+    "locations": [
+      {
+        "label": "Monastery — Whitby Abbey, England",
+        "lat": 54.4863,
+        "lng": -0.6133
       }
     ]
   },
@@ -36928,6 +37771,37 @@
     ]
   },
   {
+    "id": "muirchu",
+    "name": "St. Muirchú",
+    "feastDay": "June 8",
+    "title": "Venerable",
+    "icon": "muirchu.jpg",
+    "bio": "A 7th-century Irish writer of lives of St. Brigid and St. Patrick.",
+    "locations": [
+      {
+        "label": "Life — Ireland",
+        "lat": 53.4129,
+        "lng": -8.2439,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "mustiola-of-chiusi",
+    "name": "St. Mustiola of Chiusi",
+    "feastDay": "July 3",
+    "title": "Martyr",
+    "icon": "mustiola-of-chiusi.jpg",
+    "bio": "A woman martyred at Chiusi under the emperor Aurelian for helping the martyrs.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Chiusi, Tuscany",
+        "lat": 43.0167,
+        "lng": 11.95
+      }
+    ]
+  },
+  {
     "id": "myron-of-crete",
     "name": "St. Myron of Crete",
     "feastDay": "August 8",
@@ -36984,6 +37858,21 @@
         "label": "Birthplace — Chios",
         "lat": 38.3667,
         "lng": 26.1333
+      }
+    ]
+  },
+  {
+    "id": "nabor-and-felix",
+    "name": "Sts. Nabor and Felix",
+    "feastDay": "July 12",
+    "title": "Martyrs",
+    "icon": "nabor-and-felix.jpg",
+    "bio": "Two Christians martyred at Milan about 304.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Milan",
+        "lat": 45.4642,
+        "lng": 9.19
       }
     ]
   },
@@ -39429,6 +40318,21 @@
         "label": "Conversion of St. Pelagia — Antioch",
         "lat": 36.2021,
         "lng": 36.1603
+      }
+    ]
+  },
+  {
+    "id": "numerian-of-trier",
+    "name": "St. Numerian of Trier",
+    "feastDay": "July 5",
+    "title": "Bishop",
+    "icon": "numerian-of-trier.jpg",
+    "bio": "A bishop of Trier who died about 666.",
+    "locations": [
+      {
+        "label": "Episcopal see — Trier",
+        "lat": 49.7496,
+        "lng": 6.6374
       }
     ]
   },
@@ -42848,6 +43752,21 @@
     ]
   },
   {
+    "id": "philoterus-of-nicomedia",
+    "name": "St. Philoterus of Nicomedia",
+    "feastDay": "May 19",
+    "title": "Martyr",
+    "icon": "philoterus-of-nicomedia.jpg",
+    "bio": "Martyred at Nicomedia in 303.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Nicomedia",
+        "lat": 40.7654,
+        "lng": 29.9408
+      }
+    ]
+  },
+  {
     "id": "philothea-of-molyvoton",
     "name": "St. Philothea of Molyvoton",
     "feastDay": "May 28",
@@ -43805,6 +44724,21 @@
     ]
   },
   {
+    "id": "potitus-of-naples",
+    "name": "St. Potitus",
+    "feastDay": "July 1",
+    "title": "Martyr",
+    "icon": "potitus-of-naples.jpg",
+    "bio": "A young Christian martyred at Naples in the 2nd century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Naples",
+        "lat": 40.8518,
+        "lng": 14.2681
+      }
+    ]
+  },
+  {
     "id": "praxedes-of-rome",
     "name": "St. Praxedes of Rome",
     "feastDay": "July 21",
@@ -44157,6 +45091,22 @@
     ]
   },
   {
+    "id": "prosper-of-aquitaine",
+    "name": "St. Prosper of Aquitaine",
+    "feastDay": "June 25",
+    "title": "Confessor",
+    "icon": "prosper-of-aquitaine.jpg",
+    "bio": "A 5th-century Christian writer, a follower of St. Augustine and an opponent of Pelagianism.",
+    "locations": [
+      {
+        "label": "Life — Aquitaine",
+        "lat": 44.7,
+        "lng": 0,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "proterius-of-alexandria",
     "name": "St. Proterius of Alexandria",
     "feastDay": "February 28",
@@ -44389,6 +45339,22 @@
     ]
   },
   {
+    "id": "quiteria",
+    "name": "St. Quiteria",
+    "feastDay": "May 22",
+    "title": "Virgin Martyr",
+    "icon": "quiteria.jpg",
+    "bio": "A virgin martyr of Spain, said to have been the daughter of a ruler of Galicia.",
+    "locations": [
+      {
+        "label": "Life — Galicia",
+        "lat": 42.8,
+        "lng": -7.9,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "rabulas-of-samosata",
     "name": "St. Rabulas of Samosata",
     "feastDay": "February 19",
@@ -44420,6 +45386,22 @@
         "label": "Holy Cross convent — Poitiers",
         "lat": 46.5802,
         "lng": 0.3404
+      }
+    ]
+  },
+  {
+    "id": "ranulf-of-arras",
+    "name": "St. Ranulf",
+    "feastDay": "May 27",
+    "title": "Martyr",
+    "icon": "ranulf-of-arras.jpg",
+    "bio": "A Frankish Christian martyred about the year 700, the father of St. Adolphus, bishop of Arras.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Gaul",
+        "lat": 46.6,
+        "lng": 2.4,
+        "kind": "region"
       }
     ]
   },
@@ -44483,6 +45465,21 @@
         "label": "Place of martyrdom — Nikozi, Georgia",
         "lat": 42.2167,
         "lng": 44.0833
+      }
+    ]
+  },
+  {
+    "id": "redempta-and-romula",
+    "name": "Sts. Redempta and Romula",
+    "feastDay": "July 23",
+    "title": "Venerable",
+    "icon": "redempta-and-romula.jpg",
+    "bio": "Two ascetics who lived in Rome near the church of St. Mary Major.",
+    "locations": [
+      {
+        "label": "Life — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
       }
     ]
   },
@@ -44559,6 +45556,36 @@
       {
         "label": "Also commemorated",
         "feastDay": "January 13"
+      }
+    ]
+  },
+  {
+    "id": "restituta-of-carthage",
+    "name": "St. Restituta of Carthage",
+    "feastDay": "May 17",
+    "title": "Martyr",
+    "icon": "restituta-of-carthage.jpg",
+    "bio": "A woman martyred at Carthage, in 255 or 304.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Carthage",
+        "lat": 36.8528,
+        "lng": 10.3233
+      }
+    ]
+  },
+  {
+    "id": "restitutus-of-rome",
+    "name": "St. Restitutus of Rome",
+    "feastDay": "May 29",
+    "title": "Martyr",
+    "icon": "restitutus-of-rome.jpg",
+    "bio": "Martyred at Rome in 299 under the emperor Diocletian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
       }
     ]
   },
@@ -45215,6 +46242,21 @@
       {
         "label": "Also commemorated",
         "feastDay": "February 20"
+      }
+    ]
+  },
+  {
+    "id": "salome-of-jerusalem",
+    "name": "St. Salome of Jerusalem",
+    "feastDay": "July 20",
+    "title": "Venerable Martyr",
+    "icon": "salome-of-jerusalem.jpg",
+    "bio": "A Georgian woman who was martyred at Jerusalem in the 13th century.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
       }
     ]
   },
@@ -46508,6 +47550,21 @@
     ]
   },
   {
+    "id": "sidronius-of-rome",
+    "name": "St. Sidronius",
+    "feastDay": "July 11",
+    "title": "Martyr",
+    "icon": "sidronius-of-rome.jpg",
+    "bio": "Martyred at Rome about 270 under the emperor Aurelian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "sigebert-of-east-anglia",
     "name": "St. Sigebert of East Anglia",
     "feastDay": "September 27",
@@ -46893,6 +47950,37 @@
     ]
   },
   {
+    "id": "simplicius-of-sardinia",
+    "name": "St. Simplicius of Sardinia",
+    "feastDay": "May 15",
+    "title": "Martyr",
+    "icon": "simplicius-of-sardinia.jpg",
+    "bio": "Martyred in Sardinia in the time of the emperor Diocletian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Sardinia",
+        "lat": 40.1209,
+        "lng": 9.0129,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "simplicius-faustinus-and-beatrice",
+    "name": "Sts. Simplicius, Faustinus and Beatrice",
+    "feastDay": "July 29",
+    "title": "Martyrs",
+    "icon": "simplicius-faustinus-and-beatrice.jpg",
+    "bio": "Two brothers and their sister martyred at Rome about 303.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "sisinnius-of-cyzicus",
     "name": "St. Sisinnius of Cyzicus",
     "feastDay": "November 23",
@@ -46904,6 +47992,21 @@
         "label": "Life and confession — Cyzicus",
         "lat": 40.3906,
         "lng": 27.8895
+      }
+    ]
+  },
+  {
+    "id": "sisinnius-bishop-near-ephesus",
+    "name": "St. Sisinnius, Bishop near Ephesus",
+    "feastDay": "February 12",
+    "title": "Bishop",
+    "icon": "sisinnius-bishop-near-ephesus.jpg",
+    "bio": "A bishop in the church province of Ephesus in the first half of the 10th century.",
+    "locations": [
+      {
+        "label": "Episcopal see — near Ephesus",
+        "lat": 37.9411,
+        "lng": 27.3419
       }
     ]
   },
@@ -46969,6 +48072,22 @@
         "label": "Place of martyrdom — Geroplatanos, Chalkidiki",
         "lat": 40.5007,
         "lng": 23.427
+      }
+    ]
+  },
+  {
+    "id": "skiota-of-georgia",
+    "name": "St. Skiota of Georgia",
+    "feastDay": "May 25",
+    "title": "Venerable",
+    "icon": "skiota-of-georgia.jpg",
+    "bio": "A Georgian saint of about the 13th century.",
+    "locations": [
+      {
+        "label": "Life — Georgia",
+        "lat": 42.3154,
+        "lng": 43.3569,
+        "kind": "region"
       }
     ]
   },
@@ -48481,6 +49600,21 @@
         "label": "Monastery founded — Mega Spilaio Monastery, Kalavryta",
         "lat": 38.08949,
         "lng": 22.17523
+      }
+    ]
+  },
+  {
+    "id": "symmachus-of-rome",
+    "name": "St. Symmachus of Rome",
+    "feastDay": "July 19",
+    "title": "Pope of Rome",
+    "icon": "symmachus-of-rome.jpg",
+    "bio": "Bishop of Rome from 498 until his death in 514 or 515.",
+    "locations": [
+      {
+        "label": "Episcopal see — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
       }
     ]
   },
@@ -52055,6 +53189,37 @@
     ]
   },
   {
+    "id": "torquatus-and-the-apostolic-men-of-spain",
+    "name": "Sts. Torquatus and the Apostolic Men of Spain",
+    "feastDay": "May 15",
+    "title": "Martyrs",
+    "icon": "torquatus-and-the-apostolic-men-of-spain.jpg",
+    "bio": "Torquatus, Caecilius, Ctesiphon, Euphrasius, Indaletius, Hesychius and Secundus, whom tradition says the Apostles Peter and Paul sent to preach in Spain in the 1st century.",
+    "locations": [
+      {
+        "label": "Life — Spain",
+        "lat": 40.2,
+        "lng": -3.7,
+        "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "tranquillinus-of-rome",
+    "name": "St. Tranquillinus of Rome",
+    "feastDay": "July 6",
+    "title": "Hieromartyr",
+    "icon": "tranquillinus-of-rome.jpg",
+    "bio": "A Roman drawn to the faith by St. Sebastian and martyred about 286.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "triantafyllos-of-zagora",
     "name": "St. Triantafyllos of Zagora",
     "feastDay": "August 8",
@@ -52086,6 +53251,22 @@
         "label": "Shrine and holy well — Restalrig, Edinburgh",
         "lat": 55.9606,
         "lng": -3.145
+      }
+    ]
+  },
+  {
+    "id": "trillo",
+    "name": "St. Trillo",
+    "feastDay": "June 15",
+    "title": "Venerable",
+    "icon": "trillo.jpg",
+    "bio": "A saint who lived in Wales in the 6th century.",
+    "locations": [
+      {
+        "label": "Life — Wales",
+        "lat": 52.4,
+        "lng": -3.7,
+        "kind": "region"
       }
     ]
   },
@@ -52286,6 +53467,22 @@
         "label": "Patriarchal see — Constantinople",
         "lat": 41.0082,
         "lng": 28.9784
+      }
+    ]
+  },
+  {
+    "id": "tsotne-dadiani",
+    "name": "St. Tsotne Dadiani",
+    "feastDay": "July 30",
+    "title": "Confessor",
+    "icon": "tsotne-dadiani.jpg",
+    "bio": "A Georgian prince of the 13th century who is honoured as a confessor.",
+    "locations": [
+      {
+        "label": "Life — Georgia",
+        "lat": 42.3154,
+        "lng": 43.3569,
+        "kind": "region"
       }
     ]
   },
@@ -52667,6 +53864,21 @@
         "label": "Burial — Svetitskhoveli, Mtskheta",
         "lat": 41.8422,
         "lng": 44.7208
+      }
+    ]
+  },
+  {
+    "id": "valens-of-verona",
+    "name": "St. Valens of Verona",
+    "feastDay": "July 26",
+    "title": "Bishop",
+    "icon": "valens-of-verona.jpg",
+    "bio": "A bishop of Verona in the 6th century.",
+    "locations": [
+      {
+        "label": "Episcopal see — Verona",
+        "lat": 45.4386,
+        "lng": 10.9928
       }
     ]
   },
@@ -53306,6 +54518,22 @@
     ]
   },
   {
+    "id": "votus-felix-and-john",
+    "name": "Sts. Votus, Felix and John",
+    "feastDay": "May 29",
+    "title": "Venerable",
+    "icon": "votus-felix-and-john.jpg",
+    "bio": "Three hermits who lived in the Pyrenees and died about 750.",
+    "locations": [
+      {
+        "label": "Life — Pyrenees",
+        "lat": 42.7,
+        "lng": 0.6,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "vsevolod-of-pskov",
     "name": "St. Vsevolod of Pskov",
     "feastDay": "February 11",
@@ -53337,6 +54565,21 @@
         "label": "Birthplace — Klepci, Herzegovina",
         "lat": 43.0933,
         "lng": 17.7204
+      }
+    ]
+  },
+  {
+    "id": "vulphy",
+    "name": "St. Vulphy",
+    "feastDay": "June 7",
+    "title": "Venerable, Hermit",
+    "icon": "vulphy.jpg",
+    "bio": "A priest near Abbeville who ended his life as a hermit about 643.",
+    "locations": [
+      {
+        "label": "Life — near Abbeville",
+        "lat": 50.1054,
+        "lng": 1.8337
       }
     ]
   },
@@ -53631,6 +54874,21 @@
         "label": "Abbey — Barking",
         "lat": 51.5362,
         "lng": 0.0814
+      }
+    ]
+  },
+  {
+    "id": "wulmar-of-boulogne",
+    "name": "St. Wulmar of Boulogne",
+    "feastDay": "July 20",
+    "title": "Venerable, Abbot",
+    "icon": "wulmar-of-boulogne.jpg",
+    "bio": "The founder of the monastery of Samer near Boulogne.",
+    "locations": [
+      {
+        "label": "Monastery — Samer, near Boulogne",
+        "lat": 50.6406,
+        "lng": 1.7464
       }
     ]
   },
