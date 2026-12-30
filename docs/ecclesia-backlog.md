@@ -19,14 +19,20 @@ only a feast of the Lord have no rows.
 - `feast`: the calendar day.
 - `name_el`: the name as written there (usually genitive).
 - `phrase_el`: the words around it, to tell namesakes apart.
-- `status`: a heuristic comparison with `saints.el.json`.
+- `status`: a heuristic comparison with `saints.el.json`, then with the saint.gr entries of
+  the same day (`saint-gr-backlog.csv` and the hand-checked `saint-gr-map.json`).
   - `same date+name`: a hagioi saint with a similar name is commemorated that day. Probably
     already present.
+  - `saint.gr: linked`: saint.gr has a similar name that day, linked to a hagioi saint. Probably
+    present, but a group entry is linked for its first-named saint, so companions may not be.
+  - `saint.gr: not added`: saint.gr has a similar name that day, checked by hand and not added
+    (see `docs/roadmap.md`). Only worth another look if this site says more, e.g. a place.
   - `same name, other date`: the name exists in hagioi on another date. Usually someone else.
-  - `new`: no hagioi saint has this name.
+  - `new`: neither hagioi nor saint.gr's list for that day has this name.
   - `theotokos (check by hand)`: a whole sentence about the Theotokos; belongs on the
     `theotokos` entry if anywhere.
 - `hagioi_candidates`: the `id`s behind the status (at most 3 for "other date").
+- `saint_gr_ids`: the saint.gr entries behind a `saint.gr:` status.
 - `url`: the day's page.
 
 ## Counts
@@ -34,7 +40,9 @@ only a feast of the Lord have no rows.
 | Status | Rows |
 |---|---|
 | same date+name | 1988 |
-| same name, other date | 1104 |
-| new | 719 |
+| saint.gr: not added | 849 |
+| same name, other date | 410 |
+| saint.gr: linked | 302 |
+| new | 262 |
 | theotokos (check by hand) | 21 |
 | **total** | **3832** |

@@ -20,7 +20,7 @@ Still open:
 
 ## Second source: ecclesiagreece.gr
 
-The Church of Greece's synaxarion is listed in `docs/ecclesia-backlog.csv` (see `docs/ecclesia-backlog.md`). Nothing from it has been checked or added yet. Open: which rows to work through, and whether to record hand-checked rows (saint.gr has `saint-gr-map.json`; this site has no ids, so a key would have to be the date and name).
+The Church of Greece's synaxarion is listed in `docs/ecclesia-backlog.csv` (see `docs/ecclesia-backlog.md`). Nothing has been added from it. Of a random sample of 30 rows that hagioi's names did not match, only 3 were in neither hagioi nor saint.gr's list, so it seems to add little. The script now also matches rows against saint.gr (262 rows are left as `new`). Open: which rows to work through, and whether to record hand-checked rows (saint.gr has `saint-gr-map.json`; this site has no ids, so a key would have to be the date and name).
 
 ## Decisions
 

@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Builds docs/ecclesia-backlog.csv (+ .md): the names on the daily pages of the
 // Church of Greece's synaxarion (ecclesiagreece.gr), compared with the saints
-// already in public/data/.
+// already in public/data/ and with the saint.gr backlog (docs/saint-gr-backlog.csv
+// and docs/saint-gr-map.json).
 //
 //   npm run backlog:ecclesia              # crawl what isn't cached yet, then build
 //   npm run backlog:ecclesia -- --offline   # rebuild from the cache only
@@ -17,6 +18,7 @@
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseCsvLine } from "./lib/csv.mjs";
 import { nameWords, norm, primary, soundsAlike, stem, words } from "./lib/greek-names.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -156,15 +158,42 @@ const ENDINGS = [[/ωνοσ$/, "ων"], [/οντοσ$/, "ων"], [/εντοσ$/,
     [/ωροσ$/, "ωρ"], [/ιδοσ$/, "ισ"]];
 const nominatives = (word) => ENDINGS.filter(([re]) => re.test(word)).map(([re, to]) => word.replace(re, to));
 
-function compare({ name, theotokos }, date, hagioi) {
+// saint.gr's fixed-date entries by day: "Jan 2" -> [[id, [name words], linked]].
+// "linked" says whether the hand-checked map ties the entry to a hagioi saint.
+function loadSaintGr() {
+    const read = (f) => readFileSync(path.join(ROOT, "docs", f), "utf8");
+    const map = JSON.parse(read("saint-gr-map.json"));
+    const [head, ...rows] = read("saint-gr-backlog.csv").trim().split("\n").map(parseCsvLine);
+    const col = (row, name) => row[head.indexOf(name)];
+    const byDay = new Map();
+    for (const row of rows) {
+        const id = col(row, "saint_gr_id");
+        for (const day of col(row, "feast").split("; ")) {
+            byDay.set(day, [...(byDay.get(day) ?? []), [id, nameWords(col(row, "name_el")), Boolean(map[id])]]);
+        }
+    }
+    return byDay;
+}
+
+const similar = (forms, names) => names.some((h) => forms.some((w) => stem(h) === stem(w) || soundsAlike(w, h)));
+
+function compare({ name, theotokos }, date, hagioi, saintGr) {
     if (theotokos) return { status: "theotokos (check by hand)", match: [] };
     const [word] = nameWords(name);
     if (!word) return null;
     const forms = [word, ...nominatives(word)];
     const match = (hagioi.byDate.get(date) ?? [])
-        .filter(([, ws]) => ws.some((h) => forms.some((w) => stem(h) === stem(w) || soundsAlike(w, h))))
+        .filter(([, ws]) => similar(forms, ws))
         .map(([id]) => id);
     if (match.length) return { status: "same date+name", match: [...new Set(match)] };
+    // "August 1" -> "Aug 1", as the saint.gr backlog writes days.
+    const [month, day] = date.split(" ");
+    const entries = (saintGr.get(`${month.slice(0, 3)} ${day}`) ?? []).filter(([, ws]) => similar(forms, ws));
+    if (entries.length) {
+        const linked = entries.filter(([, , isLinked]) => isLinked);
+        const hits = linked.length ? linked : entries;
+        return { status: linked.length ? "saint.gr: linked" : "saint.gr: not added", match: [], saintGr: hits.map(([id]) => id) };
+    }
     const others = [...new Set(forms.flatMap((w) => hagioi.byStem.get(stem(w)) ?? []))];
     return others.length ? { status: "same name, other date", match: others.slice(0, 3) } : { status: "new", match: [] };
 }
@@ -179,6 +208,7 @@ for (const slug of MONTH_SLUGS) {
 }
 
 const hagioi = loadHagioi();
+const saintGr = loadSaintGr();
 const rows = [];
 const days = new Set();
 let crawled = 0;
@@ -194,7 +224,7 @@ for (const id of ids) {
     const date = `${MONTHS_EN[month - 1]} ${d}`;
     days.add(date);
     for (const entry of names(day.summary)) {
-        const result = compare(entry, date, hagioi);
+        const result = compare(entry, date, hagioi, saintGr);
         if (result) rows.push({ month, d, date, ...entry, ...result, url });
     }
 }
@@ -202,8 +232,8 @@ if (!rows.length) throw new Error(`No day pages in ${CACHE}`);
 rows.sort((a, b) => a.month - b.month || a.d - b.d); // stable: keeps the page's order
 
 const csvField = (v) => (/[",\r\n]/.test(v) ? `"${v.replaceAll('"', '""')}"` : v);
-const lines = [["feast", "name_el", "phrase_el", "status", "hagioi_candidates", "url"],
-    ...rows.map((r) => [r.date, r.name, r.phrase, r.status, r.match.join(" "), r.url])];
+const lines = [["feast", "name_el", "phrase_el", "status", "hagioi_candidates", "saint_gr_ids", "url"],
+    ...rows.map((r) => [r.date, r.name, r.phrase, r.status, r.match.join(" "), r.saintGr?.join(" ") ?? "", r.url])];
 writeFileSync(path.join(ROOT, "docs/ecclesia-backlog.csv"),
     lines.map((l) => l.map(csvField).join(",")).join("\n") + "\n");
 
@@ -230,14 +260,20 @@ only a feast of the Lord have no rows.
 - \`feast\`: the calendar day.
 - \`name_el\`: the name as written there (usually genitive).
 - \`phrase_el\`: the words around it, to tell namesakes apart.
-- \`status\`: a heuristic comparison with \`saints.el.json\`.
+- \`status\`: a heuristic comparison with \`saints.el.json\`, then with the saint.gr entries of
+  the same day (\`saint-gr-backlog.csv\` and the hand-checked \`saint-gr-map.json\`).
   - \`same date+name\`: a hagioi saint with a similar name is commemorated that day. Probably
     already present.
+  - \`saint.gr: linked\`: saint.gr has a similar name that day, linked to a hagioi saint. Probably
+    present, but a group entry is linked for its first-named saint, so companions may not be.
+  - \`saint.gr: not added\`: saint.gr has a similar name that day, checked by hand and not added
+    (see \`docs/roadmap.md\`). Only worth another look if this site says more, e.g. a place.
   - \`same name, other date\`: the name exists in hagioi on another date. Usually someone else.
-  - \`new\`: no hagioi saint has this name.
+  - \`new\`: neither hagioi nor saint.gr's list for that day has this name.
   - \`theotokos (check by hand)\`: a whole sentence about the Theotokos; belongs on the
     \`theotokos\` entry if anywhere.
 - \`hagioi_candidates\`: the \`id\`s behind the status (at most 3 for "other date").
+- \`saint_gr_ids\`: the saint.gr entries behind a \`saint.gr:\` status.
 - \`url\`: the day's page.
 
 ## Counts
