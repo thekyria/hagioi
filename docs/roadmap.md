@@ -18,6 +18,10 @@ Still open:
 - **Load time** hasn't been measured at the current size (see "Load measurement").
 - **Marker descriptions** are decided in direction, not planned (see below).
 
+## Second source: ecclesiagreece.gr
+
+The Church of Greece's synaxarion is listed in `docs/ecclesia-backlog.csv` (see `docs/ecclesia-backlog.md`). Nothing from it has been checked or added yet. Open: which rows to work through, and whether to record hand-checked rows (saint.gr has `saint-gr-map.json`; this site has no ids, so a key would have to be the date and name).
+
 ## Decisions
 
 1. **Scope:** "all saints" means all entries in saint.gr's calendar, nothing wider for now.
