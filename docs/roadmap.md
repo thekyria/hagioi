@@ -22,7 +22,7 @@ Still open:
 
 `docs/monasticrepublic-backlog.csv` lists the commemorations on monasticrepublic.com's synaxarion (see `docs/monasticrepublic-backlog.md`). No saints have been added from it.
 
-The 74 entries with no saint.gr candidate have been checked: 50 are already in hagioi (under another date or spelling, or a feast of a saint or of the Theotokos) and are linked in `docs/monasticrepublic-map.json`, 23 are recorded as not there, and one is left open (the new martyr Demetrius, d. 1749, May 28: possibly `demetrios-of-tripoli`, whose date and year differ). The 23 are mostly events, synaxes, councils and miracles. Leads among them for possible new saints: Drosis and the five virgins (March 22; skipped on saint.gr too), Or of Nitria (August 7) and the martyrs of Tiberiopolis (November 29).
+The 74 entries with no saint.gr candidate have been checked: 50 are already in hagioi (under another date or spelling, or a feast of a saint or of the Theotokos) and are linked in `docs/monasticrepublic-map.json`, 23 are recorded as not there, and one is left open (the new martyr Demetrius, d. 1749, May 28: possibly `demetrios-of-tripoli`, whose date and year differ). The 23 are mostly events, synaxes, councils and miracles. Leads among them for possible new saints: Drosis and the five virgins (March 22) and Or of Nitria (August 7), both skipped on saint.gr too, and the martyrs of Tiberiopolis (November 29).
 
 The other entries are unchecked. saint.gr defines the scope below; whether this site widens it is not decided.
 
