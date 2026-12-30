@@ -300,7 +300,7 @@ function feastRule(id) {
 
 // ---------------------------------------------------------------- comparing
 
-function loadHagioi() {
+function loadHagioi(mapPath = MAP_PATH) {
     const saints = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.json"), "utf8"));
     const el = JSON.parse(readFileSync(path.join(ROOT, "public/data/saints.el.json"), "utf8"));
     const byDate = new Map(); // "m-d" -> [[id, Set(tokens), [sound keys]]]
@@ -331,16 +331,16 @@ function loadHagioi() {
         for (const t of toks) push(byToken, t, s.id);
         allTokens.set(s.id, toks);
     }
-    const mapped = existsSync(MAP_PATH) ? JSON.parse(readFileSync(MAP_PATH, "utf8")) : {};
+    const mapped = existsSync(mapPath) ? JSON.parse(readFileSync(mapPath, "utf8")) : {};
     return { byDate, byOffset, byToken, allTokens, mapped };
 }
 
-function compare(entries, hagioi) {
+function compare(entries, hagioi, rule = feastRule) {
     const rows = [];
     for (const [id, { name, dates }] of entries) {
         const ws = nameWords(name);
         const toks = ws.map(stem);
-        const [offset, other] = feastRule(id);
+        const [offset, other] = rule(id);
         let status = "new";
         let match = [];
         if (id in hagioi.mapped && hagioi.mapped[id] === null) {
@@ -503,26 +503,34 @@ ${movable} entries are movable feasts.
 
 // ---------------------------------------------------------------- main
 
-mkdirSync(DAYS_DIR, { recursive: true });
-mkdirSync(SAINTS_DIR, { recursive: true });
+// Shared with scripts/synaxarion-backlog.mjs, which imports this file.
+export { MONTHS_EN, STATUSES, category, compare, countBy, crawl, csvField, decodeEntities,
+    feastLabel, getOrthodoxPascha, loadHagioi, mayBeMovable, norm, pad };
 
-const dayJobs = [];
-for (let m = 1; m <= 12; m++) {
-    for (let d = 1; d <= new Date(Date.UTC(2000, m, 0)).getUTCDate(); d++) { // 2000: leap year, so Feb 29 is tried
-        dayJobs.push([`${SITE}/${pad(m)}/${pad(d)}/index.aspx`, dayFile(m, d)]);
+async function main() {
+    mkdirSync(DAYS_DIR, { recursive: true });
+    mkdirSync(SAINTS_DIR, { recursive: true });
+
+    const dayJobs = [];
+    for (let m = 1; m <= 12; m++) {
+        for (let d = 1; d <= new Date(Date.UTC(2000, m, 0)).getUTCDate(); d++) { // 2000: leap year, so Feb 29 is tried
+            dayJobs.push([`${SITE}/${pad(m)}/${pad(d)}/index.aspx`, dayFile(m, d)]);
+        }
     }
+    await crawl("Day pages", dayJobs);
+
+    const { entries, year, crawled } = parseDayPages();
+    const saintJobs = [...entries]
+        .filter(([, e]) => e.dates.some((date) => mayBeMovable(year, date)))
+        .map(([id]) => [`${SITE}/${id}/saint.aspx`, saintFile(id)]);
+    await crawl("Saint pages (possible movable feasts)", saintJobs);
+
+    const rows = compare(entries, loadHagioi());
+    mkdirSync(OUT_DIR, { recursive: true });
+    writeCsv(path.join(OUT_DIR, "saint-gr-backlog.csv"), rows);
+    writeMarkdown(path.join(OUT_DIR, "saint-gr-backlog.md"), rows, year, crawled);
+    const summary = STATUSES.map((s) => `${s}: ${rows.filter((r) => r.status === s).length}`).join(", ");
+    console.log(`${rows.length} entries for ${year} (${summary}) written to ${path.relative(ROOT, OUT_DIR) || "."}/`);
 }
-await crawl("Day pages", dayJobs);
 
-const { entries, year, crawled } = parseDayPages();
-const saintJobs = [...entries]
-    .filter(([, e]) => e.dates.some((date) => mayBeMovable(year, date)))
-    .map(([id]) => [`${SITE}/${id}/saint.aspx`, saintFile(id)]);
-await crawl("Saint pages (possible movable feasts)", saintJobs);
-
-const rows = compare(entries, loadHagioi());
-mkdirSync(OUT_DIR, { recursive: true });
-writeCsv(path.join(OUT_DIR, "saint-gr-backlog.csv"), rows);
-writeMarkdown(path.join(OUT_DIR, "saint-gr-backlog.md"), rows, year, crawled);
-const summary = STATUSES.map((s) => `${s}: ${rows.filter((r) => r.status === s).length}`).join(", ");
-console.log(`${rows.length} entries for ${year} (${summary}) written to ${path.relative(ROOT, OUT_DIR) || "."}/`);
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

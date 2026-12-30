@@ -8,7 +8,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const SAINTS_PATH = path.join(REPO_ROOT, 'public', 'data', 'saints.json');
 const ICONS_DIR = path.join(REPO_ROOT, 'public', 'assets', 'icons');
 const SCRIPT_PATH = path.join(REPO_ROOT, 'public', 'script.js');
-const SAINT_GR_MAP_PATH = path.join(REPO_ROOT, 'docs', 'saint-gr-map.json');
+const SOURCE_MAP_PATHS = ['saint-gr-map.json', 'synaxarion-map.json']
+  .map((name) => path.join(REPO_ROOT, 'docs', name));
 
 const REQUIRED_FIELDS = ['id', 'name', 'feastDay', 'title', 'icon', 'bio', 'locations'];
 // Fixed feasts are "<Month> <day>"; movable feasts have a free-text feastDay
@@ -398,29 +399,31 @@ for (const fileName of translationFiles) {
   }
 }
 
-// docs/saint-gr-map.json links saint.gr entries to the hagioi saints that cover
-// them: { "<saint.gr id>": "<saint id>" | ["<saint id>", ...] | null }, where
-// null means checked by hand and not in hagioi.
-if (existsSync(SAINT_GR_MAP_PATH)) {
-  let saintGrMap;
+// docs/saint-gr-map.json and docs/synaxarion-map.json link a source's entries to
+// the hagioi saints that cover them: { "<source id>": "<saint id>" |
+// ["<saint id>", ...] | null }, where null means checked by hand and not in hagioi.
+for (const mapPath of SOURCE_MAP_PATHS) {
+  if (!existsSync(mapPath)) continue;
+  const fileName = path.basename(mapPath);
+  let sourceMap;
   try {
-    saintGrMap = JSON.parse(readFileSync(SAINT_GR_MAP_PATH, 'utf8'));
+    sourceMap = JSON.parse(readFileSync(mapPath, 'utf8'));
   } catch (error) {
-    errors.push(`saint-gr-map.json: failed to read or parse: ${error.message}`);
+    errors.push(`${fileName}: failed to read or parse: ${error.message}`);
   }
-  if (saintGrMap && (typeof saintGrMap !== 'object' || Array.isArray(saintGrMap))) {
-    errors.push('saint-gr-map.json: expected a top-level JSON object keyed by saint.gr id');
-  } else if (saintGrMap) {
-    for (const [saintGrId, value] of Object.entries(saintGrMap)) {
+  if (sourceMap && (typeof sourceMap !== 'object' || Array.isArray(sourceMap))) {
+    errors.push(`${fileName}: expected a top-level JSON object keyed by the source's id`);
+  } else if (sourceMap) {
+    for (const [sourceId, value] of Object.entries(sourceMap)) {
       const ids = Array.isArray(value) ? value : [value];
-      if (!/^\d+$/.test(saintGrId)) {
-        errors.push(`saint-gr-map.json: key "${saintGrId}" must be a numeric saint.gr id`);
+      if (!/^\d+$/.test(sourceId)) {
+        errors.push(`${fileName}: key "${sourceId}" must be a numeric id`);
       }
       if (value === null) {
         continue;
       }
       if (!ids.length || !ids.every((id) => saintsById.has(id))) {
-        errors.push(`saint-gr-map.json: "${saintGrId}" must map to existing saint id(s), got ${JSON.stringify(value)}`);
+        errors.push(`${fileName}: "${sourceId}" must map to existing saint id(s), got ${JSON.stringify(value)}`);
       }
     }
   }
