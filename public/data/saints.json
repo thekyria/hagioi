@@ -9318,6 +9318,21 @@
     ]
   },
   {
+    "id": "calocerus-and-parthenius",
+    "name": "Sts. Calocerus and Parthenius",
+    "feastDay": "May 19",
+    "title": "Martyrs",
+    "icon": "calocerus-and-parthenius.jpg",
+    "bio": "Servants in the household of the emperor Decius' wife, martyred for their faith about 250.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "canice-of-aghaboe",
     "name": "St. Canice of Aghaboe",
     "feastDay": "October 11",
@@ -9350,6 +9365,21 @@
         "lat": 38.6431,
         "lng": 34.8286,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "cantius-cantian-cantianilla-and-protus",
+    "name": "Sts. Cantius, Cantian, Cantianilla and Protus",
+    "feastDay": "May 31",
+    "title": "Martyrs",
+    "icon": "cantius-cantian-cantianilla-and-protus.jpg",
+    "bio": "Two brothers, their sister and their teacher, beheaded near Aquileia about 304.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Aquileia",
+        "lat": 45.7697,
+        "lng": 13.3703
       }
     ]
   },
@@ -13603,6 +13633,22 @@
     ]
   },
   {
+    "id": "dominata-and-sons",
+    "name": "Sts. Dominata and her Sons",
+    "feastDay": "July 15",
+    "title": "Martyrs",
+    "icon": "dominata-and-sons.jpg",
+    "bio": "Dominata and her sons Senator, Viator and Cassiodorus, martyred in Calabria.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Calabria",
+        "lat": 39,
+        "lng": 16.5,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "dominica-of-campania",
     "name": "St. Dominica of Campania",
     "feastDay": "July 6",
@@ -14197,6 +14243,21 @@
         "label": "Episcopal see — Lindisfarne",
         "lat": 55.6697,
         "lng": -1.8008
+      }
+    ]
+  },
+  {
+    "id": "ealhswith",
+    "name": "St. Ealhswith",
+    "feastDay": "July 20",
+    "title": "Righteous",
+    "icon": "ealhswith.jpg",
+    "bio": "The wife of King Alfred the Great, who died in 902.",
+    "locations": [
+      {
+        "label": "Repose — Winchester",
+        "lat": 51.0608,
+        "lng": -1.3131
       }
     ]
   },
@@ -15625,6 +15686,21 @@
       {
         "label": "Translation of relics to Constantinople",
         "feastDay": "July 6"
+      }
+    ]
+  },
+  {
+    "id": "eudoxia-of-vladimir",
+    "name": "St. Eudoxia of Vladimir",
+    "feastDay": "June 23",
+    "title": "Righteous",
+    "icon": "eudoxia-of-vladimir.jpg",
+    "bio": "A daughter of St. Alexander Nevsky, who lived in the 13th century and was buried at the Dormition Convent in Vladimir.",
+    "locations": [
+      {
+        "label": "Relics — Dormition Convent, Vladimir",
+        "lat": 56.1306,
+        "lng": 40.412
       }
     ]
   },
@@ -17156,6 +17232,21 @@
         "label": "Place of martyrdom — Rome",
         "lat": 41.9028,
         "lng": 12.4964
+      }
+    ]
+  },
+  {
+    "id": "evermund",
+    "name": "St. Evermund",
+    "feastDay": "June 10",
+    "title": "Venerable, Abbot",
+    "icon": "evermund.jpg",
+    "bio": "A married courtier born at Bayeux who, with his wife's consent, became a monk and founded monasteries; he died about 720.",
+    "locations": [
+      {
+        "label": "Birthplace — Bayeux",
+        "lat": 49.2764,
+        "lng": -0.7024
       }
     ]
   },
@@ -19768,6 +19859,22 @@
     ]
   },
   {
+    "id": "germoc",
+    "name": "St. Germoc",
+    "feastDay": "June 24",
+    "title": "Venerable",
+    "icon": "germoc.jpg",
+    "bio": "A 6th-century saint of Cornwall.",
+    "locations": [
+      {
+        "label": "Life — Cornwall",
+        "lat": 50.4,
+        "lng": -4.9,
+        "kind": "region"
+      }
+    ]
+  },
+  {
     "id": "gerontius-of-st-annes-skete",
     "name": "St. Gerontius of St. Anne's Skete",
     "feastDay": "July 26",
@@ -21339,6 +21446,21 @@
     ]
   },
   {
+    "id": "helier-of-jersey",
+    "name": "St. Helier of Jersey",
+    "feastDay": "July 16",
+    "title": "Venerable Martyr",
+    "icon": "helier-of-jersey.jpg",
+    "bio": "A 6th-century hermit who was killed by pagans.",
+    "locations": [
+      {
+        "label": "Life — Jersey",
+        "lat": 49.1805,
+        "lng": -2.1275
+      }
+    ]
+  },
+  {
     "id": "heliodorus-of-altinum",
     "name": "St. Heliodorus of Altinum",
     "feastDay": "July 3",
@@ -21441,6 +21563,21 @@
         "label": "Place of martyrdom — Nyon, Lake Geneva",
         "lat": 46.3833,
         "lng": 6.2396
+      }
+    ]
+  },
+  {
+    "id": "herbaud-of-brittany",
+    "name": "St. Herbaud of Brittany",
+    "feastDay": "June 11",
+    "title": "Venerable, Hermit",
+    "icon": "herbaud-of-brittany.jpg",
+    "bio": "A hermit from Britain who lived in Brittany about the 8th century.",
+    "locations": [
+      {
+        "label": "Life — Berrien, Brittany",
+        "lat": 48.4033,
+        "lng": -3.7536
       }
     ]
   },
@@ -27481,6 +27618,21 @@
     ]
   },
   {
+    "id": "kaikhosro-the-georgian",
+    "name": "St. Kaikhosro the Georgian",
+    "feastDay": "June 16",
+    "title": "Martyr",
+    "icon": "kaikhosro-the-georgian.jpg",
+    "bio": "A Georgian remembered at Jerusalem, who was martyred under Shah Abbas in 1612.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
     "id": "kalandion-of-arodes",
     "name": "St. Kalandion of Arodes",
     "feastDay": "April 26",
@@ -31782,6 +31934,21 @@
         "label": "Place of martyrdom — Constantinople",
         "lat": 41.0069,
         "lng": 28.9769
+      }
+    ]
+  },
+  {
+    "id": "martyrs-of-the-mamilla-pool",
+    "name": "The Martyrs of the Mamilla Pool in Jerusalem",
+    "feastDay": "May 20",
+    "title": "Martyrs",
+    "icon": "martyrs-of-the-mamilla-pool.jpg",
+    "bio": "Christians of Jerusalem killed when the Persians took the city in 614.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Mamilla Pool, Jerusalem",
+        "lat": 31.7778,
+        "lng": 35.2209
       }
     ]
   },
@@ -37892,6 +38059,21 @@
     ]
   },
   {
+    "id": "namphamo-and-companions",
+    "name": "Sts. Namphamo and Companions",
+    "feastDay": "July 4",
+    "title": "Martyrs",
+    "icon": "namphamo-and-companions.jpg",
+    "bio": "Christians martyred at Madaura in Numidia about 180.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Madaura, Numidia",
+        "lat": 36.0772,
+        "lng": 7.9037
+      }
+    ]
+  },
+  {
     "id": "apostle-narcissus",
     "name": "Apostle Narcissus",
     "feastDay": "October 31",
@@ -38656,6 +38838,21 @@
         "lat": 52,
         "lng": 19.3,
         "kind": "region"
+      }
+    ]
+  },
+  {
+    "id": "martyrs-of-melissourgio",
+    "name": "The New Martyrs of Melissourgio",
+    "feastDay": "July 14",
+    "title": "Martyrs",
+    "icon": "martyrs-of-melissourgio.jpg",
+    "bio": "Emmanuel, his wife Anezina and their children George and Maria, secret Christians of the Kissamos district who were beheaded when their faith was discovered.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Melissourgio, Kissamos",
+        "lat": 35.48,
+        "lng": 23.68
       }
     ]
   },
@@ -41172,6 +41369,21 @@
     ]
   },
   {
+    "id": "palmerius-of-sardinia",
+    "name": "St. Palmerius of Sardinia",
+    "feastDay": "July 8",
+    "title": "Martyr",
+    "icon": "palmerius-of-sardinia.jpg",
+    "bio": "A martyr of Sardinia, honoured at Ghilarza.",
+    "locations": [
+      {
+        "label": "Veneration — Church of San Palmerio, Ghilarza",
+        "lat": 40.1215,
+        "lng": 8.837
+      }
+    ]
+  },
+  {
     "id": "pambo-of-nitria",
     "name": "St. Pambo of Nitria",
     "feastDay": "July 18",
@@ -41485,6 +41697,21 @@
     ]
   },
   {
+    "id": "papias-and-maurus",
+    "name": "Sts. Papias and Maurus",
+    "feastDay": "January 29",
+    "title": "Martyrs",
+    "icon": "papias-and-maurus.jpg",
+    "bio": "Two martyrs of Rome who suffered in the time of the emperor Diocletian's persecution.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Rome",
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    ]
+  },
+  {
     "id": "pappias-diodorus-and-claudianus",
     "name": "Sts. Pappias, Diodorus and Claudianus",
     "feastDay": "October 25",
@@ -41774,6 +42001,22 @@
         "lat": 37.9919,
         "lng": 22.9406,
         "kind": "relics"
+      }
+    ]
+  },
+  {
+    "id": "patermuthius-coprius-and-alexander",
+    "name": "Sts. Patermuthius, Coprius and Alexander",
+    "feastDay": "July 9",
+    "title": "Martyrs",
+    "icon": "patermuthius-coprius-and-alexander.jpg",
+    "bio": "Two monks and a soldier martyred under Julian the Apostate (361-363).",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Egypt",
+        "lat": 26.8206,
+        "lng": 30.8025,
+        "kind": "region"
       }
     ]
   },
@@ -45575,6 +45818,21 @@
     ]
   },
   {
+    "id": "restituta-of-sora",
+    "name": "St. Restituta of Sora",
+    "feastDay": "May 27",
+    "title": "Martyr",
+    "icon": "restituta-of-sora.jpg",
+    "bio": "A Roman woman who took refuge at Sora and was martyred there with others under the emperor Aurelian.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Sora",
+        "lat": 41.7184,
+        "lng": 13.6137
+      }
+    ]
+  },
+  {
     "id": "restitutus-of-rome",
     "name": "St. Restitutus of Rome",
     "feastDay": "May 29",
@@ -46209,6 +46467,21 @@
     ]
   },
   {
+    "id": "sabinian-of-troyes",
+    "name": "St. Sabinian of Troyes",
+    "feastDay": "January 29",
+    "title": "Martyr",
+    "icon": "sabinian-of-troyes.jpg",
+    "bio": "A Christian martyred under the emperor Aurelian, venerated at Troyes.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Troyes",
+        "lat": 48.2973,
+        "lng": 4.0744
+      }
+    ]
+  },
+  {
     "id": "sabinus-of-hermopolis",
     "name": "St. Sabinus of Hermopolis",
     "feastDay": "March 16",
@@ -46246,6 +46519,21 @@
     ]
   },
   {
+    "id": "sallustius-of-jerusalem",
+    "name": "St. Sallustius of Jerusalem",
+    "feastDay": "July 23",
+    "title": "Patriarch",
+    "icon": "sallustius-of-jerusalem.jpg",
+    "bio": "Patriarch of Jerusalem from 486 to 494, who ordained St. Sabbas the Sanctified a priest.",
+    "locations": [
+      {
+        "label": "Episcopal see — Jerusalem",
+        "lat": 31.7683,
+        "lng": 35.2137
+      }
+    ]
+  },
+  {
     "id": "salome-of-jerusalem",
     "name": "St. Salome of Jerusalem",
     "feastDay": "July 20",
@@ -46272,6 +46560,21 @@
         "label": "Episcopal see — Jerusalem",
         "lat": 31.7683,
         "lng": 35.2137
+      }
+    ]
+  },
+  {
+    "id": "salvian-of-marseille",
+    "name": "St. Salvian of Marseille",
+    "feastDay": "July 22",
+    "title": "Presbyter",
+    "icon": "salvian-of-marseille.jpg",
+    "bio": "A 5th-century monk of Lérins and presbyter at Marseille, known for his writings, among them a work on the providence of God.",
+    "locations": [
+      {
+        "label": "Life — Marseille",
+        "lat": 43.2965,
+        "lng": 5.3698
       }
     ]
   },
@@ -53402,6 +53705,21 @@
         "label": "Martyrdom — Cyzicus",
         "lat": 40.3833,
         "lng": 27.8833
+      }
+    ]
+  },
+  {
+    "id": "tryphon-and-companions-of-alexandria",
+    "name": "St. Tryphon of Alexandria and Companions",
+    "feastDay": "July 3",
+    "title": "Martyrs",
+    "icon": "tryphon-and-companions-of-alexandria.jpg",
+    "bio": "Tryphon and twelve other Christians martyred at Alexandria.",
+    "locations": [
+      {
+        "label": "Place of martyrdom — Alexandria",
+        "lat": 31.2001,
+        "lng": 29.9187
       }
     ]
   },
