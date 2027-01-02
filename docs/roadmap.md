@@ -4,7 +4,7 @@ Goal: every saint commemorated in [saint.gr](https://www.saint.gr/)'s calendar i
 
 ## Where it stands
 
-The saint.gr work is done: of its 4431 rows, 3224 are linked to a hagioi saint and 1207 are checked and not added (`docs/saint-gr-backlog.md`). The map has 3029 saints. The synaxarion.gr-only candidates (`docs/synaxarion-candidates.csv`) have been checked against a second source (mainly Wikipedia); the 58 left lack a confirmed place or a second source. The phases below are the record of how it got there; their counts and "left open" notes describe the time they were written.
+The saint.gr work is done: of its 4431 rows, 3224 are linked to a hagioi saint and 1207 are checked and not added (`docs/saint-gr-backlog.md`). The map has 3050 saints. The synaxarion.gr-only candidates (`docs/synaxarion-candidates.csv`) have been checked against a second source; the 28 left are mostly unnamed groups, or have no confirmed place or conflicting sources. The phases below are the record of how it got there; their counts and "left open" notes describe the time they were written.
 
 Still open:
 
